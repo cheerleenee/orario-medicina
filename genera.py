@@ -303,6 +303,7 @@ def main():
                 break
             orario.log(f"riprovo gli anni non scaricati ({', '.join(anni_da_fare)}) tra 2 minuti")
             time.sleep(120)
+            orario.sblocca_rete()
         for anno in anni_da_fare:
             try:
                 tutte = scarica_anno(anno)

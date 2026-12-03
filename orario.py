@@ -75,15 +75,25 @@ def blocchi_mensili(inizio, fine):
 # con attese crescenti.
 PAUSA = float(os.environ.get("PAUSA_RICHIESTE", "1.5"))
 ATTESE = (10, 30, 90)
+MAX_FALLITE_DI_FILA = 2  # dopo tante richieste fallite di fila il server è considerato irraggiungibile
 _ultima = [0.0]
+_stato_rete = {"fallite_di_fila": 0, "bloccato": False}
 
 
-class Assente(Exception):
-    """La pagina non esiste (404/500 definitivo): non è un problema di rete."""
+class ServerIrraggiungibile(RuntimeError):
+    """Il server rifiuta le connessioni in modo continuato: inutile insistere in questo giro."""
+
+
+def sblocca_rete():
+    """Consente un ultimo tentativo dopo un blocco (secondo giro sugli anni falliti):
+    basta un'altra richiesta fallita per fermarsi di nuovo."""
+    _stato_rete.update(fallite_di_fila=MAX_FALLITE_DI_FILA - 1, bloccato=False)
 
 
 def richiesta(url, assenza_ok=False):
     """GET gentile verso i siti UniBo. Restituisce il testo; None se assenza_ok e la pagina non c'è."""
+    if _stato_rete["bloccato"]:
+        raise ServerIrraggiungibile(f"{url}: salto, il server non risponde in questo giro")
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (orario-ics; aggiornamento 2 volte al giorno)"})
     for tentativo in range(len(ATTESE) + 1):
         attesa = _ultima[0] + PAUSA - time.time()
@@ -91,9 +101,12 @@ def richiesta(url, assenza_ok=False):
             time.sleep(attesa)
         try:
             with urllib.request.urlopen(req, timeout=60) as r:
-                return r.read().decode("utf-8", "replace")
+                testo = r.read().decode("utf-8", "replace")
+            _stato_rete["fallite_di_fila"] = 0
+            return testo
         except urllib.error.HTTPError as e:
             if assenza_ok and e.code in (404, 500):
+                _stato_rete["fallite_di_fila"] = 0
                 return None
             errore = e
         except Exception as e:  # noqa: BLE001  (connessione rifiutata, timeout, ...)
@@ -103,6 +116,10 @@ def richiesta(url, assenza_ok=False):
         if tentativo < len(ATTESE):
             log(f"richiesta non riuscita ({errore}), riprovo tra {ATTESE[tentativo]} s")
             time.sleep(ATTESE[tentativo])
+    _stato_rete["fallite_di_fila"] += 1
+    if _stato_rete["fallite_di_fila"] >= MAX_FALLITE_DI_FILA:
+        _stato_rete["bloccato"] = True
+        log(f"{MAX_FALLITE_DI_FILA} richieste fallite di fila: il server non risponde, salto le altre richieste")
     raise RuntimeError(f"{url}: {errore}")
 
 
