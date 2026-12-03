@@ -113,48 +113,79 @@ def calendario(nome, righe_eventi):
     return testo + righe_eventi + "END:VCALENDAR\r\n"
 
 
-def scrivi_elettivi(lezioni, appelli):
+PERIODI = {"1": "1° semestre", "3": "1° semestre", "4": "1° semestre", "6": "1° semestre",
+           "2": "2° semestre", "7": "2° semestre", "5": "annuale", "A": "annuale", "B": "febbraio-settembre",
+           "CT1": "competenze trasversali, 1° semestre", "CT2": "competenze trasversali, 2° semestre"}
+
+
+def pulisci_nome(nome):
+    nome = re.sub(r"\s*\(\s*(C\.\s?I\.?|CI|I\.C\.)\s*\)\s*$|\s*(C\.\s?I\.?|I\.C\.)\s*-?\s*$", "", nome.strip())
+    return nome.strip(" -")
+
+
+def scrivi_elettivi(lezioni, appelli, offerta):
+    """Catalogo di tutte le attività a scelta (dai piani didattici, anche senza lezioni in orario),
+    con le lezioni e gli appelli di ciascuna; un .ics per attività e uno con tutte."""
     adesso = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-    gruppi = {}
+    cat, mod2ci, nome2ci = {}, {}, {}
+    for o in offerta:
+        v = cat[o["codice"]] = {
+            "id": o["codice"], "codice": o["codice"], "nome": esami.bel_nome(pulisci_nome(o["nome"])),
+            "anni": sorted(o["anni"]), "periodo": PERIODI.get(o["periodo"], o["periodo"]),
+            "cfu": o.get("cfu") or "", "trasversale": o["periodo"].startswith("CT"),
+            "moduli": [esami.bel_nome(m["nome"]) for m in o["moduli"]], "lez": [], "nomi": {esami.norm(o["nome"])}}
+        for m in o["moduli"]:
+            mod2ci[m["codice"]] = o["codice"]
+            v["nomi"].add(esami.norm(m["nome"]))
+        nome2ci[esami.norm(o["nome"])] = o["codice"]
     for l in sorted(lezioni, key=lambda x: x["start"]):
-        gruppi.setdefault(corso_di(l), []).append(l)
-    idx = esami.indice_corsi(lezioni, orario.canale_di)
-    app_tutti = esami.appelli_per(appelli, idx, "AK") if appelli else []
+        cod = piani.codice_lezione(l)
+        k = mod2ci.get(cod) or (cod if cod in cat else None) or nome2ci.get(corso_di(l))
+        if not k:  # elettivo riconosciuto dall'orario ma assente dai piani letti
+            k = "X" + slug(corso_di(l))[:30]
+            if k not in cat:
+                n = l["title"].split(" / ")[0]
+                cat[k] = {"id": k, "codice": "", "nome": esami.bel_nome(pulisci_nome(n)), "anni": sorted(l["anni"]),
+                          "periodo": "", "cfu": "", "trasversale": False, "moduli": [], "lez": [],
+                          "nomi": {esami.norm(n)}}
+        cat[k]["lez"].append(l)
 
     elenco, tutti_ics, tutti_json = [], "", []
-    for nome_n, ls in gruppi.items():
-        nome = re.sub(r"\s*\(?C\.\s?I\.?\)?\s*-?$", "", ls[0]["title"].split(" / ")[0]).strip()
-        anni = sorted({a for l in ls for a in l["anni"]})
-        sl = slug(nome)
-        app = [a for a in app_tutti if esami.norm(a["nome"]) in {nome_n} | {esami.norm(p) for l in ls
-               for p in l["title"].split(" / ")[1:2]}]
-        righe = "".join(orario.piega(r) + "\r\n" for l in ls for r in orario.evento(l, adesso))
+    for k, v in cat.items():
+        app = [a for a in (appelli or []) if a["codice"] == v["codice"] or esami.norm(a["nome"]) in v["nomi"]]
+        unici = {}
+        for a in app:
+            unici.setdefault((a["inizio"], a["campi"].get("Luogo")), a)
+        app = sorted(unici.values(), key=lambda a: a["inizio"])
+        righe = "".join(orario.piega(r) + "\r\n" for l in v["lez"] for r in orario.evento(l, adesso))
         righe += eventi_esami_ics(app)
-        scrivi(os.path.join(OUT, f"elettivo-{sl}.ics"), calendario(f"Elettivo: {esami.bel_nome(nome)}", righe))
+        scrivi(os.path.join(OUT, f"elettivo-{k.lower()}.ics"), calendario(f"Elettivo: {v['nome']}", righe))
         tutti_ics += righe
-        for l in ls:
+        for l in v["lez"]:
             e = evento_json(l)
             e["classNames"] = ["elettivo"]
-            e["extendedProps"].update(elettivo=sl, anni=anni)
+            e["extendedProps"]["elettivo"] = k
             tutti_json.append(e)
         for a in app:
             e = esame_json(a)
-            e["classNames"] = ["esame"]
-            e["extendedProps"].update(elettivo=sl)
+            e["extendedProps"]["elettivo"] = k
             tutti_json.append(e)
-        elenco.append({"slug": sl, "nome": esami.bel_nome(nome), "anni": anni, "lezioni": len(ls),
-                       "dal": ls[0]["start"][:10], "al": ls[-1]["start"][:10],
+        ls = v["lez"]
+        elenco.append({"id": k, "codice": v["codice"], "nome": v["nome"], "anni": v["anni"],
+                       "periodo": v["periodo"], "cfu": v["cfu"], "trasversale": v["trasversale"],
+                       "moduli": v["moduli"], "lezioni": len(ls),
+                       "dal": ls[0]["start"][:10] if ls else "", "al": ls[-1]["start"][:10] if ls else "",
                        "docenti": sorted({l.get("docente") for l in ls if l.get("docente")}),
                        "appelli": len(app)})
-    elenco.sort(key=lambda x: (x["anni"][0] if x["anni"] else "9", x["nome"]))
-    attuali = {f"elettivo-{e['slug']}.ics" for e in elenco}
+    elenco.sort(key=lambda x: (x["trasversale"], x["anni"][0] if x["anni"] else "9", x["nome"]))
+    attuali = {f"elettivo-{e['id'].lower()}.ics" for e in elenco}
     for f in os.listdir(OUT):
         if f.startswith("elettivo-") and f.endswith(".ics") and f not in attuali:
             os.remove(os.path.join(OUT, f))
     scrivi(os.path.join(OUT, "elettivi.ics"), calendario("Medicina – attività elettive", tutti_ics))
     scrivi(os.path.join(OUT, "elettivi.json"), json.dumps({"elenco": elenco, "eventi": tutti_json}, ensure_ascii=False))
-    orario.log(f"elettivi: {len(elenco)} attività, {len(lezioni)} lezioni")
-
+    con_lez = sum(1 for e in elenco if e["lezioni"])
+    orario.log(f"elettivi: {len(elenco)} attività in offerta, {con_lez} con lezioni in orario")
 
 def eventi_esami_ics(appelli):
     adesso = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
@@ -220,7 +251,7 @@ def main():
     ics_scadenze = avvisi.eventi_ics(scadenze, orario.esc, orario.piega)
 
     # 1) scarica le lezioni di tutti gli anni
-    per_anno = {}
+    per_anno, falliti = {}, []
     for anno in ANNI:
         try:
             tutte, viste = [], set()
@@ -233,6 +264,7 @@ def main():
         except Exception as e:  # noqa: BLE001
             errori.append(f"{anno}° anno: {e}")
             orario.log(f"ERRORE anno {anno}: {e} (file precedenti mantenuti)")
+            falliti.append(anno)
             continue
         if not tutte:
             orario.log(f"anno {anno}: nessuna lezione pubblicata (file precedenti mantenuti)")
@@ -242,9 +274,9 @@ def main():
     # 2) separa i corsi obbligatori dagli elettivi (piani didattici ufficiali, poi criterio dei canali)
     regole = carica_classificazione()
     try:
-        piano = piani.carica_piani(orario.CORSO_URL, inizio.year, list(per_anno), log=orario.log)
+        piano, offerta = piani.carica_piani(orario.CORSO_URL, inizio.year, ANNI, log=orario.log)
     except Exception as e:  # noqa: BLE001
-        piano = {}
+        piano, offerta = {}, []
         orario.log(f"piani didattici non disponibili ({e}): uso il criterio dei canali")
     elettive = {}  # (extCode, start) -> lezione, con l'elenco degli anni in cui è indicata
     for anno, tutte in per_anno.items():
@@ -278,8 +310,9 @@ def main():
             orario.log(f"anno {anno} canale {canale}: {len(tenute)} lezioni, {len(app)} appelli")
 
     # 4) attività elettive: un calendario con tutte + uno per ciascuna
-    if len(per_anno) == len(ANNI):  # solo se tutti gli anni sono stati scaricati, per non perderne
-        scrivi_elettivi(list(elettive.values()), appelli)
+    # (un anno senza lezioni pubblicate va bene; un anno non scaricato per errore no)
+    if not falliti:
+        scrivi_elettivi(list(elettive.values()), appelli, offerta)
     else:
         orario.log("elettivi non aggiornati: qualche anno non è stato scaricato")
 
@@ -332,9 +365,17 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 .fc .fc-list-event:hover td{filter:brightness(.97)}
 .legenda span{display:inline-block;width:.9em;height:.9em;border-radius:2px;vertical-align:-.1em;margin:0 .3em 0 .8em}
 #avvisi{margin:1em 0;padding:.6em 1em;background:#fff4e0;border-left:4px solid #9a4f00;border-radius:8px}#avvisi:empty{display:none}#avvisi li{margin:.2em 0}#avvisi .verifica{color:#7a4a00}
-#sez-elettivi{margin:1em 0;border:1px solid #cfe5d0;border-radius:8px;padding:.5em 1em;background:#f6fbf6}
-#sez-elettivi summary{font-size:1em}#el-lista{list-style:none;padding:0;margin:.5em 0}#el-lista li{padding:.4em 0;border-bottom:1px solid #e3efe3}
-#el-lista label{font-weight:600;cursor:pointer}#el-lista small{color:#555}.el-azioni{display:flex;gap:.5em;flex-wrap:wrap;margin:.3em 0}
+#sez-elettivi{margin:1em 0;border:1px solid #cfe5d0;border-radius:8px;padding:.6em 1em;background:#f6fbf6}
+#sez-elettivi h3{margin:.2em 0;font-size:1.05em;color:#1b5e20}
+#el-miei{list-style:none;padding:0;margin:.4em 0;display:flex;flex-wrap:wrap;gap:.4em}
+#el-miei li{background:#fff;border:1px solid #9cc79f;border-radius:20px;padding:.2em .4em .2em .8em;display:flex;align-items:center;gap:.4em}
+#el-miei button{border:none;background:none;padding:.1em .4em;font-size:.95em}
+#el-offerta summary{cursor:pointer;font-weight:600;color:#1b5e20;margin-top:.3em}
+.el-filtri{display:flex;flex-wrap:wrap;gap:.5em 1em;align-items:center;margin:.5em 0}
+#el-cerca{flex:1 1 16em;font-size:1em;padding:.4em .6em;border:1px solid #bbb;border-radius:6px}
+#el-lista h4{margin:.8em 0 .2em;color:#1b5e20}
+#el-lista ul{list-style:none;padding:0;margin:0}#el-lista li{padding:.45em 0;border-bottom:1px solid #e3efe3}
+#el-lista label{font-weight:600;cursor:pointer}#el-lista small{color:#555}
 #prossimi{margin:1em 0;padding:.6em 1em;background:#fdecea;border-radius:8px}#prossimi:empty{display:none}#prossimi li{margin:.2em 0}
 .fc .fc-timegrid-event .fc-event-main{font-size:.82em;line-height:1.25}
 .fc .fc-toolbar-title{font-size:1.2em;text-transform:capitalize}
@@ -350,15 +391,23 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 <div id="avvisi"></div>
 <div id="prossimi"></div>
 <div id="avviso" class="nota"></div>
-<details id="sez-elettivi">
-<summary>🎓 Attività elettive (a scelta) – <span id="el-conto">nessuna mostrata</span></summary>
-<p class="nota">Le attività elettive si possono seguire anche in anni diversi da quello indicato, quindi non sono nei calendari per anno.
-Spunta quelle che segui per vederle nel calendario qui sopra; per averle sul telefono aggiungi il link della singola attività
-(o quello con tutte le elettive).</p>
-<div class="el-azioni"><button onclick="tuttiElettivi(true)">Mostra tutte</button><button onclick="tuttiElettivi(false)">Nascondi tutte</button>
-<button onclick="copiaLink('elettivi.ics')">Copia link di tutte le elettive</button></div>
-<ul id="el-lista"><li class="nota">Caricamento…</li></ul>
+<section id="sez-elettivi">
+<h3>🎓 I miei elettivi <small id="el-conto"></small></h3>
+<p class="nota" id="el-vuoto">Non hai scelto attività elettive. Apri l'offerta qui sotto e seleziona quelle che segui:
+compariranno nel calendario (in verde) qualunque anno tu stia guardando.</p>
+<ul id="el-miei"></ul>
+<details id="el-offerta">
+<summary>Scegli dall'offerta di attività a scelta <small id="el-tot"></small></summary>
+<p class="nota">Elenco preso dai piani didattici: le attività a scelta si possono seguire anche in anni diversi da quello indicato.
+Quelle senza lezioni in orario compariranno nel calendario appena l'università le pubblica.</p>
+<div class="el-filtri">
+  <input id="el-cerca" type="search" placeholder="Cerca per nome, modulo o docente" aria-label="Cerca attività elettive">
+  <label><input type="checkbox" id="el-solo-lez"> solo con lezioni in orario</label>
+  <label><input type="checkbox" id="el-ct"> mostra competenze trasversali</label>
+</div>
+<div id="el-lista" aria-live="polite"><p class="nota">Caricamento…</p></div>
 </details>
+</section>
 <div id="cal"></div>
 
 <div id="dettaglio" onclick="if(event.target===this)chiudi()"><div class="box">
@@ -516,38 +565,62 @@ fetch('avvisi.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).th
 
 // attività elettive
 let EL = null;
-const elScelti = new Set(JSON.parse(leggi('elettivi') || '[]'));
-function aggiornaElettivi(){
-  salva('elettivi', JSON.stringify([...elScelti]));
-  const src = cal.getEventSourceById('elettivi'); if (src) src.remove();
-  document.getElementById('el-conto').textContent = elScelti.size ? `${elScelti.size} mostrate nel calendario` : 'nessuna mostrata';
-  if (!EL) return;
-  cal.addEventSource({ id: 'elettivi', events: EL.eventi.filter(e => elScelti.has(e.extendedProps.elettivo)) });
-}
-function tuttiElettivi(on){
-  if (!EL) return;
-  EL.elenco.forEach(e => on ? elScelti.add(e.slug) : elScelti.delete(e.slug));
-  document.querySelectorAll('#el-lista input').forEach(c => c.checked = on);
-  aggiornaElettivi();
-}
+const elScelti = new Set(JSON.parse(leggi('elettivi2') || '[]'));
+const daCodice = id => EL && EL.elenco.find(e => e.id === id);
 function copiaLink(file){
   const u = new URL(file, location.href).href;
   try { navigator.clipboard.writeText(u).then(() => alert('Link copiato:\n' + u), () => prompt('Copia il link:', u)); }
   catch(e){ prompt('Copia il link:', u); }
 }
-fetch('elettivi.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => {
-  const ul = document.getElementById('el-lista');
-  if (!d || !d.elenco.length) { ul.innerHTML = '<li class="nota">Nessuna attività elettiva nell\'orario pubblicato.</li>'; return; }
-  EL = d;
+function infoElettivo(e){
   const fd = x => new Date(x + 'T00:00').toLocaleDateString('it-IT', { day: 'numeric', month: 'short' });
-  ul.innerHTML = d.elenco.map(e => `<li><label><input type="checkbox" value="${esc(e.slug)}" ${elScelti.has(e.slug) ? 'checked' : ''}> ${esc(e.nome)}</label><br>
-    <small>indicata per il ${esc(e.anni.join('°, '))}° anno · ${e.lezioni} ${e.lezioni === 1 ? 'lezione' : 'lezioni'} dal ${esc(fd(e.dal))} al ${esc(fd(e.al))}` +
-    `${e.appelli ? ` · ${e.appelli} appelli` : ''}${e.docenti.length ? ' · ' + esc(e.docenti.slice(0, 3).join(', ')) : ''}</small>
-    · <a href="#" data-f="elettivo-${esc(e.slug)}.ics">link calendario</a></li>`).join('');
-  ul.querySelectorAll('input').forEach(c => c.onchange = () => { c.checked ? elScelti.add(c.value) : elScelti.delete(c.value); aggiornaElettivi(); });
-  ul.querySelectorAll('a[data-f]').forEach(a => a.onclick = ev => { ev.preventDefault(); copiaLink(a.dataset.f); });
-  aggiornaElettivi();
-}).catch(() => {});
+  const p = [];
+  if (e.anni.length) p.push(`indicata per il ${e.anni.join('°, ')}° anno`);
+  if (e.periodo) p.push(e.periodo);
+  if (e.cfu) p.push(`${e.cfu} CFU`);
+  p.push(e.lezioni ? `${e.lezioni} ${e.lezioni === 1 ? 'lezione' : 'lezioni'} dal ${fd(e.dal)} al ${fd(e.al)}` : 'lezioni non ancora in orario');
+  if (e.appelli) p.push(`${e.appelli} ${e.appelli === 1 ? 'appello' : 'appelli'}`);
+  if (e.docenti.length) p.push(e.docenti.slice(0, 3).join(', '));
+  return p.join(' · ');
+}
+function aggiornaElettivi(){
+  salva('elettivi2', JSON.stringify([...elScelti]));
+  const src = cal.getEventSourceById('elettivi'); if (src) src.remove();
+  if (!EL) return;
+  const scelti = EL.elenco.filter(e => elScelti.has(e.id));
+  document.getElementById('el-conto').textContent = scelti.length ? `(${scelti.length})` : '';
+  document.getElementById('el-vuoto').style.display = scelti.length ? 'none' : '';
+  document.getElementById('el-miei').innerHTML = scelti.map(e =>
+    `<li title="${esc(infoElettivo(e))}">${esc(e.nome)}${e.lezioni ? '' : ' <small>(non ancora in orario)</small>'}
+     <button data-l="${esc(e.id)}" aria-label="Copia il link calendario di ${esc(e.nome)}" title="Link per il calendario del telefono">📅</button>
+     <button data-x="${esc(e.id)}" aria-label="Togli ${esc(e.nome)}" title="Togli">✕</button></li>`).join('');
+  document.querySelectorAll('#el-miei [data-x]').forEach(b => b.onclick = () => { elScelti.delete(b.dataset.x); aggiornaElettivi(); disegnaOfferta(); });
+  document.querySelectorAll('#el-miei [data-l]').forEach(b => b.onclick = () => copiaLink(`elettivo-${b.dataset.l.toLowerCase()}.ics`));
+  cal.addEventSource({ id: 'elettivi', events: EL.eventi.filter(e => elScelti.has(e.extendedProps.elettivo)) });
+}
+function disegnaOfferta(){
+  if (!EL) return;
+  const q = document.getElementById('el-cerca').value.trim().toLowerCase();
+  const soloLez = document.getElementById('el-solo-lez').checked, ct = document.getElementById('el-ct').checked;
+  const vis = EL.elenco.filter(e => (ct || !e.trasversale) && (!soloLez || e.lezioni) &&
+    (!q || [e.nome, e.codice, ...e.moduli, ...e.docenti].join(' ').toLowerCase().includes(q)));
+  const gruppi = {};
+  vis.forEach(e => { const g = e.trasversale ? 'Competenze trasversali (offerta di Ateneo)' :
+    e.anni.length ? `Indicate per il ${e.anni[0]}° anno` : 'Altre'; (gruppi[g] = gruppi[g] || []).push(e); });
+  const lista = document.getElementById('el-lista');
+  lista.innerHTML = vis.length ? Object.entries(gruppi).map(([g, es]) => `<h4>${esc(g)}</h4><ul>` + es.map(e =>
+    `<li><label><input type="checkbox" value="${esc(e.id)}" ${elScelti.has(e.id) ? 'checked' : ''}> ${esc(e.nome)}</label><br>
+     <small>${esc(infoElettivo(e))}</small>${e.moduli.length ? `<br><small>Moduli: ${esc(e.moduli.join('; '))}</small>` : ''}</li>`).join('') + '</ul>').join('')
+    : '<p class="nota">Nessuna attività corrisponde alla ricerca.</p>';
+  lista.querySelectorAll('input').forEach(c => c.onchange = () => { c.checked ? elScelti.add(c.value) : elScelti.delete(c.value); aggiornaElettivi(); });
+}
+['el-cerca', 'el-solo-lez', 'el-ct'].forEach(id => document.getElementById(id).addEventListener('input', disegnaOfferta));
+fetch('elettivi.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => {
+  if (!d || !d.elenco.length) { document.getElementById('el-lista').innerHTML = '<p class="nota">Offerta di attività a scelta non disponibile al momento.</p>'; return; }
+  EL = d;
+  document.getElementById('el-tot').textContent = `(${d.elenco.filter(e => !e.trasversale).length} attività)`;
+  disegnaOfferta(); aggiornaElettivi();
+}).catch(() => { document.getElementById('el-lista').innerHTML = '<p class="nota">Impossibile caricare l\'offerta, riprova più tardi.</p>'; });
 
 selAnno.onchange = selCanale.onchange = carica;
 carica();
