@@ -21,6 +21,7 @@ import esami  # noqa: E402
 import avvisi  # noqa: E402
 import piani  # noqa: E402
 import tirocini  # noqa: E402
+import semestre  # noqa: E402
 import hashlib  # noqa: E402
 
 ANNI = [a.strip() for a in os.environ.get("ANNI", "1,2,3,4,5,6").split(",") if a.strip()]
@@ -189,6 +190,22 @@ def scrivi_elettivi(lezioni, appelli, offerta):
     con_lez = sum(1 for e in elenco if e["lezioni"])
     orario.log(f"elettivi: {len(elenco)} attività in offerta, {con_lez} con lezioni in orario")
 
+def scrivi_semestre(dati):
+    """Semestre aperto: un calendario 'online' e uno per aula, più i dati per la pagina."""
+    file_ok = set()
+    for quale, nome_file, etichetta in [("online", "semestre-aperto-online.ics", "online")] + [
+            (a, f"semestre-aperto-{semestre.slug(a)}.ics", f"aula {a}") for a in dati["aule"]]:
+        righe = semestre.eventi_ics(dati, quale, orario.esc, orario.piega)
+        scrivi(os.path.join(OUT, nome_file), calendario(f"Semestre aperto – {etichetta}", righe))
+        file_ok.add(nome_file)
+    for f in os.listdir(OUT):
+        if f.startswith("semestre-aperto-") and f.endswith(".ics") and f not in file_ok:
+            os.remove(os.path.join(OUT, f))
+    scrivi(os.path.join(OUT, "semestre.json"), json.dumps(
+        {"aule": [{"nome": a, "file": f"semestre-aperto-{semestre.slug(a)}.ics"} for a in dati["aule"]],
+         "esami": dati["esami"], "link": dati["link"], "eventi": semestre.eventi_json(dati)}, ensure_ascii=False))
+
+
 def eventi_esami_ics(appelli):
     adesso = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     righe = []
@@ -258,6 +275,13 @@ def main():
         dati_tir = None
         errori.append(f"calendario tirocini: {e}")
         orario.log(f"ERRORE tirocini: {e}")
+    try:
+        dati_sa = semestre.scarica(orario.CORSO_URL, log=orario.log)
+        scrivi_semestre(dati_sa)
+    except Exception as e:  # noqa: BLE001
+        dati_sa = None
+        errori.append(f"semestre aperto: {e}")
+        orario.log(f"ERRORE semestre aperto: {e}")
 
     # 1) scarica le lezioni di tutti gli anni (gli anni falliti si riprovano una volta alla fine)
     per_anno, falliti = {}, []
@@ -325,10 +349,14 @@ def main():
             base = os.path.join(OUT, orario.nome_file(anno))
             ics = orario.genera_ics(anno, tenute)
             ics_tir = tirocini.eventi_ics(dati_tir, anno, orario.esc, orario.piega)
+            if dati_sa and anno == "1":
+                ics_tir += semestre.eventi_ics(dict(dati_sa, lezioni=[]), "online", orario.esc, orario.piega)
             ics = ics.replace("END:VCALENDAR\r\n", eventi_esami_ics(app) + ics_scadenze + ics_tir + "END:VCALENDAR\r\n")
             scrivi(base, ics)
             eventi = ([evento_json(l) for l in tenute] + [esame_json(a) for a in app]
-                      + tirocini.eventi_json(dati_tir, anno))
+                      + tirocini.eventi_json(dati_tir, anno)
+                      + ([e for e in semestre.eventi_json(dati_sa) if e["extendedProps"].get("sa_esame")]
+                         if (dati_sa and anno == "1") else []))
             scrivi(base[:-4] + ".json", json.dumps(eventi, ensure_ascii=False))
             risultati[(anno, canale)] = len(tenute)
             orario.log(f"anno {anno} canale {canale}: {len(tenute)} lezioni, {len(app)} appelli")
@@ -385,6 +413,8 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 .fc .fc-list-event.tirocinio td{background:#e0f2f1}.fc .fc-list-event.tirocinio .fc-list-event-dot{border-color:var(--tir)}
 .fc .fc-bg-event.sospensione{background:repeating-linear-gradient(45deg,#e6e6e6 0 6px,#f4f4f4 6px 12px);opacity:1}
 .fc .fc-bg-event.sospensione .fc-event-title{color:#444;font-style:normal;font-size:.75em;margin:.2em}
+#semestre{margin:1em 0;padding:.6em 1em;background:#eef3fb;border-left:4px solid #1f5fa8;border-radius:8px}#semestre:empty{display:none}
+#semestre h3{margin:.1em 0 .3em;font-size:1.05em;color:#163f73}#semestre select{margin:0 .4em}
 #tirocini{margin:1em 0;padding:.6em 1em;background:#eef7f6;border-left:4px solid #00695c;border-radius:8px}#tirocini:empty{display:none}
 #tirocini h3{margin:.1em 0 .3em;font-size:1.05em;color:#004d40}#tirocini li{margin:.25em 0}#tirocini .passata{color:#555}
 .fc .fc-daygrid-dot-event{color:#222}
@@ -423,6 +453,7 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 </div>
 <div id="avvisi"></div>
 <div id="tirocini"></div>
+<div id="semestre"></div>
 <div id="prossimi"></div>
 <div id="avviso" class="nota"></div>
 <section id="sez-elettivi">
@@ -515,7 +546,7 @@ function carica(){
   history.replaceState(null, '', `?anno=${selAnno.value}&canale=${selCanale.value}`);
   document.getElementById('url').value = new URL(nome() + '.ics', location.href).href;
   const avviso = document.getElementById('avviso');
-  cal.getEventSources().forEach(s => { if (s.id !== 'scadenze' && s.id !== 'elettivi') s.remove(); }); clearProssimi();
+  cal.getEventSources().forEach(s => { if (!['scadenze', 'elettivi', 'semestre'].includes(s.id)) s.remove(); }); clearProssimi();
   if (CONTEGGI[nome()] === undefined) { avviso.textContent = 'Orario non ancora disponibile per questo anno.'; return; }
   avviso.textContent = '';
   fetch(nome() + '.json', { cache: 'no-cache' })
@@ -681,7 +712,32 @@ function mostraTirocini(){
 }
 fetch('tirocini.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => { TIR = d; mostraTirocini(); }).catch(() => {});
 
-selAnno.onchange = selCanale.onchange = () => { carica(); mostraTirocini(); };
+// semestre aperto (1° anno): lezioni per aula o online, ed esami
+let SA = null;
+function mostraSemestre(){
+  const box = document.getElementById('semestre');
+  const src = cal.getEventSourceById('semestre'); if (src) src.remove();
+  box.innerHTML = '';
+  if (!SA || selAnno.value !== '1' || (!SA.eventi.length)) return;
+  const scelta = leggi('sa_aula') || 'online';
+  const opz = [['online', 'Online (segue l\'aula collegata in streaming)']].concat(SA.aule.map(a => [a.nome, 'Aula ' + a.nome]));
+  const file = scelta === 'online' ? 'semestre-aperto-online.ics' : ((SA.aule.find(a => a.nome === scelta) || {}).file || 'semestre-aperto-online.ics');
+  const lez = SA.eventi.filter(e => !e.extendedProps.sa_esame);
+  const fd = d => new Date(d + 'T00:00').toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' });
+  const dal = lez.length ? lez.map(e => e.start).sort()[0].slice(0, 10) : '', al = lez.length ? lez.map(e => e.start).sort().pop().slice(0, 10) : '';
+  box.innerHTML = `<h3>📚 Semestre aperto (Chimica, Fisica, Biologia)</h3>
+    <label>Segui le lezioni <select id="sa-aula" aria-label="Aula o online">${opz.map(([v, t]) => `<option value="${esc(v)}" ${v === scelta ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select></label>
+    <button id="sa-link">📅 Link per il telefono</button>
+    ${lez.length ? `<p class="nota">Lezioni dal ${esc(fd(dal))} al ${esc(fd(al))}, nel calendario qui sotto.</p>` : ''}
+    ${SA.esami.length ? `<p><b>Esami:</b> ${SA.esami.map(e => `${esc(e.nome.toLowerCase())} ${esc(fd(e.data))}`).join(' · ')} <small>(luogo e orario di convocazione nel bando)</small></p>` : ''}
+    <p class="nota">Le aule cambiano durante il semestre: "online" segue sempre l'aula collegata in streaming. Fa fede la <a href="${esc(SA.link)}" target="_blank" rel="noopener">pagina ufficiale</a>.</p>`;
+  document.getElementById('sa-aula').onchange = ev => { salva('sa_aula', ev.target.value); mostraSemestre(); };
+  document.getElementById('sa-link').onclick = () => copiaLink(file);
+  cal.addEventSource({ id: 'semestre', events: lez.filter(e => scelta === 'online' ? e.extendedProps.sa_online : e.extendedProps.sa_aula === scelta) });
+}
+fetch('semestre.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => { SA = d; mostraSemestre(); }).catch(() => {});
+
+selAnno.onchange = selCanale.onchange = () => { carica(); mostraTirocini(); mostraSemestre(); };
 carica();
 </script>
 </body></html>
