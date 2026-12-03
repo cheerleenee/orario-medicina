@@ -16,6 +16,7 @@ os.environ.setdefault("OUT_DIR", os.path.join(os.path.dirname(os.path.abspath(__
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import orario  # noqa: E402
 import esami  # noqa: E402
+import avvisi  # noqa: E402
 import hashlib  # noqa: E402
 
 ANNI = [a.strip() for a in os.environ.get("ANNI", "1,2,3,4,5,6").split(",") if a.strip()]
@@ -103,6 +104,15 @@ def main():
         appelli = None
         errori.append(f"appelli d'esame: {e}")
         orario.log(f"ERRORE appelli: {e} (calendari generati senza esami)")
+    try:
+        scadenze, segnalazioni, err_avv = avvisi.raccogli(log=orario.log)
+        errori += [f"scadenze: {e}" for e in err_avv]
+    except Exception as e:  # noqa: BLE001
+        scadenze, segnalazioni = [], []
+        errori.append(f"scadenze: {e}")
+    scrivi(os.path.join(OUT, "avvisi.json"),
+           json.dumps({"scadenze": scadenze, "da_verificare": segnalazioni}, ensure_ascii=False))
+    ics_scadenze = avvisi.eventi_ics(scadenze, orario.esc, orario.piega)
 
     for anno in ANNI:
         try:
@@ -127,7 +137,7 @@ def main():
             app = esami.appelli_per(appelli, idx, canale) if appelli else []
             base = os.path.join(OUT, orario.nome_file(anno))
             ics = orario.genera_ics(anno, tenute)
-            ics = ics.replace("END:VCALENDAR\r\n", eventi_esami_ics(app) + "END:VCALENDAR\r\n")
+            ics = ics.replace("END:VCALENDAR\r\n", eventi_esami_ics(app) + ics_scadenze + "END:VCALENDAR\r\n")
             scrivi(base, ics)
             eventi = [evento_json(l) for l in tenute] + [esame_json(a) for a in app]
             scrivi(base[:-4] + ".json", json.dumps(eventi, ensure_ascii=False))
@@ -167,6 +177,8 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 .fc-list .esame td{background:#fdecea}.fc-list .esame .fc-list-event-dot{border-color:#b3261e}
 .fc-daygrid .esame{color:#b3261e;background:none}
 .legenda span{display:inline-block;width:.9em;height:.9em;border-radius:2px;vertical-align:-.1em;margin:0 .3em 0 .8em}
+#avvisi{margin:1em 0;padding:.6em 1em;background:#fff4e0;border-left:4px solid #e08600;border-radius:8px}#avvisi:empty{display:none}#avvisi li{margin:.2em 0}#avvisi .verifica{color:#7a4a00}
+.fc .scadenza,.fc .scadenza .fc-event-main{background:#e08600;border-color:#e08600;color:#fff}.fc-list .scadenza td{background:#fff4e0}.fc-list .scadenza .fc-list-event-dot{border-color:#e08600}
 #prossimi{margin:1em 0;padding:.6em 1em;background:#fdecea;border-radius:8px}#prossimi:empty{display:none}#prossimi li{margin:.2em 0}
 .fc .fc-timegrid-event .fc-event-main{font-size:.82em;line-height:1.25}
 .fc .fc-toolbar-title{font-size:1.2em;text-transform:capitalize}
@@ -177,8 +189,9 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
   <span><label for="anno">Anno</label> <select id="anno">__OPZIONI_ANNI__</select></span>
   <span><label for="canale">Canale</label> <select id="canale">__OPZIONI_CANALI__</select></span>
   <button class="prim" onclick="mostraLink()">📅 Aggiungi al mio calendario</button>
-  <span class="legenda"><span style="background:#3788d8"></span>Lezioni<span style="background:#b3261e"></span>Esami</span>
+  <span class="legenda"><span style="background:#3788d8"></span>Lezioni<span style="background:#b3261e"></span>Esami<span style="background:#e08600"></span>Scadenze</span>
 </div>
+<div id="avvisi"></div>
 <div id="prossimi"></div>
 <div id="avviso" class="nota"></div>
 <div id="cal"></div>
@@ -203,7 +216,7 @@ Compare poi anche nell'app sul telefono (Google aggiorna questi calendari ogni q
 <table><tr><th></th>__INTESTAZIONE__</tr>__RIGHE__</table>
 </details>
 __AVVISI__
-<p><small>Gli appelli sono abbinati ad anno e canale in base al nome dell'insegnamento e al docente; l'orario di fine è indicativo e l'iscrizione si fa su AlmaEsami. Le lezioni divise in gruppi riportano "(fraz. X)" nel titolo; quelle comuni a entrambi i canali compaiono in tutti e due.
+<p><small>Le scadenze (tasse, ISEE…) valgono dal 2° anno in poi: controlla sempre su Studenti Online. Gli appelli sono abbinati ad anno e canale in base al nome dell'insegnamento e al docente; l'orario di fine è indicativo e l'iscrizione si fa su AlmaEsami. Le lezioni divise in gruppi riportano "(fraz. X)" nel titolo; quelle comuni a entrambi i canali compaiono in tutti e due.
 In caso di dubbio fa fede l'<a href="__CORSO_URL__">orario ufficiale</a>.
 Ultimo aggiornamento: __ADESSO__. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
 
@@ -229,13 +242,14 @@ const cal = new FullCalendar.Calendar(document.getElementById('cal'), {
     ? { left: 'prev,next today', center: 'title', right: 'listWeek,timeGridDay,dayGridMonth' }
     : { left: 'prev,next today', center: 'title', right: 'timeGridWeek,dayGridMonth,listWeek' },
   buttonText: { today: 'Oggi', week: 'Settimana', day: 'Giorno', month: 'Mese', list: 'Elenco' },
-  allDayText: 'Tutto il giorno', noEventsText: 'Nessuna lezione in questo periodo',
-  hiddenDays: [0], slotMinTime: '08:00:00', slotMaxTime: '20:00:00', allDaySlot: false,
+  allDayText: 'Scad.', noEventsText: 'Nessuna lezione in questo periodo',
+  hiddenDays: [0], slotMinTime: '08:00:00', slotMaxTime: '20:00:00', allDaySlot: true,
   slotLabelFormat: { hour: '2-digit', minute: '2-digit', hour12: false },
   eventTimeFormat: { hour: '2-digit', minute: '2-digit', hour12: false },
   nowIndicator: true, dayMaxEvents: 4,
   eventContent: info => {
     const p = info.event.extendedProps, t = info.view.type;
+    if (p.scadenza) return true;
     if (t.startsWith('timeGrid'))
       return { html: `<b>${esc(info.timeText)}</b> ${esc(info.event.title)}<br><i>${esc(p.aula)}</i>` };
     if (t.startsWith('list'))
@@ -253,7 +267,7 @@ function carica(){
   history.replaceState(null, '', `?anno=${selAnno.value}&canale=${selCanale.value}`);
   document.getElementById('url').value = new URL(nome() + '.ics', location.href).href;
   const avviso = document.getElementById('avviso');
-  cal.getEventSources().forEach(s => s.remove()); clearProssimi();
+  cal.getEventSources().forEach(s => { if (s.id !== 'scadenze') s.remove(); }); clearProssimi();
   if (CONTEGGI[nome()] === undefined) { avviso.textContent = 'Orario non ancora disponibile per questo anno.'; return; }
   avviso.textContent = '';
   fetch(nome() + '.json', { cache: 'no-cache' })
@@ -290,13 +304,16 @@ function clearProssimi(){ document.getElementById('prossimi').innerHTML = ''; }
 function apri(e){
   const p = e.extendedProps, f = d => d.toLocaleString('it-IT', { weekday:'long', day:'numeric', month:'long', hour:'2-digit', minute:'2-digit' });
   document.getElementById('d-titolo').textContent = e.title;
-  document.getElementById('d-quando').textContent = `🕑 ${f(e.start)} – ${e.end.toLocaleTimeString('it-IT', {hour:'2-digit', minute:'2-digit'})}`;
+  document.getElementById('d-quando').textContent = e.allDay
+    ? `📅 ${e.start.toLocaleDateString('it-IT', { weekday:'long', day:'numeric', month:'long', year:'numeric' })}`
+    : `🕑 ${f(e.start)} – ${e.end.toLocaleTimeString('it-IT', {hour:'2-digit', minute:'2-digit'})}`;
   document.getElementById('d-luogo').textContent = p.luogo ? `📍 ${p.luogo}` : '';
   document.getElementById('d-docente').textContent = p.docente ? `👤 ${p.docente}` : '';
   document.getElementById('d-iscr').textContent = p.iscrizioni ? `✍️ Lista iscrizioni ${p.iscrizioni} (su AlmaEsami)` : '';
   document.getElementById('d-completo').textContent = p.completo;
   const n = document.getElementById('d-note'); n.textContent = '';
   if (p.note) n.append(`📝 ${p.note} `);
+  if (p.link) { const a = document.createElement('a'); a.href = p.link; a.target = '_blank'; a.textContent = 'Pagina ufficiale'; n.append(a); }
   if (p.teams) { const a = document.createElement('a'); a.href = p.teams; a.target = '_blank'; a.textContent = 'Link Teams'; n.append(a); }
   document.getElementById('dettaglio').style.display = 'flex';
 }
@@ -310,6 +327,27 @@ function copiaUrl(){
   try { navigator.clipboard.writeText(i.value).then(ok, () => { document.execCommand('copy'); ok(); }); }
   catch(e){ document.execCommand('copy'); ok(); }
 }
+
+// scadenze amministrative: uguali per tutti, caricate una volta
+fetch('avvisi.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(av => {
+  if (!av) return;
+  cal.addEventSource({ id: 'scadenze', events: av.scadenze.map(s => ({
+    title: '⚠ ' + s.titolo, start: s.data, allDay: true, classNames: ['scadenza'],
+    extendedProps: { scadenza: true, completo: s.dettaglio || '', luogo: '', docente: '', aula: '',
+      note: s.ora ? `Entro le ore ${s.ora}` : '', link: s.link || '' } })) });
+  const oggi = new Date(); oggi.setHours(0, 0, 0, 0);
+  const prossime = av.scadenze.filter(s => new Date(s.data + 'T00:00') >= oggi).slice(0, 4);
+  const giorni = d => Math.round((new Date(d + 'T00:00') - oggi) / 864e5);
+  const quando = d => { const g = giorni(d); return g === 0 ? 'oggi' : g === 1 ? 'domani' : `tra ${g} giorni`; };
+  const fd = d => new Date(d + 'T00:00').toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' });
+  let h = '';
+  if (prossime.length) h += '<b>⚠ Scadenze</b><ul>' + prossime.map(s =>
+    `<li><b>${esc(fd(s.data))}${s.ora ? ' ore ' + esc(s.ora) : ''}</b> <small>(${quando(s.data)})</small> – ` +
+    `<a href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.titolo)}</a></li>`).join('') + '</ul>';
+  if (av.da_verificare && av.da_verificare.length) h += '<details class="verifica"><summary>Altre date trovate sulle pagine ufficiali (da verificare)</summary><ul>' +
+    av.da_verificare.map(s => `<li><b>${esc(fd(s.data))}</b>: ${esc(s.frase)} – <a href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.fonte)}</a></li>`).join('') + '</ul></details>';
+  document.getElementById('avvisi').innerHTML = h;
+}).catch(() => {});
 
 selAnno.onchange = selCanale.onchange = carica;
 carica();
