@@ -19,16 +19,8 @@ DURATA_ORE = 2  # la pagina non indica la durata
 
 
 def _get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (orario-ics)"})
-    for t in range(3):
-        try:
-            with urllib.request.urlopen(req, timeout=60) as r:
-                return r.read().decode("utf-8", "replace")
-        except Exception:  # noqa: BLE001
-            if t == 2:
-                raise
-            time.sleep(5 * (t + 1))
-
+    import orario
+    return orario.richiesta(url)
 
 def _testo(frammento):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", frammento))).strip()
@@ -124,12 +116,19 @@ def appelli_per(appelli, idx, canale):
     return sorted(unici.values(), key=lambda x: x["inizio"])
 
 
+def bel_nome(nome):
+    piccole = {"E", "ED", "DI", "DEL", "DELLA", "DELLE", "DEGLI", "DEI", "IN", "NEL", "NELLA", "CON", "PER",
+               "A", "AL", "ALLA", "DA", "DALLA", "LA", "IL", "LE", "LO", "GLI", "TRA", "SU", "SUI", "SULLE"}
+    parole = [w.lower() if i and w.upper() in piccole else w[:1].upper() + w[1:].lower()
+              for i, w in enumerate(nome.split())]
+    return re.sub(r"\b(Dell|Nell|All|Dall|Sull)'(\w)", lambda m: m.group(1).lower() + "'" + m.group(2).upper(),
+                  " ".join(parole))
+
+
 def titolo(a):
     nome = re.sub(r"\s*\((C\.I\.?|CI|CORSO INTEGRATO)\)|\s*C\.I\.?-?$|^C\.I\.\s*", "", a["nome"]).strip()
     tipo = a["campi"].get("Tipo prova")
-    piccole = {"E", "ED", "DI", "DEL", "DELLA", "DELLE", "DEGLI", "DEI", "IN", "NEL", "NELLA", "CON", "PER", "A", "AL", "ALLA", "DA", "DALLA"}
-    parole = [w.lower() if i and w in piccole else w.capitalize() for i, w in enumerate(nome.split())]
-    nome = re.sub(r"\b(Dell|Nell|All|Dall)'(\w)", lambda m: m.group(1).lower() + "'" + m.group(2).upper(), " ".join(parole))
+    nome = bel_nome(nome)
     return f"Esame: {nome}" + (f" ({tipo.lower()})" if tipo else "")
 
 

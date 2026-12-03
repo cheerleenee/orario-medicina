@@ -19,6 +19,7 @@ import re
 import socketserver
 import threading
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from zoneinfo import ZoneInfo
@@ -69,21 +70,47 @@ def blocchi_mensili(inizio, fine):
         d = prossimo
 
 
+# Il server dell'università rifiuta le connessioni se le richieste sono troppo fitte:
+# tra una richiesta e l'altra si aspetta PAUSA secondi, e in caso di errore si riprova
+# con attese crescenti.
+PAUSA = float(os.environ.get("PAUSA_RICHIESTE", "1.5"))
+ATTESE = (10, 30, 90)
+_ultima = [0.0]
+
+
+class Assente(Exception):
+    """La pagina non esiste (404/500 definitivo): non è un problema di rete."""
+
+
+def richiesta(url, assenza_ok=False):
+    """GET gentile verso i siti UniBo. Restituisce il testo; None se assenza_ok e la pagina non c'è."""
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (orario-ics; aggiornamento 2 volte al giorno)"})
+    for tentativo in range(len(ATTESE) + 1):
+        attesa = _ultima[0] + PAUSA - time.time()
+        if attesa > 0:
+            time.sleep(attesa)
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if assenza_ok and e.code in (404, 500):
+                return None
+            errore = e
+        except Exception as e:  # noqa: BLE001  (connessione rifiutata, timeout, ...)
+            errore = e
+        finally:
+            _ultima[0] = time.time()
+        if tentativo < len(ATTESE):
+            log(f"richiesta non riuscita ({errore}), riprovo tra {ATTESE[tentativo]} s")
+            time.sleep(ATTESE[tentativo])
+    raise RuntimeError(f"{url}: {errore}")
+
+
 def scarica(anno, start, end):
     qs = urllib.parse.urlencode(
         {"anno": anno, "curricula": CURRICULA, "start": start.isoformat(), "end": end.isoformat()}
     )
-    url = f"{CORSO_URL}/@@orario_reale_json?{qs}"
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (orario-ics)"})
-    for tentativo in range(3):
-        try:
-            with urllib.request.urlopen(req, timeout=60) as r:
-                return json.loads(r.read().decode("utf-8"))
-        except Exception as e:  # noqa: BLE001
-            if tentativo == 2:
-                raise RuntimeError(f"{url}: {e}") from e
-            time.sleep(5 * (tentativo + 1))
-
+    return json.loads(richiesta(f"{CORSO_URL}/@@orario_reale_json?{qs}"))
 
 # ---------------------------------------------------------------- filtro
 
@@ -91,7 +118,8 @@ def canale_di(lez):
     """Restituisce 'AK', 'LZ' oppure None (lezione comune a tutti)."""
     cod = lez.get("cod_sdoppiamento") or ""
     if "--" in cod:
-        c = cod.rsplit("--", 1)[1].upper().replace("-", "")
+        # forme viste: "AK", "A-K", "A-K ", "LZ A", "LZA", "AK C" (canale + eventuale gruppo)
+        c = re.sub(r"[^A-Z]", "", cod.rsplit("--", 1)[1].upper())[:2]
         if c in CANALI_NOTI:
             return c
     titolo = (lez.get("title") or "").upper()

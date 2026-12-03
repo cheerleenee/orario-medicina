@@ -20,10 +20,8 @@ FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "scadenze.json")
 
 
 def _get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (orario-ics)"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read().decode("utf-8", "replace")
-
+    import orario
+    return orario.richiesta(url)
 
 def testo_pagina(pagina):
     m = re.search(r"<main\b.*?</main>", pagina, re.S | re.I)

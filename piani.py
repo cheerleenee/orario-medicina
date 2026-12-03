@@ -16,21 +16,8 @@ OBBLIGATORIO, ELETTIVO, ALTRO = "obbligatorio", "elettivo", "altro"
 
 
 def _get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (orario-ics)"})
-    for t in range(3):
-        try:
-            with urllib.request.urlopen(req, timeout=60) as r:
-                return r.read().decode("utf-8", "replace")
-        except urllib.error.HTTPError as e:
-            if e.code in (404, 500):
-                return None  # piano inesistente per quella combinazione
-            if t == 2:
-                raise
-        except Exception:  # noqa: BLE001
-            if t == 2:
-                raise
-        time.sleep(4 * (t + 1))
-
+    import orario
+    return orario.richiesta(url, assenza_ok=True)
 
 def _testo(s):
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s))).strip()

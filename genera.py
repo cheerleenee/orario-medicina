@@ -12,6 +12,7 @@ import json
 import os
 import re
 import sys
+import time
 
 os.environ.setdefault("OUT_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs"))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -250,26 +251,39 @@ def main():
            json.dumps({"scadenze": scadenze, "da_verificare": segnalazioni}, ensure_ascii=False))
     ics_scadenze = avvisi.eventi_ics(scadenze, orario.esc, orario.piega)
 
-    # 1) scarica le lezioni di tutti gli anni
+    # 1) scarica le lezioni di tutti gli anni (gli anni falliti si riprovano una volta alla fine)
     per_anno, falliti = {}, []
-    for anno in ANNI:
-        try:
-            tutte, viste = [], set()
-            for a, b in orario.blocchi_mensili(inizio, fine):
-                for lez in orario.scarica(anno, a, b):
-                    k = (lez.get("extCode"), lez.get("start"))
-                    if k not in viste:
-                        viste.add(k)
-                        tutte.append(lez)
-        except Exception as e:  # noqa: BLE001
-            errori.append(f"{anno}° anno: {e}")
-            orario.log(f"ERRORE anno {anno}: {e} (file precedenti mantenuti)")
-            falliti.append(anno)
-            continue
-        if not tutte:
-            orario.log(f"anno {anno}: nessuna lezione pubblicata (file precedenti mantenuti)")
-            continue
-        per_anno[anno] = tutte
+
+    def scarica_anno(anno):
+        tutte, viste = [], set()
+        for a, b in orario.blocchi_mensili(inizio, fine):
+            for lez in orario.scarica(anno, a, b):
+                k = (lez.get("extCode"), lez.get("start"))
+                if k not in viste:
+                    viste.add(k)
+                    tutte.append(lez)
+        return tutte
+
+    for giro, anni_da_fare in enumerate((ANNI, None)):
+        if giro == 1:
+            anni_da_fare, falliti = falliti, []
+            if not anni_da_fare:
+                break
+            orario.log(f"riprovo gli anni non scaricati ({', '.join(anni_da_fare)}) tra 2 minuti")
+            time.sleep(120)
+        for anno in anni_da_fare:
+            try:
+                tutte = scarica_anno(anno)
+            except Exception as e:  # noqa: BLE001
+                orario.log(f"ERRORE anno {anno}: {e}")
+                falliti.append(anno)
+                if giro == 1:
+                    errori.append(f"{anno}° anno: {e}")
+                continue
+            if not tutte:
+                orario.log(f"anno {anno}: nessuna lezione pubblicata (file precedenti mantenuti)")
+                continue
+            per_anno[anno] = tutte
 
     # 2) separa i corsi obbligatori dagli elettivi (piani didattici ufficiali, poi criterio dei canali)
     regole = carica_classificazione()
@@ -311,10 +325,12 @@ def main():
 
     # 4) attività elettive: un calendario con tutte + uno per ciascuna
     # (un anno senza lezioni pubblicate va bene; un anno non scaricato per errore no)
-    if not falliti:
+    # Se un anno non si è potuto scaricare, si tiene l'elenco precedente (per non perdere lezioni);
+    # se un elenco precedente non c'è, meglio pubblicarne uno parziale che niente.
+    if not falliti or not os.path.exists(os.path.join(OUT, "elettivi.json")):
         scrivi_elettivi(list(elettive.values()), appelli, offerta)
     else:
-        orario.log("elettivi non aggiornati: qualche anno non è stato scaricato")
+        orario.log("elettivi non aggiornati: qualche anno non è stato scaricato, tengo l'elenco precedente")
 
     scrivi_indice(risultati, errori)
     if errori and not risultati:
