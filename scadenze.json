@@ -1,0 +1,56 @@
+{
+  "_istruzioni": "Elenco delle scadenze mostrate sul sito e nei calendari. Ogni voce: data (AAAA-MM-GG), ora facoltativa (HH:MM), titolo, dettaglio, link. Le 'fonti' sono le pagine che lo script controlla per segnalare date nuove non ancora in elenco.",
+  "scadenze": [
+    {
+      "data": "2026-09-24",
+      "titolo": "Tasse: prima rata (157,04 €)",
+      "dettaglio": "Prima rata di 157,04 € per chi ha chiesto le esenzioni (pagabile da fine luglio). Chi non chiede esenzioni può pagare entro questa data tutto in un'unica soluzione oppure la prima rata. Si paga solo con PagoPA da Studenti Online.",
+      "link": "https://www.unibo.it/it/studiare/iscrizioni-tasse-e-altre-procedure/lauree-e-lauree-magistrali/tasse-e-contributi"
+    },
+    {
+      "data": "2026-10-30",
+      "ora": "18:00",
+      "titolo": "ISEE / dati economici su ER.GO",
+      "dettaglio": "Compilare la sezione \"Dati personali ed economici\" sui servizi online ER.GO entro le 18:00 per avere le esenzioni. È possibile farlo in ritardo fino al 16 novembre 2026 alle 18:00 pagando una mora di 100 €.",
+      "link": "https://www.unibo.it/it/studiare/iscrizioni-tasse-e-altre-procedure/lauree-e-lauree-magistrali/tasse-e-contributi/ISEE-documenti-redditi-esteri-per-esenzioni-tasse-universitarie"
+    },
+    {
+      "data": "2026-11-16",
+      "ora": "18:00",
+      "titolo": "ISEE / dati economici su ER.GO – termine in ritardo (mora 100 €)",
+      "dettaglio": "Ultimo termine per compilare i dati economici su ER.GO, con una mora di 100 €.",
+      "link": "https://www.unibo.it/it/studiare/iscrizioni-tasse-e-altre-procedure/lauree-e-lauree-magistrali/tasse-e-contributi/ISEE-documenti-redditi-esteri-per-esenzioni-tasse-universitarie"
+    },
+    {
+      "data": "2026-11-20",
+      "titolo": "Documenti per redditi/patrimoni esteri a ER.GO",
+      "dettaglio": "Solo per chi ha redditi o patrimoni all'estero: inviare la documentazione a ER.GO dal Dossier utente, sezione \"Corrispondenza/Invia documentazione\".",
+      "link": "https://www.unibo.it/it/studiare/iscrizioni-tasse-e-altre-procedure/lauree-e-lauree-magistrali/tasse-e-contributi/ISEE-documenti-redditi-esteri-per-esenzioni-tasse-universitarie"
+    },
+    {
+      "data": "2026-12-18",
+      "titolo": "Tasse: seconda rata",
+      "dettaglio": "Seconda rata (per chi ha chiesto le esenzioni solo se dovuta). Si paga con PagoPA: importo e stato su Studenti Online, sezione \"Situazione tasse - iscrizione\". In ritardo: carriera bloccata e mora di 30 € fino a 30 giorni, 150 € oltre.",
+      "link": "https://www.unibo.it/it/studiare/iscrizioni-tasse-e-altre-procedure/lauree-e-lauree-magistrali/tasse-e-contributi"
+    },
+    {
+      "data": "2027-03-15",
+      "titolo": "Tasse: terza rata",
+      "dettaglio": "Terza rata (per chi ha chiesto le esenzioni solo se dovuta). Si paga con PagoPA: importo e stato su Studenti Online, sezione \"Situazione tasse - iscrizione\". In ritardo: carriera bloccata e mora di 30 € fino a 30 giorni, 150 € oltre.",
+      "link": "https://www.unibo.it/it/studiare/iscrizioni-tasse-e-altre-procedure/lauree-e-lauree-magistrali/tasse-e-contributi"
+    }
+  ],
+  "fonti": [
+    {
+      "nome": "Tasse (dal 2° anno al 1° fuori corso)",
+      "url": "https://www.unibo.it/it/studiare/iscrizioni-tasse-e-altre-procedure/lauree-e-lauree-magistrali/tasse-e-contributi",
+      "da": "Quando pagare le tasse, stato dei pagamenti",
+      "a": "Cosa succede se pago in ritardo",
+      "occorrenza": 1
+    },
+    {
+      "nome": "ISEE e documenti per le esenzioni",
+      "url": "https://www.unibo.it/it/studiare/iscrizioni-tasse-e-altre-procedure/lauree-e-lauree-magistrali/tasse-e-contributi/ISEE-documenti-redditi-esteri-per-esenzioni-tasse-universitarie"
+    }
+  ]
+}
