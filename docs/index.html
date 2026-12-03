@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Orario lezioni Medicina e Chirurgia UniBo – calendari</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:42em;margin:2em auto;padding:0 1em;line-height:1.5;color:#222}
+table{border-collapse:collapse;margin:1em 0} th,td{padding:.5em 1em;border-bottom:1px solid #ddd;text-align:center}
+th{text-align:left} button{font-size:1em;padding:.3em 1em;cursor:pointer}
+#url{width:100%;font-family:monospace;padding:.4em;margin-top:.5em} .err{color:#a00}
+small{color:#666} h3{margin-top:2em}
+</style></head><body>
+<h2>Orario lezioni – Medicina e Chirurgia (UniBo)</h2>
+<p>Calendari da aggiungere al telefono o a Google Calendar, con tutte le lezioni del semestre
+filtrate per canale. Si aggiornano due volte al giorno dall'orario ufficiale.</p>
+<p>Clicca sul tuo anno e canale per copiare l'indirizzo:</p>
+<table><tr><th></th><th>Canale A-K</th><th>Canale L-Z</th></tr><tr><th>1° anno</th><td><button onclick="copia('medicina-anno1-ak.ics')">A-K</button><br><small>85 lezioni</small></td><td><button onclick="copia('medicina-anno1-lz.ics')">L-Z</button><br><small>85 lezioni</small></td></tr><tr><th>2° anno</th><td><button onclick="copia('medicina-anno2-ak.ics')">A-K</button><br><small>159 lezioni</small></td><td><button onclick="copia('medicina-anno2-lz.ics')">L-Z</button><br><small>183 lezioni</small></td></tr><tr><th>3° anno</th><td><button onclick="copia('medicina-anno3-ak.ics')">A-K</button><br><small>197 lezioni</small></td><td><button onclick="copia('medicina-anno3-lz.ics')">L-Z</button><br><small>228 lezioni</small></td></tr><tr><th>4° anno</th><td><button onclick="copia('medicina-anno4-ak.ics')">A-K</button><br><small>91 lezioni</small></td><td><button onclick="copia('medicina-anno4-lz.ics')">L-Z</button><br><small>94 lezioni</small></td></tr><tr><th>5° anno</th><td><small>non disponibile</small></td><td><small>non disponibile</small></td></tr><tr><th>6° anno</th><td><small>non disponibile</small></td><td><small>non disponibile</small></td></tr></table>
+<input id="url" readonly placeholder="l'indirizzo copiato apparirà qui">
+<p class='err'>⚠ 5° anno: https://corsi.unibo.it/magistralecu/MedicinaChirurgia/orario-lezioni/@@orario_reale_json?anno=5&amp;curricula=&amp;start=2026-10-01&amp;end=2026-10-31: &lt;urlopen error [Errno 111] Connection refused&gt;</p><p class='err'>⚠ 6° anno: https://corsi.unibo.it/magistralecu/MedicinaChirurgia/orario-lezioni/@@orario_reale_json?anno=6&amp;curricula=&amp;start=2026-09-01&amp;end=2026-09-30: &lt;urlopen error [Errno 111] Connection refused&gt;</p>
+<h3>Come aggiungerlo</h3>
+<ul>
+<li><b>Google Calendar (dal computer)</b>: <i>Altri calendari</i> → <b>+</b> → <i>Da URL</i> → incolla l'indirizzo.
+Compare poi anche nell'app sul telefono (Google aggiorna questi calendari ogni qualche ora).</li>
+<li><b>Android</b>: in alternativa installa <i>ICSx⁵</i> e aggiungi l'indirizzo (aggiornamenti più rapidi).</li>
+<li><b>iPhone</b>: Impostazioni → Calendario → Account → Aggiungi account → Altro → <i>Aggiungi calendario sottoscritto</i>.</li>
+</ul>
+<p><small>Le lezioni divise in gruppi riportano "(fraz. X)" nel titolo. Le lezioni comuni a entrambi i canali sono
+incluse in tutti e due. In caso di dubbio fa fede l'<a href="https://corsi.unibo.it/magistralecu/MedicinaChirurgia/orario-lezioni">orario ufficiale</a>.
+Ultimo aggiornamento: 03/12/2026 alle 14:21. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
+<script>
+function copia(n){const u=new URL(n,location.href).href;const i=document.getElementById('url');i.value=u;i.select();
+try{navigator.clipboard.writeText(u)}catch(e){}}
+</script>
+</body></html>
