@@ -312,13 +312,26 @@ button.prim{background:var(--blu);color:#fff;border-color:var(--blu)}
 details{margin-top:2em;border-top:1px solid #ddd;padding-top:1em}
 summary{cursor:pointer;font-weight:600;font-size:1.1em}
 .fc .fc-event{cursor:pointer}
-.fc .esame,.fc .esame .fc-event-main{background:#b3261e;border-color:#b3261e;color:#fff}
-.fc-list .esame td{background:#fdecea}.fc-list .esame .fc-list-event-dot{border-color:#b3261e}
-.fc-daygrid .esame{color:#b3261e;background:none}
+/* Colori: contrasto almeno 4.5:1 (WCAG AA) sia per il testo bianco sui blocchi pieni
+   sia per il testo scuro nella vista elenco, dove lo sfondo è chiaro */
+:root{--lez:#1f5fa8;--esa:#b3261e;--sca:#9a4f00;--ele:#2e7d32}
+.fc .fc-timegrid-event,.fc .fc-daygrid-block-event{background:var(--lez);border-color:var(--lez)}
+.fc .fc-timegrid-event .fc-event-main,.fc .fc-daygrid-block-event .fc-event-main{color:#fff}
+.fc .fc-daygrid-dot-event .fc-daygrid-event-dot{border-color:var(--lez)}
+.fc .fc-timegrid-event.esame,.fc .fc-daygrid-block-event.esame{background:var(--esa);border-color:var(--esa)}
+.fc .fc-timegrid-event.scadenza,.fc .fc-daygrid-block-event.scadenza{background:var(--sca);border-color:var(--sca)}
+.fc .fc-timegrid-event.elettivo,.fc .fc-daygrid-block-event.elettivo{background:var(--ele);border-color:var(--ele)}
+.fc .fc-daygrid-dot-event{color:#222}
+.fc .fc-daygrid-dot-event.esame{color:#8c1d18}.fc .fc-daygrid-dot-event.esame .fc-daygrid-event-dot{border-color:var(--esa)}
+.fc .fc-daygrid-dot-event.elettivo{color:#1b5e20}.fc .fc-daygrid-dot-event.elettivo .fc-daygrid-event-dot{border-color:var(--ele)}
+.fc .fc-list-event td,.fc .fc-list-event a{color:#222}
+.fc .fc-list-event-dot{border-color:var(--lez)}
+.fc .fc-list-event.esame td{background:#fdecea}.fc .fc-list-event.esame .fc-list-event-dot{border-color:var(--esa)}
+.fc .fc-list-event.scadenza td{background:#fff1dc}.fc .fc-list-event.scadenza .fc-list-event-dot{border-color:var(--sca)}
+.fc .fc-list-event.elettivo td{background:#e8f5e9}.fc .fc-list-event.elettivo .fc-list-event-dot{border-color:var(--ele)}
+.fc .fc-list-event:hover td{filter:brightness(.97)}
 .legenda span{display:inline-block;width:.9em;height:.9em;border-radius:2px;vertical-align:-.1em;margin:0 .3em 0 .8em}
-#avvisi{margin:1em 0;padding:.6em 1em;background:#fff4e0;border-left:4px solid #e08600;border-radius:8px}#avvisi:empty{display:none}#avvisi li{margin:.2em 0}#avvisi .verifica{color:#7a4a00}
-.fc .scadenza,.fc .scadenza .fc-event-main{background:#e08600;border-color:#e08600;color:#fff}.fc-list .scadenza td{background:#fff4e0}.fc-list .scadenza .fc-list-event-dot{border-color:#e08600}
-.fc .elettivo,.fc .elettivo .fc-event-main{background:#2e7d32;border-color:#2e7d32;color:#fff}.fc-list .elettivo td{background:#edf7ee}.fc-list .elettivo .fc-list-event-dot{border-color:#2e7d32}.fc-daygrid .elettivo{color:#2e7d32;background:none}
+#avvisi{margin:1em 0;padding:.6em 1em;background:#fff4e0;border-left:4px solid #9a4f00;border-radius:8px}#avvisi:empty{display:none}#avvisi li{margin:.2em 0}#avvisi .verifica{color:#7a4a00}
 #sez-elettivi{margin:1em 0;border:1px solid #cfe5d0;border-radius:8px;padding:.5em 1em;background:#f6fbf6}
 #sez-elettivi summary{font-size:1em}#el-lista{list-style:none;padding:0;margin:.5em 0}#el-lista li{padding:.4em 0;border-bottom:1px solid #e3efe3}
 #el-lista label{font-weight:600;cursor:pointer}#el-lista small{color:#555}.el-azioni{display:flex;gap:.5em;flex-wrap:wrap;margin:.3em 0}
@@ -332,7 +345,7 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
   <span><label for="anno">Anno</label> <select id="anno">__OPZIONI_ANNI__</select></span>
   <span><label for="canale">Canale</label> <select id="canale">__OPZIONI_CANALI__</select></span>
   <button class="prim" onclick="mostraLink()">📅 Aggiungi al mio calendario</button>
-  <span class="legenda"><span style="background:#3788d8"></span>Lezioni<span style="background:#b3261e"></span>Esami<span style="background:#e08600"></span>Scadenze<span style="background:#2e7d32"></span>Elettivi</span>
+  <span class="legenda"><span style="background:#1f5fa8"></span>Lezioni<span style="background:#b3261e"></span>Esami<span style="background:#9a4f00"></span>Scadenze<span style="background:#2e7d32"></span>Elettivi</span>
 </div>
 <div id="avvisi"></div>
 <div id="prossimi"></div>
