@@ -1,33 +1,153 @@
 <!doctype html>
 <html lang="it"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Orario lezioni Medicina e Chirurgia UniBo – calendari</title>
+<title>Orario lezioni Medicina e Chirurgia UniBo</title>
+<script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js"></script>
 <style>
-body{font-family:system-ui,sans-serif;max-width:42em;margin:2em auto;padding:0 1em;line-height:1.5;color:#222}
-table{border-collapse:collapse;margin:1em 0} th,td{padding:.5em 1em;border-bottom:1px solid #ddd;text-align:center}
-th{text-align:left} button{font-size:1em;padding:.3em 1em;cursor:pointer}
-#url{width:100%;font-family:monospace;padding:.4em;margin-top:.5em} .err{color:#a00}
-small{color:#666} h3{margin-top:2em}
+:root{--blu:#1d4e89}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,sans-serif;max-width:72em;margin:0 auto;padding:1em;line-height:1.5;color:#222}
+h2{margin:.2em 0 .5em;color:var(--blu)}
+.barra{display:flex;flex-wrap:wrap;gap:.6em 1.2em;align-items:center;margin-bottom:1em}
+.barra label{font-weight:600}
+select,button{font-size:1em;padding:.35em .7em;border:1px solid #bbb;border-radius:6px;background:#fff;cursor:pointer}
+button.prim{background:var(--blu);color:#fff;border-color:var(--blu)}
+#cal{min-height:30em}
+#dettaglio{display:none;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:10;align-items:center;justify-content:center;padding:1em}
+#dettaglio .box{background:#fff;border-radius:10px;max-width:30em;width:100%;padding:1.2em 1.4em;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+#dettaglio h3{margin:0 0 .4em;color:var(--blu)}
+#dettaglio p{margin:.3em 0}
+#url{width:100%;font-family:monospace;padding:.4em;margin:.5em 0}
+.err{color:#a00} small,.nota{color:#666}
+details{margin-top:2em;border-top:1px solid #ddd;padding-top:1em}
+summary{cursor:pointer;font-weight:600;font-size:1.1em}
+.fc .fc-event{cursor:pointer}
+.fc .fc-timegrid-event .fc-event-main{font-size:.82em;line-height:1.25}
+.fc .fc-toolbar-title{font-size:1.2em;text-transform:capitalize}
+@media (max-width:600px){.fc .fc-toolbar{flex-direction:column;gap:.4em}}
 </style></head><body>
 <h2>Orario lezioni – Medicina e Chirurgia (UniBo)</h2>
-<p>Calendari da aggiungere al telefono o a Google Calendar, con tutte le lezioni del semestre
-filtrate per canale. Si aggiornano due volte al giorno dall'orario ufficiale.</p>
-<p>Clicca sul tuo anno e canale per copiare l'indirizzo:</p>
-<table><tr><th></th><th>Canale A-K</th><th>Canale L-Z</th></tr><tr><th>1° anno</th><td><button onclick="copia('medicina-anno1-ak.ics')">A-K</button><br><small>85 lezioni</small></td><td><button onclick="copia('medicina-anno1-lz.ics')">L-Z</button><br><small>85 lezioni</small></td></tr><tr><th>2° anno</th><td><button onclick="copia('medicina-anno2-ak.ics')">A-K</button><br><small>159 lezioni</small></td><td><button onclick="copia('medicina-anno2-lz.ics')">L-Z</button><br><small>183 lezioni</small></td></tr><tr><th>3° anno</th><td><button onclick="copia('medicina-anno3-ak.ics')">A-K</button><br><small>197 lezioni</small></td><td><button onclick="copia('medicina-anno3-lz.ics')">L-Z</button><br><small>228 lezioni</small></td></tr><tr><th>4° anno</th><td><button onclick="copia('medicina-anno4-ak.ics')">A-K</button><br><small>91 lezioni</small></td><td><button onclick="copia('medicina-anno4-lz.ics')">L-Z</button><br><small>94 lezioni</small></td></tr><tr><th>5° anno</th><td><small>non disponibile</small></td><td><small>non disponibile</small></td></tr><tr><th>6° anno</th><td><small>non disponibile</small></td><td><small>non disponibile</small></td></tr></table>
-<input id="url" readonly placeholder="l'indirizzo copiato apparirà qui">
-<p class='err'>⚠ 5° anno: https://corsi.unibo.it/magistralecu/MedicinaChirurgia/orario-lezioni/@@orario_reale_json?anno=5&amp;curricula=&amp;start=2026-10-01&amp;end=2026-10-31: &lt;urlopen error [Errno 111] Connection refused&gt;</p><p class='err'>⚠ 6° anno: https://corsi.unibo.it/magistralecu/MedicinaChirurgia/orario-lezioni/@@orario_reale_json?anno=6&amp;curricula=&amp;start=2026-09-01&amp;end=2026-09-30: &lt;urlopen error [Errno 111] Connection refused&gt;</p>
-<h3>Come aggiungerlo</h3>
+<div class="barra">
+  <span><label for="anno">Anno</label> <select id="anno"><option value='1'>1°</option><option value='2'>2°</option><option value='3'>3°</option><option value='4'>4°</option><option value='5'>5°</option><option value='6'>6°</option></select></span>
+  <span><label for="canale">Canale</label> <select id="canale"><option value='ak'>A-K</option><option value='lz'>L-Z</option></select></span>
+  <button class="prim" onclick="mostraLink()">📅 Aggiungi al mio calendario</button>
+</div>
+<div id="avviso" class="nota"></div>
+<div id="cal"></div>
+
+<div id="dettaglio" onclick="if(event.target===this)chiudi()"><div class="box">
+  <h3 id="d-titolo"></h3><p id="d-quando"></p><p id="d-luogo"></p><p id="d-docente"></p>
+  <p id="d-completo" class="nota"></p><p id="d-note"></p>
+  <button onclick="chiudi()">Chiudi</button>
+</div></div>
+
+<details id="sez-link">
+<summary>Aggiungi il calendario al telefono o a Google Calendar</summary>
+<p>Indirizzo del calendario selezionato (si aggiorna da solo due volte al giorno):</p>
+<input id="url" readonly onclick="this.select()">
+<button onclick="copiaUrl()">Copia indirizzo</button> <span id="copiato" class="nota"></span>
 <ul>
 <li><b>Google Calendar (dal computer)</b>: <i>Altri calendari</i> → <b>+</b> → <i>Da URL</i> → incolla l'indirizzo.
 Compare poi anche nell'app sul telefono (Google aggiorna questi calendari ogni qualche ora).</li>
 <li><b>Android</b>: in alternativa installa <i>ICSx⁵</i> e aggiungi l'indirizzo (aggiornamenti più rapidi).</li>
 <li><b>iPhone</b>: Impostazioni → Calendario → Account → Aggiungi account → Altro → <i>Aggiungi calendario sottoscritto</i>.</li>
 </ul>
-<p><small>Le lezioni divise in gruppi riportano "(fraz. X)" nel titolo. Le lezioni comuni a entrambi i canali sono
-incluse in tutti e due. In caso di dubbio fa fede l'<a href="https://corsi.unibo.it/magistralecu/MedicinaChirurgia/orario-lezioni">orario ufficiale</a>.
-Ultimo aggiornamento: 03/12/2026 alle 14:21. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
+<table><tr><th></th><th>Canale A-K</th><th>Canale L-Z</th></tr><tr><th>1° anno</th><td><a href='medicina-anno1-ak.ics'>A-K</a> <small>(85)</small></td><td><a href='medicina-anno1-lz.ics'>L-Z</a> <small>(85)</small></td></tr><tr><th>2° anno</th><td><a href='medicina-anno2-ak.ics'>A-K</a> <small>(159)</small></td><td><a href='medicina-anno2-lz.ics'>L-Z</a> <small>(183)</small></td></tr><tr><th>3° anno</th><td><a href='medicina-anno3-ak.ics'>A-K</a> <small>(197)</small></td><td><a href='medicina-anno3-lz.ics'>L-Z</a> <small>(228)</small></td></tr><tr><th>4° anno</th><td><a href='medicina-anno4-ak.ics'>A-K</a> <small>(91)</small></td><td><a href='medicina-anno4-lz.ics'>L-Z</a> <small>(94)</small></td></tr><tr><th>5° anno</th><td><a href='medicina-anno5-ak.ics'>A-K</a> <small>(143)</small></td><td><a href='medicina-anno5-lz.ics'>L-Z</a> <small>(141)</small></td></tr><tr><th>6° anno</th><td><a href='medicina-anno6-ak.ics'>A-K</a> <small>(82)</small></td><td><a href='medicina-anno6-lz.ics'>L-Z</a> <small>(66)</small></td></tr></table>
+</details>
+
+<p><small>Le lezioni divise in gruppi riportano "(fraz. X)" nel titolo; quelle comuni a entrambi i canali compaiono in tutti e due.
+In caso di dubbio fa fede l'<a href="https://corsi.unibo.it/magistralecu/MedicinaChirurgia/orario-lezioni">orario ufficiale</a>.
+Ultimo aggiornamento: 03/12/2026 alle 14:32. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
+
 <script>
-function copia(n){const u=new URL(n,location.href).href;const i=document.getElementById('url');i.value=u;i.select();
-try{navigator.clipboard.writeText(u)}catch(e){}}
+const CONTEGGI = {"medicina-anno1-ak": 85, "medicina-anno1-lz": 85, "medicina-anno2-ak": 159, "medicina-anno2-lz": 183, "medicina-anno3-ak": 197, "medicina-anno3-lz": 228, "medicina-anno4-ak": 91, "medicina-anno4-lz": 94, "medicina-anno5-ak": 143, "medicina-anno5-lz": 141, "medicina-anno6-ak": 82, "medicina-anno6-lz": 66};
+const selAnno = document.getElementById('anno'), selCanale = document.getElementById('canale');
+const mobile = window.matchMedia('(max-width:600px)').matches;
+const nome = () => `medicina-anno${selAnno.value}-${selCanale.value}`;
+
+function leggi(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }
+function salva(k,v){ try { localStorage.setItem(k,v); } catch(e){} }
+
+// scelta iniziale: parametri nell'indirizzo (?anno=4&canale=ak), poi ultima scelta, poi default
+const qs = new URLSearchParams(location.search);
+const a0 = qs.get('anno') || leggi('anno'), c0 = (qs.get('canale') || leggi('canale') || '').toLowerCase();
+if (a0 && [...selAnno.options].some(o => o.value === a0)) selAnno.value = a0;
+if (c0 && [...selCanale.options].some(o => o.value === c0)) selCanale.value = c0;
+
+const cal = new FullCalendar.Calendar(document.getElementById('cal'), {
+  locale: 'it', firstDay: 1, timeZone: 'local', height: 'auto',
+  initialView: mobile ? 'listWeek' : 'timeGridWeek',
+  headerToolbar: mobile
+    ? { left: 'prev,next today', center: 'title', right: 'listWeek,timeGridDay,dayGridMonth' }
+    : { left: 'prev,next today', center: 'title', right: 'timeGridWeek,dayGridMonth,listWeek' },
+  buttonText: { today: 'Oggi', week: 'Settimana', day: 'Giorno', month: 'Mese', list: 'Elenco' },
+  allDayText: 'Tutto il giorno', noEventsText: 'Nessuna lezione in questo periodo',
+  hiddenDays: [0], slotMinTime: '08:00:00', slotMaxTime: '20:00:00', allDaySlot: false,
+  slotLabelFormat: { hour: '2-digit', minute: '2-digit', hour12: false },
+  eventTimeFormat: { hour: '2-digit', minute: '2-digit', hour12: false },
+  nowIndicator: true, dayMaxEvents: 4,
+  eventContent: info => {
+    const p = info.event.extendedProps, t = info.view.type;
+    if (t.startsWith('timeGrid'))
+      return { html: `<b>${esc(info.timeText)}</b> ${esc(info.event.title)}<br><i>${esc(p.aula)}</i>` };
+    if (t.startsWith('list'))
+      return { html: `<b>${esc(info.event.title)}</b><br><small>${esc(p.aula)}</small>` };
+    return true;  // vista mese: aspetto predefinito
+  },
+  eventClick: info => apri(info.event),
+});
+cal.render();
+
+function esc(s){ return String(s || '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+
+function carica(){
+  salva('anno', selAnno.value); salva('canale', selCanale.value);
+  history.replaceState(null, '', `?anno=${selAnno.value}&canale=${selCanale.value}`);
+  document.getElementById('url').value = new URL(nome() + '.ics', location.href).href;
+  const avviso = document.getElementById('avviso');
+  cal.getEventSources().forEach(s => s.remove());
+  if (CONTEGGI[nome()] === undefined) { avviso.textContent = 'Orario non ancora disponibile per questo anno.'; return; }
+  avviso.textContent = '';
+  fetch(nome() + '.json', { cache: 'no-cache' })
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(ev => {
+      cal.addEventSource(ev);
+      if (!ev.length) { avviso.textContent = 'Nessuna lezione pubblicata per questo anno e canale.'; return; }
+      // se nel periodo visualizzato non c'è nulla, salta alla prossima lezione
+      const v = cal.view, oggi = new Date();
+      const inVista = ev.some(e => new Date(e.start) >= v.activeStart && new Date(e.start) < v.activeEnd);
+      if (!inVista) {
+        const prossima = ev.find(e => new Date(e.end) >= oggi) || ev[ev.length - 1];
+        cal.gotoDate(prossima.start);
+      }
+    })
+    .catch(() => { avviso.textContent = 'Impossibile caricare il calendario, riprova più tardi.'; });
+}
+
+function apri(e){
+  const p = e.extendedProps, f = d => d.toLocaleString('it-IT', { weekday:'long', day:'numeric', month:'long', hour:'2-digit', minute:'2-digit' });
+  document.getElementById('d-titolo').textContent = e.title;
+  document.getElementById('d-quando').textContent = `🕑 ${f(e.start)} – ${e.end.toLocaleTimeString('it-IT', {hour:'2-digit', minute:'2-digit'})}`;
+  document.getElementById('d-luogo').textContent = p.luogo ? `📍 ${p.luogo}` : '';
+  document.getElementById('d-docente').textContent = p.docente ? `👤 ${p.docente}` : '';
+  document.getElementById('d-completo').textContent = p.completo;
+  const n = document.getElementById('d-note'); n.textContent = '';
+  if (p.note) n.append(`📝 ${p.note} `);
+  if (p.teams) { const a = document.createElement('a'); a.href = p.teams; a.target = '_blank'; a.textContent = 'Link Teams'; n.append(a); }
+  document.getElementById('dettaglio').style.display = 'flex';
+}
+function chiudi(){ document.getElementById('dettaglio').style.display = 'none'; }
+document.addEventListener('keydown', e => { if (e.key === 'Escape') chiudi(); });
+
+function mostraLink(){ const d = document.getElementById('sez-link'); d.open = true; d.scrollIntoView({ behavior: 'smooth' }); }
+function copiaUrl(){
+  const i = document.getElementById('url'); i.select();
+  const ok = () => document.getElementById('copiato').textContent = 'Copiato!';
+  try { navigator.clipboard.writeText(i.value).then(ok, () => { document.execCommand('copy'); ok(); }); }
+  catch(e){ document.execCommand('copy'); ok(); }
+}
+
+selAnno.onchange = selCanale.onchange = carica;
+carica();
 </script>
 </body></html>
