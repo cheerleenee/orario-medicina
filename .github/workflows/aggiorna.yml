@@ -1,0 +1,32 @@
+name: Aggiorna calendari
+
+on:
+  schedule:
+    # Orari in UTC: 5:17 e 17:17 = 6:17 e 18:17 d'inverno, 7:17 e 19:17 d'estate (ora italiana)
+    - cron: "17 5,17 * * *"
+  workflow_dispatch: {}   # pulsante "Run workflow" per aggiornare a mano
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aggiorna
+  cancel-in-progress: false
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Genera calendari
+        run: python genera.py
+      - name: Salva i file aggiornati
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898341+github-actions[bot]@users.noreply.github.com"
+          git add docs
+          git commit -m "Aggiornamento calendari $(date -u +%Y-%m-%dT%H:%M)" || echo "Nessuna modifica"
+          git push
