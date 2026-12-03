@@ -398,6 +398,12 @@ button.prim{background:var(--blu);color:#fff;border-color:var(--blu)}
 #url{width:100%;font-family:monospace;padding:.4em;margin:.5em 0}
 .err{color:#a00} small,.nota{color:#666}
 details{margin-top:2em;border-top:1px solid #ddd;padding-top:1em}
+#guida{margin:0 0 1em;padding:.5em 1em;border:1px solid #d6dbe4;border-radius:8px;background:#fafbfd}
+#guida summary{font-weight:600;color:#163f73;cursor:pointer}#guida h4{margin:.9em 0 .2em;color:#163f73}#guida p,#guida li{font-size:.95em}
+#dlg-link{display:none;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:11;align-items:center;justify-content:center;padding:1em}
+#dlg-link .box{background:#fff;border-radius:10px;max-width:32em;width:100%;padding:1.2em 1.4em;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+#dlg-link input{width:100%;font-family:monospace;padding:.4em;margin:.4em 0}#dlg-link li{margin:.3em 0;font-size:.95em}
+.btn-tel{white-space:nowrap;font-size:.85em;padding:.15em .6em;border:1px solid #2e7d32;border-radius:14px;background:#fff;color:#1b5e20;cursor:pointer}
 summary{cursor:pointer;font-weight:600;font-size:1.1em}
 .fc .fc-event{cursor:pointer}
 /* Colori: contrasto almeno 4.5:1 (WCAG AA) sia per il testo bianco sui blocchi pieni
@@ -432,7 +438,8 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 #sez-elettivi{margin:1em 0;border:1px solid #cfe5d0;border-radius:8px;padding:.6em 1em;background:#f6fbf6}
 #sez-elettivi h3{margin:.2em 0;font-size:1.05em;color:#1b5e20}
 #el-miei{list-style:none;padding:0;margin:.4em 0;display:flex;flex-wrap:wrap;gap:.4em}
-#el-miei li{background:#fff;border:1px solid #9cc79f;border-radius:20px;padding:.2em .4em .2em .8em;display:flex;align-items:center;gap:.4em}
+#el-miei li{background:#fff;border:1px solid #9cc79f;border-radius:20px;padding:.25em .4em .25em .8em;display:flex;flex-wrap:wrap;align-items:center;gap:.3em .5em}
+@media (max-width:600px){#el-miei li{width:100%;border-radius:10px}#el-miei li .el-nome{flex:1 1 100%}}
 #el-miei button{border:none;background:none;padding:.1em .4em;font-size:.95em}
 #el-offerta summary{cursor:pointer;font-weight:600;color:#1b5e20;margin-top:.3em}
 .el-filtri{display:flex;flex-wrap:wrap;gap:.5em 1em;align-items:center;margin:.5em 0}
@@ -452,6 +459,36 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
   <button class="prim" onclick="mostraLink()">📅 Aggiungi al mio calendario</button>
   <span class="legenda"><span style="background:#1f5fa8"></span>Lezioni<span style="background:#b3261e"></span>Esami<span style="background:#9a4f00"></span>Scadenze<span style="background:#2e7d32"></span>Elettivi<span style="background:#00695c"></span>Tirocini</span>
 </div>
+<details id="guida">
+<summary>ℹ️ Come funziona questa pagina</summary>
+<h4>Cosa trovi nel calendario</h4>
+<ul>
+<li><b>Lezioni obbligatorie</b> dell'anno e del canale scelti in alto, con gli <b>appelli d'esame</b> dei relativi corsi.</li>
+<li><b>Scadenze</b> amministrative (tasse, ISEE…) e, per gli anni con tirocini, le <b>aperture delle iscrizioni ai tirocini</b>.</li>
+<li><b>Attività elettive</b>: compaiono solo quelle che scegli nella sezione "I miei elettivi", in qualunque anno tu stia guardando.</li>
+<li>Al 1° anno, le lezioni e gli esami del <b>semestre aperto</b>, per l'aula scelta o per chi segue online.</li>
+</ul>
+<h4>Le tue scelte restano su questo dispositivo</h4>
+<p>Anno, canale, elettivi scelti e aula del semestre aperto vengono salvati <b>solo nel browser che stai usando</b>, su questo dispositivo:
+non c'è nessun account e niente viene inviato da nessuna parte. Per questo:</p>
+<ul>
+<li>su un altro dispositivo (per esempio il computer invece del telefono) o in un altro browser le scelte vanno <b>rifatte</b>;</li>
+<li>le scelte si perdono se cancelli i dati di navigazione del browser o se usi la navigazione privata/in incognito.</li>
+</ul>
+<p>Anno e canale sono anche nell'indirizzo della pagina (per esempio <code>?anno=4&amp;canale=ak</code>): salvalo nei preferiti o condividilo per ritrovare subito il tuo calendario.</p>
+<h4>Calendario sul telefono (o su Google Calendar)</h4>
+<p>Questa pagina mostra il calendario, ma puoi anche <b>aggiungerlo alla tua app calendario</b>, dove si aggiorna da solo:</p>
+<ul>
+<li><b>📅 Aggiungi al mio calendario</b> (in alto): lezioni obbligatorie, esami, scadenze e tirocini del tuo anno e canale.</li>
+<li><b>📅 Aggiungi al telefono</b> accanto a ogni <b>elettivo</b>: un calendario separato per ciascuna attività che segui.</li>
+<li><b>📅 Link per il telefono</b> nel riquadro del semestre aperto (1° anno).</li>
+</ul>
+<p>I calendari aggiunti all'app sono <b>indipendenti dalle scelte fatte su questa pagina</b>: se cambi dispositivo o cancelli i dati del browser, quelli già aggiunti all'app continuano a funzionare.</p>
+<h4>Aggiornamenti</h4>
+<p>I dati vengono letti dai siti ufficiali dell'Università due volte al giorno (intorno alle 12:30 e alle 19:30).
+Google Calendar ricarica i calendari aggiunti da indirizzo ogni qualche ora, quindi può mostrare le modifiche con un po' di ritardo.
+Strumento non ufficiale: in caso di dubbio fa fede l'orario ufficiale del corso.</p>
+</details>
 <div id="avvisi"></div>
 <div id="tirocini"></div>
 <div id="semestre"></div>
@@ -460,8 +497,10 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 <section id="sez-elettivi">
 <h3>🎓 I miei elettivi <small id="el-conto"></small></h3>
 <p class="nota" id="el-vuoto">Non hai scelto attività elettive. Apri l'offerta qui sotto e seleziona quelle che segui:
-compariranno nel calendario (in verde) qualunque anno tu stia guardando.</p>
+compariranno nel calendario di questa pagina (in verde) qualunque anno tu stia guardando.</p>
 <ul id="el-miei"></ul>
+<p class="nota" id="el-telefono" style="display:none">Le attività scelte qui compaiono solo nel calendario di questa pagina e solo su questo dispositivo.
+Per averle anche nel calendario del telefono, tocca <b>📅 Aggiungi al telefono</b> accanto a ciascuna: ogni elettivo ha il suo calendario, che si aggiorna da solo.</p>
 <details id="el-offerta">
 <summary>Scegli dall'offerta di attività a scelta <small id="el-tot"></small></summary>
 <p class="nota">Elenco preso dai piani didattici: le attività a scelta si possono seguire anche in anni diversi da quello indicato.
@@ -476,6 +515,17 @@ Quelle senza lezioni in orario compariranno nel calendario appena l'università 
 </section>
 <div id="cal"></div>
 
+<div id="dlg-link" role="dialog" aria-modal="true" aria-labelledby="dlg-nome" onclick="if(event.target===this)chiudiLink()"><div class="box">
+  <h3 id="dlg-nome" style="margin-top:0;color:#1b5e20"></h3>
+  <p>Copia questo indirizzo e aggiungilo alla tua app calendario: il calendario si aggiornerà da solo.</p>
+  <input id="dlg-url" readonly onclick="this.select()" aria-label="Indirizzo del calendario"> <small id="dlg-ok" class="nota"></small>
+  <ul>
+  <li><b>Android</b>: installa <i>ICSx⁵</i>, tocca <b>+</b> e incolla l'indirizzo; il calendario comparirà nell'app calendario (es. Google Calendar).</li>
+  <li><b>iPhone</b>: Impostazioni → Calendario → Account → Aggiungi account → Altro → <i>Aggiungi calendario sottoscritto</i>.</li>
+  <li><b>Google Calendar dal computer</b>: <i>Altri calendari</i> → <b>+</b> → <i>Da URL</i> → incolla l'indirizzo.</li>
+  </ul>
+  <button onclick="chiudiLink()">Chiudi</button>
+</div></div>
 <div id="dettaglio" onclick="if(event.target===this)chiudi()"><div class="box">
   <h3 id="d-titolo"></h3><p id="d-quando"></p><p id="d-luogo"></p><p id="d-docente"></p>
   <p id="d-iscr"></p><p id="d-completo" class="nota"></p><p id="d-note"></p>
@@ -633,11 +683,17 @@ fetch('avvisi.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).th
 let EL = null;
 const elScelti = new Set(JSON.parse(leggi('elettivi2') || '[]'));
 const daCodice = id => EL && EL.elenco.find(e => e.id === id);
-function copiaLink(file){
+function copiaLink(file, nome){
   const u = new URL(file, location.href).href;
-  try { navigator.clipboard.writeText(u).then(() => alert('Link copiato:\n' + u), () => prompt('Copia il link:', u)); }
-  catch(e){ prompt('Copia il link:', u); }
+  document.getElementById('dlg-nome').textContent = nome ? `Calendario: ${nome}` : 'Calendario';
+  const i = document.getElementById('dlg-url'); i.value = u;
+  const ok = document.getElementById('dlg-ok'); ok.textContent = '';
+  document.getElementById('dlg-link').style.display = 'flex';
+  i.select();
+  try { navigator.clipboard.writeText(u).then(() => ok.textContent = '✓ Indirizzo copiato', () => {}); } catch(e){}
 }
+function chiudiLink(){ document.getElementById('dlg-link').style.display = 'none'; }
+document.addEventListener('keydown', e => { if (e.key === 'Escape') chiudiLink(); });
 function infoElettivo(e){
   const fd = x => new Date(x + 'T00:00').toLocaleDateString('it-IT', { day: 'numeric', month: 'short' });
   const p = [];
@@ -656,12 +712,13 @@ function aggiornaElettivi(){
   const scelti = EL.elenco.filter(e => elScelti.has(e.id));
   document.getElementById('el-conto').textContent = scelti.length ? `(${scelti.length})` : '';
   document.getElementById('el-vuoto').style.display = scelti.length ? 'none' : '';
+  document.getElementById('el-telefono').style.display = scelti.length ? '' : 'none';
   document.getElementById('el-miei').innerHTML = scelti.map(e =>
-    `<li title="${esc(infoElettivo(e))}">${esc(e.nome)}${e.lezioni ? '' : ' <small>(non ancora in orario)</small>'}
-     <button data-l="${esc(e.id)}" aria-label="Copia il link calendario di ${esc(e.nome)}" title="Link per il calendario del telefono">📅</button>
+    `<li title="${esc(infoElettivo(e))}"><span class="el-nome">${esc(e.nome)}${e.lezioni ? '' : ' <small>(non ancora in orario)</small>'}</span>
+     <button class="btn-tel" data-l="${esc(e.id)}" aria-label="Aggiungi ${esc(e.nome)} al calendario del telefono">📅 Aggiungi al telefono</button>
      <button data-x="${esc(e.id)}" aria-label="Togli ${esc(e.nome)}" title="Togli">✕</button></li>`).join('');
   document.querySelectorAll('#el-miei [data-x]').forEach(b => b.onclick = () => { elScelti.delete(b.dataset.x); aggiornaElettivi(); disegnaOfferta(); });
-  document.querySelectorAll('#el-miei [data-l]').forEach(b => b.onclick = () => copiaLink(`elettivo-${b.dataset.l.toLowerCase()}.ics`));
+  document.querySelectorAll('#el-miei [data-l]').forEach(b => b.onclick = () => { const e = daCodice(b.dataset.l); copiaLink(`elettivo-${b.dataset.l.toLowerCase()}.ics`, e ? e.nome : ''); });
   cal.addEventSource({ id: 'elettivi', events: EL.eventi.filter(e => elScelti.has(e.extendedProps.elettivo)) });
 }
 function disegnaOfferta(){
@@ -676,9 +733,11 @@ function disegnaOfferta(){
   const lista = document.getElementById('el-lista');
   lista.innerHTML = vis.length ? Object.entries(gruppi).map(([g, es]) => `<h4>${esc(g)}</h4><ul>` + es.map(e =>
     `<li><label><input type="checkbox" value="${esc(e.id)}" ${elScelti.has(e.id) ? 'checked' : ''}> ${esc(e.nome)}</label><br>
-     <small>${esc(infoElettivo(e))}</small>${e.moduli.length ? `<br><small>Moduli: ${esc(e.moduli.join('; '))}</small>` : ''}</li>`).join('') + '</ul>').join('')
+     <small>${esc(infoElettivo(e))}</small>${e.moduli.length ? `<br><small>Moduli: ${esc(e.moduli.join('; '))}</small>` : ''}
+     <br><button class="btn-tel" data-l="${esc(e.id)}" aria-label="Aggiungi ${esc(e.nome)} al calendario del telefono">📅 Aggiungi al telefono</button></li>`).join('') + '</ul>').join('')
     : '<p class="nota">Nessuna attività corrisponde alla ricerca.</p>';
   lista.querySelectorAll('input').forEach(c => c.onchange = () => { c.checked ? elScelti.add(c.value) : elScelti.delete(c.value); aggiornaElettivi(); });
+  lista.querySelectorAll('[data-l]').forEach(b => b.onclick = () => copiaLink(`elettivo-${b.dataset.l.toLowerCase()}.ics`, b.closest('li').querySelector('label').textContent.trim()));
 }
 ['el-cerca', 'el-solo-lez', 'el-ct'].forEach(id => document.getElementById(id).addEventListener('input', disegnaOfferta));
 fetch('elettivi.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => {
@@ -733,7 +792,7 @@ function mostraSemestre(){
     ${SA.esami.length ? `<p><b>Esami:</b> ${SA.esami.map(e => `${esc(e.nome.toLowerCase())} ${esc(fd(e.data))}`).join(' · ')} <small>(luogo e orario di convocazione nel bando)</small></p>` : ''}
     <p class="nota">Le aule cambiano durante il semestre: "online" segue sempre l'aula collegata in streaming. Fa fede la <a href="${esc(SA.link)}" target="_blank" rel="noopener">pagina ufficiale</a>.</p>`;
   document.getElementById('sa-aula').onchange = ev => { salva('sa_aula', ev.target.value); mostraSemestre(); };
-  document.getElementById('sa-link').onclick = () => copiaLink(file);
+  document.getElementById('sa-link').onclick = () => copiaLink(file, 'Semestre aperto – ' + (scelta === 'online' ? 'online' : 'aula ' + scelta));
   cal.addEventSource({ id: 'semestre', events: lez.filter(e => scelta === 'online' ? e.extendedProps.sa_online : e.extendedProps.sa_aula === scelta) });
 }
 fetch('semestre.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => { SA = d; mostraSemestre(); }).catch(() => {});
