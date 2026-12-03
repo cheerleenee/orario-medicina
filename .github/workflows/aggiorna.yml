@@ -2,7 +2,6 @@ name: Aggiorna calendari
 
 on:
   schedule:
-      schedule:
     # 12:30 e 19:30 ora italiana (l'ora legale è gestita da GitHub)
     - cron: "30 12,19 * * *"
       timezone: "Europe/Rome"
