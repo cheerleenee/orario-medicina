@@ -15,6 +15,8 @@ import sys
 os.environ.setdefault("OUT_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs"))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import orario  # noqa: E402
+import esami  # noqa: E402
+import hashlib  # noqa: E402
 
 ANNI = [a.strip() for a in os.environ.get("ANNI", "1,2,3,4,5,6").split(",") if a.strip()]
 CANALI = [c.strip().upper() for c in os.environ.get("CANALI", "AK,LZ").split(",") if c.strip()]
@@ -48,10 +50,59 @@ def evento_json(lez):
     }
 
 
+def eventi_esami_ics(appelli):
+    adesso = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    righe = []
+    for a in appelli:
+        fine = a["inizio"] + dt.timedelta(hours=esami.DURATA_ORE)
+        uid = hashlib.sha1(f"esame|{a['codice']}|{a['docente']}|{a['inizio']}".encode()).hexdigest()
+        righe += [
+            "BEGIN:VEVENT",
+            f"UID:{uid}@orario-unibo",
+            f"DTSTAMP:{adesso}",
+            f"DTSTART;TZID=Europe/Rome:{a['inizio']:%Y%m%dT%H%M%S}",
+            f"DTEND;TZID=Europe/Rome:{fine:%Y%m%dT%H%M%S}",
+            f"SUMMARY:{orario.esc(esami.titolo(a))}",
+            f"DESCRIPTION:{orario.esc(esami.descrizione(a))}",
+            "CATEGORIES:Esame",
+        ]
+        if a["campi"].get("Luogo"):
+            righe.append(f"LOCATION:{orario.esc(a['campi']['Luogo'])}")
+        righe.append("END:VEVENT")
+    return "".join(orario.piega(r) + "\r\n" for r in righe)
+
+
+def esame_json(a):
+    c = a["campi"]
+    return {
+        "title": esami.titolo(a),
+        "start": a["inizio"].isoformat(),
+        "end": (a["inizio"] + dt.timedelta(hours=esami.DURATA_ORE)).isoformat(),
+        "classNames": ["esame"],
+        "extendedProps": {
+            "esame": True,
+            "completo": f"{a['codice']} {a['nome']}",
+            "docente": a["docente"].title(),
+            "luogo": c.get("Luogo", ""),
+            "aula": c.get("Luogo", ""),
+            "iscrizioni": c.get("Lista iscrizioni", ""),
+            "note": " · ".join(x for x in (c.get("Componente"), c.get("Note")) if x),
+            "teams": "",
+        },
+    }
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     inizio, fine = orario.intervallo_date()
     risultati, errori = {}, []
+    try:
+        appelli = esami.scarica_appelli(orario.CORSO_URL)
+        orario.log(f"appelli trovati: {len(appelli)}")
+    except Exception as e:  # noqa: BLE001
+        appelli = None
+        errori.append(f"appelli d'esame: {e}")
+        orario.log(f"ERRORE appelli: {e} (calendari generati senza esami)")
 
     for anno in ANNI:
         try:
@@ -69,14 +120,19 @@ def main():
         if not tutte:
             orario.log(f"anno {anno}: nessuna lezione pubblicata (file precedenti mantenuti)")
             continue
+        idx = esami.indice_corsi(tutte, orario.canale_di)
         for canale in CANALI:
             orario.CANALE = canale
             tenute = sorted((l for l in tutte if orario.da_tenere(l)), key=lambda x: x["start"])
+            app = esami.appelli_per(appelli, idx, canale) if appelli else []
             base = os.path.join(OUT, orario.nome_file(anno))
-            scrivi(base, orario.genera_ics(anno, tenute))
-            scrivi(base[:-4] + ".json", json.dumps([evento_json(l) for l in tenute], ensure_ascii=False))
+            ics = orario.genera_ics(anno, tenute)
+            ics = ics.replace("END:VCALENDAR\r\n", eventi_esami_ics(app) + "END:VCALENDAR\r\n")
+            scrivi(base, ics)
+            eventi = [evento_json(l) for l in tenute] + [esame_json(a) for a in app]
+            scrivi(base[:-4] + ".json", json.dumps(eventi, ensure_ascii=False))
             risultati[(anno, canale)] = len(tenute)
-            orario.log(f"anno {anno} canale {canale}: {len(tenute)} lezioni")
+            orario.log(f"anno {anno} canale {canale}: {len(tenute)} lezioni, {len(app)} appelli")
 
     scrivi_indice(risultati, errori)
     if errori and not risultati:
@@ -107,6 +163,11 @@ button.prim{background:var(--blu);color:#fff;border-color:var(--blu)}
 details{margin-top:2em;border-top:1px solid #ddd;padding-top:1em}
 summary{cursor:pointer;font-weight:600;font-size:1.1em}
 .fc .fc-event{cursor:pointer}
+.fc .esame,.fc .esame .fc-event-main{background:#b3261e;border-color:#b3261e;color:#fff}
+.fc-list .esame td{background:#fdecea}.fc-list .esame .fc-list-event-dot{border-color:#b3261e}
+.fc-daygrid .esame{color:#b3261e;background:none}
+.legenda span{display:inline-block;width:.9em;height:.9em;border-radius:2px;vertical-align:-.1em;margin:0 .3em 0 .8em}
+#prossimi{margin:1em 0;padding:.6em 1em;background:#fdecea;border-radius:8px}#prossimi:empty{display:none}#prossimi li{margin:.2em 0}
 .fc .fc-timegrid-event .fc-event-main{font-size:.82em;line-height:1.25}
 .fc .fc-toolbar-title{font-size:1.2em;text-transform:capitalize}
 @media (max-width:600px){.fc .fc-toolbar{flex-direction:column;gap:.4em}}
@@ -116,13 +177,15 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
   <span><label for="anno">Anno</label> <select id="anno">__OPZIONI_ANNI__</select></span>
   <span><label for="canale">Canale</label> <select id="canale">__OPZIONI_CANALI__</select></span>
   <button class="prim" onclick="mostraLink()">📅 Aggiungi al mio calendario</button>
+  <span class="legenda"><span style="background:#3788d8"></span>Lezioni<span style="background:#b3261e"></span>Esami</span>
 </div>
+<div id="prossimi"></div>
 <div id="avviso" class="nota"></div>
 <div id="cal"></div>
 
 <div id="dettaglio" onclick="if(event.target===this)chiudi()"><div class="box">
   <h3 id="d-titolo"></h3><p id="d-quando"></p><p id="d-luogo"></p><p id="d-docente"></p>
-  <p id="d-completo" class="nota"></p><p id="d-note"></p>
+  <p id="d-iscr"></p><p id="d-completo" class="nota"></p><p id="d-note"></p>
   <button onclick="chiudi()">Chiudi</button>
 </div></div>
 
@@ -140,7 +203,7 @@ Compare poi anche nell'app sul telefono (Google aggiorna questi calendari ogni q
 <table><tr><th></th>__INTESTAZIONE__</tr>__RIGHE__</table>
 </details>
 __AVVISI__
-<p><small>Le lezioni divise in gruppi riportano "(fraz. X)" nel titolo; quelle comuni a entrambi i canali compaiono in tutti e due.
+<p><small>Gli appelli sono abbinati ad anno e canale in base al nome dell'insegnamento e al docente; l'orario di fine è indicativo e l'iscrizione si fa su AlmaEsami. Le lezioni divise in gruppi riportano "(fraz. X)" nel titolo; quelle comuni a entrambi i canali compaiono in tutti e due.
 In caso di dubbio fa fede l'<a href="__CORSO_URL__">orario ufficiale</a>.
 Ultimo aggiornamento: __ADESSO__. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
 
@@ -190,13 +253,14 @@ function carica(){
   history.replaceState(null, '', `?anno=${selAnno.value}&canale=${selCanale.value}`);
   document.getElementById('url').value = new URL(nome() + '.ics', location.href).href;
   const avviso = document.getElementById('avviso');
-  cal.getEventSources().forEach(s => s.remove());
+  cal.getEventSources().forEach(s => s.remove()); clearProssimi();
   if (CONTEGGI[nome()] === undefined) { avviso.textContent = 'Orario non ancora disponibile per questo anno.'; return; }
   avviso.textContent = '';
   fetch(nome() + '.json', { cache: 'no-cache' })
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(ev => {
       cal.addEventSource(ev);
+      prossimiEsami(ev);
       if (!ev.length) { avviso.textContent = 'Nessuna lezione pubblicata per questo anno e canale.'; return; }
       // se nel periodo visualizzato non c'è nulla, salta alla prossima lezione
       const v = cal.view, oggi = new Date();
@@ -209,12 +273,27 @@ function carica(){
     .catch(() => { avviso.textContent = 'Impossibile caricare il calendario, riprova più tardi.'; });
 }
 
+function prossimiEsami(ev){
+  const box = document.getElementById('prossimi'), oggi = new Date();
+  const es = ev.filter(e => e.extendedProps && e.extendedProps.esame && new Date(e.start) >= oggi).slice(0, 6);
+  box.innerHTML = '';
+  if (!es.length) return;
+  const f = d => new Date(d).toLocaleString('it-IT', { weekday:'short', day:'numeric', month:'short', hour:'2-digit', minute:'2-digit' });
+  box.innerHTML = '<b>Prossimi appelli</b><ul>' + es.map((e, i) =>
+    `<li><a href="#" data-i="${i}">${esc(f(e.start))} – ${esc(e.title.replace(/^Esame: /, ''))}</a>` +
+    (e.extendedProps.iscrizioni ? ` <small>(lista iscrizioni ${esc(e.extendedProps.iscrizioni)})</small>` : '') + '</li>').join('') + '</ul>';
+  box.querySelectorAll('a').forEach(a => a.onclick = ev2 => { ev2.preventDefault(); const e = es[a.dataset.i];
+    cal.gotoDate(e.start); const fe = cal.getEvents().find(x => x.title === e.title && +x.start === +new Date(e.start)); if (fe) apri(fe); });
+}
+function clearProssimi(){ document.getElementById('prossimi').innerHTML = ''; }
+
 function apri(e){
   const p = e.extendedProps, f = d => d.toLocaleString('it-IT', { weekday:'long', day:'numeric', month:'long', hour:'2-digit', minute:'2-digit' });
   document.getElementById('d-titolo').textContent = e.title;
   document.getElementById('d-quando').textContent = `🕑 ${f(e.start)} – ${e.end.toLocaleTimeString('it-IT', {hour:'2-digit', minute:'2-digit'})}`;
   document.getElementById('d-luogo').textContent = p.luogo ? `📍 ${p.luogo}` : '';
   document.getElementById('d-docente').textContent = p.docente ? `👤 ${p.docente}` : '';
+  document.getElementById('d-iscr').textContent = p.iscrizioni ? `✍️ Lista iscrizioni ${p.iscrizioni} (su AlmaEsami)` : '';
   document.getElementById('d-completo').textContent = p.completo;
   const n = document.getElementById('d-note'); n.textContent = '';
   if (p.note) n.append(`📝 ${p.note} `);
