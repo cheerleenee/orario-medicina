@@ -35,7 +35,7 @@ def scrivi(path, testo):
     os.replace(path + ".tmp", path)
 
 
-def evento_json(lez):
+def evento_json(lez, corso=None):
     aule = lez.get("aule") or []
     luogo = "; ".join(
         ", ".join(x for x in (a.get("des_risorsa"), a.get("des_ubicazione"), a.get("des_indirizzo")) if x)
@@ -52,6 +52,7 @@ def evento_json(lez):
             "aula": (aule[0].get("des_risorsa") if aule else "") or "",
             "note": lez.get("note") or "",
             "teams": lez.get("teams") or "",
+            **({"corso": corso} if corso else {}),
         },
     }
 
@@ -206,6 +207,39 @@ def scrivi_semestre(dati):
          "esami": dati["esami"], "link": dati["link"], "eventi": semestre.eventi_json(dati)}, ensure_ascii=False))
 
 
+# ------------------------------------------------------------------ corsi singoli
+
+CORSI = {}  # id corso -> voce dell'elenco
+
+
+def raccogli_corsi(per_corso, anno, canale):
+    """Un .ics per corso obbligatorio e canale (lezioni + appelli), e la voce per l'elenco."""
+    adesso = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    for k, v in per_corso.items():
+        nome = esami.bel_nome(pulisci_nome(v["nome"]))
+        righe = "".join(orario.piega(r) + "\r\n" for l in v["lez"] for r in orario.evento(l, adesso))
+        righe += eventi_esami_ics(v["app"])
+        scrivi(os.path.join(OUT, f"corso-{k}-{canale.lower()}.ics"),
+               calendario(f"{nome} – {anno}° anno, canale {canale[0]}-{canale[1]}", righe))
+        voce = CORSI.setdefault(k, {"id": k, "nome": nome, "anno": anno, "canali": {}, "docenti": set()})
+        voce["canali"][canale.lower()] = {"lezioni": len(v["lez"]), "appelli": len(v["app"]),
+                                          "dal": v["lez"][0]["start"][:10], "al": v["lez"][-1]["start"][:10]}
+        voce["docenti"].update(l.get("docente") for l in v["lez"] if l.get("docente"))
+
+
+def scrivi_corsi(pulisci=True):
+    elenco = []
+    for v in sorted(CORSI.values(), key=lambda x: (x["anno"], x["nome"])):
+        elenco.append(dict(v, docenti=sorted(v["docenti"])))
+    if pulisci:
+        attuali = {f"corso-{e['id']}-{c}.ics" for e in elenco for c in e["canali"]}
+        for f in os.listdir(OUT):
+            if f.startswith("corso-") and f.endswith(".ics") and f not in attuali:
+                os.remove(os.path.join(OUT, f))
+    scrivi(os.path.join(OUT, "corsi.json"), json.dumps({"elenco": elenco}, ensure_ascii=False))
+    orario.log(f"corsi singoli: {len(elenco)} corsi obbligatori con calendario proprio")
+
+
 def eventi_esami_ics(appelli):
     adesso = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     righe = []
@@ -228,7 +262,7 @@ def eventi_esami_ics(appelli):
     return "".join(orario.piega(r) + "\r\n" for r in righe)
 
 
-def esame_json(a):
+def esame_json(a, corso=None):
     c = a["campi"]
     return {
         "title": esami.titolo(a),
@@ -244,6 +278,7 @@ def esame_json(a):
             "iscrizioni": c.get("Lista iscrizioni", ""),
             "note": " · ".join(x for x in (c.get("Componente"), c.get("Note")) if x),
             "teams": "",
+            **({"corso": corso} if corso else {}),
         },
     }
 
@@ -343,6 +378,12 @@ def main():
         # un modulo obbligatorio può chiamarsi come un corso elettivo (es. "Cure palliative" dentro
         # Oncologia medica): gli appelli col nome dell'elettivo vanno solo tra gli elettivi
         idx = {k: v for k, v in idx.items() if k not in elett}
+        # corsi singoli: id del corso (anno + nome del corso integrato) e nome di ogni modulo -> corso
+        nome2corso = {}
+        for l in obblig:
+            for parte in l["title"].split(" / ")[:2]:
+                nome2corso.setdefault(esami.norm(parte), corso_di(l))
+        cid = lambda nome_corso: f"{anno}-{slug(nome_corso)}"
         for canale in CANALI:
             orario.CANALE = canale
             tenute = sorted((l for l in obblig if orario.da_tenere(l)), key=lambda x: x["start"])
@@ -354,13 +395,27 @@ def main():
                 ics_tir += semestre.eventi_ics(dict(dati_sa, lezioni=[]), "online", orario.esc, orario.piega)
             ics = ics.replace("END:VCALENDAR\r\n", eventi_esami_ics(app) + ics_scadenze + ics_tir + "END:VCALENDAR\r\n")
             scrivi(base, ics)
-            eventi = ([evento_json(l) for l in tenute] + [esame_json(a) for a in app]
+            per_corso = {}
+            for l in tenute:
+                per_corso.setdefault(cid(corso_di(l)), {"lez": [], "app": [], "nome": l["title"].split(" / ")[0]})["lez"].append(l)
+            app_corso = []
+            for a in app:
+                k = nome2corso.get(esami.norm(a["nome"]))
+                app_corso.append((a, cid(k) if k else None))
+                if k and cid(k) in per_corso:
+                    per_corso[cid(k)]["app"].append(a)
+            raccogli_corsi(per_corso, anno, canale)
+            eventi = ([evento_json(l, cid(corso_di(l))) for l in tenute] + [esame_json(a, c) for a, c in app_corso]
                       + tirocini.eventi_json(dati_tir, anno)
                       + ([e for e in semestre.eventi_json(dati_sa) if e["extendedProps"].get("sa_esame")]
                          if (dati_sa and anno == "1") else []))
             scrivi(base[:-4] + ".json", json.dumps(eventi, ensure_ascii=False))
             risultati[(anno, canale)] = len(tenute)
             orario.log(f"anno {anno} canale {canale}: {len(tenute)} lezioni, {len(app)} appelli")
+
+    # corsi singoli: elenco per la pagina (se un anno è fallito si tiene l'elenco precedente)
+    if not falliti or not os.path.exists(os.path.join(OUT, "corsi.json")):
+        scrivi_corsi(pulisci=not falliti)
 
     # 4) attività elettive: un calendario con tutte + uno per ciascuna
     # (un anno senza lezioni pubblicate va bene; un anno non scaricato per errore no)
@@ -435,6 +490,16 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 .fc .fc-list-event:hover td{filter:brightness(.97)}
 .legenda span{display:inline-block;width:.9em;height:.9em;border-radius:2px;vertical-align:-.1em;margin:0 .3em 0 .8em}
 #avvisi{margin:1em 0;padding:.6em 1em;background:#fff4e0;border-left:4px solid #9a4f00;border-radius:8px}#avvisi:empty{display:none}#avvisi li{margin:.2em 0}#avvisi .verifica{color:#7a4a00}
+#sez-corsi{margin:1em 0;border:1px solid #c9d6ea;border-radius:8px;padding:.6em 1em;background:#f5f8fd}
+#sez-corsi h3{margin:.2em 0;font-size:1.05em;color:#163f73}.cs-switch{cursor:pointer}
+#cs-miei{list-style:none;padding:0;margin:.4em 0;display:flex;flex-wrap:wrap;gap:.4em}
+#cs-miei li{background:#fff;border:1px solid #9fb6da;border-radius:20px;padding:.25em .4em .25em .8em;display:flex;flex-wrap:wrap;align-items:center;gap:.3em .5em}
+#cs-miei button[data-x]{border:none;background:none;padding:.1em .4em}
+@media (max-width:600px){#cs-miei li{width:100%;border-radius:10px}#cs-miei li .el-nome{flex:1 1 100%}}
+#cs-cerca{width:100%;font-size:1em;padding:.4em .6em;border:1px solid #bbb;border-radius:6px;margin:.5em 0}
+#cs-lista h4{margin:.8em 0 .2em;color:#163f73}#cs-lista ul{list-style:none;padding:0;margin:0}#cs-lista li{padding:.45em 0;border-bottom:1px solid #e1e8f3}
+.cs-ch{cursor:pointer;margin-right:.3em}.btn-blu{border-color:#1f5fa8;color:#163f73}
+#cs-offerta summary{cursor:pointer;font-weight:600;color:#163f73}
 #sez-elettivi{margin:1em 0;border:1px solid #cfe5d0;border-radius:8px;padding:.6em 1em;background:#f6fbf6}
 #sez-elettivi h3{margin:.2em 0;font-size:1.05em;color:#1b5e20}
 #el-miei{list-style:none;padding:0;margin:.4em 0;display:flex;flex-wrap:wrap;gap:.4em}
@@ -467,9 +532,10 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 <li><b>Scadenze</b> amministrative (tasse, ISEE…) e, per gli anni con tirocini, le <b>aperture delle iscrizioni ai tirocini</b>.</li>
 <li><b>Attività elettive</b>: compaiono solo quelle che scegli nella sezione "I miei elettivi", in qualunque anno tu stia guardando.</li>
 <li>Al 1° anno, le lezioni e gli esami del <b>semestre aperto</b>, per l'aula scelta o per chi segue online.</li>
+<li>Chi deve seguire solo alcuni corsi (per esempio in Erasmus) può attivare <b>"Corsi singoli"</b>: il calendario mostra solo i corsi scelti, di qualunque anno.</li>
 </ul>
 <h4>Le tue scelte restano su questo dispositivo</h4>
-<p>Anno, canale, elettivi scelti e aula del semestre aperto vengono salvati <b>solo nel browser che stai usando</b>, su questo dispositivo:
+<p>Anno, canale, elettivi e corsi singoli scelti e aula del semestre aperto vengono salvati <b>solo nel browser che stai usando</b>, su questo dispositivo:
 non c'è nessun account e niente viene inviato da nessuna parte. Per questo:</p>
 <ul>
 <li>su un altro dispositivo (per esempio il computer invece del telefono) o in un altro browser le scelte vanno <b>rifatte</b>;</li>
@@ -480,7 +546,7 @@ non c'è nessun account e niente viene inviato da nessuna parte. Per questo:</p>
 <p>Questa pagina mostra il calendario, ma puoi anche <b>aggiungerlo alla tua app calendario</b>, dove si aggiorna da solo:</p>
 <ul>
 <li><b>📅 Aggiungi al mio calendario</b> (in alto): lezioni obbligatorie, esami, scadenze e tirocini del tuo anno e canale.</li>
-<li><b>📅 Aggiungi al telefono</b> accanto a ogni <b>elettivo</b>: un calendario separato per ciascuna attività che segui.</li>
+<li><b>📅 Aggiungi al telefono</b> accanto a ogni <b>elettivo</b> e a ogni <b>corso singolo</b>: un calendario separato per ciascuno.</li>
 <li><b>📅 Link per il telefono</b> nel riquadro del semestre aperto (1° anno).</li>
 </ul>
 <p>I calendari aggiunti all'app sono <b>indipendenti dalle scelte fatte su questa pagina</b>: se cambi dispositivo o cancelli i dati del browser, quelli già aggiunti all'app continuano a funzionare.</p>
@@ -494,6 +560,23 @@ Strumento non ufficiale: in caso di dubbio fa fede l'orario ufficiale del corso.
 <div id="semestre"></div>
 <div id="prossimi"></div>
 <div id="avviso" class="nota"></div>
+<p id="cs-nota-barra" class="nota" style="display:none">📚 Modalità corsi singoli attiva: il calendario mostra solo i corsi scelti.</p>
+<section id="sez-corsi" style="display:none">
+<h3>📚 Corsi singoli <small id="cs-conto"></small></h3>
+<label class="cs-switch"><input type="checkbox" id="cs-attivo"> <b>Mostra solo i corsi che scelgo</b>
+<span class="nota">(per esempio per chi è in Erasmus o deve seguire solo alcuni corsi)</span></label>
+<div id="cs-corpo" style="display:none">
+<p class="nota">Il calendario mostra solo le lezioni e gli appelli dei corsi scelti qui, di qualunque anno, nel canale indicato;
+anno e canale in alto non filtrano il calendario finché questa modalità è attiva. Anche questa scelta resta solo su questo dispositivo:
+per avere i corsi sul telefono tocca <b>📅 Aggiungi al telefono</b> accanto a ciascuno.</p>
+<ul id="cs-miei" class="chips"></ul>
+<details id="cs-offerta" open>
+<summary>Scegli i corsi</summary>
+<input id="cs-cerca" type="search" placeholder="Cerca per nome del corso o docente" aria-label="Cerca corsi">
+<div id="cs-lista"></div>
+</details>
+</div>
+</section>
 <section id="sez-elettivi">
 <h3>🎓 I miei elettivi <small id="el-conto"></small></h3>
 <p class="nota" id="el-vuoto">Non hai scelto attività elettive. Apri l'offerta qui sotto e seleziona quelle che segui:
@@ -597,7 +680,8 @@ function carica(){
   history.replaceState(null, '', `?anno=${selAnno.value}&canale=${selCanale.value}`);
   document.getElementById('url').value = new URL(nome() + '.ics', location.href).href;
   const avviso = document.getElementById('avviso');
-  cal.getEventSources().forEach(s => { if (!['scadenze', 'elettivi', 'semestre'].includes(s.id)) s.remove(); }); clearProssimi();
+  cal.getEventSources().forEach(s => { if (!['scadenze', 'elettivi', 'semestre', 'corsi'].includes(s.id)) s.remove(); }); clearProssimi();
+  if (csAttivo()) { avviso.textContent = ''; caricaCorsi(); return; }
   if (CONTEGGI[nome()] === undefined) { avviso.textContent = 'Orario non ancora disponibile per questo anno.'; return; }
   avviso.textContent = '';
   fetch(nome() + '.json', { cache: 'no-cache' })
@@ -616,6 +700,76 @@ function carica(){
     })
     .catch(() => { avviso.textContent = 'Impossibile caricare il calendario, riprova più tardi.'; });
 }
+
+// ---- corsi singoli (es. Erasmus): solo i corsi scelti, da qualunque anno, con il loro canale
+let CS = null;
+const csScelti = new Set(JSON.parse(leggi('corsi_scelti') || '[]'));   // "id|canale"
+const csAttivo = () => leggi('cs_attivo') === '1';
+const csNomeCanale = c => c === 'ak' ? 'A-K' : 'L-Z';
+function caricaCorsi(){
+  const src = cal.getEventSourceById('corsi'); if (src) src.remove();
+  clearProssimi();
+  if (!csAttivo() || !csScelti.size) { if (csAttivo()) document.getElementById('avviso').textContent = 'Modalità corsi singoli: scegli i corsi nella sezione "Corsi singoli".'; return; }
+  const perFile = {};
+  csScelti.forEach(k => { const [id, ch] = k.split('|'); const anno = id.split('-')[0]; (perFile[`medicina-anno${anno}-${ch}`] = perFile[`medicina-anno${anno}-${ch}`] || new Set()).add(id); });
+  Promise.all(Object.entries(perFile).map(([f, ids]) => fetch(f + '.json', { cache: 'no-cache' })
+      .then(r => r.ok ? r.json() : []).then(ev => ev.filter(e => ids.has(e.extendedProps && e.extendedProps.corso)))))
+    .then(liste => {
+      const ev = [].concat(...liste).sort((a, b) => a.start.localeCompare(b.start));
+      if (!csAttivo()) return;
+      cal.addEventSource({ id: 'corsi', events: ev });
+      prossimiEsami(ev);
+      const v = cal.view, oggi = new Date();
+      if (ev.length && !ev.some(e => new Date(e.start) >= v.activeStart && new Date(e.start) < v.activeEnd)) {
+        const p = ev.find(e => new Date(e.end || e.start) >= oggi) || ev[ev.length - 1]; cal.gotoDate(p.start);
+      }
+    }).catch(() => {});
+}
+function salvaCorsi(){ salva('corsi_scelti', JSON.stringify([...csScelti])); }
+function disegnaMieiCorsi(){
+  if (!CS) return;
+  const miei = [...csScelti].map(k => { const [id, ch] = k.split('|'); const c = CS.elenco.find(x => x.id === id); return c && c.canali[ch] ? { c, ch, k } : null; }).filter(Boolean);
+  document.getElementById('cs-conto').textContent = miei.length ? `(${miei.length})` : '';
+  document.getElementById('cs-miei').innerHTML = miei.map(({ c, ch, k }) =>
+    `<li><span class="el-nome">${esc(c.nome)} <small>(${esc(c.anno)}° anno, ${csNomeCanale(ch)})</small></span>
+     <button class="btn-tel btn-blu" data-f="corso-${esc(c.id)}-${ch}.ics" data-n="${esc(c.nome + ' – ' + csNomeCanale(ch))}">📅 Aggiungi al telefono</button>
+     <button data-x="${esc(k)}" aria-label="Togli ${esc(c.nome)}" title="Togli">✕</button></li>`).join('');
+  document.querySelectorAll('#cs-miei [data-x]').forEach(b => b.onclick = () => { csScelti.delete(b.dataset.x); salvaCorsi(); disegnaMieiCorsi(); disegnaCorsi(); caricaCorsi(); });
+  document.querySelectorAll('#cs-miei [data-f]').forEach(b => b.onclick = () => copiaLink(b.dataset.f, b.dataset.n));
+}
+function disegnaCorsi(){
+  if (!CS) return;
+  const q = document.getElementById('cs-cerca').value.trim().toLowerCase();
+  const vis = CS.elenco.filter(c => !q || [c.nome, ...c.docenti].join(' ').toLowerCase().includes(q));
+  const fd = x => new Date(x + 'T00:00').toLocaleDateString('it-IT', { day: 'numeric', month: 'short' });
+  const gruppi = {};
+  vis.forEach(c => (gruppi[c.anno] = gruppi[c.anno] || []).push(c));
+  const lista = document.getElementById('cs-lista');
+  lista.innerHTML = vis.length ? Object.entries(gruppi).map(([a, cs]) => `<h4>${esc(a)}° anno</h4><ul>` + cs.map(c =>
+    `<li><b>${esc(c.nome)}</b><br>` + ['ak', 'lz'].filter(ch => c.canali[ch]).map(ch => { const i = c.canali[ch], k = `${c.id}|${ch}`;
+      return `<label class="cs-ch"><input type="checkbox" value="${esc(k)}" ${csScelti.has(k) ? 'checked' : ''}> canale ${csNomeCanale(ch)}</label>
+        <small>${i.lezioni} lezioni${i.lezioni ? ` dal ${esc(fd(i.dal))} al ${esc(fd(i.al))}` : ''}${i.appelli ? ` · ${i.appelli} appelli` : ''}</small>
+        <button class="btn-tel btn-blu" data-f="corso-${esc(c.id)}-${ch}.ics" data-n="${esc(c.nome + ' – ' + csNomeCanale(ch))}">📅</button><br>`; }).join('') +
+    `${c.docenti.length ? `<small>${esc(c.docenti.slice(0, 4).join(', '))}</small>` : ''}</li>`).join('') + '</ul>').join('')
+    : '<p class="nota">Nessun corso corrisponde alla ricerca.</p>';
+  lista.querySelectorAll('input').forEach(i => i.onchange = () => { i.checked ? csScelti.add(i.value) : csScelti.delete(i.value); salvaCorsi(); disegnaMieiCorsi(); caricaCorsi(); });
+  lista.querySelectorAll('[data-f]').forEach(b => b.onclick = () => copiaLink(b.dataset.f, b.dataset.n));
+}
+function impostaModo(){
+  const on = csAttivo();
+  document.getElementById('cs-attivo').checked = on;
+  document.getElementById('cs-corpo').style.display = on ? '' : 'none';
+  document.getElementById('cs-nota-barra').style.display = on ? '' : 'none';
+  if (!on) { const src = cal.getEventSourceById('corsi'); if (src) src.remove(); }
+  carica();
+}
+document.getElementById('cs-attivo').onchange = ev => { salva('cs_attivo', ev.target.checked ? '1' : '0'); impostaModo(); };
+document.getElementById('cs-cerca').addEventListener('input', disegnaCorsi);
+fetch('corsi.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => {
+  if (!d || !d.elenco.length) return;
+  CS = d; document.getElementById('sez-corsi').style.display = '';
+  disegnaCorsi(); disegnaMieiCorsi();
+}).catch(() => {});
 
 function prossimiEsami(ev){
   const box = document.getElementById('prossimi'), oggi = new Date();
@@ -798,7 +952,7 @@ function mostraSemestre(){
 fetch('semestre.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => { SA = d; mostraSemestre(); }).catch(() => {});
 
 selAnno.onchange = selCanale.onchange = () => { carica(); mostraTirocini(); mostraSemestre(); };
-carica();
+impostaModo();
 </script>
 </body></html>
 """

@@ -207,7 +207,19 @@ def titolo_breve(lez):
     # Il secondo pezzo è il modulo (es. "ENDOCRINOLOGIA"); il primo il corso integrato
     nome = parti[1] if len(parti) > 1 else parti[0]
     f = frazionamento_di(lez)
-    return f"{nome.title()}" + (f" (fraz. {f})" if f else "")
+    return bel_nome(nome) + (f" (fraz. {f})" if f else "")
+
+
+PICCOLE = {"E", "ED", "DI", "DEL", "DELLA", "DELLE", "DEGLI", "DEI", "IN", "NEL", "NELLA", "CON", "PER",
+           "A", "AL", "ALLA", "DA", "DALLA", "LA", "IL", "LE", "LO", "GLI", "TRA", "SU"}
+
+
+def bel_nome(nome):
+    """'PATOLOGIA E FISIOPATOLOGIA' -> 'Patologia e Fisiopatologia'."""
+    parole = [w.lower() if i and w.upper() in PICCOLE else w[:1].upper() + w[1:].lower()
+              for i, w in enumerate(nome.split())]
+    return re.sub(r"\b(Dell|Nell|All|Dall|Sull)'(\w)", lambda m: m.group(1).lower() + "'" + m.group(2).upper(),
+                  " ".join(parole))
 
 
 def evento(lez, adesso):
