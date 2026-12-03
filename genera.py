@@ -10,6 +10,7 @@ import datetime as dt
 import html
 import json
 import os
+import re
 import sys
 
 os.environ.setdefault("OUT_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "docs"))
@@ -17,6 +18,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import orario  # noqa: E402
 import esami  # noqa: E402
 import avvisi  # noqa: E402
+import piani  # noqa: E402
 import hashlib  # noqa: E402
 
 ANNI = [a.strip() for a in os.environ.get("ANNI", "1,2,3,4,5,6").split(",") if a.strip()]
@@ -49,6 +51,109 @@ def evento_json(lez):
             "teams": lez.get("teams") or "",
         },
     }
+
+
+# ------------------------------------------------------------------ elettivi
+
+FILE_CLASSIF = os.path.join(os.path.dirname(os.path.abspath(__file__)), "classificazione.json")
+
+
+def carica_classificazione():
+    try:
+        with open(FILE_CLASSIF, encoding="utf-8") as f:
+            c = json.load(f)
+    except FileNotFoundError:
+        c = {}
+    return {k: [esami.norm(x) for x in c.get(k, [])] for k in ("obbligatori", "elettivi")}
+
+
+def corso_di(lez):
+    return esami.norm((lez.get("title") or "").split(" / ")[0])
+
+
+def nomi_elettivi(lezioni, regole, piano=None):
+    """Corsi elettivi dell'anno. Ordine di decisione per ciascun corso:
+    1) eccezioni in classificazione.json;
+    2) piano didattico della coorte: codici "a scelta dello studente" contro "obbligatori";
+    3) se il piano non dice nulla: elettivo se nessuna lezione è divisa per canale."""
+    corsi = {}
+    for l in lezioni:
+        c = corsi.setdefault(corso_di(l), {"canali": set(), "tipi": set()})
+        c["canali"].add(orario.canale_di(l))
+        if piano:
+            t = piano.get(piani.codice_lezione(l))
+            if t:
+                c["tipi"].add(t)
+    el = set()
+    for nome, c in corsi.items():
+        if any(r and r in nome for r in regole["elettivi"]):
+            el.add(nome)
+        elif any(r and r in nome for r in regole["obbligatori"]):
+            continue
+        elif piani.OBBLIGATORIO in c["tipi"]:
+            continue
+        elif piani.ELETTIVO in c["tipi"]:
+            el.add(nome)
+        elif c["canali"] == {None}:
+            el.add(nome)
+    return el
+
+
+def slug(s):
+    s = re.sub(r"[^a-z0-9]+", "-", esami.norm(s).lower()).strip("-")
+    return s[:50].rstrip("-")
+
+
+def calendario(nome, righe_eventi):
+    testa = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//orario-unibo-ics//IT", "CALSCALE:GREGORIAN",
+             "METHOD:PUBLISH", f"X-WR-CALNAME:{orario.esc(nome)}", "X-WR-TIMEZONE:Europe/Rome",
+             "REFRESH-INTERVAL;VALUE=DURATION:PT6H", "X-PUBLISHED-TTL:PT6H", orario.VTIMEZONE]
+    righe = [r for b in testa for r in b.split("\n")]
+    testo = "".join(orario.piega(r) + "\r\n" for r in righe)
+    return testo + righe_eventi + "END:VCALENDAR\r\n"
+
+
+def scrivi_elettivi(lezioni, appelli):
+    adesso = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    gruppi = {}
+    for l in sorted(lezioni, key=lambda x: x["start"]):
+        gruppi.setdefault(corso_di(l), []).append(l)
+    idx = esami.indice_corsi(lezioni, orario.canale_di)
+    app_tutti = esami.appelli_per(appelli, idx, "AK") if appelli else []
+
+    elenco, tutti_ics, tutti_json = [], "", []
+    for nome_n, ls in gruppi.items():
+        nome = re.sub(r"\s*\(?C\.\s?I\.?\)?\s*-?$", "", ls[0]["title"].split(" / ")[0]).strip()
+        anni = sorted({a for l in ls for a in l["anni"]})
+        sl = slug(nome)
+        app = [a for a in app_tutti if esami.norm(a["nome"]) in {nome_n} | {esami.norm(p) for l in ls
+               for p in l["title"].split(" / ")[1:2]}]
+        righe = "".join(orario.piega(r) + "\r\n" for l in ls for r in orario.evento(l, adesso))
+        righe += eventi_esami_ics(app)
+        scrivi(os.path.join(OUT, f"elettivo-{sl}.ics"), calendario(f"Elettivo: {esami.bel_nome(nome)}", righe))
+        tutti_ics += righe
+        for l in ls:
+            e = evento_json(l)
+            e["classNames"] = ["elettivo"]
+            e["extendedProps"].update(elettivo=sl, anni=anni)
+            tutti_json.append(e)
+        for a in app:
+            e = esame_json(a)
+            e["classNames"] = ["esame"]
+            e["extendedProps"].update(elettivo=sl)
+            tutti_json.append(e)
+        elenco.append({"slug": sl, "nome": esami.bel_nome(nome), "anni": anni, "lezioni": len(ls),
+                       "dal": ls[0]["start"][:10], "al": ls[-1]["start"][:10],
+                       "docenti": sorted({l.get("docente") for l in ls if l.get("docente")}),
+                       "appelli": len(app)})
+    elenco.sort(key=lambda x: (x["anni"][0] if x["anni"] else "9", x["nome"]))
+    attuali = {f"elettivo-{e['slug']}.ics" for e in elenco}
+    for f in os.listdir(OUT):
+        if f.startswith("elettivo-") and f.endswith(".ics") and f not in attuali:
+            os.remove(os.path.join(OUT, f))
+    scrivi(os.path.join(OUT, "elettivi.ics"), calendario("Medicina – attività elettive", tutti_ics))
+    scrivi(os.path.join(OUT, "elettivi.json"), json.dumps({"elenco": elenco, "eventi": tutti_json}, ensure_ascii=False))
+    orario.log(f"elettivi: {len(elenco)} attività, {len(lezioni)} lezioni")
 
 
 def eventi_esami_ics(appelli):
@@ -114,6 +219,8 @@ def main():
            json.dumps({"scadenze": scadenze, "da_verificare": segnalazioni}, ensure_ascii=False))
     ics_scadenze = avvisi.eventi_ics(scadenze, orario.esc, orario.piega)
 
+    # 1) scarica le lezioni di tutti gli anni
+    per_anno = {}
     for anno in ANNI:
         try:
             tutte, viste = [], set()
@@ -130,10 +237,36 @@ def main():
         if not tutte:
             orario.log(f"anno {anno}: nessuna lezione pubblicata (file precedenti mantenuti)")
             continue
-        idx = esami.indice_corsi(tutte, orario.canale_di)
+        per_anno[anno] = tutte
+
+    # 2) separa i corsi obbligatori dagli elettivi (piani didattici ufficiali, poi criterio dei canali)
+    regole = carica_classificazione()
+    try:
+        piano = piani.carica_piani(orario.CORSO_URL, inizio.year, list(per_anno), log=orario.log)
+    except Exception as e:  # noqa: BLE001
+        piano = {}
+        orario.log(f"piani didattici non disponibili ({e}): uso il criterio dei canali")
+    elettive = {}  # (extCode, start) -> lezione, con l'elenco degli anni in cui è indicata
+    for anno, tutte in per_anno.items():
+        elett = nomi_elettivi(tutte, regole, piano.get(anno))
+        obblig = [l for l in tutte if corso_di(l) not in elett]
+        for l in tutte:
+            if corso_di(l) in elett:
+                k = (l.get("extCode"), l.get("start"))
+                e = elettive.setdefault(k, dict(l, anni=[]))
+                if anno not in e["anni"]:
+                    e["anni"].append(anno)
+        orario.log(f"anno {anno}: {len(obblig)} lezioni obbligatorie, {len(tutte) - len(obblig)} elettive "
+                   f"({', '.join(sorted(elett)) or '-'})")
+
+        # 3) calendari per anno e canale (solo obbligatori)
+        idx = esami.indice_corsi(obblig, orario.canale_di)
+        # un modulo obbligatorio può chiamarsi come un corso elettivo (es. "Cure palliative" dentro
+        # Oncologia medica): gli appelli col nome dell'elettivo vanno solo tra gli elettivi
+        idx = {k: v for k, v in idx.items() if k not in elett}
         for canale in CANALI:
             orario.CANALE = canale
-            tenute = sorted((l for l in tutte if orario.da_tenere(l)), key=lambda x: x["start"])
+            tenute = sorted((l for l in obblig if orario.da_tenere(l)), key=lambda x: x["start"])
             app = esami.appelli_per(appelli, idx, canale) if appelli else []
             base = os.path.join(OUT, orario.nome_file(anno))
             ics = orario.genera_ics(anno, tenute)
@@ -143,6 +276,12 @@ def main():
             scrivi(base[:-4] + ".json", json.dumps(eventi, ensure_ascii=False))
             risultati[(anno, canale)] = len(tenute)
             orario.log(f"anno {anno} canale {canale}: {len(tenute)} lezioni, {len(app)} appelli")
+
+    # 4) attività elettive: un calendario con tutte + uno per ciascuna
+    if len(per_anno) == len(ANNI):  # solo se tutti gli anni sono stati scaricati, per non perderne
+        scrivi_elettivi(list(elettive.values()), appelli)
+    else:
+        orario.log("elettivi non aggiornati: qualche anno non è stato scaricato")
 
     scrivi_indice(risultati, errori)
     if errori and not risultati:
@@ -179,6 +318,10 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 .legenda span{display:inline-block;width:.9em;height:.9em;border-radius:2px;vertical-align:-.1em;margin:0 .3em 0 .8em}
 #avvisi{margin:1em 0;padding:.6em 1em;background:#fff4e0;border-left:4px solid #e08600;border-radius:8px}#avvisi:empty{display:none}#avvisi li{margin:.2em 0}#avvisi .verifica{color:#7a4a00}
 .fc .scadenza,.fc .scadenza .fc-event-main{background:#e08600;border-color:#e08600;color:#fff}.fc-list .scadenza td{background:#fff4e0}.fc-list .scadenza .fc-list-event-dot{border-color:#e08600}
+.fc .elettivo,.fc .elettivo .fc-event-main{background:#2e7d32;border-color:#2e7d32;color:#fff}.fc-list .elettivo td{background:#edf7ee}.fc-list .elettivo .fc-list-event-dot{border-color:#2e7d32}.fc-daygrid .elettivo{color:#2e7d32;background:none}
+#sez-elettivi{margin:1em 0;border:1px solid #cfe5d0;border-radius:8px;padding:.5em 1em;background:#f6fbf6}
+#sez-elettivi summary{font-size:1em}#el-lista{list-style:none;padding:0;margin:.5em 0}#el-lista li{padding:.4em 0;border-bottom:1px solid #e3efe3}
+#el-lista label{font-weight:600;cursor:pointer}#el-lista small{color:#555}.el-azioni{display:flex;gap:.5em;flex-wrap:wrap;margin:.3em 0}
 #prossimi{margin:1em 0;padding:.6em 1em;background:#fdecea;border-radius:8px}#prossimi:empty{display:none}#prossimi li{margin:.2em 0}
 .fc .fc-timegrid-event .fc-event-main{font-size:.82em;line-height:1.25}
 .fc .fc-toolbar-title{font-size:1.2em;text-transform:capitalize}
@@ -189,11 +332,20 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
   <span><label for="anno">Anno</label> <select id="anno">__OPZIONI_ANNI__</select></span>
   <span><label for="canale">Canale</label> <select id="canale">__OPZIONI_CANALI__</select></span>
   <button class="prim" onclick="mostraLink()">📅 Aggiungi al mio calendario</button>
-  <span class="legenda"><span style="background:#3788d8"></span>Lezioni<span style="background:#b3261e"></span>Esami<span style="background:#e08600"></span>Scadenze</span>
+  <span class="legenda"><span style="background:#3788d8"></span>Lezioni<span style="background:#b3261e"></span>Esami<span style="background:#e08600"></span>Scadenze<span style="background:#2e7d32"></span>Elettivi</span>
 </div>
 <div id="avvisi"></div>
 <div id="prossimi"></div>
 <div id="avviso" class="nota"></div>
+<details id="sez-elettivi">
+<summary>🎓 Attività elettive (a scelta) – <span id="el-conto">nessuna mostrata</span></summary>
+<p class="nota">Le attività elettive si possono seguire anche in anni diversi da quello indicato, quindi non sono nei calendari per anno.
+Spunta quelle che segui per vederle nel calendario qui sopra; per averle sul telefono aggiungi il link della singola attività
+(o quello con tutte le elettive).</p>
+<div class="el-azioni"><button onclick="tuttiElettivi(true)">Mostra tutte</button><button onclick="tuttiElettivi(false)">Nascondi tutte</button>
+<button onclick="copiaLink('elettivi.ics')">Copia link di tutte le elettive</button></div>
+<ul id="el-lista"><li class="nota">Caricamento…</li></ul>
+</details>
 <div id="cal"></div>
 
 <div id="dettaglio" onclick="if(event.target===this)chiudi()"><div class="box">
@@ -216,7 +368,7 @@ Compare poi anche nell'app sul telefono (Google aggiorna questi calendari ogni q
 <table><tr><th></th>__INTESTAZIONE__</tr>__RIGHE__</table>
 </details>
 __AVVISI__
-<p><small>Le scadenze (tasse, ISEE…) valgono dal 2° anno in poi: controlla sempre su Studenti Online. Gli appelli sono abbinati ad anno e canale in base al nome dell'insegnamento e al docente; l'orario di fine è indicativo e l'iscrizione si fa su AlmaEsami. Le lezioni divise in gruppi riportano "(fraz. X)" nel titolo; quelle comuni a entrambi i canali compaiono in tutti e due.
+<p><small>Le attività elettive ("a scelta dello studente" nel piano didattico della coorte che frequenta ciascun anno) sono in una sezione a parte. Le scadenze (tasse, ISEE…) valgono dal 2° anno in poi: controlla sempre su Studenti Online. Gli appelli sono abbinati ad anno e canale in base al nome dell'insegnamento e al docente; l'orario di fine è indicativo e l'iscrizione si fa su AlmaEsami. Le lezioni divise in gruppi riportano "(fraz. X)" nel titolo; quelle comuni a entrambi i canali compaiono in tutti e due.
 In caso di dubbio fa fede l'<a href="__CORSO_URL__">orario ufficiale</a>.
 Ultimo aggiornamento: __ADESSO__. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
 
@@ -267,7 +419,7 @@ function carica(){
   history.replaceState(null, '', `?anno=${selAnno.value}&canale=${selCanale.value}`);
   document.getElementById('url').value = new URL(nome() + '.ics', location.href).href;
   const avviso = document.getElementById('avviso');
-  cal.getEventSources().forEach(s => { if (s.id !== 'scadenze') s.remove(); }); clearProssimi();
+  cal.getEventSources().forEach(s => { if (s.id !== 'scadenze' && s.id !== 'elettivi') s.remove(); }); clearProssimi();
   if (CONTEGGI[nome()] === undefined) { avviso.textContent = 'Orario non ancora disponibile per questo anno.'; return; }
   avviso.textContent = '';
   fetch(nome() + '.json', { cache: 'no-cache' })
@@ -347,6 +499,41 @@ fetch('avvisi.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).th
   if (av.da_verificare && av.da_verificare.length) h += '<details class="verifica"><summary>Altre date trovate sulle pagine ufficiali (da verificare)</summary><ul>' +
     av.da_verificare.map(s => `<li><b>${esc(fd(s.data))}</b>: ${esc(s.frase)} – <a href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.fonte)}</a></li>`).join('') + '</ul></details>';
   document.getElementById('avvisi').innerHTML = h;
+}).catch(() => {});
+
+// attività elettive
+let EL = null;
+const elScelti = new Set(JSON.parse(leggi('elettivi') || '[]'));
+function aggiornaElettivi(){
+  salva('elettivi', JSON.stringify([...elScelti]));
+  const src = cal.getEventSourceById('elettivi'); if (src) src.remove();
+  document.getElementById('el-conto').textContent = elScelti.size ? `${elScelti.size} mostrate nel calendario` : 'nessuna mostrata';
+  if (!EL) return;
+  cal.addEventSource({ id: 'elettivi', events: EL.eventi.filter(e => elScelti.has(e.extendedProps.elettivo)) });
+}
+function tuttiElettivi(on){
+  if (!EL) return;
+  EL.elenco.forEach(e => on ? elScelti.add(e.slug) : elScelti.delete(e.slug));
+  document.querySelectorAll('#el-lista input').forEach(c => c.checked = on);
+  aggiornaElettivi();
+}
+function copiaLink(file){
+  const u = new URL(file, location.href).href;
+  try { navigator.clipboard.writeText(u).then(() => alert('Link copiato:\n' + u), () => prompt('Copia il link:', u)); }
+  catch(e){ prompt('Copia il link:', u); }
+}
+fetch('elettivi.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => {
+  const ul = document.getElementById('el-lista');
+  if (!d || !d.elenco.length) { ul.innerHTML = '<li class="nota">Nessuna attività elettiva nell\'orario pubblicato.</li>'; return; }
+  EL = d;
+  const fd = x => new Date(x + 'T00:00').toLocaleDateString('it-IT', { day: 'numeric', month: 'short' });
+  ul.innerHTML = d.elenco.map(e => `<li><label><input type="checkbox" value="${esc(e.slug)}" ${elScelti.has(e.slug) ? 'checked' : ''}> ${esc(e.nome)}</label><br>
+    <small>indicata per il ${esc(e.anni.join('°, '))}° anno · ${e.lezioni} ${e.lezioni === 1 ? 'lezione' : 'lezioni'} dal ${esc(fd(e.dal))} al ${esc(fd(e.al))}` +
+    `${e.appelli ? ` · ${e.appelli} appelli` : ''}${e.docenti.length ? ' · ' + esc(e.docenti.slice(0, 3).join(', ')) : ''}</small>
+    · <a href="#" data-f="elettivo-${esc(e.slug)}.ics">link calendario</a></li>`).join('');
+  ul.querySelectorAll('input').forEach(c => c.onchange = () => { c.checked ? elScelti.add(c.value) : elScelti.delete(c.value); aggiornaElettivi(); });
+  ul.querySelectorAll('a[data-f]').forEach(a => a.onclick = ev => { ev.preventDefault(); copiaLink(a.dataset.f); });
+  aggiornaElettivi();
 }).catch(() => {});
 
 selAnno.onchange = selCanale.onchange = carica;
