@@ -1,0 +1,362 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Oncologia Medica – 5° anno\, canale A-K
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:657f7f4c5234cb80767faf1fe5f50e03de5f3972@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261005T160000
+DTEND;TZID=Europe/Rome:20261005T180000
+SUMMARY:Radioterapia
+DESCRIPTION:ONCOLOGIA MEDICA (C.I.) / RADIOTERAPIA / (AK)\nDocente: Alessio
+  Giuseppe Morganti\nCFU: 1
+LOCATION:AULA MAGNA EMATOLOGIA "M.T. CHIANTORE"\, Sant'Orsola - Pad. 8\, Vi
+ a Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:8cba49367d42a69420bb336729023d4c5ee4c985@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261008T140000
+DTEND;TZID=Europe/Rome:20261008T160000
+SUMMARY:Terapia del Dolore in Ambito Oncologico
+DESCRIPTION:ONCOLOGIA MEDICA (C.I.) / TERAPIA DEL DOLORE IN AMBITO ONCOLOGI
+ CO / (AK)\nDocente: Marco Cesare Maltoni\nCFU: 1
+LOCATION:AULA MAGNA EMATOLOGIA "M.T. CHIANTORE"\, Sant'Orsola - Pad. 8\, Vi
+ a Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:8fdd660560c3256ca84fa1b86e319206542be232@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261009T140000
+DTEND;TZID=Europe/Rome:20261009T160000
+SUMMARY:Cure Palliative
+DESCRIPTION:ONCOLOGIA MEDICA (C.I.) / CURE PALLIATIVE / (AK)\nDocente: Marc
+ o Cesare Maltoni\nCFU: 1
+LOCATION:AULA MAGNA EMATOLOGIA "M.T. CHIANTORE"\, Sant'Orsola - Pad. 8\, Vi
+ a Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:4c55c6a426b36e8a8a8c157e3c712e3560aeff0b@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261012T140000
+DTEND;TZID=Europe/Rome:20261012T160000
+SUMMARY:Oncologia Medica
+DESCRIPTION:ONCOLOGIA MEDICA (C.I.) / ONCOLOGIA MEDICA / (AK)\nDocente: And
+ rea Ardizzoni\nCFU: 3
+LOCATION:AULA MAGNA EMATOLOGIA "M.T. CHIANTORE"\, Sant'Orsola - Pad. 8\, Vi
+ a Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:7f2e78df1c4cb412654be3f53f6cdac404250337@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261012T160000
+DTEND;TZID=Europe/Rome:20261012T180000
+SUMMARY:Radioterapia
+DESCRIPTION:ONCOLOGIA MEDICA (C.I.) / RADIOTERAPIA / (AK)\nDocente: Alessio
+  Giuseppe Morganti\nCFU: 1
+LOCATION:AULA MAGNA EMATOLOGIA "M.T. CHIANTORE"\, Sant'Orsola - Pad. 8\, Vi
+ a Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:ad70abd1bcb902e72daede82467567acc373bf1a@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261015T140000
+DTEND;TZID=Europe/Rome:20261015T160000
+SUMMARY:Terapia del Dolore in Ambito Oncologico
+DESCRIPTION:ONCOLOGIA MEDICA (C.I.) / TERAPIA DEL DOLORE IN AMBITO ONCOLOGI
+ CO / (AK)\nDocente: Marco Cesare Maltoni\nCFU: 1
+LOCATION:AULA MAGNA EMATOLOGIA "M.T. CHIANTORE"\, Sant'Orsola - Pad. 8\, Vi
+ a Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:0252d3ba36729f07d3875f6b5011dccadbd89acd@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261015T160000
+DTEND;TZID=Europe/Rome:20261015T180000
+SUMMARY:Oncologia Medica
+DESCRIPTION:ONCOLOGIA MEDICA (C.I.) / ONCOLOGIA MEDICA / (AK)\nDocente: And
+ rea Ardizzoni\nCFU: 3
+LOCATION:AULA MAGNA EMATOLOGIA "M.T. CHIANTORE"\, Sant'Orsola - Pad. 8\, Vi
+ a Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:3cf4729ecdb25324db331aff0bda49b62dcfd3af@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261016T140000
+DTEND;TZID=Europe/Rome:20261016T160000
+SUMMARY:Cure Palliative
+DESCRIPTION:ONCOLOGIA MEDICA (C.I.) / CURE PALLIATIVE / (AK)\nDocente: Marc
+ o Cesare Maltoni\nCFU: 1
+LOCATION:AULA MAGNA EMATOLOGIA "M.T. CHIANTORE"\, Sant'Orsola - Pad. 8\, Vi
+ a Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:b893b450b02b05cb469e61f3451e2bbff1239166@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261019T140000
+DTEND;TZID=Europe/Rome:20261019T160000
+SUMMARY:Oncologia Medica
+DESCRIPTION:ONCOLOGIA MEDICA (C.I.) / ONCOLOGIA MEDICA / (AK)\nDocente: And
+ rea Ardizzoni\nCFU: 3
+LOCATION:AULA MAGNA EMATOLOGIA "M.T. CHIANTORE"\, Sant'Orsola - Pad. 8\, Vi
+ a Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:e6ea0457fb7a7079d006a80d09d7d5a3be0b4bce@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261022T140000
+DTEND;TZID=Europe/Rome:20261022T160000
+SUMMARY:Terapia del Dolore in Ambito Oncologico
+DESCRIPTION:ONCOLOGIA MEDICA (C.I.) / TERAPIA DEL DOLORE IN AMBITO ONCOLOGI
+ CO / (AK)\nDocente: Marco Cesare Maltoni\nCFU: 1
+LOCATION:AULA MAGNA EMATOLOGIA "M.T. CHIANTORE"\, Sant'Orsola - Pad. 8\, Vi
+ a Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:2c3e837684bc6a1ac956d1921109178503924173@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261023T140000
+DTEND;TZID=Europe/Rome:20261023T160000
+SUMMARY:Cure Palliative
+DESCRIPTION:ONCOLOGIA MEDICA (C.I.) / CURE PALLIATIVE / (AK)\nDocente: Marc
+ o Cesare Maltoni\nCFU: 1
+LOCATION:AULA MAGNA EMATOLOGIA "M.T. CHIANTORE"\, Sant'Orsola - Pad. 8\, Vi
+ a Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:155c4150f41803e5df98cb9cd2c4e2ca0544ad7c@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261029T140000
+DTEND;TZID=Europe/Rome:20261029T160000
+SUMMARY:Terapia del Dolore in Ambito Oncologico
+DESCRIPTION:ONCOLOGIA MEDICA (C.I.) / TERAPIA DEL DOLORE IN AMBITO ONCOLOGI
+ CO / (AK)\nDocente: Marco Cesare Maltoni\nCFU: 1
+LOCATION:AULA MAGNA EMATOLOGIA "M.T. CHIANTORE"\, Sant'Orsola - Pad. 8\, Vi
+ a Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:8dde6cf0dbab119036424d19a365af3c4ad5badb@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261029T160000
+DTEND;TZID=Europe/Rome:20261029T180000
+SUMMARY:Oncologia Medica
+DESCRIPTION:ONCOLOGIA MEDICA (C.I.) / ONCOLOGIA MEDICA / (AK)\nDocente: And
+ rea Ardizzoni\nCFU: 3
+LOCATION:AULA MAGNA EMATOLOGIA "M.T. CHIANTORE"\, Sant'Orsola - Pad. 8\, Vi
+ a Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:b586b557db0686872418daef359ff988fb15f023@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261030T140000
+DTEND;TZID=Europe/Rome:20261030T160000
+SUMMARY:Cure Palliative
+DESCRIPTION:ONCOLOGIA MEDICA (C.I.) / CURE PALLIATIVE / (AK)\nDocente: Marc
+ o Cesare Maltoni\nCFU: 1
+LOCATION:AULA MAGNA EMATOLOGIA "M.T. CHIANTORE"\, Sant'Orsola - Pad. 8\, Vi
+ a Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:5c2c752cea763d3e5bb2a651da940169c0a647f0@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261109T140000
+DTEND;TZID=Europe/Rome:20261109T160000
+SUMMARY:Radioterapia
+DESCRIPTION:ONCOLOGIA MEDICA (C.I.) / RADIOTERAPIA / (AK)\nDocente: Alessio
+  Giuseppe Morganti\nCFU: 1
+LOCATION:AULA MAGNA EMATOLOGIA "M.T. CHIANTORE"\, Sant'Orsola - Pad. 8\, Vi
+ a Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:a53e3da5c9162e37e8bf3620766a86a9f8e3b801@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261112T140000
+DTEND;TZID=Europe/Rome:20261112T160000
+SUMMARY:Radioterapia
+DESCRIPTION:ONCOLOGIA MEDICA (C.I.) / RADIOTERAPIA / (AK)\nDocente: Alessio
+  Giuseppe Morganti\nCFU: 1
+LOCATION:AULA MAGNA EMATOLOGIA "M.T. CHIANTORE"\, Sant'Orsola - Pad. 8\, Vi
+ a Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:e7dd4abe4fcc4d38e6674e12a42cc870a82828a8@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261112T160000
+DTEND;TZID=Europe/Rome:20261112T180000
+SUMMARY:Oncologia Medica
+DESCRIPTION:ONCOLOGIA MEDICA (C.I.) / ONCOLOGIA MEDICA / (AK)\nDocente: And
+ rea Ardizzoni\nCFU: 3
+LOCATION:AULA MAGNA EMATOLOGIA "M.T. CHIANTORE"\, Sant'Orsola - Pad. 8\, Vi
+ a Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:7cc47c3a10fc8fcc88256b9c8d427e69d4c862e5@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261119T140000
+DTEND;TZID=Europe/Rome:20261119T160000
+SUMMARY:Oncologia Medica
+DESCRIPTION:ONCOLOGIA MEDICA (C.I.) / ONCOLOGIA MEDICA / (AK)\nDocente: And
+ rea Ardizzoni\nCFU: 3
+LOCATION:AULA MAGNA EMATOLOGIA "M.T. CHIANTORE"\, Sant'Orsola - Pad. 8\, Vi
+ a Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:355af8cebb613a3c67fe4f2a48038ac3ccf71645@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261120T140000
+DTEND;TZID=Europe/Rome:20261120T160000
+SUMMARY:Oncologia Medica
+DESCRIPTION:ONCOLOGIA MEDICA (C.I.) / ONCOLOGIA MEDICA / (AK)\nDocente: And
+ rea Ardizzoni\nCFU: 3
+LOCATION:AULA MAGNA EMATOLOGIA "M.T. CHIANTORE"\, Sant'Orsola - Pad. 8\, Vi
+ a Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:7d04e817b769974e2c776527be4c1c9135c830c6@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261123T160000
+DTEND;TZID=Europe/Rome:20261123T180000
+SUMMARY:Oncologia Medica
+DESCRIPTION:ONCOLOGIA MEDICA (C.I.) / ONCOLOGIA MEDICA / (AK)\nDocente: And
+ rea Ardizzoni\nCFU: 3
+LOCATION:AULA MAGNA EMATOLOGIA "M.T. CHIANTORE"\, Sant'Orsola - Pad. 8\, Vi
+ a Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:e130ed3c985e5d48a2a6c97819a6bafc8918f3cb@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261127T140000
+DTEND;TZID=Europe/Rome:20261127T160000
+SUMMARY:Oncologia Medica
+DESCRIPTION:ONCOLOGIA MEDICA (C.I.) / ONCOLOGIA MEDICA / (AK)\nDocente: And
+ rea Ardizzoni\nCFU: 3
+LOCATION:AULA MAGNA EMATOLOGIA "M.T. CHIANTORE"\, Sant'Orsola - Pad. 8\, Vi
+ a Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:aafcb01b904ea95318bc7adb2eab9d20a747fedf@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261130T160000
+DTEND;TZID=Europe/Rome:20261130T180000
+SUMMARY:Oncologia Medica
+DESCRIPTION:ONCOLOGIA MEDICA (C.I.) / ONCOLOGIA MEDICA / (AK)\nDocente: And
+ rea Ardizzoni\nCFU: 3
+LOCATION:AULA MAGNA EMATOLOGIA "M.T. CHIANTORE"\, Sant'Orsola - Pad. 8\, Vi
+ a Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:0b4d4a23cc3ed69eba37e2051a48af4cfeaf7f26@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261204T140000
+DTEND;TZID=Europe/Rome:20261204T160000
+SUMMARY:Oncologia Medica
+DESCRIPTION:ONCOLOGIA MEDICA (C.I.) / ONCOLOGIA MEDICA / (AK)\nDocente: And
+ rea Ardizzoni\nCFU: 3
+LOCATION:AULA MAGNA EMATOLOGIA "M.T. CHIANTORE"\, Sant'Orsola - Pad. 8\, Vi
+ a Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:b61308f5130db1d5a5f5d408d44b004dd2f66087@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261204T160000
+DTEND;TZID=Europe/Rome:20261204T180000
+SUMMARY:Oncologia Medica
+DESCRIPTION:ONCOLOGIA MEDICA (C.I.) / ONCOLOGIA MEDICA / (AK)\nDocente: And
+ rea Ardizzoni\nCFU: 3
+LOCATION:AULA MAGNA EMATOLOGIA "M.T. CHIANTORE"\, Sant'Orsola - Pad. 8\, Vi
+ a Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:f625158915fb1d73b270cbed3a45dfd2d59db1c7@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261216T110000
+DTEND;TZID=Europe/Rome:20261216T130000
+SUMMARY:Esame: Oncologia Medica (scritto)
+DESCRIPTION:37368 ONCOLOGIA MEDICA (C.I.)\nDocente: Ardizzoni Andrea\nTipo 
+ prova: Scritto\nLista iscrizioni: aperta dal 05 dicembre 2026 al 11 dicemb
+ re 2026\nNote: All'appello possono iscriversi anche gli studenti Erasmus e
+  gli studenti in debito di eame (per questi ultimi l'esame sarà basato su
+ i contenuti del vecchio corso (ord. 8415: Oncologia + Radioterapia + Anest
+ esiologia + Pedagogia)\nIscrizione su AlmaEsami. Orario di fine indicativo
+ .
+CATEGORIES:Esame
+LOCATION:Aula magna via Irnerio 46
+END:VEVENT
+BEGIN:VEVENT
+UID:b22208b79f5f873af110b8e414be3f5daeb9fec4@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20261218T133000
+DTEND;TZID=Europe/Rome:20261218T153000
+SUMMARY:Esame: Radioterapia (orale)
+DESCRIPTION:03151 RADIOTERAPIA\nDocente: Morganti Alessio Giuseppe\nTipo pr
+ ova: Orale\nLista iscrizioni: aperta dal 10 dicembre 2026 al 16 dicembre 2
+ 026\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna "M.T. Chiantore"\, pad. 8\, S.Orsola-Malpighi
+END:VEVENT
+BEGIN:VEVENT
+UID:03dba2b7e252e0e979fb28c8561976edbbdcec62@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20270128T110000
+DTEND;TZID=Europe/Rome:20270128T130000
+SUMMARY:Esame: Oncologia Medica (scritto)
+DESCRIPTION:37368 ONCOLOGIA MEDICA (C.I.)\nDocente: Ardizzoni Andrea\nTipo 
+ prova: Scritto\nLista iscrizioni: aperta dal 08 gennaio 2027 al 22 gennaio
+  2027\nNote: All'appello possono iscriversi anche gli studenti Erasmus e g
+ li studenti in debito di eame (per questi ultimi l'esame sarà basato sui 
+ contenuti del vecchio corso (ord. 8415: Oncologia + Radioterapia + Anestes
+ iologia + Pedagogia)\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Anatomia Patologica
+END:VEVENT
+BEGIN:VEVENT
+UID:b90e9d132815fb84cae2aaf15ef647766d16857d@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20270210T130000
+DTEND;TZID=Europe/Rome:20270210T150000
+SUMMARY:Esame: Radioterapia (orale)
+DESCRIPTION:03151 RADIOTERAPIA\nDocente: Morganti Alessio Giuseppe\nTipo pr
+ ova: Orale\nLista iscrizioni: aperta dal 01 febbraio 2027 al 08 febbraio 2
+ 027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna "M.T. Chiantore"\, pad. 8\, S.Orsola-Malpighi
+END:VEVENT
+BEGIN:VEVENT
+UID:9944afacac279edc14792985605b502a9c5b4df5@orario-unibo
+DTSTAMP:20261203T212747Z
+DTSTART;TZID=Europe/Rome:20270225T110000
+DTEND;TZID=Europe/Rome:20270225T130000
+SUMMARY:Esame: Oncologia Medica (scritto)
+DESCRIPTION:37368 ONCOLOGIA MEDICA (C.I.)\nDocente: Ardizzoni Andrea\nTipo 
+ prova: Scritto\nLista iscrizioni: aperta dal 05 febbraio 2027 al 19 febbra
+ io 2027\nNote: All'appello possono iscriversi anche gli studenti Erasmus e
+  gli studenti in debito di eame (per questi ultimi l'esame sarà basato su
+ i contenuti del vecchio corso (ord. 8415: Oncologia + Radioterapia + Anest
+ esiologia + Pedagogia)\nIscrizione su AlmaEsami. Orario di fine indicativo
+ .
+CATEGORIES:Esame
+LOCATION:Aula Magna Anatomia Patologica
+END:VEVENT
+END:VCALENDAR
