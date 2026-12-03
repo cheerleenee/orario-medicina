@@ -20,6 +20,7 @@ import orario  # noqa: E402
 import esami  # noqa: E402
 import avvisi  # noqa: E402
 import piani  # noqa: E402
+import tirocini  # noqa: E402
 import hashlib  # noqa: E402
 
 ANNI = [a.strip() for a in os.environ.get("ANNI", "1,2,3,4,5,6").split(",") if a.strip()]
@@ -250,6 +251,13 @@ def main():
     scrivi(os.path.join(OUT, "avvisi.json"),
            json.dumps({"scadenze": scadenze, "da_verificare": segnalazioni}, ensure_ascii=False))
     ics_scadenze = avvisi.eventi_ics(scadenze, orario.esc, orario.piega)
+    try:
+        dati_tir = tirocini.scarica(orario.CORSO_URL, log=orario.log)
+        scrivi(os.path.join(OUT, "tirocini.json"), json.dumps(dati_tir, ensure_ascii=False))
+    except Exception as e:  # noqa: BLE001
+        dati_tir = None
+        errori.append(f"calendario tirocini: {e}")
+        orario.log(f"ERRORE tirocini: {e}")
 
     # 1) scarica le lezioni di tutti gli anni (gli anni falliti si riprovano una volta alla fine)
     per_anno, falliti = {}, []
@@ -316,9 +324,11 @@ def main():
             app = esami.appelli_per(appelli, idx, canale) if appelli else []
             base = os.path.join(OUT, orario.nome_file(anno))
             ics = orario.genera_ics(anno, tenute)
-            ics = ics.replace("END:VCALENDAR\r\n", eventi_esami_ics(app) + ics_scadenze + "END:VCALENDAR\r\n")
+            ics_tir = tirocini.eventi_ics(dati_tir, anno, orario.esc, orario.piega)
+            ics = ics.replace("END:VCALENDAR\r\n", eventi_esami_ics(app) + ics_scadenze + ics_tir + "END:VCALENDAR\r\n")
             scrivi(base, ics)
-            eventi = [evento_json(l) for l in tenute] + [esame_json(a) for a in app]
+            eventi = ([evento_json(l) for l in tenute] + [esame_json(a) for a in app]
+                      + tirocini.eventi_json(dati_tir, anno))
             scrivi(base[:-4] + ".json", json.dumps(eventi, ensure_ascii=False))
             risultati[(anno, canale)] = len(tenute)
             orario.log(f"anno {anno} canale {canale}: {len(tenute)} lezioni, {len(app)} appelli")
@@ -363,13 +373,20 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 .fc .fc-event{cursor:pointer}
 /* Colori: contrasto almeno 4.5:1 (WCAG AA) sia per il testo bianco sui blocchi pieni
    sia per il testo scuro nella vista elenco, dove lo sfondo è chiaro */
-:root{--lez:#1f5fa8;--esa:#b3261e;--sca:#9a4f00;--ele:#2e7d32}
+:root{--lez:#1f5fa8;--esa:#b3261e;--sca:#9a4f00;--ele:#2e7d32;--tir:#00695c}
 .fc .fc-timegrid-event,.fc .fc-daygrid-block-event{background:var(--lez);border-color:var(--lez)}
 .fc .fc-timegrid-event .fc-event-main,.fc .fc-daygrid-block-event .fc-event-main{color:#fff}
 .fc .fc-daygrid-dot-event .fc-daygrid-event-dot{border-color:var(--lez)}
 .fc .fc-timegrid-event.esame,.fc .fc-daygrid-block-event.esame{background:var(--esa);border-color:var(--esa)}
 .fc .fc-timegrid-event.scadenza,.fc .fc-daygrid-block-event.scadenza{background:var(--sca);border-color:var(--sca)}
 .fc .fc-timegrid-event.elettivo,.fc .fc-daygrid-block-event.elettivo{background:var(--ele);border-color:var(--ele)}
+.fc .fc-timegrid-event.tirocinio,.fc .fc-daygrid-block-event.tirocinio{background:var(--tir);border-color:var(--tir)}
+.fc .fc-daygrid-dot-event.tirocinio{color:#004d40}.fc .fc-daygrid-dot-event.tirocinio .fc-daygrid-event-dot{border-color:var(--tir)}
+.fc .fc-list-event.tirocinio td{background:#e0f2f1}.fc .fc-list-event.tirocinio .fc-list-event-dot{border-color:var(--tir)}
+.fc .fc-bg-event.sospensione{background:repeating-linear-gradient(45deg,#e6e6e6 0 6px,#f4f4f4 6px 12px);opacity:1}
+.fc .fc-bg-event.sospensione .fc-event-title{color:#444;font-style:normal;font-size:.75em;margin:.2em}
+#tirocini{margin:1em 0;padding:.6em 1em;background:#eef7f6;border-left:4px solid #00695c;border-radius:8px}#tirocini:empty{display:none}
+#tirocini h3{margin:.1em 0 .3em;font-size:1.05em;color:#004d40}#tirocini li{margin:.25em 0}#tirocini .passata{color:#555}
 .fc .fc-daygrid-dot-event{color:#222}
 .fc .fc-daygrid-dot-event.esame{color:#8c1d18}.fc .fc-daygrid-dot-event.esame .fc-daygrid-event-dot{border-color:var(--esa)}
 .fc .fc-daygrid-dot-event.elettivo{color:#1b5e20}.fc .fc-daygrid-dot-event.elettivo .fc-daygrid-event-dot{border-color:var(--ele)}
@@ -402,9 +419,10 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
   <span><label for="anno">Anno</label> <select id="anno">__OPZIONI_ANNI__</select></span>
   <span><label for="canale">Canale</label> <select id="canale">__OPZIONI_CANALI__</select></span>
   <button class="prim" onclick="mostraLink()">📅 Aggiungi al mio calendario</button>
-  <span class="legenda"><span style="background:#1f5fa8"></span>Lezioni<span style="background:#b3261e"></span>Esami<span style="background:#9a4f00"></span>Scadenze<span style="background:#2e7d32"></span>Elettivi</span>
+  <span class="legenda"><span style="background:#1f5fa8"></span>Lezioni<span style="background:#b3261e"></span>Esami<span style="background:#9a4f00"></span>Scadenze<span style="background:#2e7d32"></span>Elettivi<span style="background:#00695c"></span>Tirocini</span>
 </div>
 <div id="avvisi"></div>
+<div id="tirocini"></div>
 <div id="prossimi"></div>
 <div id="avviso" class="nota"></div>
 <section id="sez-elettivi">
@@ -446,7 +464,7 @@ Compare poi anche nell'app sul telefono (Google aggiorna questi calendari ogni q
 <table><tr><th></th>__INTESTAZIONE__</tr>__RIGHE__</table>
 </details>
 __AVVISI__
-<p><small>Le attività elettive ("a scelta dello studente" nel piano didattico della coorte che frequenta ciascun anno) sono in una sezione a parte. Le scadenze (tasse, ISEE…) valgono dal 2° anno in poi: controlla sempre su Studenti Online. Gli appelli sono abbinati ad anno e canale in base al nome dell'insegnamento e al docente; l'orario di fine è indicativo e l'iscrizione si fa su AlmaEsami. Le lezioni divise in gruppi riportano "(fraz. X)" nel titolo; quelle comuni a entrambi i canali compaiono in tutti e due.
+<p><small>Le aperture delle iscrizioni ai tirocini (con promemoria il giorno prima e 15 minuti prima) sono nei calendari dell'anno corrispondente. Le attività elettive ("a scelta dello studente" nel piano didattico della coorte che frequenta ciascun anno) sono in una sezione a parte. Le scadenze (tasse, ISEE…) valgono dal 2° anno in poi: controlla sempre su Studenti Online. Gli appelli sono abbinati ad anno e canale in base al nome dell'insegnamento e al docente; l'orario di fine è indicativo e l'iscrizione si fa su AlmaEsami. Le lezioni divise in gruppi riportano "(fraz. X)" nel titolo; quelle comuni a entrambi i canali compaiono in tutti e due.
 In caso di dubbio fa fede l'<a href="__CORSO_URL__">orario ufficiale</a>.
 Ultimo aggiornamento: __ADESSO__. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
 
@@ -472,7 +490,7 @@ const cal = new FullCalendar.Calendar(document.getElementById('cal'), {
     ? { left: 'prev,next today', center: 'title', right: 'listWeek,timeGridDay,dayGridMonth' }
     : { left: 'prev,next today', center: 'title', right: 'timeGridWeek,dayGridMonth,listWeek' },
   buttonText: { today: 'Oggi', week: 'Settimana', day: 'Giorno', month: 'Mese', list: 'Elenco' },
-  allDayText: 'Scad.', noEventsText: 'Nessuna lezione in questo periodo',
+  allDayText: 'Avvisi', noEventsText: 'Nessuna lezione in questo periodo',
   hiddenDays: [0], slotMinTime: '08:00:00', slotMaxTime: '20:00:00', allDaySlot: true,
   slotLabelFormat: { hour: '2-digit', minute: '2-digit', hour12: false },
   eventTimeFormat: { hour: '2-digit', minute: '2-digit', hour12: false },
@@ -638,7 +656,32 @@ fetch('elettivi.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).
   disegnaOfferta(); aggiornaElettivi();
 }).catch(() => { document.getElementById('el-lista').innerHTML = '<p class="nota">Impossibile caricare l\'offerta, riprova più tardi.</p>'; });
 
-selAnno.onchange = selCanale.onchange = carica;
+// tirocini: aperture delle iscrizioni per l'anno scelto
+let TIR = null;
+function mostraTirocini(){
+  const box = document.getElementById('tirocini'); box.innerHTML = '';
+  if (!TIR) return;
+  const righe = TIR.tirocini.filter(t => t.anno === selAnno.value && t.apertura);
+  if (!righe.length) return;
+  const oggi = new Date(); oggi.setHours(0, 0, 0, 0);
+  const fd = d => new Date(d + 'T00:00').toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' });
+  const fb = d => d ? new Date(d + 'T00:00').toLocaleDateString('it-IT', { day: 'numeric', month: 'short' }) : '–';
+  const tra = d => { const g = Math.round((new Date(d + 'T00:00') - oggi) / 864e5); return g === 0 ? 'oggi' : g === 1 ? 'domani' : `tra ${g} giorni`; };
+  righe.sort((a, b) => a.apertura.localeCompare(b.apertura));
+  const future = righe.filter(t => new Date(t.apertura + 'T00:00') >= oggi), passate = righe.filter(t => !future.includes(t));
+  const voce = (t, fut) => `<li class="${fut ? '' : 'passata'}"><b>${esc(t.nome.charAt(0) + t.nome.slice(1).toLowerCase())}</b>
+    (${esc(t.durata)} sett.) – iscrizioni ${fut ? 'dal' : 'aperte il'} <b>${esc(fd(t.apertura))}${t.ora ? ' ore ' + esc(t.ora) : ''}</b>
+    ${fut ? `<small>(${tra(t.apertura)})</small>` : ''}<br><small>periodi dal ${esc(fb(t.primo))} · ultimo dal ${esc(fb(t.inizio_ultimo))} al ${esc(fb(t.fine_ultimo))}</small></li>`;
+  const sosp = TIR.sospensioni.map(s => `${fb(s.dal)} – ${fb(s.al)}`).join(', ');
+  box.innerHTML = `<h3>🩺 Tirocini ${esc(selAnno.value)}° anno – iscrizioni</h3>` +
+    (future.length ? '<ul>' + future.map(t => voce(t, true)).join('') + '</ul>' : '<p class="nota">Nessuna iscrizione in arrivo per quest\'anno.</p>') +
+    (passate.length ? `<details><summary class="nota">Iscrizioni già aperte (${passate.length})</summary><ul>${passate.map(t => voce(t, false)).join('')}</ul></details>` : '') +
+    (sosp ? `<p class="nota">Tirocini sospesi: ${esc(sosp)}.</p>` : '') +
+    `<p class="nota">Iscrizione da Studenti Online (icona "Tirocinio Medicina"). Fa fede il <a href="${esc(TIR.link)}" target="_blank" rel="noopener">calendario ufficiale</a>, diviso per anno di immatricolazione.</p>`;
+}
+fetch('tirocini.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => { TIR = d; mostraTirocini(); }).catch(() => {});
+
+selAnno.onchange = selCanale.onchange = () => { carica(); mostraTirocini(); };
 carica();
 </script>
 </body></html>
