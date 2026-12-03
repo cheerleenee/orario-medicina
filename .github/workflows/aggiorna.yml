@@ -2,8 +2,10 @@ name: Aggiorna calendari
 
 on:
   schedule:
-    # Orari in UTC: 5:17 e 17:17 = 6:17 e 18:17 d'inverno, 7:17 e 19:17 d'estate (ora italiana)
-    - cron: "17 5,17 * * *"
+      schedule:
+    # 12:30 e 19:30 ora italiana (l'ora legale è gestita da GitHub)
+    - cron: "30 12,19 * * *"
+      timezone: "Europe/Rome"
   workflow_dispatch: {}   # pulsante "Run workflow" per aggiornare a mano
 
 permissions:
