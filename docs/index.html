@@ -91,9 +91,9 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 @media (max-width:600px){.fc .fc-toolbar{flex-direction:column;gap:.4em}}
 </style></head><body>
 <h2>Orario lezioni – Medicina e Chirurgia (UniBo)</h2>
-<div id="stato" class="stato" role="status" data-agg="2026-12-04T16:47+01:00" data-prossimo="2026-12-04T19:30+01:00" data-errori="0">
+<div id="stato" class="stato" role="status" data-agg="2026-12-04T19:37+01:00" data-prossimo="2026-12-05T12:30+01:00" data-errori="0">
   <span class="icona" id="stato-icona" aria-hidden="true">✅</span>
-  <div><div>Orario aggiornato il <span class="quando">04/12/2026 alle 16:47</span> <span id="stato-fa"></span></div>
+  <div><div>Orario aggiornato il <span class="quando">04/12/2026 alle 19:37</span></div>
   <div class="dettagli" id="stato-prossimo"></div></div>
 </div>
 <div class="barra">
@@ -209,33 +209,32 @@ Compare poi anche nell'app sul telefono (Google aggiorna questi calendari ogni q
 <div id="errori"></div>
 <p><small>Le aperture delle iscrizioni ai tirocini (con promemoria il giorno prima e 15 minuti prima) sono nei calendari dell'anno corrispondente. Le attività elettive ("a scelta dello studente" nel piano didattico della coorte che frequenta ciascun anno) sono in una sezione a parte. Le scadenze (tasse, ISEE…) valgono dal 2° anno in poi: controlla sempre su Studenti Online. Gli appelli sono abbinati ad anno e canale in base al nome dell'insegnamento e al docente; l'orario di fine è indicativo e l'iscrizione si fa su AlmaEsami. Le lezioni divise in gruppi riportano "(fraz. X)" nel titolo; quelle comuni a entrambi i canali compaiono in tutti e due.
 In caso di dubbio fa fede l'<a href="https://corsi.unibo.it/magistralecu/MedicinaChirurgia/orario-lezioni">orario ufficiale</a>.
-Ultimo aggiornamento: 04/12/2026 alle 16:47. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
+Ultimo aggiornamento: 04/12/2026 alle 19:37. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
 
 <script>
 const CONTEGGI = {"medicina-anno1-ak": 0, "medicina-anno1-lz": 0, "medicina-anno2-ak": 132, "medicina-anno2-lz": 156, "medicina-anno3-ak": 125, "medicina-anno3-lz": 118, "medicina-anno4-ak": 91, "medicina-anno4-lz": 94, "medicina-anno5-ak": 85, "medicina-anno5-lz": 83, "medicina-anno6-ak": 82, "medicina-anno6-lz": 66};
 (function statoAggiornamento(){
-  const el = document.getElementById('stato'), agg = new Date(el.dataset.agg), ora = new Date();
-  const ore = (ora - agg) / 36e5, fa = document.getElementById('stato-fa'), det = document.getElementById('stato-prossimo');
+  // Il riquadro mostra data e ora dell'ultimo aggiornamento; il colore indica lo stato:
+  // verde = tutto aggiornato, giallo = alcuni dati non aggiornati, rosso = aggiornamenti fermi.
+  const el = document.getElementById('stato'), det = document.getElementById('stato-prossimo');
   const icona = document.getElementById('stato-icona');
+  const agg = new Date(el.dataset.agg), ora = new Date();
+  const prossimo = el.dataset.prossimo ? new Date(el.dataset.prossimo) : null;
   const fmt = d => { const g = new Date(d); g.setHours(0, 0, 0, 0); const o = new Date(ora); o.setHours(0, 0, 0, 0);
     const diff = Math.round((g - o) / 864e5), hm = d.toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit' });
-    return diff === 0 ? `oggi alle ${hm}` : diff === 1 ? `domani alle ${hm}` : d.toLocaleString('it-IT', { weekday: 'long', hour: '2-digit', minute: '2-digit' }); };
-  const prossimo = el.dataset.prossimo ? new Date(el.dataset.prossimo) : null;
-  const quanto = ore < 1 ? 'meno di un\'ora fa' : ore < 24 ? `${Math.floor(ore)} ${Math.floor(ore) === 1 ? 'ora' : 'ore'} fa`
-    : `${Math.floor(ore / 24)} ${Math.floor(ore / 24) === 1 ? 'giorno' : 'giorni'} fa`;
-  fa.textContent = `(${quanto})`;
-  const parti = ['Dati letti dai siti ufficiali UniBo'];
-  if (prossimo && prossimo > ora) parti.push(`prossimo aggiornamento ${fmt(prossimo)}`);
-  det.textContent = parti.join(' · ');
+    return diff === 0 ? `oggi alle ${hm}` : diff === 1 ? `domani alle ${hm}`
+      : d.toLocaleString('it-IT', { weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }); };
+  det.textContent = 'Dati letti dai siti ufficiali UniBo' + (prossimo && prossimo > ora ? ` · prossimo aggiornamento ${fmt(prossimo)}` : '');
   if (+el.dataset.errori > 0) {
     el.classList.add('parziale'); icona.textContent = '⚠️';
-    det.innerHTML += ' · <a class="err-link" href="#errori">alcuni dati non sono stati aggiornati</a>';
+    det.innerHTML = esc(det.textContent) + ' · <a class="err-link" href="#errori">alcuni dati non sono stati aggiornati</a>';
   }
-  // aggiornamento previsto in ritardo di più di 3 ore, o dati più vecchi di un giorno: aggiornamenti fermi
-  if ((prossimo && ora - prossimo > 3 * 36e5) || ore > 26) {
+  // aggiornamento previsto in ritardo di più di 3 ore, o dati più vecchi di 26 ore: aggiornamenti fermi
+  if ((prossimo && ora - prossimo > 3 * 36e5) || (ora - agg) > 26 * 36e5) {
     el.classList.remove('parziale'); el.classList.add('vecchio'); icona.textContent = '⛔';
     det.textContent = 'Gli aggiornamenti automatici sembrano fermi: prima di affidarti al calendario controlla l\'orario ufficiale.';
   }
+  if (!det.textContent) det.style.display = 'none';
 })();
 const selAnno = document.getElementById('anno'), selCanale = document.getElementById('canale');
 const mobile = window.matchMedia('(max-width:600px)').matches;
