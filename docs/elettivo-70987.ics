@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Elettivo: Neurologia della Coscienza: Dai Fondamenti Neuronali
   alla Patologia
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 04/12/2026 15:1
- 5
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 04/12/2026 16:4
+ 7
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
