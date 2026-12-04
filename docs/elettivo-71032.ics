@@ -7,6 +7,8 @@ X-WR-CALNAME:Elettivo: Il Rischio Cardiovascolare Globale\, Inquadramento G
  enerale\, Diagnosi e Terapia di Due dei Principali Determinati: Ipertensio
  ne e Dislipidemia
 X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 04/12/2026 15:1
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -28,7 +30,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a2e81a33e0a252a91809ee1a6558d10f17dcd5fb@orario-unibo
-DTSTAMP:20261204T113745Z
+DTSTAMP:20261204T141501Z
 DTSTART;TZID=Europe/Rome:20270202T140000
 DTEND;TZID=Europe/Rome:20270202T180000
 SUMMARY:Diagnosi e Cura delle Alterazioni del Metabolismo Lipidico Primitiv
@@ -42,7 +44,7 @@ LOCATION:AULA SFAMENI\, 965 - Sant'Orsola - Pad. 4\, Via Giuseppe Massarent
 END:VEVENT
 BEGIN:VEVENT
 UID:fa1e1a2e68ba694236037e728f23777a019e5609@orario-unibo
-DTSTAMP:20261204T113745Z
+DTSTAMP:20261204T141501Z
 DTSTART;TZID=Europe/Rome:20270205T140000
 DTEND;TZID=Europe/Rome:20270205T180000
 SUMMARY:Diagnosi e Cura delle Alterazioni del Metabolismo Lipidico Primitiv
@@ -56,7 +58,7 @@ LOCATION:AULA SFAMENI\, 965 - Sant'Orsola - Pad. 4\, Via Giuseppe Massarent
 END:VEVENT
 BEGIN:VEVENT
 UID:a25a2e3e748da84a488b3395d7c02ff3934b5655@orario-unibo
-DTSTAMP:20261204T113745Z
+DTSTAMP:20261204T141501Z
 DTSTART;TZID=Europe/Rome:20270208T140000
 DTEND;TZID=Europe/Rome:20270208T180000
 SUMMARY:Diagnosi e Cura dell'Ipertensione Arteriosa Primitiva e Secondaria
@@ -69,7 +71,7 @@ LOCATION:AULA SFAMENI\, 965 - Sant'Orsola - Pad. 4\, Via Giuseppe Massarent
 END:VEVENT
 BEGIN:VEVENT
 UID:3b2b5fd40f9cde521dc27e86db64671e569626c0@orario-unibo
-DTSTAMP:20261204T113745Z
+DTSTAMP:20261204T141501Z
 DTSTART;TZID=Europe/Rome:20270210T140000
 DTEND;TZID=Europe/Rome:20270210T180000
 SUMMARY:Valutazione del Rischio Cardiovascolare
@@ -82,7 +84,7 @@ LOCATION:AULA SFAMENI\, 965 - Sant'Orsola - Pad. 4\, Via Giuseppe Massarent
 END:VEVENT
 BEGIN:VEVENT
 UID:08fd6d93ae711773e385d9ca88d0d031df2aae46@orario-unibo
-DTSTAMP:20261204T113745Z
+DTSTAMP:20261204T141501Z
 DTSTART;TZID=Europe/Rome:20270215T140000
 DTEND;TZID=Europe/Rome:20270215T180000
 SUMMARY:Diagnosi e Cura dell'Ipertensione Arteriosa Primitiva e Secondaria
@@ -95,7 +97,7 @@ LOCATION:AULA SFAMENI\, 965 - Sant'Orsola - Pad. 4\, Via Giuseppe Massarent
 END:VEVENT
 BEGIN:VEVENT
 UID:9b9dd403edf9da6cfb1386737768dd9581da0a41@orario-unibo
-DTSTAMP:20261204T113745Z
+DTSTAMP:20261204T141501Z
 DTSTART;TZID=Europe/Rome:20270217T140000
 DTEND;TZID=Europe/Rome:20270217T180000
 SUMMARY:Valutazione del Rischio Cardiovascolare

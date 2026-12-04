@@ -7,7 +7,9 @@
 :root{--blu:#1d4e89}
 *{box-sizing:border-box}
 body{font-family:system-ui,-apple-system,sans-serif;max-width:72em;margin:0 auto;padding:1em;line-height:1.5;color:#222}
-h2{margin:.2em 0 .5em;color:var(--blu)}
+h2{margin:.2em 0 .2em;color:var(--blu)}
+.stato{margin:0 0 .8em;font-size:.92em;color:#444}.stato.vecchio{color:#7a2e00;background:#fff1dc;padding:.4em .7em;border-radius:6px}
+.stato .err-link{color:#8c1d18}
 .barra{display:flex;flex-wrap:wrap;gap:.6em 1.2em;align-items:center;margin-bottom:1em}
 .barra label{font-weight:600}
 select,button{font-size:1em;padding:.35em .7em;border:1px solid #bbb;border-radius:6px;background:#fff;cursor:pointer}
@@ -85,6 +87,8 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 @media (max-width:600px){.fc .fc-toolbar{flex-direction:column;gap:.4em}}
 </style></head><body>
 <h2>Orario lezioni – Medicina e Chirurgia (UniBo)</h2>
+<p id="stato" class="stato" data-agg="2026-12-04T15:15+01:00" data-prossimo="2026-12-04T19:30+01:00" data-errori="0">
+🔄 Ultimo aggiornamento: <b>04/12/2026 alle 15:15</b><span id="stato-prossimo"></span></p>
 <div class="barra">
   <span><label for="anno">Anno</label> <select id="anno"><option value='1'>1°</option><option value='2'>2°</option><option value='3'>3°</option><option value='4'>4°</option><option value='5'>5°</option><option value='6'>6°</option></select></span>
   <span><label for="canale">Canale</label> <select id="canale"><option value='ak'>A-K</option><option value='lz'>L-Z</option></select></span>
@@ -195,13 +199,30 @@ Compare poi anche nell'app sul telefono (Google aggiorna questi calendari ogni q
 </ul>
 <table><tr><th></th><th>Canale A-K</th><th>Canale L-Z</th></tr><tr><th>1° anno</th><td><a href='medicina-anno1-ak.ics'>A-K</a> <small>(0)</small></td><td><a href='medicina-anno1-lz.ics'>L-Z</a> <small>(0)</small></td></tr><tr><th>2° anno</th><td><a href='medicina-anno2-ak.ics'>A-K</a> <small>(132)</small></td><td><a href='medicina-anno2-lz.ics'>L-Z</a> <small>(156)</small></td></tr><tr><th>3° anno</th><td><a href='medicina-anno3-ak.ics'>A-K</a> <small>(125)</small></td><td><a href='medicina-anno3-lz.ics'>L-Z</a> <small>(118)</small></td></tr><tr><th>4° anno</th><td><a href='medicina-anno4-ak.ics'>A-K</a> <small>(91)</small></td><td><a href='medicina-anno4-lz.ics'>L-Z</a> <small>(94)</small></td></tr><tr><th>5° anno</th><td><a href='medicina-anno5-ak.ics'>A-K</a> <small>(85)</small></td><td><a href='medicina-anno5-lz.ics'>L-Z</a> <small>(83)</small></td></tr><tr><th>6° anno</th><td><a href='medicina-anno6-ak.ics'>A-K</a> <small>(82)</small></td><td><a href='medicina-anno6-lz.ics'>L-Z</a> <small>(66)</small></td></tr></table>
 </details>
-
+<div id="errori"></div>
 <p><small>Le aperture delle iscrizioni ai tirocini (con promemoria il giorno prima e 15 minuti prima) sono nei calendari dell'anno corrispondente. Le attività elettive ("a scelta dello studente" nel piano didattico della coorte che frequenta ciascun anno) sono in una sezione a parte. Le scadenze (tasse, ISEE…) valgono dal 2° anno in poi: controlla sempre su Studenti Online. Gli appelli sono abbinati ad anno e canale in base al nome dell'insegnamento e al docente; l'orario di fine è indicativo e l'iscrizione si fa su AlmaEsami. Le lezioni divise in gruppi riportano "(fraz. X)" nel titolo; quelle comuni a entrambi i canali compaiono in tutti e due.
 In caso di dubbio fa fede l'<a href="https://corsi.unibo.it/magistralecu/MedicinaChirurgia/orario-lezioni">orario ufficiale</a>.
-Ultimo aggiornamento: 04/12/2026 alle 12:37. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
+Ultimo aggiornamento: 04/12/2026 alle 15:15. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
 
 <script>
 const CONTEGGI = {"medicina-anno1-ak": 0, "medicina-anno1-lz": 0, "medicina-anno2-ak": 132, "medicina-anno2-lz": 156, "medicina-anno3-ak": 125, "medicina-anno3-lz": 118, "medicina-anno4-ak": 91, "medicina-anno4-lz": 94, "medicina-anno5-ak": 85, "medicina-anno5-lz": 83, "medicina-anno6-ak": 82, "medicina-anno6-lz": 66};
+(function statoAggiornamento(){
+  const el = document.getElementById('stato'), agg = new Date(el.dataset.agg), ora = new Date();
+  const ore = (ora - agg) / 36e5, sp = document.getElementById('stato-prossimo');
+  const fmt = d => { const g = new Date(d); g.setHours(0, 0, 0, 0); const o = new Date(ora); o.setHours(0, 0, 0, 0);
+    const diff = Math.round((g - o) / 864e5), hm = d.toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit' });
+    return diff === 0 ? `oggi alle ${hm}` : diff === 1 ? `domani alle ${hm}` : d.toLocaleString('it-IT', { weekday: 'long', hour: '2-digit', minute: '2-digit' }); };
+  const prossimo = el.dataset.prossimo ? new Date(el.dataset.prossimo) : null;
+  if (ore < 1) sp.textContent = ' (meno di un\'ora fa)';
+  else if (ore < 24) sp.textContent = ` (${Math.floor(ore)} ${Math.floor(ore) === 1 ? 'ora' : 'ore'} fa)`;
+  if (prossimo && prossimo > ora) sp.textContent += ` · prossimo ${fmt(prossimo)}`;
+  if (+el.dataset.errori > 0) sp.innerHTML += ' · <a class="err-link" href="#errori">⚠ alcuni dati non sono stati aggiornati</a>';
+  // se il prossimo aggiornamento previsto è passato da più di 3 ore (o i dati hanno più di un giorno), avvisa
+  if ((prossimo && ora - prossimo > 3 * 36e5) || ore > 26) {
+    el.classList.add('vecchio');
+    sp.textContent = ` (${Math.floor(ore / 24) >= 1 ? Math.floor(ore / 24) + ' giorni' : Math.floor(ore) + ' ore'} fa) – ⚠ gli aggiornamenti automatici sembrano fermi: controlla le novità sull'orario ufficiale.`;
+  }
+})();
 const selAnno = document.getElementById('anno'), selCanale = document.getElementById('canale');
 const mobile = window.matchMedia('(max-width:600px)').matches;
 const nome = () => `medicina-anno${selAnno.value}-${selCanale.value}`;
