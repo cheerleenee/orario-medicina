@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Malattie Cardiovascolari e dell'Apparato Respiratorio
   (Galie' Nazzareno)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
- 1
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 19:3
+ 7
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0cb854e76fb96422666f0ed2195a7634a0cd5f57@orario-unibo
-DTSTAMP:20261205T115148Z
+DTSTAMP:20261205T183743Z
 DTSTART;TZID=Europe/Rome:20261218T090000
 DTEND;TZID=Europe/Rome:20261218T110000
 SUMMARY:Esame: Malattie Cardiovascolari e dell'Apparato Respiratorio (orale
@@ -43,7 +43,7 @@ LOCATION:Padiglione 15\, piano terra\, aula universitaria
 END:VEVENT
 BEGIN:VEVENT
 UID:1b419fdfe56b995cbf6efa0048c977fc3483a71f@orario-unibo
-DTSTAMP:20261205T115148Z
+DTSTAMP:20261205T183743Z
 DTSTART;TZID=Europe/Rome:20270127T090000
 DTEND;TZID=Europe/Rome:20270127T110000
 SUMMARY:Esame: Malattie Cardiovascolari e dell'Apparato Respiratorio (orale
@@ -57,7 +57,7 @@ LOCATION:TBD
 END:VEVENT
 BEGIN:VEVENT
 UID:b0d6c4951cc0426489eaccd287185d5cbcfe98b2@orario-unibo
-DTSTAMP:20261205T115148Z
+DTSTAMP:20261205T183743Z
 DTSTART;TZID=Europe/Rome:20270225T090000
 DTEND;TZID=Europe/Rome:20270225T110000
 SUMMARY:Esame: Malattie Cardiovascolari e dell'Apparato Respiratorio (orale
