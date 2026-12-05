@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Clinica Medica e Terapia Medica (Piscaglia Fabio)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cda7848f954f4622ffc77932300d3a9a5476e704@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261218T140000
+DTEND;TZID=Europe/Rome:20261218T160000
+SUMMARY:Esame: Clinica Medica e Terapia Medica (orale)
+DESCRIPTION:05118 CLINICA MEDICA E TERAPIA MEDICA\nDocente: Piscaglia Fabio
+ \nTipo prova: Orale\nLista iscrizioni: aperta dal 03 dicembre 2026 al 16 d
+ icembre 2026\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Clinica Medica "Viola"\, Via Massarenti 9 - pad 11
+END:VEVENT
+BEGIN:VEVENT
+UID:e8b14ea38b2a089221a0509b83f9ab9143d7c6bb@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270112T140000
+DTEND;TZID=Europe/Rome:20270112T160000
+SUMMARY:Esame: Clinica Medica e Terapia Medica (orale)
+DESCRIPTION:05118 CLINICA MEDICA E TERAPIA MEDICA\nDocente: Piscaglia Fabio
+ \nTipo prova: Orale\nLista iscrizioni: aperta dal 28 dicembre 2026 al 10 g
+ ennaio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Barbara\, Via Massarenti 9 - Pad 5
+END:VEVENT
+BEGIN:VEVENT
+UID:90b12f07152f4402ce5ee3567a3382c2cb84b035@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270202T140000
+DTEND;TZID=Europe/Rome:20270202T160000
+SUMMARY:Esame: Clinica Medica e Terapia Medica (orale)
+DESCRIPTION:05118 CLINICA MEDICA E TERAPIA MEDICA\nDocente: Piscaglia Fabio
+ \nTipo prova: Orale\nLista iscrizioni: aperta dal 18 gennaio 2027 al 31 ge
+ nnaio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula D'Addato\, Via Massarenti 9 - Pad 5
+END:VEVENT
+BEGIN:VEVENT
+UID:1fa4faf5f23b33758d7189d275b98b3742f83d3f@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270315T143000
+DTEND;TZID=Europe/Rome:20270315T163000
+SUMMARY:Esame: Clinica Medica e Terapia Medica (orale)
+DESCRIPTION:05118 CLINICA MEDICA E TERAPIA MEDICA\nDocente: Piscaglia Fabio
+ \nTipo prova: Orale\nLista iscrizioni: aperta dal 28 febbraio 2027 al 13 m
+ arzo 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Sfameni\, Via Massarenti 13 - pad 4
+END:VEVENT
+BEGIN:VEVENT
+UID:c86c7a3d79857631fd398f18262bc325b2a76120@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270525T143000
+DTEND;TZID=Europe/Rome:20270525T163000
+SUMMARY:Esame: Clinica Medica e Terapia Medica (orale)
+DESCRIPTION:05118 CLINICA MEDICA E TERAPIA MEDICA\nDocente: Piscaglia Fabio
+ \nTipo prova: Orale\nLista iscrizioni: aperta dal 10 maggio 2027 al 23 mag
+ gio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Sfameni\, Via Massarenti 13 - pad 4
+END:VEVENT
+END:VCALENDAR

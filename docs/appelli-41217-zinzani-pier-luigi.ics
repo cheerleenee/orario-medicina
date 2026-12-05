@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Ematologia\, Immunologia Clinica (Zinzani Pier Luigi)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6b610470a67f6e1c19f2b671388d8ce0b24817db@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T140000
+DTEND;TZID=Europe/Rome:20261217T160000
+SUMMARY:Esame: Ematologia\, Immunologia Clinica (scritto)
+DESCRIPTION:41217 EMATOLOGIA\, IMMUNOLOGIA CLINICA (C.I.)\nDocente: Zinzani
+  Pier Luigi\nTipo prova: Scritto\nLista iscrizioni: aperta dal 30 novembre
+  2026 al 14 dicembre 2026\nNote: Scritto in presenza. Appello per gli stud
+ enti in debito d'esame. Chi si iscrive e decide di non sostenere l'esame 
+ è pregato di CANCELLARE la propria iscrizione.\nIscrizione su AlmaEsami. 
+ Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:EICR C.I. Aula Chiantore
+END:VEVENT
+BEGIN:VEVENT
+UID:82768bd44b83da275629bbc25cd5f4651699e802@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270121T140000
+DTEND;TZID=Europe/Rome:20270121T160000
+SUMMARY:Esame: Ematologia\, Immunologia Clinica (scritto)
+DESCRIPTION:41217 EMATOLOGIA\, IMMUNOLOGIA CLINICA (C.I.)\nDocente: Zinzani
+  Pier Luigi\nTipo prova: Scritto\nLista iscrizioni: aperta dal 05 gennaio 
+ 2027 al 18 gennaio 2027\nNote: Scritto in presenza. Chi si iscrive e decid
+ e di non sostenere l'esame è pregato di CANCELLARE la propria iscrizione.
+ \nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:EICR C.I. Aula Magna Nuove Patologie Pad.5
+END:VEVENT
+BEGIN:VEVENT
+UID:4de2d35afea0f37225dc8e50489ba7cfcddbfd99@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270205T140000
+DTEND;TZID=Europe/Rome:20270205T160000
+SUMMARY:Esame: Ematologia\, Immunologia Clinica (scritto)
+DESCRIPTION:41217 EMATOLOGIA\, IMMUNOLOGIA CLINICA (C.I.)\nDocente: Zinzani
+  Pier Luigi\nTipo prova: Scritto\nLista iscrizioni: aperta dal 19 gennaio 
+ 2027 al 01 febbraio 2027\nNote: Scritto in presenza. Chi si iscrive e deci
+ de di non sostenere l'esame è pregato di CANCELLARE la propria iscrizione
+ .\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:EICR C.I. Aula Chiantore Pad.8
+END:VEVENT
+BEGIN:VEVENT
+UID:0baead3846e41c2b9dff3a67e05e57c8bdc8cd28@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270218T140000
+DTEND;TZID=Europe/Rome:20270218T160000
+SUMMARY:Esame: Ematologia\, Immunologia Clinica (scritto)
+DESCRIPTION:41217 EMATOLOGIA\, IMMUNOLOGIA CLINICA (C.I.)\nDocente: Zinzani
+  Pier Luigi\nTipo prova: Scritto\nLista iscrizioni: aperta dal 01 febbraio
+  2027 al 15 febbraio 2027\nNote: Scritto in presenza. Chi si iscrive e dec
+ ide di non sostenere l'esame è pregato di CANCELLARE la propria iscrizion
+ e.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:EICR C.I. Aula Chiantore Pad.8
+END:VEVENT
+BEGIN:VEVENT
+UID:6abbab978302eeb7cb3aa2b03f3f10e38d4f8d72@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270401T140000
+DTEND;TZID=Europe/Rome:20270401T160000
+SUMMARY:Esame: Ematologia\, Immunologia Clinica (scritto)
+DESCRIPTION:41217 EMATOLOGIA\, IMMUNOLOGIA CLINICA (C.I.)\nDocente: Zinzani
+  Pier Luigi\nTipo prova: Scritto\nLista iscrizioni: aperta dal 15 marzo 20
+ 27 al 29 marzo 2027\nNote: Scritto in presenza. Chi si iscrive e decide di
+  non sostenere l'esame è pregato di CANCELLARE la propria iscrizione.\nIs
+ crizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:EICR C.I. Aula Magna Nuove Patologie Pad.5
+END:VEVENT
+END:VCALENDAR

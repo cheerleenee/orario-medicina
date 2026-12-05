@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Clinica Medica (Caraceni Paolo)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2bc3156c4943c3113de225aa3f6aebcba04730bb@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261218T090000
+DTEND;TZID=Europe/Rome:20261218T110000
+SUMMARY:Esame: Clinica Medica (orale)
+DESCRIPTION:03216 CLINICA MEDICA\nDocente: Caraceni Paolo\nTipo prova: Oral
+ e\nLista iscrizioni: aperta dal 09 novembre 2026 al 16 dicembre 2026\nIscr
+ izione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Barbara Padiglione 5
+END:VEVENT
+BEGIN:VEVENT
+UID:dbbaa1b16d0edd87d97378b9c936a1ef99142f00@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270118T140000
+DTEND;TZID=Europe/Rome:20270118T160000
+SUMMARY:Esame: Clinica Medica (orale)
+DESCRIPTION:03216 CLINICA MEDICA\nDocente: Caraceni Paolo\nTipo prova: Oral
+ e\nLista iscrizioni: aperta dal 21 dicembre 2026 al 16 gennaio 2027\nIscri
+ zione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Barbara - Padiglione 5 Nuove Patologie
+END:VEVENT
+BEGIN:VEVENT
+UID:f7fd32300eae455b7e8c44ac6bbaa402e9f5a026@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270222T140000
+DTEND;TZID=Europe/Rome:20270222T160000
+SUMMARY:Esame: Clinica Medica (orale)
+DESCRIPTION:03216 CLINICA MEDICA\nDocente: Caraceni Paolo\nTipo prova: Oral
+ e\nLista iscrizioni: aperta dal 19 gennaio 2027 al 19 febbraio 2027\nIscri
+ zione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula D'Addato Padiglione 5
+END:VEVENT
+END:VCALENDAR

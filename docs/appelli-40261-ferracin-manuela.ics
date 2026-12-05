@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Attivita' Integrativa "immunologia e Patologia Moleco
+ lare" (Ferracin Manuela)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:93d7e3bc3eddc5d93dd4941ee21ba73595c0d5aa@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261218T090000
+DTEND;TZID=Europe/Rome:20261218T110000
+SUMMARY:Esame: Attivita' Integrativa "immunologia e Patologia Molecolare" (
+ orale)
+DESCRIPTION:40261 ATTIVITA' INTEGRATIVA "IMMUNOLOGIA E PATOLOGIA MOLECOLARE
+ "\nDocente: Ferracin Manuela\nTipo prova: Orale\nLista iscrizioni: aperta 
+ dal 01 settembre 2026 al 15 dicembre 2026\nIscrizione su AlmaEsami. Orario
+  di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA PATOLOGIA GENERALE - AULA 1\, via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:cc570ba0fb10bb535c81e1af7952b82815593fe8@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270128T091500
+DTEND;TZID=Europe/Rome:20270128T111500
+SUMMARY:Esame: Attivita' Integrativa "immunologia e Patologia Molecolare" (
+ orale)
+DESCRIPTION:40261 ATTIVITA' INTEGRATIVA "IMMUNOLOGIA E PATOLOGIA MOLECOLARE
+ "\nDocente: Ferracin Manuela\nTipo prova: Orale\nLista iscrizioni: aperta 
+ dal 21 dicembre 2026 al 25 gennaio 2027\nNote: Per gli studenti del corso 
+ 6733 l'esame comprende i moduli di Genetica Medica\, Patologia Genetica e 
+ Oncologia Molecolare.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA PATOLOGIA GENERALE - AULA 1\, via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:ffafc72841ec4e5a2280355d9021b407a279ad74@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270218T091500
+DTEND;TZID=Europe/Rome:20270218T111500
+SUMMARY:Esame: Attivita' Integrativa "immunologia e Patologia Molecolare" (
+ orale)
+DESCRIPTION:40261 ATTIVITA' INTEGRATIVA "IMMUNOLOGIA E PATOLOGIA MOLECOLARE
+ "\nDocente: Ferracin Manuela\nTipo prova: Orale\nLista iscrizioni: aperta 
+ dal 21 dicembre 2026 al 15 febbraio 2027\nNote: Per gli studenti del corso
+  6733 l'esame comprende i moduli di Genetica Medica\, Patologia Genetica e
+  Oncologia Molecolare\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA PATOLOGIA GENERALE - AULA 1\, via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:acc84ff23627211d7397ae7301dc2696511b2755@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270331T091500
+DTEND;TZID=Europe/Rome:20270331T111500
+SUMMARY:Esame: Attivita' Integrativa "immunologia e Patologia Molecolare" (
+ orale)
+DESCRIPTION:40261 ATTIVITA' INTEGRATIVA "IMMUNOLOGIA E PATOLOGIA MOLECOLARE
+ "\nDocente: Ferracin Manuela\nTipo prova: Orale\nLista iscrizioni: aperta 
+ dal 01 febbraio 2027 al 29 marzo 2027\nNote: Per gli studenti del corso 67
+ 33 l'esame comprende i moduli di Genetica Medica\, Patologia Genetica e On
+ cologia Molecolare\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:LAB DID SPERIMENTALE - via San Giacomo 14\, Bologna
+END:VEVENT
+END:VCALENDAR

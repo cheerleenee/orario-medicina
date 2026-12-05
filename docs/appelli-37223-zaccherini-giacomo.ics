@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Medicina Interna 1 (Zaccherini Giacomo)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3de896ecc078238df42e06878590f75e4f364aaa@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T140000
+DTEND;TZID=Europe/Rome:20261217T160000
+SUMMARY:Esame: Medicina Interna 1 (orale)
+DESCRIPTION:37223 MEDICINA INTERNA 1\nDocente: Zaccherini Giacomo\nTipo pro
+ va: Orale\nLista iscrizioni: aperta dal 02 dicembre 2026 al 15 dicembre 20
+ 26\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna "Viola" - Clinica Medica\, Pad. 11
+END:VEVENT
+BEGIN:VEVENT
+UID:758f99bbf599134dfce8a48bd3542d1e495c2075@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270120T140000
+DTEND;TZID=Europe/Rome:20270120T160000
+SUMMARY:Esame: Medicina Interna 1 (orale)
+DESCRIPTION:37223 MEDICINA INTERNA 1\nDocente: Zaccherini Giacomo\nTipo pro
+ va: Orale\nLista iscrizioni: aperta dal 05 gennaio 2027 al 18 gennaio 2027
+ \nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna "Viola" - Clinica Medica\, Pad. 11
+END:VEVENT
+BEGIN:VEVENT
+UID:0bb8b2ba2782ca7907f3f343d4ab8a92f5b3d7fe@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270217T140000
+DTEND;TZID=Europe/Rome:20270217T160000
+SUMMARY:Esame: Medicina Interna 1 (orale)
+DESCRIPTION:37223 MEDICINA INTERNA 1\nDocente: Zaccherini Giacomo\nTipo pro
+ va: Orale\nLista iscrizioni: aperta dal 02 febbraio 2027 al 15 febbraio 20
+ 27\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna "Viola" - Clinica Medica\, Pad. 11
+END:VEVENT
+END:VCALENDAR

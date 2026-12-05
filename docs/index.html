@@ -73,6 +73,16 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 #cs-lista h4{margin:.8em 0 .2em;color:#163f73}#cs-lista ul{list-style:none;padding:0;margin:0}#cs-lista li{padding:.45em 0;border-bottom:1px solid #e1e8f3}
 .cs-ch{cursor:pointer;margin-right:.3em}.btn-blu{border-color:#1f5fa8;color:#163f73}
 #cs-offerta summary{cursor:pointer;font-weight:600;color:#163f73}
+.richiamo{margin:.2em 0 .8em;font-size:.95em;color:#5f1410}.richiamo a{color:#8c1d18;font-weight:600}
+#sez-arretrati{margin:1em 0;border:1px solid #f0c4bf;border-radius:8px;padding:.6em 1em;background:#fdf6f5}
+#sez-arretrati h3{margin:.2em 0;font-size:1.05em;color:#8c1d18}
+#ar-miei{list-style:none;padding:0;margin:.4em 0;display:flex;flex-wrap:wrap;gap:.4em}
+#ar-miei li{background:#fff;border:1px solid #e0a39c;border-radius:20px;padding:.25em .4em .25em .8em;display:flex;flex-wrap:wrap;align-items:center;gap:.3em .5em}
+#ar-miei button[data-x]{border:none;background:none;padding:.1em .4em}
+@media (max-width:600px){#ar-miei li{width:100%;border-radius:10px}#ar-miei li .el-nome{flex:1 1 100%}}
+#ar-cerca{width:100%;font-size:1em;padding:.4em .6em;border:1px solid #bbb;border-radius:6px;margin:.5em 0}
+#ar-lista h4{margin:.8em 0 .2em;color:#8c1d18}#ar-lista ul{list-style:none;padding:0;margin:0}#ar-lista li{padding:.45em 0;border-bottom:1px solid #f3dedb}
+#ar-lista label{font-weight:600;cursor:pointer}#ar-offerta summary{cursor:pointer;font-weight:600;color:#8c1d18}.btn-rosso{border-color:#b3261e;color:#8c1d18}
 #sez-elettivi{margin:1em 0;border:1px solid #cfe5d0;border-radius:8px;padding:.6em 1em;background:#f6fbf6}
 #sez-elettivi h3{margin:.2em 0;font-size:1.05em;color:#1b5e20}
 #el-miei{list-style:none;padding:0;margin:.4em 0;display:flex;flex-wrap:wrap;gap:.4em}
@@ -91,9 +101,9 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 @media (max-width:600px){.fc .fc-toolbar{flex-direction:column;gap:.4em}}
 </style></head><body>
 <h2>Orario lezioni – Medicina e Chirurgia (UniBo)</h2>
-<div id="stato" class="stato" role="status" data-agg="2026-12-05T12:37+01:00" data-prossimo="2026-12-05T19:30+01:00" data-errori="0">
+<div id="stato" class="stato" role="status" data-agg="2026-12-05T12:51+01:00" data-prossimo="2026-12-05T19:30+01:00" data-errori="0">
   <span class="icona" id="stato-icona" aria-hidden="true">✅</span>
-  <div><div>Orario aggiornato il <span class="quando">05/12/2026 alle 12:37</span></div>
+  <div><div>Orario aggiornato il <span class="quando">05/12/2026 alle 12:51</span></div>
   <div class="dettagli" id="stato-prossimo"></div></div>
 </div>
 <div class="barra">
@@ -110,10 +120,11 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 <li><b>Scadenze</b> amministrative (tasse, ISEE…) e, per gli anni con tirocini, le <b>aperture delle iscrizioni ai tirocini</b>.</li>
 <li><b>Attività elettive</b>: compaiono solo quelle che scegli nella sezione "I miei elettivi", in qualunque anno tu stia guardando.</li>
 <li>Al 1° anno, le lezioni e gli esami del <b>semestre aperto</b>, per l'aula scelta o per chi segue online.</li>
+<li>Chi ha <b>debiti d'esame</b> trova gli appelli di tutti gli insegnamenti (anche di corsi che non hanno più lezioni o di ordinamenti precedenti) nella sezione <b>"Debiti d'esame"</b>: quelli scelti compaiono nel calendario.</li>
 <li>Chi deve seguire solo alcuni corsi (per esempio in Erasmus) può attivare <b>"Corsi singoli"</b>: il calendario mostra solo i corsi scelti, di qualunque anno.</li>
 </ul>
 <h4>Le tue scelte restano su questo dispositivo</h4>
-<p>Anno, canale, elettivi e corsi singoli scelti e aula del semestre aperto vengono salvati <b>solo nel browser che stai usando</b>, su questo dispositivo:
+<p>Anno, canale, elettivi, corsi singoli e appelli scelti e aula del semestre aperto vengono salvati <b>solo nel browser che stai usando</b>, su questo dispositivo:
 non c'è nessun account e niente viene inviato da nessuna parte. Per questo:</p>
 <ul>
 <li>su un altro dispositivo (per esempio il computer invece del telefono) o in un altro browser le scelte vanno <b>rifatte</b>;</li>
@@ -124,7 +135,7 @@ non c'è nessun account e niente viene inviato da nessuna parte. Per questo:</p>
 <p>Questa pagina mostra il calendario, ma puoi anche <b>aggiungerlo alla tua app calendario</b>, dove si aggiorna da solo:</p>
 <ul>
 <li><b>📅 Aggiungi al mio calendario</b> (in alto): lezioni obbligatorie, esami, scadenze e tirocini del tuo anno e canale.</li>
-<li><b>📅 Aggiungi al telefono</b> accanto a ogni <b>elettivo</b> e a ogni <b>corso singolo</b>: un calendario separato per ciascuno.</li>
+<li><b>📅 Aggiungi al telefono</b> accanto a ogni <b>elettivo</b>, <b>corso singolo</b> e <b>insegnamento con appelli</b>: un calendario separato per ciascuno.</li>
 <li><b>📅 Link per il telefono</b> nel riquadro del semestre aperto (1° anno).</li>
 </ul>
 <p>I calendari aggiunti all'app sono <b>indipendenti dalle scelte fatte su questa pagina</b>: se cambi dispositivo o cancelli i dati del browser, quelli già aggiunti all'app continuano a funzionare.</p>
@@ -133,6 +144,8 @@ non c'è nessun account e niente viene inviato da nessuna parte. Per questo:</p>
 Google Calendar ricarica i calendari aggiunti da indirizzo ogni qualche ora, quindi può mostrare le modifiche con un po' di ritardo.
 Strumento non ufficiale: in caso di dubbio fa fede l'orario ufficiale del corso.</p>
 </details>
+<p id="ar-richiamo" class="richiamo" style="display:none">📝 <b>Debiti d'esame?</b> Gli appelli di tutti gli insegnamenti, anche di anni precedenti e vecchi ordinamenti,
+sono nella sezione <a href="#sez-arretrati" onclick="document.getElementById('ar-offerta').open = true">Debiti d'esame</a>.</p>
 <div id="avvisi"></div>
 <div id="tirocini"></div>
 <div id="semestre"></div>
@@ -174,6 +187,19 @@ Quelle senza lezioni in orario compariranno nel calendario appena l'università 
 <div id="el-lista" aria-live="polite"><p class="nota">Caricamento…</p></div>
 </details>
 </section>
+<section id="sez-arretrati" style="display:none">
+<h3>📝 Debiti d'esame – appelli di tutti gli insegnamenti <small id="ar-conto"></small></h3>
+<p><b>Hai ancora da sostenere esami di anni precedenti?</b> Qui trovi gli appelli di <b>tutti gli insegnamenti</b>, anche di corsi
+che non hanno più lezioni (per esempio quelli del vecchio primo anno, sostituito dal semestre aperto) o di ordinamenti precedenti.</p>
+<p class="nota">Cerca l'insegnamento (per nome, codice o docente) e spuntalo: i suoi appelli compaiono nel calendario qui sotto,
+qualunque anno tu stia guardando. Con <b>📅 Aggiungi al telefono</b> li hai anche nell'app calendario.</p>
+<ul id="ar-miei" class="chips"></ul>
+<details id="ar-offerta">
+<summary>Cerca e scegli gli insegnamenti <small id="ar-tot"></small></summary>
+<input id="ar-cerca" type="search" placeholder="Cerca per insegnamento, codice o docente" aria-label="Cerca appelli">
+<div id="ar-lista"></div>
+</details>
+</section>
 <div id="cal"></div>
 
 <div id="dlg-link" role="dialog" aria-modal="true" aria-labelledby="dlg-nome" onclick="if(event.target===this)chiudiLink()"><div class="box">
@@ -209,7 +235,7 @@ Compare poi anche nell'app sul telefono (Google aggiorna questi calendari ogni q
 <div id="errori"></div>
 <p><small>Le aperture delle iscrizioni ai tirocini (con promemoria il giorno prima e 15 minuti prima) sono nei calendari dell'anno corrispondente. Le attività elettive ("a scelta dello studente" nel piano didattico della coorte che frequenta ciascun anno) sono in una sezione a parte. Le scadenze (tasse, ISEE…) valgono dal 2° anno in poi: controlla sempre su Studenti Online. Gli appelli sono abbinati ad anno e canale in base al nome dell'insegnamento e al docente; l'orario di fine è indicativo e l'iscrizione si fa su AlmaEsami. Le lezioni divise in gruppi riportano "(fraz. X)" nel titolo; quelle comuni a entrambi i canali compaiono in tutti e due.
 In caso di dubbio fa fede l'<a href="https://corsi.unibo.it/magistralecu/MedicinaChirurgia/orario-lezioni">orario ufficiale</a>.
-Ultimo aggiornamento: 05/12/2026 alle 12:37. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
+Ultimo aggiornamento: 05/12/2026 alle 12:51. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
 
 <script>
 const CONTEGGI = {"medicina-anno1-ak": 0, "medicina-anno1-lz": 0, "medicina-anno2-ak": 132, "medicina-anno2-lz": 156, "medicina-anno3-ak": 125, "medicina-anno3-lz": 118, "medicina-anno4-ak": 91, "medicina-anno4-lz": 94, "medicina-anno5-ak": 85, "medicina-anno5-lz": 83, "medicina-anno6-ak": 82, "medicina-anno6-lz": 66};
@@ -281,7 +307,7 @@ function carica(){
   history.replaceState(null, '', `?anno=${selAnno.value}&canale=${selCanale.value}`);
   document.getElementById('url').value = new URL(nome() + '.ics', location.href).href;
   const avviso = document.getElementById('avviso');
-  cal.getEventSources().forEach(s => { if (!['scadenze', 'elettivi', 'semestre', 'corsi'].includes(s.id)) s.remove(); }); clearProssimi();
+  cal.getEventSources().forEach(s => { if (!['scadenze', 'elettivi', 'semestre', 'corsi', 'arretrati'].includes(s.id)) s.remove(); }); clearProssimi();
   if (csAttivo()) { avviso.textContent = ''; caricaCorsi(); return; }
   if (CONTEGGI[nome()] === undefined) { avviso.textContent = 'Orario non ancora disponibile per questo anno.'; return; }
   avviso.textContent = '';
@@ -301,6 +327,49 @@ function carica(){
     })
     .catch(() => { avviso.textContent = 'Impossibile caricare il calendario, riprova più tardi.'; });
 }
+
+// ---- tutti gli appelli (esami arretrati)
+let AR = null;
+const arScelti = new Set(JSON.parse(leggi('appelli_scelti') || '[]'));
+function aggiornaArretrati(){
+  salva('appelli_scelti', JSON.stringify([...arScelti]));
+  const src = cal.getEventSourceById('arretrati'); if (src) src.remove();
+  if (!AR) return;
+  const miei = AR.elenco.filter(e => arScelti.has(e.id));
+  document.getElementById('ar-conto').textContent = miei.length ? `(${miei.length})` : '';
+  document.getElementById('ar-miei').innerHTML = miei.map(e =>
+    `<li><span class="el-nome">${esc(e.nome)} <small>(${esc(e.docente)})</small></span>
+     <button class="btn-tel btn-rosso" data-f="appelli-${esc(e.id.toLowerCase())}.ics" data-n="${esc('Appelli ' + e.nome + ' – ' + e.docente)}">📅 Aggiungi al telefono</button>
+     <button data-x="${esc(e.id)}" aria-label="Togli ${esc(e.nome)}" title="Togli">✕</button></li>`).join('');
+  document.querySelectorAll('#ar-miei [data-x]').forEach(b => b.onclick = () => { arScelti.delete(b.dataset.x); aggiornaArretrati(); disegnaArretrati(); });
+  document.querySelectorAll('#ar-miei [data-f]').forEach(b => b.onclick = () => copiaLink(b.dataset.f, b.dataset.n));
+  cal.addEventSource({ id: 'arretrati', events: AR.eventi.filter(e => arScelti.has(e.extendedProps.arretrato)) });
+}
+function disegnaArretrati(){
+  if (!AR) return;
+  const q = document.getElementById('ar-cerca').value.trim().toLowerCase();
+  const vis = AR.elenco.filter(e => !q || [e.nome, e.codice, e.docente].join(' ').toLowerCase().includes(q));
+  const fd = x => new Date(x).toLocaleDateString('it-IT', { day: 'numeric', month: 'short', year: 'numeric' });
+  const gruppi = {};
+  vis.forEach(e => { const g = e.anni.length ? `Insegnamenti del ${e.anni[0]}° anno (secondo i piani didattici attuali)` : 'Altri insegnamenti e ordinamenti precedenti';
+    (gruppi[g] = gruppi[g] || []).push(e); });
+  const lista = document.getElementById('ar-lista');
+  lista.innerHTML = vis.length ? Object.entries(gruppi).map(([g, es]) => `<h4>${esc(g)}</h4><ul>` + es.map(e =>
+    `<li><label><input type="checkbox" value="${esc(e.id)}" ${arScelti.has(e.id) ? 'checked' : ''}> ${esc(e.nome)}</label>
+     <small>– ${esc(e.docente)} · cod. ${esc(e.codice)} · ${e.appelli} ${e.appelli === 1 ? 'appello' : 'appelli'}${e.prossimo ? ` · prossimo ${esc(fd(e.prossimo))}` : ' · nessun appello futuro'}</small>
+     <button class="btn-tel btn-rosso" data-f="appelli-${esc(e.id.toLowerCase())}.ics" data-n="${esc('Appelli ' + e.nome + ' – ' + e.docente)}">📅</button></li>`).join('') + '</ul>').join('')
+    : '<p class="nota">Nessun insegnamento corrisponde alla ricerca.</p>';
+  lista.querySelectorAll('input').forEach(i => i.onchange = () => { i.checked ? arScelti.add(i.value) : arScelti.delete(i.value); aggiornaArretrati(); });
+  lista.querySelectorAll('[data-f]').forEach(b => b.onclick = () => copiaLink(b.dataset.f, b.dataset.n));
+}
+document.getElementById('ar-cerca').addEventListener('input', disegnaArretrati);
+fetch('appelli.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => {
+  if (!d || !d.elenco.length) return;
+  AR = d; document.getElementById('sez-arretrati').style.display = '';
+  document.getElementById('ar-richiamo').style.display = '';
+  document.getElementById('ar-tot').textContent = `(${d.elenco.length})`;
+  disegnaArretrati(); aggiornaArretrati();
+}).catch(() => {});
 
 // ---- corsi singoli (es. Erasmus): solo i corsi scelti, da qualunque anno, con il loro canale
 let CS = null;

@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Farmacologia (Pea Federico)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3d17cd4c28e18a67e01aa134be1e4df9de366395@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261218T090000
+DTEND;TZID=Europe/Rome:20261218T110000
+SUMMARY:Esame: Farmacologia (orale)
+DESCRIPTION:00351 FARMACOLOGIA\nDocente: Pea Federico\nTipo prova: Orale\nL
+ ista iscrizioni: aperta dal 03 dicembre 2026 al 16 dicembre 2026\nIscrizio
+ ne su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Piccinini - Polo Murri
+END:VEVENT
+BEGIN:VEVENT
+UID:76d11913099ea92785e5cc8b4346f23a22ce483d@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270209T090000
+DTEND;TZID=Europe/Rome:20270209T110000
+SUMMARY:Esame: Farmacologia (orale)
+DESCRIPTION:00351 FARMACOLOGIA\nDocente: Pea Federico\nTipo prova: Orale\nL
+ ista iscrizioni: aperta dal 25 gennaio 2027 al 07 febbraio 2027\nIscrizion
+ e su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Viola Pad. 11
+END:VEVENT
+BEGIN:VEVENT
+UID:e1dae2357f73f6fbff15f73c1e4f575ade488b9b@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270401T090000
+DTEND;TZID=Europe/Rome:20270401T110000
+SUMMARY:Esame: Farmacologia (orale)
+DESCRIPTION:00351 FARMACOLOGIA\nDocente: Pea Federico\nTipo prova: Orale\nL
+ ista iscrizioni: aperta dal 17 marzo 2027 al 30 marzo 2027\nIscrizione su 
+ AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Viola Pad. 11
+END:VEVENT
+END:VCALENDAR

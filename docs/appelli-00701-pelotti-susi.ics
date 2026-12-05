@@ -1,0 +1,111 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Medicina Legale (Pelotti Susi)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:db36a656924bcbe3c58c8aea494e7b51767d1cd9@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261218T150000
+DTEND;TZID=Europe/Rome:20261218T170000
+SUMMARY:Esame: Medicina Legale (scritto)
+DESCRIPTION:00701 MEDICINA LEGALE\nDocente: Pelotti Susi\nTipo prova: Scrit
+ to\nLista iscrizioni: aperta dal 03 dicembre 2026 al 16 dicembre 2026\nNot
+ e: esame in presenza. Lo studente dovrà portare il proprio pc per sostene
+ re la prova con eol. Se impossibilitati avvertire via mail per richiedere 
+ la prova cartacea\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Berti Pichat aula D viale Berti Pichat 6-6/2)
+END:VEVENT
+BEGIN:VEVENT
+UID:db56393e214bae7cf69a719ef482a7a652a1d8da@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261218T161500
+DTEND;TZID=Europe/Rome:20261218T181500
+SUMMARY:Esame: Medicina Legale (scritto)
+DESCRIPTION:00701 MEDICINA LEGALE\nDocente: Pelotti Susi\nTipo prova: Scrit
+ to\nLista iscrizioni: aperta dal 03 dicembre 2026 al 16 dicembre 2026\nNot
+ e: esame in presenza. Lo studente dovrà portare il proprio pc per sostene
+ re la prova con eol. Se impossibilitati avvertire via mail per richiedere 
+ la prova cartacea\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Berti Pichat aula D viale Berti Pichat 6-6/2)
+END:VEVENT
+BEGIN:VEVENT
+UID:e4f07b7bc4468febf5943bb999de3de8b71471ad@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261218T173000
+DTEND;TZID=Europe/Rome:20261218T193000
+SUMMARY:Esame: Medicina Legale (scritto)
+DESCRIPTION:00701 MEDICINA LEGALE\nDocente: Pelotti Susi\nTipo prova: Scrit
+ to\nLista iscrizioni: aperta dal 03 dicembre 2026 al 16 dicembre 2026\nNot
+ e: esame in presenza. Lo studente dovrà portare il proprio pc per sostene
+ re la prova con eol. Se impossibilitati avvertire via mail per richiedere 
+ la prova cartacea\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Berti Pichat aula D viale Berti Pichat 6-6/2)
+END:VEVENT
+BEGIN:VEVENT
+UID:8dee069b1657d6618216c0dbe4ebffcacd224650@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270113T150000
+DTEND;TZID=Europe/Rome:20270113T170000
+SUMMARY:Esame: Medicina Legale (scritto)
+DESCRIPTION:00701 MEDICINA LEGALE\nDocente: Pelotti Susi\nTipo prova: Scrit
+ to\nLista iscrizioni: aperta dal 29 dicembre 2026 al 11 gennaio 2027\nNote
+ : esame in presenza. Lo studente dovrà portare il proprio pc per sostener
+ e la prova con eol. Se impossibilitati avvertire via mail per richiedere l
+ a prova cartacea\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA NUOVE PATOLOGIE
+END:VEVENT
+BEGIN:VEVENT
+UID:a0718b805185726d224b76213d42f6920e4d5bb6@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270212T150000
+DTEND;TZID=Europe/Rome:20270212T170000
+SUMMARY:Esame: Medicina Legale (scritto)
+DESCRIPTION:00701 MEDICINA LEGALE\nDocente: Pelotti Susi\nTipo prova: Scrit
+ to\nLista iscrizioni: aperta dal 28 gennaio 2027 al 10 febbraio 2027\nNote
+ : esame in presenza. Lo studente dovrà portare il proprio pc per sostener
+ e la prova con eol. Se impossibilitati avvertire via mail per richiedere l
+ a prova cartacea\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA NUOVE PATOLOGIE
+END:VEVENT
+BEGIN:VEVENT
+UID:b1b141c3e09c6f6d06e23a594a349c716d5b39ec@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270219T140000
+DTEND;TZID=Europe/Rome:20270219T160000
+SUMMARY:Esame: Medicina Legale (orale)
+DESCRIPTION:00701 MEDICINA LEGALE\nDocente: Pelotti Susi\nTipo prova: Orale
+ \nLista iscrizioni: aperta dal 04 febbraio 2027 al 17 febbraio 2027\nIscri
+ zione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:da definire
+END:VEVENT
+END:VCALENDAR

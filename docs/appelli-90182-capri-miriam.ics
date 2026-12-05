@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Immunologia e Patologia Molecolare (Capri Miriam)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cfee7343e74c9131e08d8988becb720c285200d9@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261218T100000
+DTEND;TZID=Europe/Rome:20261218T120000
+SUMMARY:Esame: Immunologia e Patologia Molecolare (scritto)
+DESCRIPTION:90182 IMMUNOLOGIA E PATOLOGIA MOLECOLARE\nDocente: Capri Miriam
+ \nTipo prova: Scritto\nLista iscrizioni: aperta dal 03 dicembre 2026 al 16
+  dicembre 2026\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA FISIOLOGIA- Istituto di Fisiologia Piazza Porta San Don
+ ato
+END:VEVENT
+BEGIN:VEVENT
+UID:92bb55f211e3a929520e03e48ebad85ef8006ebc@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270122T100000
+DTEND;TZID=Europe/Rome:20270122T120000
+SUMMARY:Esame: Immunologia e Patologia Molecolare (scritto)
+DESCRIPTION:90182 IMMUNOLOGIA E PATOLOGIA MOLECOLARE\nDocente: Capri Miriam
+ \nTipo prova: Scritto\nLista iscrizioni: aperta dal 07 gennaio 2027 al 20 
+ gennaio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna -Via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:07cc637b156b4b284ffc2227d21cbd78947496ee@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270216T100000
+DTEND;TZID=Europe/Rome:20270216T120000
+SUMMARY:Esame: Immunologia e Patologia Molecolare (scritto)
+DESCRIPTION:90182 IMMUNOLOGIA E PATOLOGIA MOLECOLARE\nDocente: Capri Miriam
+ \nTipo prova: Scritto\nLista iscrizioni: aperta dal 01 febbraio 2027 al 14
+  febbraio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna -Via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:dbbae03c42bfc67187bcc577c562bc46aa265015@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270401T100000
+DTEND;TZID=Europe/Rome:20270401T120000
+SUMMARY:Esame: Immunologia e Patologia Molecolare (scritto)
+DESCRIPTION:90182 IMMUNOLOGIA E PATOLOGIA MOLECOLARE\nDocente: Capri Miriam
+ \nTipo prova: Scritto\nLista iscrizioni: aperta dal 12 febbraio 2027 al 29
+  marzo 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna -Via San Giacomo 14
+END:VEVENT
+END:VCALENDAR

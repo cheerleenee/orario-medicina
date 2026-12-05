@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Oncologia Clinica (corso Integrato) (Ardizzoni Andrea
+ )
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:68a3ae157935083cc75507a208b2d2a60bf5f65e@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261216T110000
+DTEND;TZID=Europe/Rome:20261216T130000
+SUMMARY:Esame: Oncologia Clinica (scritto)
+DESCRIPTION:10823 ONCOLOGIA CLINICA (CORSO INTEGRATO)\nDocente: Ardizzoni A
+ ndrea\nTipo prova: Scritto\nLista iscrizioni: aperta dal 05 dicembre 2026 
+ al 11 dicembre 2026\nNote: All'appello possono iscriversi anche gli studen
+ ti Erasmus e gli studenti in debito di eame (per questi ultimi l'esame sar
+ à basato sui contenuti del vecchio corso (ord. 8415: Oncologia + Radioter
+ apia + Anestesiologia + Pedagogia)\nIscrizione su AlmaEsami. Orario di fin
+ e indicativo.
+CATEGORIES:Esame
+LOCATION:Aula magna via Irnerio 46
+END:VEVENT
+BEGIN:VEVENT
+UID:d415b26463310d2dabbb0e2ffa58f0b6f28ff612@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270128T110000
+DTEND;TZID=Europe/Rome:20270128T130000
+SUMMARY:Esame: Oncologia Clinica (scritto)
+DESCRIPTION:10823 ONCOLOGIA CLINICA (CORSO INTEGRATO)\nDocente: Ardizzoni A
+ ndrea\nTipo prova: Scritto\nLista iscrizioni: aperta dal 08 gennaio 2027 a
+ l 22 gennaio 2027\nNote: All'appello possono iscriversi anche gli studenti
+  Erasmus e gli studenti in debito di eame (per questi ultimi l'esame sarà
+  basato sui contenuti del vecchio corso (ord. 8415: Oncologia + Radioterap
+ ia + Anestesiologia + Pedagogia)\nIscrizione su AlmaEsami. Orario di fine 
+ indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Anatomia Patologica
+END:VEVENT
+BEGIN:VEVENT
+UID:7a1428caadd4e3b8468ee11f20a6860a698915c7@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270225T110000
+DTEND;TZID=Europe/Rome:20270225T130000
+SUMMARY:Esame: Oncologia Clinica (scritto)
+DESCRIPTION:10823 ONCOLOGIA CLINICA (CORSO INTEGRATO)\nDocente: Ardizzoni A
+ ndrea\nTipo prova: Scritto\nLista iscrizioni: aperta dal 05 febbraio 2027 
+ al 19 febbraio 2027\nNote: All'appello possono iscriversi anche gli studen
+ ti Erasmus e gli studenti in debito di eame (per questi ultimi l'esame sar
+ à basato sui contenuti del vecchio corso (ord. 8415: Oncologia + Radioter
+ apia + Anestesiologia + Pedagogia)\nIscrizione su AlmaEsami. Orario di fin
+ e indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Anatomia Patologica
+END:VEVENT
+END:VCALENDAR

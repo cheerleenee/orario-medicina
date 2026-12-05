@@ -1,0 +1,218 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Biochimica (Cetrullo Silvia)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:aba998fdb41869aa45256c12ca88e4451c01c235@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261214T090000
+DTEND;TZID=Europe/Rome:20261214T110000
+SUMMARY:Esame: Biochimica (scritto)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Cetrullo Silvia\nTipo prova: 
+ Scritto\nLista iscrizioni: aperta dal 29 novembre 2026 al 12 dicembre 2026
+ \nComponente: 12946 - BIOLOGIA MOLECOLARE\nIscrizione su AlmaEsami. Orario
+  di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Rossa Igiene - Via San Giacomo 12
+END:VEVENT
+BEGIN:VEVENT
+UID:18f12094c9b5762def6eadcb7f7cb3f33895571a@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T140000
+DTEND;TZID=Europe/Rome:20261217T160000
+SUMMARY:Esame: Biochimica (scritto)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Cetrullo Silvia\nTipo prova: 
+ Scritto\nLista iscrizioni: aperta dal 02 dicembre 2026 al 15 dicembre 2026
+ \nComponente: 37200 - CHIMICA E BIOCHIMICA GENERALE\nIscrizione su AlmaEsa
+ mi. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula A Farmacologia\, via Irnerio 48
+END:VEVENT
+BEGIN:VEVENT
+UID:7751f089c406a0c58fd981a19e390838984011a5@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T151500
+DTEND;TZID=Europe/Rome:20261217T171500
+SUMMARY:Esame: Biochimica (scritto)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Cetrullo Silvia\nTipo prova: 
+ Scritto\nLista iscrizioni: aperta dal 02 dicembre 2026 al 15 dicembre 2026
+ \nComponente: 37200 - CHIMICA E BIOCHIMICA GENERALE\nIscrizione su AlmaEsa
+ mi. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula A Farmacologia\, via Irnerio 48
+END:VEVENT
+BEGIN:VEVENT
+UID:7751f089c406a0c58fd981a19e390838984011a5@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T151500
+DTEND;TZID=Europe/Rome:20261217T171500
+SUMMARY:Esame: Biochimica (scritto)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Cetrullo Silvia\nTipo prova: 
+ Scritto\nLista iscrizioni: aperta dal 02 dicembre 2026 al 15 dicembre 2026
+ \nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula A Farmacologia\, via Irnerio 48
+END:VEVENT
+BEGIN:VEVENT
+UID:74ff53d75398d7f1695085273792f92eb7fa6f23@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261218T090000
+DTEND;TZID=Europe/Rome:20261218T110000
+SUMMARY:Esame: Biochimica (orale)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Cetrullo Silvia\nTipo prova: 
+ Orale\nLista iscrizioni: aperta dal 03 dicembre 2026 al 16 dicembre 2026\n
+ Iscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Biochimica\, via Irnerio 48\, piano 1 (chiedere alla portineria)
+END:VEVENT
+BEGIN:VEVENT
+UID:4eb488fa10cc7d05e649f4f2b4a9826a4d706429@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270118T090000
+DTEND;TZID=Europe/Rome:20270118T110000
+SUMMARY:Esame: Biochimica (scritto)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Cetrullo Silvia\nTipo prova: 
+ Scritto\nLista iscrizioni: aperta dal 03 gennaio 2027 al 16 gennaio 2027\n
+ Componente: 37200 - CHIMICA E BIOCHIMICA GENERALE\nIscrizione su AlmaEsami
+ . Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula B Biochimica\, via Irnerio 48
+END:VEVENT
+BEGIN:VEVENT
+UID:f528c12bcd31cebdacf6a2be313f1daaf9ceaacb@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270118T101500
+DTEND;TZID=Europe/Rome:20270118T121500
+SUMMARY:Esame: Biochimica (scritto)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Cetrullo Silvia\nTipo prova: 
+ Scritto\nLista iscrizioni: aperta dal 03 gennaio 2027 al 16 gennaio 2027\n
+ Componente: 37200 - CHIMICA E BIOCHIMICA GENERALE\nIscrizione su AlmaEsami
+ . Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula B Biochimica\, via Irnerio 48
+END:VEVENT
+BEGIN:VEVENT
+UID:f528c12bcd31cebdacf6a2be313f1daaf9ceaacb@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270118T101500
+DTEND;TZID=Europe/Rome:20270118T121500
+SUMMARY:Esame: Biochimica (scritto)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Cetrullo Silvia\nTipo prova: 
+ Scritto\nLista iscrizioni: aperta dal 03 gennaio 2027 al 16 gennaio 2027\n
+ Iscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula B Biochimica\, via Irnerio 48
+END:VEVENT
+BEGIN:VEVENT
+UID:a3a80195ae0366030df8acfa8d8c0c0ef142a9d4@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270120T090000
+DTEND;TZID=Europe/Rome:20270120T110000
+SUMMARY:Esame: Biochimica (scritto)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Cetrullo Silvia\nTipo prova: 
+ Scritto\nLista iscrizioni: aperta dal 05 gennaio 2027 al 18 gennaio 2027\n
+ Componente: 12946 - BIOLOGIA MOLECOLARE\nIscrizione su AlmaEsami. Orario d
+ i fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Rossa Igiene - Via San Giacomo 12
+END:VEVENT
+BEGIN:VEVENT
+UID:deaaf62a2da0786576c8a07f9f5a7b616bd4669c@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270121T090000
+DTEND;TZID=Europe/Rome:20270121T110000
+SUMMARY:Esame: Biochimica (orale)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Cetrullo Silvia\nTipo prova: 
+ Orale\nLista iscrizioni: aperta dal 06 gennaio 2027 al 19 gennaio 2027\nIs
+ crizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Biochimica\, via Irnerio 48
+END:VEVENT
+BEGIN:VEVENT
+UID:c25e894da187ac8801a0e3442624768b3a9eba3f@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270210T090000
+DTEND;TZID=Europe/Rome:20270210T110000
+SUMMARY:Esame: Biochimica (scritto)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Cetrullo Silvia\nTipo prova: 
+ Scritto\nLista iscrizioni: aperta dal 26 gennaio 2027 al 08 febbraio 2027\
+ nComponente: 12946 - BIOLOGIA MOLECOLARE\nIscrizione su AlmaEsami. Orario 
+ di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Bianca Igiene - Via San Giacomo 12
+END:VEVENT
+BEGIN:VEVENT
+UID:c25e894da187ac8801a0e3442624768b3a9eba3f@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270210T090000
+DTEND;TZID=Europe/Rome:20270210T110000
+SUMMARY:Esame: Biochimica (scritto)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Cetrullo Silvia\nTipo prova: 
+ Scritto\nLista iscrizioni: aperta dal 26 gennaio 2027 al 08 febbraio 2027\
+ nComponente: 37200 - CHIMICA E BIOCHIMICA GENERALE\nIscrizione su AlmaEsam
+ i. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula B Biochimica\, via Irnerio 48
+END:VEVENT
+BEGIN:VEVENT
+UID:22420c1fa10c8458ff3e143e4c7dee036bd2f934@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270210T101500
+DTEND;TZID=Europe/Rome:20270210T121500
+SUMMARY:Esame: Biochimica (scritto)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Cetrullo Silvia\nTipo prova: 
+ Scritto\nLista iscrizioni: aperta dal 26 gennaio 2027 al 08 febbraio 2027\
+ nComponente: 37200 - CHIMICA E BIOCHIMICA GENERALE\nIscrizione su AlmaEsam
+ i. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula B Biochimica\, via Irnerio 48
+END:VEVENT
+BEGIN:VEVENT
+UID:22420c1fa10c8458ff3e143e4c7dee036bd2f934@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270210T101500
+DTEND;TZID=Europe/Rome:20270210T121500
+SUMMARY:Esame: Biochimica (scritto)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Cetrullo Silvia\nTipo prova: 
+ Scritto\nLista iscrizioni: aperta dal 26 gennaio 2027 al 08 febbraio 2027\
+ nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula B Biochimica\, via Irnerio 48
+END:VEVENT
+BEGIN:VEVENT
+UID:10be2afe088e0a6fe02cc6359285f11d36b7a63b@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270211T090000
+DTEND;TZID=Europe/Rome:20270211T110000
+SUMMARY:Esame: Biochimica (orale)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Cetrullo Silvia\nTipo prova: 
+ Orale\nLista iscrizioni: aperta dal 27 gennaio 2027 al 09 febbraio 2027\nI
+ scrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Biochimica\, via Irnerio 48
+END:VEVENT
+END:VCALENDAR

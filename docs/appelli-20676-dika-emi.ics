@@ -1,0 +1,133 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Malattie Cutanee e Veneree (Dika Emi)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:92e226fb22767f31cdd7b8870f18f8d8c4496f82@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T140000
+DTEND;TZID=Europe/Rome:20261217T160000
+SUMMARY:Esame: Malattie Cutanee e Veneree (orale)
+DESCRIPTION:20676 MALATTIE CUTANEE E VENEREE\nDocente: Dika Emi\nTipo prova
+ : Orale\nLista iscrizioni: aperta dal 23 novembre 2026 al 15 dicembre 2026
+ \nNote: 1) L'esame si effettua presso le aule comunicate per ogni appello 
+ inserito su Alma esami. 2) Si comunica che non saranno MAI accettati stude
+ nti che non siano in debito di esame ad un appello esclusivamente riservat
+ o a loro. IMPORTANTE VERBALIZZAZIONE Date le numerose richieste di chiarim
+ enti segnaliamo alcuni dati relativi alla verbalizzazione degli esami. Gli
+  esiti degli esami\, che saranno svolti esclusivamente oralmente\, entro 7
+  gg dalla data dell’appello saranno verbalizzati.\nIscrizione su AlmaEsa
+ mi. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Dermatologia - Pad. 29 Via Massarenti 1. Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:39aac0e496c0107398b7ea915978cd054ed68818@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270113T090000
+DTEND;TZID=Europe/Rome:20270113T110000
+SUMMARY:Esame: Malattie Cutanee e Veneree (orale)
+DESCRIPTION:20676 MALATTIE CUTANEE E VENEREE\nDocente: Dika Emi\nTipo prova
+ : Orale\nLista iscrizioni: aperta dal 21 dicembre 2026 al 11 gennaio 2027\
+ nNote: 1) L'esame si effettua presso le aule comunicate per ogni appello i
+ nserito su Alma esami. 2) Gli studenti iscrittisi con numero di iscrizione
+  superiore a 120 si dovranno presentare\, presso la medesima sede alle 11.
+  3) Si comunica che non saranno MAI accettati studenti che non siano in de
+ bito di esame ad un appello esclusivamente riservato a loro. IMPORTANTE VE
+ RBALIZZAZIONE Date le numerose richieste di chiarimenti segnaliamo alcuni 
+ dati relativi alla verbalizzazione degli esami. Gli esiti degli esami\, ch
+ e saranno svolti esclusivamente oralmente\, verranno pubblicati sul sito d
+ el docente per due giorni. Entro 7 gg dalla data dell’appello saranno ve
+ rbalizzati.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna dermatologia - pad. 29 - via Massarenti\, 1 - piano pri
+ mo
+END:VEVENT
+BEGIN:VEVENT
+UID:5edc2c515abe08ddbbfd5f820dd5c33b83d255db@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270126T090000
+DTEND;TZID=Europe/Rome:20270126T110000
+SUMMARY:Esame: Malattie Cutanee e Veneree (orale)
+DESCRIPTION:20676 MALATTIE CUTANEE E VENEREE\nDocente: Dika Emi\nTipo prova
+ : Orale\nLista iscrizioni: aperta dal 14 gennaio 2027 al 24 gennaio 2027\n
+ Note: 1) L'esame si effettua presso le aule comunicate per ogni appello in
+ serito su Alma esami. 2) Gli studenti iscrittisi con numero di iscrizione 
+ superiore a 120 si dovranno presentare\, presso la medesima sede alle 11. 
+ 3) Si comunica che non saranno MAI accettati studenti che non siano in deb
+ ito di esame ad un appello esclusivamente riservato a loro. IMPORTANTE VER
+ BALIZZAZIONE Date le numerose richieste di chiarimenti segnaliamo alcuni d
+ ati relativi alla verbalizzazione degli esami. Gli esiti degli esami\, che
+  saranno svolti esclusivamente oralmente\, verranno pubblicati sul sito de
+ l docente per due giorni. Entro 7 gg dalla data dell’appello saranno ver
+ balizzati.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula magna dermatologia pad. 29 - via Massarenti\, 1 piano primo
+END:VEVENT
+BEGIN:VEVENT
+UID:ec8c6221257de7e0554f0844445b1bd80c914974@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270216T090000
+DTEND;TZID=Europe/Rome:20270216T110000
+SUMMARY:Esame: Malattie Cutanee e Veneree (orale)
+DESCRIPTION:20676 MALATTIE CUTANEE E VENEREE\nDocente: Dika Emi\nTipo prova
+ : Orale\nLista iscrizioni: aperta dal 01 febbraio 2027 al 14 febbraio 2027
+ \nNote: 1) L'esame si effettua presso le aule comunicate per ogni appello 
+ inserito su Alma esami. 2) Gli studenti iscrittisi con numero di iscrizion
+ e superiore a 120 si dovranno presentare\, presso la medesima sede alle 11
+ . 3) Si comunica che non saranno MAI accettati studenti che non siano in d
+ ebito di esame ad un appello esclusivamente riservato a loro. IMPORTANTE V
+ ERBALIZZAZIONE Date le numerose richieste di chiarimenti segnaliamo alcuni
+  dati relativi alla verbalizzazione degli esami. Gli esiti degli esami\, c
+ he saranno svolti esclusivamente oralmente\, verranno pubblicati sul sito 
+ del docente per due giorni. Entro 7 gg dalla data dell’appello saranno v
+ erbalizzati.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula magna dermatologia pad. 29 - via Massarenti\, 1 piano primo
+END:VEVENT
+BEGIN:VEVENT
+UID:eb924a652ef36952e5cf00cf73b1db8c38c57b7a@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270331T090000
+DTEND;TZID=Europe/Rome:20270331T110000
+SUMMARY:Esame: Malattie Cutanee e Veneree (orale)
+DESCRIPTION:20676 MALATTIE CUTANEE E VENEREE\nDocente: Dika Emi\nTipo prova
+ : Orale\nLista iscrizioni: aperta dal 02 marzo 2027 al 29 marzo 2027\nNote
+ : 1) L'esame si effettua presso le aule comunicate per ogni appello inseri
+ to su Alma esami. 2) Gli studenti iscrittisi con numero di iscrizione supe
+ riore a 120 si dovranno presentare\, presso la medesima sede alle 11. 3) S
+ i comunica che non saranno MAI accettati studenti che non siano in debito 
+ di esame ad un appello esclusivamente riservato a loro. IMPORTANTE VERBALI
+ ZZAZIONE Date le numerose richieste di chiarimenti segnaliamo alcuni dati 
+ relativi alla verbalizzazione degli esami. Gli esiti degli esami\, che sar
+ anno svolti esclusivamente oralmente\, verranno pubblicati sul sito del do
+ cente per due giorni. Entro 7 gg dalla data dell’appello saranno verbali
+ zzati.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula magna dermatologia pad. 29 - via Massarenti\, 1 piano primo
+END:VEVENT
+END:VCALENDAR

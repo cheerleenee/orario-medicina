@@ -1,0 +1,71 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Immunologia e Patologia Molecolare (Ferracin Manuela)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:610bbbf01b57a26e602f40e4b6d60fc9bf811185@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270128T091500
+DTEND;TZID=Europe/Rome:20270128T111500
+SUMMARY:Esame: Immunologia e Patologia Molecolare (orale)
+DESCRIPTION:90181 IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.)\nDocente: Ferra
+ cin Manuela\nTipo prova: Orale\nLista iscrizioni: aperta dal 21 dicembre 2
+ 026 al 25 gennaio 2027\nNote: Per gli studenti del corso 6733 l'esame comp
+ rende i moduli di Genetica Medica\, Patologia Genetica e Oncologia Molecol
+ are.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA PATOLOGIA GENERALE - AULA 1\, via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:569a96c598b227521e04d47a149ffb7b7d1de294@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270218T091500
+DTEND;TZID=Europe/Rome:20270218T111500
+SUMMARY:Esame: Immunologia e Patologia Molecolare (orale)
+DESCRIPTION:90181 IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.)\nDocente: Ferra
+ cin Manuela\nTipo prova: Orale\nLista iscrizioni: aperta dal 21 dicembre 2
+ 026 al 15 febbraio 2027\nNote: Per gli studenti del corso 6733 l'esame com
+ prende i moduli di Genetica Medica\, Patologia Genetica e Oncologia Moleco
+ lare\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA PATOLOGIA GENERALE - AULA 1\, via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:9cf5ab759409f80044e5d48617a5bf1281fe4799@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270331T091500
+DTEND;TZID=Europe/Rome:20270331T111500
+SUMMARY:Esame: Immunologia e Patologia Molecolare (orale)
+DESCRIPTION:90181 IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.)\nDocente: Ferra
+ cin Manuela\nTipo prova: Orale\nLista iscrizioni: aperta dal 01 febbraio 2
+ 027 al 29 marzo 2027\nNote: Per gli studenti del corso 6733 l'esame compre
+ nde i moduli di Genetica Medica\, Patologia Genetica e Oncologia Molecolar
+ e\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:LAB DID SPERIMENTALE - via San Giacomo 14\, Bologna
+END:VEVENT
+END:VCALENDAR

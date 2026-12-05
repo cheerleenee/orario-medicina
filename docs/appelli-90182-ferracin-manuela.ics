@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Immunologia e Patologia Molecolare (Ferracin Manuela)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:81ca1340a3ab84e2167520a92e8d01cf53f90cda@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261218T090000
+DTEND;TZID=Europe/Rome:20261218T110000
+SUMMARY:Esame: Immunologia e Patologia Molecolare (orale)
+DESCRIPTION:90182 IMMUNOLOGIA E PATOLOGIA MOLECOLARE\nDocente: Ferracin Man
+ uela\nTipo prova: Orale\nLista iscrizioni: aperta dal 01 settembre 2026 al
+  15 dicembre 2026\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA PATOLOGIA GENERALE - AULA 1\, via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:d5ea05e7181ff8d7d30bc9f8ccea0a599150c6a2@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270128T091500
+DTEND;TZID=Europe/Rome:20270128T111500
+SUMMARY:Esame: Immunologia e Patologia Molecolare (orale)
+DESCRIPTION:90182 IMMUNOLOGIA E PATOLOGIA MOLECOLARE\nDocente: Ferracin Man
+ uela\nTipo prova: Orale\nLista iscrizioni: aperta dal 21 dicembre 2026 al 
+ 25 gennaio 2027\nNote: Per gli studenti del corso 6733 l'esame comprende i
+  moduli di Genetica Medica\, Patologia Genetica e Oncologia Molecolare.\nI
+ scrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA PATOLOGIA GENERALE - AULA 1\, via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:730f5bb5c59804da8e61fd0af33b11a70ae28a8d@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270218T091500
+DTEND;TZID=Europe/Rome:20270218T111500
+SUMMARY:Esame: Immunologia e Patologia Molecolare (orale)
+DESCRIPTION:90182 IMMUNOLOGIA E PATOLOGIA MOLECOLARE\nDocente: Ferracin Man
+ uela\nTipo prova: Orale\nLista iscrizioni: aperta dal 21 dicembre 2026 al 
+ 15 febbraio 2027\nNote: Per gli studenti del corso 6733 l'esame comprende 
+ i moduli di Genetica Medica\, Patologia Genetica e Oncologia Molecolare\nI
+ scrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA PATOLOGIA GENERALE - AULA 1\, via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:8207cb6031e65c39faffec9cd557995bab1bdb3b@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270331T091500
+DTEND;TZID=Europe/Rome:20270331T111500
+SUMMARY:Esame: Immunologia e Patologia Molecolare (orale)
+DESCRIPTION:90182 IMMUNOLOGIA E PATOLOGIA MOLECOLARE\nDocente: Ferracin Man
+ uela\nTipo prova: Orale\nLista iscrizioni: aperta dal 01 febbraio 2027 al 
+ 29 marzo 2027\nNote: Per gli studenti del corso 6733 l'esame comprende i m
+ oduli di Genetica Medica\, Patologia Genetica e Oncologia Molecolare\nIscr
+ izione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:LAB DID SPERIMENTALE - via San Giacomo 14\, Bologna
+END:VEVENT
+END:VCALENDAR

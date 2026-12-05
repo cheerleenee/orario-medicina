@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Immunologia e Patologia Molecolare (Capri Miriam)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:66100f8a5f20ace79a97c99435c29e57a664948e@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270122T100000
+DTEND;TZID=Europe/Rome:20270122T120000
+SUMMARY:Esame: Immunologia e Patologia Molecolare (scritto)
+DESCRIPTION:90181 IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.)\nDocente: Capri
+  Miriam\nTipo prova: Scritto\nLista iscrizioni: aperta dal 07 gennaio 2027
+  al 20 gennaio 2027\nComponente: B9751 - IMMUNOLOGIA\nIscrizione su AlmaEs
+ ami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna -Via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:cadee6d2de9bfb52970ebb2576c2248c56a78684@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270126T090000
+DTEND;TZID=Europe/Rome:20270126T110000
+SUMMARY:Esame: Immunologia e Patologia Molecolare (orale)
+DESCRIPTION:90181 IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.)\nDocente: Capri
+  Miriam\nTipo prova: Orale\nLista iscrizioni: aperta dal 21 dicembre 2026 
+ al 24 gennaio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA PATOLOGIA GENERALE - AULA 1 via S. Giacomo\, 14
+END:VEVENT
+BEGIN:VEVENT
+UID:330b4ba94efb7304caaeec7939ee7d55996f80f4@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270216T100000
+DTEND;TZID=Europe/Rome:20270216T120000
+SUMMARY:Esame: Immunologia e Patologia Molecolare (scritto)
+DESCRIPTION:90181 IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.)\nDocente: Capri
+  Miriam\nTipo prova: Scritto\nLista iscrizioni: aperta dal 01 febbraio 202
+ 7 al 14 febbraio 2027\nComponente: B9751 - IMMUNOLOGIA\nIscrizione su Alma
+ Esami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna -Via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:a47059c3473bc1b62411621b15bec4249ab0aaa6@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270223T090000
+DTEND;TZID=Europe/Rome:20270223T110000
+SUMMARY:Esame: Immunologia e Patologia Molecolare (orale)
+DESCRIPTION:90181 IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.)\nDocente: Capri
+  Miriam\nTipo prova: Orale\nLista iscrizioni: aperta dal 21 dicembre 2026 
+ al 21 febbraio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA PATOLOGIA GENERALE - AULA 1 via S. Giacomo\, 14
+END:VEVENT
+BEGIN:VEVENT
+UID:031b60179c22491d8adf4cb809ff859b00a87a4c@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270401T090000
+DTEND;TZID=Europe/Rome:20270401T110000
+SUMMARY:Esame: Immunologia e Patologia Molecolare (orale)
+DESCRIPTION:90181 IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.)\nDocente: Capri
+  Miriam\nTipo prova: Orale\nLista iscrizioni: aperta dal 21 dicembre 2026 
+ al 30 marzo 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:LAB DID SPERIMENTALE - AREA MEDICA\, Via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:a797f2cb04b512d18b7752ada5ee2e66a2c4d77b@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270401T100000
+DTEND;TZID=Europe/Rome:20270401T120000
+SUMMARY:Esame: Immunologia e Patologia Molecolare (scritto)
+DESCRIPTION:90181 IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.)\nDocente: Capri
+  Miriam\nTipo prova: Scritto\nLista iscrizioni: aperta dal 12 febbraio 202
+ 7 al 29 marzo 2027\nComponente: B9751 - IMMUNOLOGIA\nIscrizione su AlmaEsa
+ mi. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna -Via San Giacomo 14
+END:VEVENT
+END:VCALENDAR

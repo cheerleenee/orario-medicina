@@ -1,0 +1,230 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Biochimica (Baracca Alessandra)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:070e8c4bdbce270982419295d99bd1389af5d5da@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261214T090000
+DTEND;TZID=Europe/Rome:20261214T110000
+SUMMARY:Esame: Biochimica (scritto)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Baracca Alessandra\nTipo prov
+ a: Scritto\nLista iscrizioni: aperta dal 29 novembre 2026 al 12 dicembre 2
+ 026\nComponente: 12946 - BIOLOGIA MOLECOLARE\nIscrizione su AlmaEsami. Ora
+ rio di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Rossa Igiene - Via San Giacomo 12
+END:VEVENT
+BEGIN:VEVENT
+UID:1b196c07d65e642551f1248436049eddd6f4bf16@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261215T140000
+DTEND;TZID=Europe/Rome:20261215T160000
+SUMMARY:Esame: Biochimica (scritto)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Baracca Alessandra\nTipo prov
+ a: Scritto\nLista iscrizioni: aperta dal 30 ottobre 2026 al 13 dicembre 20
+ 26\nComponente: 37200 - CHIMICA E BIOCHIMICA GENERALE\nIscrizione su AlmaE
+ sami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Biochimica-via Irnerio 48
+END:VEVENT
+BEGIN:VEVENT
+UID:e6e0cf2dfe5e36f816864b7c7215b2c0393e2a8b@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261215T143000
+DTEND;TZID=Europe/Rome:20261215T163000
+SUMMARY:Esame: Biochimica (scritto)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Baracca Alessandra\nTipo prov
+ a: Scritto\nLista iscrizioni: aperta dal 30 novembre 2026 al 13 dicembre 2
+ 026\nComponente: 37200 - CHIMICA E BIOCHIMICA GENERALE\nIscrizione su Alma
+ Esami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna di Biochimica Via Irnerio 48 1° piano
+END:VEVENT
+BEGIN:VEVENT
+UID:65fdd144b2c144fee17b09c60662d234c2def100@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261215T150000
+DTEND;TZID=Europe/Rome:20261215T170000
+SUMMARY:Esame: Biochimica (orale)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Baracca Alessandra\nTipo prov
+ a: Orale\nLista iscrizioni: aperta dal 03 novembre 2026 al 13 dicembre 202
+ 6\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Biochimica-via Irnerio 48
+END:VEVENT
+BEGIN:VEVENT
+UID:65fdd144b2c144fee17b09c60662d234c2def100@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261215T150000
+DTEND;TZID=Europe/Rome:20261215T170000
+SUMMARY:Esame: Biochimica (orale)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Baracca Alessandra\nTipo prov
+ a: Orale\nLista iscrizioni: aperta dal 03 novembre 2026 al 13 dicembre 202
+ 6\nComponente: 37201 - BIOCHIMICA METABOLICA\nIscrizione su AlmaEsami. Ora
+ rio di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Biochimica-via Irnerio 48
+END:VEVENT
+BEGIN:VEVENT
+UID:4d465c23d752961b526c013679f517518d43f634@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270119T090000
+DTEND;TZID=Europe/Rome:20270119T110000
+SUMMARY:Esame: Biochimica (scritto)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Baracca Alessandra\nTipo prov
+ a: Scritto\nLista iscrizioni: aperta dal 04 gennaio 2027 al 17 gennaio 202
+ 7\nComponente: 37200 - CHIMICA E BIOCHIMICA GENERALE\nIscrizione su AlmaEs
+ ami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna di Biochimica Via Irnerio 48\, 1° piano
+END:VEVENT
+BEGIN:VEVENT
+UID:7c63a161e50419437422b5b09e5f94dc9f4d026b@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270120T090000
+DTEND;TZID=Europe/Rome:20270120T110000
+SUMMARY:Esame: Biochimica (scritto)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Baracca Alessandra\nTipo prov
+ a: Scritto\nLista iscrizioni: aperta dal 05 gennaio 2027 al 18 gennaio 202
+ 7\nComponente: 12946 - BIOLOGIA MOLECOLARE\nIscrizione su AlmaEsami. Orari
+ o di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Rossa Igiene - Via San Giacomo 12
+END:VEVENT
+BEGIN:VEVENT
+UID:63cb4f93c2a257c6bbc1f2e14c6da95238b8b995@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270121T093000
+DTEND;TZID=Europe/Rome:20270121T113000
+SUMMARY:Esame: Biochimica (scritto)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Baracca Alessandra\nTipo prov
+ a: Scritto\nLista iscrizioni: aperta dal 06 gennaio 2027 al 20 gennaio 202
+ 7\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Biochimica\, viaIrnerio 48
+END:VEVENT
+BEGIN:VEVENT
+UID:fa8cff78b3c79d96d9f54d4810b7d19d6136c02f@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270121T100000
+DTEND;TZID=Europe/Rome:20270121T120000
+SUMMARY:Esame: Biochimica (orale)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Baracca Alessandra\nTipo prov
+ a: Orale\nLista iscrizioni: aperta dal 06 gennaio 2027 al 19 gennaio 2027\
+ nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Biochimica\, viaIrnerio 48
+END:VEVENT
+BEGIN:VEVENT
+UID:e737463fd3845061f54caaf82b8cb5fdeae7d9c2@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270209T090000
+DTEND;TZID=Europe/Rome:20270209T110000
+SUMMARY:Esame: Biochimica (scritto)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Baracca Alessandra\nTipo prov
+ a: Scritto\nLista iscrizioni: aperta dal 25 gennaio 2027 al 07 febbraio 20
+ 27\nComponente: 37200 - CHIMICA E BIOCHIMICA GENERALE\nIscrizione su AlmaE
+ sami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna di Biochimica Via Irnerio 48\, 1° piano
+END:VEVENT
+BEGIN:VEVENT
+UID:af5c4271e1a70917535e7361cb9a2941e1694df4@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270209T093000
+DTEND;TZID=Europe/Rome:20270209T113000
+SUMMARY:Esame: Biochimica (scritto)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Baracca Alessandra\nTipo prov
+ a: Scritto\nLista iscrizioni: aperta dal 11 gennaio 2027 al 07 febbraio 20
+ 27\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Biochimica\, viaIrnerio 48
+END:VEVENT
+BEGIN:VEVENT
+UID:01e2df892d3263aab2b818cabebbede166ca4281@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270209T100000
+DTEND;TZID=Europe/Rome:20270209T120000
+SUMMARY:Esame: Biochimica (orale)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Baracca Alessandra\nTipo prov
+ a: Orale\nLista iscrizioni: aperta dal 25 gennaio 2027 al 07 febbraio 2027
+ \nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Biochimica\, viaIrnerio 48
+END:VEVENT
+BEGIN:VEVENT
+UID:6313b5eccdfd01ad2fece1b812048edcde0448de@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270210T090000
+DTEND;TZID=Europe/Rome:20270210T110000
+SUMMARY:Esame: Biochimica (scritto)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Baracca Alessandra\nTipo prov
+ a: Scritto\nLista iscrizioni: aperta dal 26 gennaio 2027 al 08 febbraio 20
+ 27\nComponente: 12946 - BIOLOGIA MOLECOLARE\nIscrizione su AlmaEsami. Orar
+ io di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Bianca Igiene - Via San Giacomo 12
+END:VEVENT
+BEGIN:VEVENT
+UID:97bdcfe84b445cd98a9a81666d23943190df93c8@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270223T090000
+DTEND;TZID=Europe/Rome:20270223T110000
+SUMMARY:Esame: Biochimica (scritto)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Baracca Alessandra\nTipo prov
+ a: Scritto\nLista iscrizioni: aperta dal 08 febbraio 2027 al 21 febbraio 2
+ 027\nComponente: 37200 - CHIMICA E BIOCHIMICA GENERALE\nIscrizione su Alma
+ Esami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna di Biochimica Via Irnerio 48\, 1° piano
+END:VEVENT
+BEGIN:VEVENT
+UID:e9061d1962d410bcd182eb8100921d6ea1ce0b96@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270225T093000
+DTEND;TZID=Europe/Rome:20270225T113000
+SUMMARY:Esame: Biochimica (scritto)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Baracca Alessandra\nTipo prov
+ a: Scritto\nLista iscrizioni: aperta dal 10 febbraio 2027 al 23 febbraio 2
+ 027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Biochimica\, viaIrnerio 48
+END:VEVENT
+BEGIN:VEVENT
+UID:58ff3cf79d5f653c7a9026fef6116ab6c905f494@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270225T100000
+DTEND;TZID=Europe/Rome:20270225T120000
+SUMMARY:Esame: Biochimica (orale)
+DESCRIPTION:21005 BIOCHIMICA (C.I.)\nDocente: Baracca Alessandra\nTipo prov
+ a: Orale\nLista iscrizioni: aperta dal 10 febbraio 2027 al 23 febbraio 202
+ 7\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Biochimica\, viaIrnerio 48
+END:VEVENT
+END:VCALENDAR

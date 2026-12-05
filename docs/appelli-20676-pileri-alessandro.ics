@@ -1,0 +1,136 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Malattie Cutanee e Veneree (Pileri Alessandro)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5699110742bb250f9a409063460a77ab3c6a82f9@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T140000
+DTEND;TZID=Europe/Rome:20261217T160000
+SUMMARY:Esame: Malattie Cutanee e Veneree (orale)
+DESCRIPTION:20676 MALATTIE CUTANEE E VENEREE\nDocente: Pileri Alessandro\nT
+ ipo prova: Orale\nLista iscrizioni: aperta dal 23 novembre 2026 al 15 dice
+ mbre 2026\nNote: 1) L'esame si effettua presso le aule comunicate per ogni
+  appello inserito su Alma esami. 2) Si comunica che non saranno MAI accett
+ ati studenti che non siano in debito di esame ad un appello esclusivamente
+  riservato a loro. 3) Per gli studenti Erasmus\, a meno che nel loro piano
+  di studi sia riportata la prova integrata come nel nostro Corso di Laurea
+ \, possono iscriversi a Dermatologia e/o Malattie Infettive\, ma separatam
+ ente e dovranno sostenere la prova orale una per la Dermatologia ed una pe
+ r le Malattie Infettive. IMPORTANTE VERBALIZZAZIONE Date le numerose richi
+ este di chiarimenti segnaliamo alcuni dati relativi alla verbalizzazione d
+ egli esami. Gli esiti degli esami\, che saranno svolti esclusivamente oral
+ mente\, entro 7 gg dalla data dell’appello saranno verbalizzati.\nIscriz
+ ione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Dermatologia - Pad. 29 Via Massarenti 1. Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:d8ea95e2e84a9635ee81ea3692351733121a41ff@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270113T090000
+DTEND;TZID=Europe/Rome:20270113T110000
+SUMMARY:Esame: Malattie Cutanee e Veneree (orale)
+DESCRIPTION:20676 MALATTIE CUTANEE E VENEREE\nDocente: Pileri Alessandro\nT
+ ipo prova: Orale\nLista iscrizioni: aperta dal 21 dicembre 2026 al 11 genn
+ aio 2027\nNote: 1) L'esame si effettua presso le aule comunicate per ogni 
+ appello inserito su Alma esami. 2) Gli studenti iscrittisi con numero di i
+ scrizione superiore a 120 si dovranno presentare\, presso la medesima sede
+  alle 11. 3) Si comunica che non saranno MAI accettati studenti che non si
+ ano in debito di esame ad un appello esclusivamente riservato a loro. IMPO
+ RTANTE VERBALIZZAZIONE Date le numerose richieste di chiarimenti segnaliam
+ o alcuni dati relativi alla verbalizzazione degli esami. Gli esiti degli e
+ sami\, che saranno svolti esclusivamente oralmente\, verranno pubblicati s
+ ul sito del docente per due giorni. Entro 7 gg dalla data dell’appello s
+ aranno verbalizzati.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Dermatologia - pad. 29 - via Massarenti 1 - primo piano
+END:VEVENT
+BEGIN:VEVENT
+UID:1cffbd5af476b68e499809ed6d51c82d1d299c9c@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270126T090000
+DTEND;TZID=Europe/Rome:20270126T110000
+SUMMARY:Esame: Malattie Cutanee e Veneree (orale)
+DESCRIPTION:20676 MALATTIE CUTANEE E VENEREE\nDocente: Pileri Alessandro\nT
+ ipo prova: Orale\nLista iscrizioni: aperta dal 14 gennaio 2027 al 24 genna
+ io 2027\nNote: 1) L'esame si effettua presso le aule comunicate per ogni a
+ ppello inserito su Alma esami. 2) Gli studenti iscrittisi con numero di is
+ crizione superiore a 120 si dovranno presentare\, presso la medesima sede 
+ alle 11. 3) Si comunica che non saranno MAI accettati studenti che non sia
+ no in debito di esame ad un appello esclusivamente riservato a loro. IMPOR
+ TANTE VERBALIZZAZIONE Date le numerose richieste di chiarimenti segnaliamo
+  alcuni dati relativi alla verbalizzazione degli esami. Gli esiti degli es
+ ami\, che saranno svolti esclusivamente oralmente\, verranno pubblicati su
+ l sito del docente per due giorni. Entro 7 gg dalla data dell’appello sa
+ ranno verbalizzati.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula magna dermatologia - pad. 29 - via Massarenti 1\, primo piano
+END:VEVENT
+BEGIN:VEVENT
+UID:6012cd7bfd4f263b1759c528017fd0f0048255dd@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270216T090000
+DTEND;TZID=Europe/Rome:20270216T110000
+SUMMARY:Esame: Malattie Cutanee e Veneree (orale)
+DESCRIPTION:20676 MALATTIE CUTANEE E VENEREE\nDocente: Pileri Alessandro\nT
+ ipo prova: Orale\nLista iscrizioni: aperta dal 01 febbraio 2027 al 14 febb
+ raio 2027\nNote: 1) L'esame si effettua presso le aule comunicate per ogni
+  appello inserito su Alma esami. 2) Gli studenti iscrittisi con numero di 
+ iscrizione superiore a 120 si dovranno presentare\, presso la medesima sed
+ e alle 11. 3) Si comunica che non saranno MAI accettati studenti che non s
+ iano in debito di esame ad un appello esclusivamente riservato a loro. IMP
+ ORTANTE VERBALIZZAZIONE Date le numerose richieste di chiarimenti segnalia
+ mo alcuni dati relativi alla verbalizzazione degli esami. Gli esiti degli 
+ esami\, che saranno svolti esclusivamente oralmente\, verranno pubblicati 
+ sul sito del docente per due giorni. Entro 7 gg dalla data dell’appello 
+ saranno verbalizzati.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna dermatologia pad. 29 - Via Massarenti 1 - primo piano
+END:VEVENT
+BEGIN:VEVENT
+UID:0bd632340691261d16fa9c62d63dc3782e376fe7@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270331T090000
+DTEND;TZID=Europe/Rome:20270331T110000
+SUMMARY:Esame: Malattie Cutanee e Veneree (orale)
+DESCRIPTION:20676 MALATTIE CUTANEE E VENEREE\nDocente: Pileri Alessandro\nT
+ ipo prova: Orale\nLista iscrizioni: aperta dal 02 marzo 2027 al 29 marzo 2
+ 027\nNote: 1) L'esame si effettua presso le aule comunicate per ogni appel
+ lo inserito su Alma esami. 2) Gli studenti iscrittisi con numero di iscriz
+ ione superiore a 120 si dovranno presentare\, presso la medesima sede alle
+  11. 3) Si comunica che non saranno MAI accettati studenti che non siano i
+ n debito di esame ad un appello esclusivamente riservato a loro. IMPORTANT
+ E VERBALIZZAZIONE Date le numerose richieste di chiarimenti segnaliamo alc
+ uni dati relativi alla verbalizzazione degli esami. Gli esiti degli esami\
+ , che saranno svolti esclusivamente oralmente\, verranno pubblicati sul si
+ to del docente per due giorni. Entro 7 gg dalla data dell’appello sarann
+ o verbalizzati.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula magna dermatologia - pad. 29 via Massarenti 1 - piano primo
+END:VEVENT
+END:VCALENDAR

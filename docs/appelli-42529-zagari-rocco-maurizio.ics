@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Gastroenterologia\, Endocrinologia e Malattie del Met
+ abolismo (Zagari Rocco Maurizio)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:25ea4c65eaa69efb67508d4ef750ef2fe7f25e26@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T140000
+DTEND;TZID=Europe/Rome:20261217T160000
+SUMMARY:Esame: Gastroenterologia\, Endocrinologia e Malattie del Metabolism
+ o (orale)
+DESCRIPTION:42529 GASTROENTEROLOGIA\, ENDOCRINOLOGIA E MALATTIE DEL METABOL
+ ISMO (CI)\nDocente: Zagari Rocco Maurizio\nTipo prova: Orale\nLista iscriz
+ ioni: aperta dal 02 dicembre 2026 al 15 dicembre 2026\nIscrizione su AlmaE
+ sami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Nuove Patologie
+END:VEVENT
+BEGIN:VEVENT
+UID:7ecf4f80759ddb0ae7a9bf3e1080ecce1edb1488@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270114T140000
+DTEND;TZID=Europe/Rome:20270114T160000
+SUMMARY:Esame: Gastroenterologia\, Endocrinologia e Malattie del Metabolism
+ o (orale)
+DESCRIPTION:42529 GASTROENTEROLOGIA\, ENDOCRINOLOGIA E MALATTIE DEL METABOL
+ ISMO (CI)\nDocente: Zagari Rocco Maurizio\nTipo prova: Orale\nLista iscriz
+ ioni: aperta dal 30 dicembre 2026 al 12 gennaio 2027\nIscrizione su AlmaEs
+ ami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Anatomia Patologica
+END:VEVENT
+BEGIN:VEVENT
+UID:7c4fcf1e37669892dad22eb6cb1ec650d99db91b@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270204T140000
+DTEND;TZID=Europe/Rome:20270204T160000
+SUMMARY:Esame: Gastroenterologia\, Endocrinologia e Malattie del Metabolism
+ o (orale)
+DESCRIPTION:42529 GASTROENTEROLOGIA\, ENDOCRINOLOGIA E MALATTIE DEL METABOL
+ ISMO (CI)\nDocente: Zagari Rocco Maurizio\nTipo prova: Orale\nLista iscriz
+ ioni: aperta dal 20 gennaio 2027 al 02 febbraio 2027\nIscrizione su AlmaEs
+ ami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna CLINICA MEDICA "vIOLA" PAD 11
+END:VEVENT
+BEGIN:VEVENT
+UID:44b67f7fd26eaebfb87583aa5805affc7316dccf@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270225T140000
+DTEND;TZID=Europe/Rome:20270225T160000
+SUMMARY:Esame: Gastroenterologia\, Endocrinologia e Malattie del Metabolism
+ o (orale)
+DESCRIPTION:42529 GASTROENTEROLOGIA\, ENDOCRINOLOGIA E MALATTIE DEL METABOL
+ ISMO (CI)\nDocente: Zagari Rocco Maurizio\nTipo prova: Orale\nLista iscriz
+ ioni: aperta dal 10 febbraio 2027 al 23 febbraio 2027\nIscrizione su AlmaE
+ sami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Anatomia Patologica
+END:VEVENT
+BEGIN:VEVENT
+UID:489fe01a2886aa4c9a33c70855d16478cc84e523@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270401T140000
+DTEND;TZID=Europe/Rome:20270401T160000
+SUMMARY:Esame: Gastroenterologia\, Endocrinologia e Malattie del Metabolism
+ o (orale)
+DESCRIPTION:42529 GASTROENTEROLOGIA\, ENDOCRINOLOGIA E MALATTIE DEL METABOL
+ ISMO (CI)\nDocente: Zagari Rocco Maurizio\nTipo prova: Orale\nLista iscriz
+ ioni: aperta dal 17 marzo 2027 al 30 marzo 2027\nIscrizione su AlmaEsami. 
+ Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA PEDIATRIA
+END:VEVENT
+END:VCALENDAR

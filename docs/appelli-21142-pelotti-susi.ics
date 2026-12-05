@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Medicina Legale e del Lavoro (Pelotti Susi)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ac182d8890af50cbaceea303dd65dd0832667929@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261218T150000
+DTEND;TZID=Europe/Rome:20261218T170000
+SUMMARY:Esame: Medicina Legale e del Lavoro (scritto)
+DESCRIPTION:21142 MEDICINA LEGALE E DEL LAVORO (C.I.)\nDocente: Pelotti Sus
+ i\nTipo prova: Scritto\nLista iscrizioni: aperta dal 03 dicembre 2026 al 1
+ 6 dicembre 2026\nNote: esame in presenza. Lo studente dovrà portare il pr
+ oprio pc per sostenere la prova con eol. Se impossibilitati avvertire via 
+ mail per richiedere la prova cartacea\nIscrizione su AlmaEsami. Orario di 
+ fine indicativo.
+CATEGORIES:Esame
+LOCATION:Berti Pichat aula D viale Berti Pichat 6-6/2)
+END:VEVENT
+BEGIN:VEVENT
+UID:ba7ef8245cc3df355213cd9afb58864c79892927@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261218T161500
+DTEND;TZID=Europe/Rome:20261218T181500
+SUMMARY:Esame: Medicina Legale e del Lavoro (scritto)
+DESCRIPTION:21142 MEDICINA LEGALE E DEL LAVORO (C.I.)\nDocente: Pelotti Sus
+ i\nTipo prova: Scritto\nLista iscrizioni: aperta dal 03 dicembre 2026 al 1
+ 6 dicembre 2026\nNote: esame in presenza. Lo studente dovrà portare il pr
+ oprio pc per sostenere la prova con eol. Se impossibilitati avvertire via 
+ mail per richiedere la prova cartacea\nIscrizione su AlmaEsami. Orario di 
+ fine indicativo.
+CATEGORIES:Esame
+LOCATION:Berti Pichat aula D viale Berti Pichat 6-6/2)
+END:VEVENT
+BEGIN:VEVENT
+UID:38eb8c6315717ea2318a7fb1fe13d11c159a4db6@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261218T173000
+DTEND;TZID=Europe/Rome:20261218T193000
+SUMMARY:Esame: Medicina Legale e del Lavoro (scritto)
+DESCRIPTION:21142 MEDICINA LEGALE E DEL LAVORO (C.I.)\nDocente: Pelotti Sus
+ i\nTipo prova: Scritto\nLista iscrizioni: aperta dal 03 dicembre 2026 al 1
+ 6 dicembre 2026\nNote: esame in presenza. Lo studente dovrà portare il pr
+ oprio pc per sostenere la prova con eol. Se impossibilitati avvertire via 
+ mail per richiedere la prova cartacea\nIscrizione su AlmaEsami. Orario di 
+ fine indicativo.
+CATEGORIES:Esame
+LOCATION:Berti Pichat aula D viale Berti Pichat 6-6/2)
+END:VEVENT
+BEGIN:VEVENT
+UID:8d2ad44cc60eb9487ecea20fb7b195916de10ae7@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270113T150000
+DTEND;TZID=Europe/Rome:20270113T170000
+SUMMARY:Esame: Medicina Legale e del Lavoro (scritto)
+DESCRIPTION:21142 MEDICINA LEGALE E DEL LAVORO (C.I.)\nDocente: Pelotti Sus
+ i\nTipo prova: Scritto\nLista iscrizioni: aperta dal 29 dicembre 2026 al 1
+ 1 gennaio 2027\nNote: esame in presenza. Lo studente dovrà portare il pro
+ prio pc per sostenere la prova con eol. Se impossibilitati avvertire via m
+ ail per richiedere la prova cartacea\nIscrizione su AlmaEsami. Orario di f
+ ine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA NUOVE PATOLOGIE
+END:VEVENT
+BEGIN:VEVENT
+UID:86c5b697ae6a9e71e11ad5f39f3eb14b8e129763@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270212T150000
+DTEND;TZID=Europe/Rome:20270212T170000
+SUMMARY:Esame: Medicina Legale e del Lavoro (scritto)
+DESCRIPTION:21142 MEDICINA LEGALE E DEL LAVORO (C.I.)\nDocente: Pelotti Sus
+ i\nTipo prova: Scritto\nLista iscrizioni: aperta dal 28 gennaio 2027 al 10
+  febbraio 2027\nNote: esame in presenza. Lo studente dovrà portare il pro
+ prio pc per sostenere la prova con eol. Se impossibilitati avvertire via m
+ ail per richiedere la prova cartacea\nIscrizione su AlmaEsami. Orario di f
+ ine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA NUOVE PATOLOGIE
+END:VEVENT
+END:VCALENDAR

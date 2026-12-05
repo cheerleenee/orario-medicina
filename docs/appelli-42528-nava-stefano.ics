@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Cardiologia\, Nefrologia e Pneumologia (Nava Stefano)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dcf2e8b9817a8a664fc8ee22e6d7d9804380ff78@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261218T090000
+DTEND;TZID=Europe/Rome:20261218T110000
+SUMMARY:Esame: Cardiologia\, Nefrologia e Pneumologia (orale)
+DESCRIPTION:42528 CARDIOLOGIA\, NEFROLOGIA E PNEUMOLOGIA (CI)\nDocente: Nav
+ a Stefano\nTipo prova: Orale\nLista iscrizioni: aperta dal 07 dicembre 202
+ 6 al 13 dicembre 2026\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:pad.15 piano terra aula universitaria
+END:VEVENT
+BEGIN:VEVENT
+UID:61a9b157cd1bd4fb8d6b554e0f34314d267f736a@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270127T090000
+DTEND;TZID=Europe/Rome:20270127T110000
+SUMMARY:Esame: Cardiologia\, Nefrologia e Pneumologia (orale)
+DESCRIPTION:42528 CARDIOLOGIA\, NEFROLOGIA E PNEUMOLOGIA (CI)\nDocente: Nav
+ a Stefano\nTipo prova: Orale\nLista iscrizioni: aperta dal 12 gennaio 2027
+  al 20 gennaio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:pad.15 piano terra aula universitaria
+END:VEVENT
+BEGIN:VEVENT
+UID:5eb989be61a4fcfd878e527e4ec5fda705212499@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270225T090000
+DTEND;TZID=Europe/Rome:20270225T110000
+SUMMARY:Esame: Cardiologia\, Nefrologia e Pneumologia (orale)
+DESCRIPTION:42528 CARDIOLOGIA\, NEFROLOGIA E PNEUMOLOGIA (CI)\nDocente: Nav
+ a Stefano\nTipo prova: Orale\nLista iscrizioni: aperta dal 08 febbraio 202
+ 7 al 19 febbraio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:pad.15 piano terra aula universitaria
+END:VEVENT
+END:VCALENDAR

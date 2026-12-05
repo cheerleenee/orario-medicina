@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Gastroenterologia (Zagari Rocco Maurizio)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:72d5759b8f1c25d22e8735210dfef3355d4ba043@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T140000
+DTEND;TZID=Europe/Rome:20261217T160000
+SUMMARY:Esame: Gastroenterologia (orale)
+DESCRIPTION:03594 GASTROENTEROLOGIA\nDocente: Zagari Rocco Maurizio\nTipo p
+ rova: Orale\nLista iscrizioni: aperta dal 02 dicembre 2026 al 15 dicembre 
+ 2026\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Nuove Patologie
+END:VEVENT
+BEGIN:VEVENT
+UID:1b41e7185fd7b4ecc05563dba3b62f9152d00b56@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270114T140000
+DTEND;TZID=Europe/Rome:20270114T160000
+SUMMARY:Esame: Gastroenterologia (orale)
+DESCRIPTION:03594 GASTROENTEROLOGIA\nDocente: Zagari Rocco Maurizio\nTipo p
+ rova: Orale\nLista iscrizioni: aperta dal 30 dicembre 2026 al 12 gennaio 2
+ 027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Anatomia Patologica
+END:VEVENT
+BEGIN:VEVENT
+UID:bafb3b11fd388587ff0d0939fdeaa671a272ea08@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270204T140000
+DTEND;TZID=Europe/Rome:20270204T160000
+SUMMARY:Esame: Gastroenterologia (orale)
+DESCRIPTION:03594 GASTROENTEROLOGIA\nDocente: Zagari Rocco Maurizio\nTipo p
+ rova: Orale\nLista iscrizioni: aperta dal 20 gennaio 2027 al 02 febbraio 2
+ 027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna CLINICA MEDICA "vIOLA" PAD 11
+END:VEVENT
+BEGIN:VEVENT
+UID:1114671829c3f0299d876bbf45ede8f6c3edd413@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270225T140000
+DTEND;TZID=Europe/Rome:20270225T160000
+SUMMARY:Esame: Gastroenterologia (orale)
+DESCRIPTION:03594 GASTROENTEROLOGIA\nDocente: Zagari Rocco Maurizio\nTipo p
+ rova: Orale\nLista iscrizioni: aperta dal 10 febbraio 2027 al 23 febbraio 
+ 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Anatomia Patologica
+END:VEVENT
+BEGIN:VEVENT
+UID:dbcd30e57d366c4203928dbbd8f297753767639a@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270401T140000
+DTEND;TZID=Europe/Rome:20270401T160000
+SUMMARY:Esame: Gastroenterologia (orale)
+DESCRIPTION:03594 GASTROENTEROLOGIA\nDocente: Zagari Rocco Maurizio\nTipo p
+ rova: Orale\nLista iscrizioni: aperta dal 17 marzo 2027 al 30 marzo 2027\n
+ Iscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA PEDIATRIA
+END:VEVENT
+END:VCALENDAR

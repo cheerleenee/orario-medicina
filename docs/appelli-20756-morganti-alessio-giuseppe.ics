@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Diagnostica per Immagini e Radioterapia (Morganti Ale
+ ssio Giuseppe)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e0cad95e6296fe07f49ed88c01ba84c4f8074b40@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261218T133000
+DTEND;TZID=Europe/Rome:20261218T153000
+SUMMARY:Esame: Diagnostica per Immagini e Radioterapia (orale)
+DESCRIPTION:20756 DIAGNOSTICA PER IMMAGINI E RADIOTERAPIA\nDocente: Morgant
+ i Alessio Giuseppe\nTipo prova: Orale\nLista iscrizioni: aperta dal 10 dic
+ embre 2026 al 16 dicembre 2026\nIscrizione su AlmaEsami. Orario di fine in
+ dicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna "M.T. Chiantore"\, pad. 8\, S.Orsola-Malpighi
+END:VEVENT
+BEGIN:VEVENT
+UID:5d07676ff48056b8cefe95c242a1d2d69436b24a@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270210T130000
+DTEND;TZID=Europe/Rome:20270210T150000
+SUMMARY:Esame: Diagnostica per Immagini e Radioterapia (orale)
+DESCRIPTION:20756 DIAGNOSTICA PER IMMAGINI E RADIOTERAPIA\nDocente: Morgant
+ i Alessio Giuseppe\nTipo prova: Orale\nLista iscrizioni: aperta dal 01 feb
+ braio 2027 al 08 febbraio 2027\nIscrizione su AlmaEsami. Orario di fine in
+ dicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna "M.T. Chiantore"\, pad. 8\, S.Orsola-Malpighi
+END:VEVENT
+END:VCALENDAR

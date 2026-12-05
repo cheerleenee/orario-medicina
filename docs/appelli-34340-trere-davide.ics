@@ -1,0 +1,66 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Medicina di Laboratorio (Trere' Davide)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:693829f914faeda45e86a6bd37a4f08cf7db6bac@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T140000
+DTEND;TZID=Europe/Rome:20261217T160000
+SUMMARY:Esame: Medicina di Laboratorio (orale)
+DESCRIPTION:34340 MEDICINA DI LABORATORIO (C.I.)\nDocente: Trere' Davide\nT
+ ipo prova: Orale\nLista iscrizioni: aperta dal 01 dicembre 2026 al 15 dice
+ mbre 2026\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula Magna Clinica Medica "Viola"\, piano terra pad. 11\, S. Orsol
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:ec9e123aa702c0abfb26d7fea3bc994a5be3f728@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270217T140000
+DTEND;TZID=Europe/Rome:20270217T160000
+SUMMARY:Esame: Medicina di Laboratorio (orale)
+DESCRIPTION:34340 MEDICINA DI LABORATORIO (C.I.)\nDocente: Trere' Davide\nT
+ ipo prova: Orale\nLista iscrizioni: aperta dal 01 febbraio 2027 al 14 febb
+ raio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula Pisi\, piano terra pad. 11\, S. Orsola
+END:VEVENT
+BEGIN:VEVENT
+UID:5839fa8d0230bea188374032cfca092f8dfe2160@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270331T140000
+DTEND;TZID=Europe/Rome:20270331T160000
+SUMMARY:Esame: Medicina di Laboratorio (orale)
+DESCRIPTION:34340 MEDICINA DI LABORATORIO (C.I.)\nDocente: Trere' Davide\nT
+ ipo prova: Orale\nLista iscrizioni: aperta dal 15 marzo 2027 al 29 marzo 2
+ 027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula Barbara pad. 5 Nuove Patologie\, Policlinico S. Orsola
+END:VEVENT
+END:VCALENDAR

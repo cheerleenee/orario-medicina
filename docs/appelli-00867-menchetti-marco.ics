@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Psichiatria (Menchetti Marco)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:13a416a3d53d3f040ffa70adc5830a67ec717523@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T090000
+DTEND;TZID=Europe/Rome:20261217T110000
+SUMMARY:Esame: Psichiatria (orale)
+DESCRIPTION:00867 PSICHIATRIA\nDocente: Menchetti Marco\nTipo prova: Orale\
+ nLista iscrizioni: aperta dal 01 dicembre 2026 al 14 dicembre 2026\nIscriz
+ ione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Ferrari\, Via S. Isaia 90
+END:VEVENT
+BEGIN:VEVENT
+UID:b6a585e091d86a55468390c5f889044ec62aa664@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T120000
+DTEND;TZID=Europe/Rome:20261217T140000
+SUMMARY:Esame: Psichiatria (orale)
+DESCRIPTION:00867 PSICHIATRIA\nDocente: Menchetti Marco\nTipo prova: Orale\
+ nLista iscrizioni: aperta dal 01 dicembre 2026 al 14 dicembre 2026\nIscriz
+ ione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Ferrari\, Via S. Isaia 90
+END:VEVENT
+BEGIN:VEVENT
+UID:4cf5ed7b46be3c659b091183144e331c7a5613f8@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270121T090000
+DTEND;TZID=Europe/Rome:20270121T110000
+SUMMARY:Esame: Psichiatria (orale)
+DESCRIPTION:00867 PSICHIATRIA\nDocente: Menchetti Marco\nTipo prova: Orale\
+ nLista iscrizioni: aperta dal 06 gennaio 2027 al 18 gennaio 2027\nIscrizio
+ ne su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Brugia\, Via S. Isaia 90
+END:VEVENT
+BEGIN:VEVENT
+UID:7e8bb693425c3e6a27ca6f774e84d255307f7a68@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270121T103000
+DTEND;TZID=Europe/Rome:20270121T123000
+SUMMARY:Esame: Psichiatria (orale)
+DESCRIPTION:00867 PSICHIATRIA\nDocente: Menchetti Marco\nTipo prova: Orale\
+ nLista iscrizioni: aperta dal 06 gennaio 2027 al 18 gennaio 2027\nIscrizio
+ ne su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Brugia\, Via S. Isaia 90
+END:VEVENT
+BEGIN:VEVENT
+UID:2c040488ba8f776a2e0cb210ef89464e391338f4@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270121T120000
+DTEND;TZID=Europe/Rome:20270121T140000
+SUMMARY:Esame: Psichiatria (orale)
+DESCRIPTION:00867 PSICHIATRIA\nDocente: Menchetti Marco\nTipo prova: Orale\
+ nLista iscrizioni: aperta dal 06 gennaio 2027 al 18 gennaio 2027\nIscrizio
+ ne su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Brugia\, Via S. Isaia 90
+END:VEVENT
+BEGIN:VEVENT
+UID:ae5113a0c40c396eec8c958c57ae75df90f7a55c@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270225T090000
+DTEND;TZID=Europe/Rome:20270225T110000
+SUMMARY:Esame: Psichiatria (orale)
+DESCRIPTION:00867 PSICHIATRIA\nDocente: Menchetti Marco\nTipo prova: Orale\
+ nLista iscrizioni: aperta dal 10 febbraio 2027 al 22 febbraio 2027\nIscriz
+ ione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Ferrari\, Via S. Isaia 90
+END:VEVENT
+BEGIN:VEVENT
+UID:c89bf96b6bae50a3eabf3eb9ea42b06bdcb71ff6@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270401T090000
+DTEND;TZID=Europe/Rome:20270401T110000
+SUMMARY:Esame: Psichiatria (orale)
+DESCRIPTION:00867 PSICHIATRIA\nDocente: Menchetti Marco\nTipo prova: Orale\
+ nLista iscrizioni: aperta dal 17 marzo 2027 al 29 marzo 2027\nIscrizione s
+ u AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Ferrari\, Via S. Isaia 90
+END:VEVENT
+END:VCALENDAR

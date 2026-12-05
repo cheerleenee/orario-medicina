@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Clinica Medica (Piscaglia Fabio)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3785f521cae72f8fa0b9804f9154ed446dd337d4@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261218T140000
+DTEND;TZID=Europe/Rome:20261218T160000
+SUMMARY:Esame: Clinica Medica (orale)
+DESCRIPTION:03216 CLINICA MEDICA\nDocente: Piscaglia Fabio\nTipo prova: Ora
+ le\nLista iscrizioni: aperta dal 03 dicembre 2026 al 16 dicembre 2026\nIsc
+ rizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Clinica Medica "Viola"\, Via Massarenti 9 - pad 11
+END:VEVENT
+BEGIN:VEVENT
+UID:e9aba5ef53db20cf9a54ca3307c2795769705bad@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270112T140000
+DTEND;TZID=Europe/Rome:20270112T160000
+SUMMARY:Esame: Clinica Medica (orale)
+DESCRIPTION:03216 CLINICA MEDICA\nDocente: Piscaglia Fabio\nTipo prova: Ora
+ le\nLista iscrizioni: aperta dal 28 dicembre 2026 al 10 gennaio 2027\nIscr
+ izione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Barbara\, Via Massarenti 9 - Pad 5
+END:VEVENT
+BEGIN:VEVENT
+UID:bd2ede7a1f8fcdea3b7d0080c3736c621ab5b660@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270202T140000
+DTEND;TZID=Europe/Rome:20270202T160000
+SUMMARY:Esame: Clinica Medica (orale)
+DESCRIPTION:03216 CLINICA MEDICA\nDocente: Piscaglia Fabio\nTipo prova: Ora
+ le\nLista iscrizioni: aperta dal 18 gennaio 2027 al 31 gennaio 2027\nIscri
+ zione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula D'Addato\, Via Massarenti 9 - Pad 5
+END:VEVENT
+BEGIN:VEVENT
+UID:6baca73bf90688f124f838492c7a8996ac7f99a0@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270315T143000
+DTEND;TZID=Europe/Rome:20270315T163000
+SUMMARY:Esame: Clinica Medica (orale)
+DESCRIPTION:03216 CLINICA MEDICA\nDocente: Piscaglia Fabio\nTipo prova: Ora
+ le\nLista iscrizioni: aperta dal 28 febbraio 2027 al 13 marzo 2027\nIscriz
+ ione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Sfameni\, Via Massarenti 13 - pad 4
+END:VEVENT
+BEGIN:VEVENT
+UID:6443e159f85fbe0ef3f502200cc5929fabe63069@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270525T143000
+DTEND;TZID=Europe/Rome:20270525T163000
+SUMMARY:Esame: Clinica Medica (orale)
+DESCRIPTION:03216 CLINICA MEDICA\nDocente: Piscaglia Fabio\nTipo prova: Ora
+ le\nLista iscrizioni: aperta dal 10 maggio 2027 al 23 maggio 2027\nIscrizi
+ one su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Sfameni\, Via Massarenti 13 - pad 4
+END:VEVENT
+END:VCALENDAR

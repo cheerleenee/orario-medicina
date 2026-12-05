@@ -1,0 +1,147 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Malattie Infettive\, Dermatologia e Chirurgia Plastic
+ a (Pileri Alessandro)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2cb6595e1c0d30465927187f526ccc174c90e753@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T140000
+DTEND;TZID=Europe/Rome:20261217T160000
+SUMMARY:Esame: Malattie Infettive\, Dermatologia e Chirurgia Plastica (oral
+ e)
+DESCRIPTION:73809 MALATTIE INFETTIVE\, DERMATOLOGIA E CHIRURGIA PLASTICA (C
+ .I.)\nDocente: Pileri Alessandro\nTipo prova: Orale\nLista iscrizioni: ape
+ rta dal 23 novembre 2026 al 15 dicembre 2026\nNote: 1) L'esame si effettua
+  presso le aule comunicate per ogni appello inserito su Alma esami. 2) Si 
+ comunica che non saranno MAI accettati studenti che non siano in debito di
+  esame ad un appello esclusivamente riservato a loro. 3) Per gli studenti 
+ Erasmus\, a meno che nel loro piano di studi sia riportata la prova integr
+ ata come nel nostro Corso di Laurea\, possono iscriversi a Dermatologia e/
+ o Malattie Infettive\, ma separatamente e dovranno sostenere la prova oral
+ e una per la Dermatologia ed una per le Malattie Infettive. IMPORTANTE VER
+ BALIZZAZIONE Date le numerose richieste di chiarimenti segnaliamo alcuni d
+ ati relativi alla verbalizzazione degli esami. Gli esiti degli esami\, che
+  saranno svolti esclusivamente oralmente\, entro 7 gg dalla data dell’ap
+ pello saranno verbalizzati.\nIscrizione su AlmaEsami. Orario di fine indic
+ ativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Dermatologia - Pad. 29 Via Massarenti 1. Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:2842ffef3be9bf3d8ac1bc9f3a5dca59347187bd@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270113T090000
+DTEND;TZID=Europe/Rome:20270113T110000
+SUMMARY:Esame: Malattie Infettive\, Dermatologia e Chirurgia Plastica (oral
+ e)
+DESCRIPTION:73809 MALATTIE INFETTIVE\, DERMATOLOGIA E CHIRURGIA PLASTICA (C
+ .I.)\nDocente: Pileri Alessandro\nTipo prova: Orale\nLista iscrizioni: ape
+ rta dal 21 dicembre 2026 al 11 gennaio 2027\nNote: 1) L'esame si effettua 
+ presso le aule comunicate per ogni appello inserito su Alma esami. 2) Gli 
+ studenti iscrittisi con numero di iscrizione superiore a 120 si dovranno p
+ resentare\, presso la medesima sede alle 11. 3) Si comunica che non sarann
+ o MAI accettati studenti che non siano in debito di esame ad un appello es
+ clusivamente riservato a loro. IMPORTANTE VERBALIZZAZIONE Date le numerose
+  richieste di chiarimenti segnaliamo alcuni dati relativi alla verbalizzaz
+ ione degli esami. Gli esiti degli esami\, che saranno svolti esclusivament
+ e oralmente\, verranno pubblicati sul sito del docente per due giorni. Ent
+ ro 7 gg dalla data dell’appello saranno verbalizzati.\nIscrizione su Alm
+ aEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Dermatologia - pad. 29 - via Massarenti 1 - primo piano
+END:VEVENT
+BEGIN:VEVENT
+UID:2189d3b0e4adb5db20176b2c01f6a06cc02bc962@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270126T090000
+DTEND;TZID=Europe/Rome:20270126T110000
+SUMMARY:Esame: Malattie Infettive\, Dermatologia e Chirurgia Plastica (oral
+ e)
+DESCRIPTION:73809 MALATTIE INFETTIVE\, DERMATOLOGIA E CHIRURGIA PLASTICA (C
+ .I.)\nDocente: Pileri Alessandro\nTipo prova: Orale\nLista iscrizioni: ape
+ rta dal 14 gennaio 2027 al 24 gennaio 2027\nNote: 1) L'esame si effettua p
+ resso le aule comunicate per ogni appello inserito su Alma esami. 2) Gli s
+ tudenti iscrittisi con numero di iscrizione superiore a 120 si dovranno pr
+ esentare\, presso la medesima sede alle 11. 3) Si comunica che non saranno
+  MAI accettati studenti che non siano in debito di esame ad un appello esc
+ lusivamente riservato a loro. IMPORTANTE VERBALIZZAZIONE Date le numerose 
+ richieste di chiarimenti segnaliamo alcuni dati relativi alla verbalizzazi
+ one degli esami. Gli esiti degli esami\, che saranno svolti esclusivamente
+  oralmente\, verranno pubblicati sul sito del docente per due giorni. Entr
+ o 7 gg dalla data dell’appello saranno verbalizzati.\nIscrizione su Alma
+ Esami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula magna dermatologia - pad. 29 - via Massarenti 1\, primo piano
+END:VEVENT
+BEGIN:VEVENT
+UID:36eaf6c35e0fa93e2c7585cf359fce470cbf9e4f@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270216T090000
+DTEND;TZID=Europe/Rome:20270216T110000
+SUMMARY:Esame: Malattie Infettive\, Dermatologia e Chirurgia Plastica (oral
+ e)
+DESCRIPTION:73809 MALATTIE INFETTIVE\, DERMATOLOGIA E CHIRURGIA PLASTICA (C
+ .I.)\nDocente: Pileri Alessandro\nTipo prova: Orale\nLista iscrizioni: ape
+ rta dal 01 febbraio 2027 al 14 febbraio 2027\nNote: 1) L'esame si effettua
+  presso le aule comunicate per ogni appello inserito su Alma esami. 2) Gli
+  studenti iscrittisi con numero di iscrizione superiore a 120 si dovranno 
+ presentare\, presso la medesima sede alle 11. 3) Si comunica che non saran
+ no MAI accettati studenti che non siano in debito di esame ad un appello e
+ sclusivamente riservato a loro. IMPORTANTE VERBALIZZAZIONE Date le numeros
+ e richieste di chiarimenti segnaliamo alcuni dati relativi alla verbalizza
+ zione degli esami. Gli esiti degli esami\, che saranno svolti esclusivamen
+ te oralmente\, verranno pubblicati sul sito del docente per due giorni. En
+ tro 7 gg dalla data dell’appello saranno verbalizzati.\nIscrizione su Al
+ maEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna dermatologia pad. 29 - Via Massarenti 1 - primo piano
+END:VEVENT
+BEGIN:VEVENT
+UID:548a55fe71319c49c34acb089b99f8994b12261e@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270331T090000
+DTEND;TZID=Europe/Rome:20270331T110000
+SUMMARY:Esame: Malattie Infettive\, Dermatologia e Chirurgia Plastica (oral
+ e)
+DESCRIPTION:73809 MALATTIE INFETTIVE\, DERMATOLOGIA E CHIRURGIA PLASTICA (C
+ .I.)\nDocente: Pileri Alessandro\nTipo prova: Orale\nLista iscrizioni: ape
+ rta dal 02 marzo 2027 al 29 marzo 2027\nNote: 1) L'esame si effettua press
+ o le aule comunicate per ogni appello inserito su Alma esami. 2) Gli stude
+ nti iscrittisi con numero di iscrizione superiore a 120 si dovranno presen
+ tare\, presso la medesima sede alle 11. 3) Si comunica che non saranno MAI
+  accettati studenti che non siano in debito di esame ad un appello esclusi
+ vamente riservato a loro. IMPORTANTE VERBALIZZAZIONE Date le numerose rich
+ ieste di chiarimenti segnaliamo alcuni dati relativi alla verbalizzazione 
+ degli esami. Gli esiti degli esami\, che saranno svolti esclusivamente ora
+ lmente\, verranno pubblicati sul sito del docente per due giorni. Entro 7 
+ gg dalla data dell’appello saranno verbalizzati.\nIscrizione su AlmaEsam
+ i. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula magna dermatologia - pad. 29 via Massarenti 1 - piano primo
+END:VEVENT
+END:VCALENDAR

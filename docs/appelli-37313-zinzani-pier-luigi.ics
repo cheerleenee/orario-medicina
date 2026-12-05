@@ -1,0 +1,116 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Ematologia\, Immunologia Clinica\, Reumatologia (Zinz
+ ani Pier Luigi)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:95d33779e3fb464976f70b967b831dcd9586b651@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T140000
+DTEND;TZID=Europe/Rome:20261217T160000
+SUMMARY:Esame: Ematologia\, Immunologia Clinica\, Reumatologia (scritto)
+DESCRIPTION:37313 EMATOLOGIA\, IMMUNOLOGIA CLINICA\, REUMATOLOGIA (C.I.)\nD
+ ocente: Zinzani Pier Luigi\nTipo prova: Scritto\nLista iscrizioni: aperta 
+ dal 30 novembre 2026 al 14 dicembre 2026\nNote: Scritto in presenza. Appel
+ lo riservato agli studenti ERASMUS. Chi si iscrive e decide di non sostene
+ re l'esame è pregato di CANCELLARE la propria iscrizione.\nIscrizione su 
+ AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Chiantore pad . 8
+END:VEVENT
+BEGIN:VEVENT
+UID:95d33779e3fb464976f70b967b831dcd9586b651@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T140000
+DTEND;TZID=Europe/Rome:20261217T160000
+SUMMARY:Esame: Ematologia\, Immunologia Clinica\, Reumatologia (scritto)
+DESCRIPTION:37313 EMATOLOGIA\, IMMUNOLOGIA CLINICA\, REUMATOLOGIA (C.I.)\nD
+ ocente: Zinzani Pier Luigi\nTipo prova: Scritto\nLista iscrizioni: aperta 
+ dal 30 novembre 2026 al 14 dicembre 2026\nNote: Scritto in presenza. Appel
+ lo per gli studenti in debito d'esame. Chi si iscrive e decide di non sost
+ enere l'esame è pregato di CANCELLARE la propria iscrizione.\nIscrizione 
+ su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:EICR C.I. Aula Chiantore
+END:VEVENT
+BEGIN:VEVENT
+UID:aa9111334c9433ef508ee6a90b5b668c06164644@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270121T140000
+DTEND;TZID=Europe/Rome:20270121T160000
+SUMMARY:Esame: Ematologia\, Immunologia Clinica\, Reumatologia (scritto)
+DESCRIPTION:37313 EMATOLOGIA\, IMMUNOLOGIA CLINICA\, REUMATOLOGIA (C.I.)\nD
+ ocente: Zinzani Pier Luigi\nTipo prova: Scritto\nLista iscrizioni: aperta 
+ dal 05 gennaio 2027 al 18 gennaio 2027\nNote: Scritto in presenza. Chi si 
+ iscrive e decide di non sostenere l'esame è pregato di CANCELLARE la prop
+ ria iscrizione.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:EICR C.I. Aula Magna Nuove Patologie Pad.5
+END:VEVENT
+BEGIN:VEVENT
+UID:3062ec3a25411ce77f51c89eed922245f4e2487f@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270205T140000
+DTEND;TZID=Europe/Rome:20270205T160000
+SUMMARY:Esame: Ematologia\, Immunologia Clinica\, Reumatologia (scritto)
+DESCRIPTION:37313 EMATOLOGIA\, IMMUNOLOGIA CLINICA\, REUMATOLOGIA (C.I.)\nD
+ ocente: Zinzani Pier Luigi\nTipo prova: Scritto\nLista iscrizioni: aperta 
+ dal 19 gennaio 2027 al 01 febbraio 2027\nNote: Scritto in presenza. Chi si
+  iscrive e decide di non sostenere l'esame è pregato di CANCELLARE la pro
+ pria iscrizione.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:EICR C.I. Aula Chiantore Pad.8
+END:VEVENT
+BEGIN:VEVENT
+UID:f7619dca04ee4c1d2e992bf32cf13dbf52a8f48a@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270218T140000
+DTEND;TZID=Europe/Rome:20270218T160000
+SUMMARY:Esame: Ematologia\, Immunologia Clinica\, Reumatologia (scritto)
+DESCRIPTION:37313 EMATOLOGIA\, IMMUNOLOGIA CLINICA\, REUMATOLOGIA (C.I.)\nD
+ ocente: Zinzani Pier Luigi\nTipo prova: Scritto\nLista iscrizioni: aperta 
+ dal 01 febbraio 2027 al 15 febbraio 2027\nNote: Scritto in presenza. Chi s
+ i iscrive e decide di non sostenere l'esame è pregato di CANCELLARE la pr
+ opria iscrizione.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:EICR C.I. Aula Chiantore Pad.8
+END:VEVENT
+BEGIN:VEVENT
+UID:8ee029f6596aede151e23de01e64f80dd8893821@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270401T140000
+DTEND;TZID=Europe/Rome:20270401T160000
+SUMMARY:Esame: Ematologia\, Immunologia Clinica\, Reumatologia (scritto)
+DESCRIPTION:37313 EMATOLOGIA\, IMMUNOLOGIA CLINICA\, REUMATOLOGIA (C.I.)\nD
+ ocente: Zinzani Pier Luigi\nTipo prova: Scritto\nLista iscrizioni: aperta 
+ dal 15 marzo 2027 al 29 marzo 2027\nNote: Scritto in presenza. Chi si iscr
+ ive e decide di non sostenere l'esame è pregato di CANCELLARE la propria 
+ iscrizione.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:EICR C.I. Aula Magna Nuove Patologie Pad.5
+END:VEVENT
+END:VCALENDAR

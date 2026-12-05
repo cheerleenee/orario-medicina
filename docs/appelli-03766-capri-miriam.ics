@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Immunologia (Capri Miriam)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b125b03dbc5a27c2e9c3ae060278ff65ce0cf167@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261218T100000
+DTEND;TZID=Europe/Rome:20261218T120000
+SUMMARY:Esame: Immunologia (scritto)
+DESCRIPTION:03766 IMMUNOLOGIA\nDocente: Capri Miriam\nTipo prova: Scritto\n
+ Lista iscrizioni: aperta dal 03 dicembre 2026 al 16 dicembre 2026\nIscrizi
+ one su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA FISIOLOGIA- Istituto di Fisiologia Piazza Porta San Don
+ ato
+END:VEVENT
+BEGIN:VEVENT
+UID:4a2691d4e38654981e996b6a9402c0b373f80a43@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270122T100000
+DTEND;TZID=Europe/Rome:20270122T120000
+SUMMARY:Esame: Immunologia (scritto)
+DESCRIPTION:03766 IMMUNOLOGIA\nDocente: Capri Miriam\nTipo prova: Scritto\n
+ Lista iscrizioni: aperta dal 07 gennaio 2027 al 20 gennaio 2027\nIscrizion
+ e su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna -Via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:bd5a174de0b7462f90cd18a9e1b872496bbb66fe@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270216T100000
+DTEND;TZID=Europe/Rome:20270216T120000
+SUMMARY:Esame: Immunologia (scritto)
+DESCRIPTION:03766 IMMUNOLOGIA\nDocente: Capri Miriam\nTipo prova: Scritto\n
+ Lista iscrizioni: aperta dal 01 febbraio 2027 al 14 febbraio 2027\nIscrizi
+ one su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna -Via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:53f6eb309909ee4ff661aadb49e0473145689a68@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270401T100000
+DTEND;TZID=Europe/Rome:20270401T120000
+SUMMARY:Esame: Immunologia (scritto)
+DESCRIPTION:03766 IMMUNOLOGIA\nDocente: Capri Miriam\nTipo prova: Scritto\n
+ Lista iscrizioni: aperta dal 12 febbraio 2027 al 29 marzo 2027\nIscrizione
+  su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna -Via San Giacomo 14
+END:VEVENT
+END:VCALENDAR

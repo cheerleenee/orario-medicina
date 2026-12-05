@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Fisiologia (Berteotti Chiara)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:5058a3531a7bf1ea15f9657238e7d587f0db1ce7@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T140000
+DTEND;TZID=Europe/Rome:20261217T160000
+SUMMARY:Esame: Fisiologia (scritto)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Berteotti Chiara\nTipo prova:
+  Scritto\nLista iscrizioni: aperta dal 02 dicembre 2026 al 15 dicembre 202
+ 6\nComponente: 12939 - FISIOLOGIA CELLULARE\nIscrizione su AlmaEsami. Orar
+ io di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA INFORMATICA ZOOLOGIA Accesso da via Selmi\, 3
+END:VEVENT
+BEGIN:VEVENT
+UID:b70bb111ad22c0961e717b0a04444f60c60e1459@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T150000
+DTEND;TZID=Europe/Rome:20261217T170000
+SUMMARY:Esame: Fisiologia (scritto)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Berteotti Chiara\nTipo prova:
+  Scritto\nLista iscrizioni: aperta dal 02 dicembre 2026 al 15 dicembre 202
+ 6\nComponente: 12939 - FISIOLOGIA CELLULARE\nIscrizione su AlmaEsami. Orar
+ io di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA INFORMATICA ZOOLOGIA Accesso da via Selmi\, 3
+END:VEVENT
+BEGIN:VEVENT
+UID:c447c2b688f0759d8e56f316874b918bdea3d65e@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T160000
+DTEND;TZID=Europe/Rome:20261217T180000
+SUMMARY:Esame: Fisiologia (scritto)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Berteotti Chiara\nTipo prova:
+  Scritto\nLista iscrizioni: aperta dal 02 dicembre 2026 al 15 dicembre 202
+ 6\nComponente: 12939 - FISIOLOGIA CELLULARE\nIscrizione su AlmaEsami. Orar
+ io di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA INFORMATICA ZOOLOGIA Accesso da via Selmi\, 3
+END:VEVENT
+BEGIN:VEVENT
+UID:b6e34104de0b128258507538050205f3abed852e@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T170000
+DTEND;TZID=Europe/Rome:20261217T190000
+SUMMARY:Esame: Fisiologia (scritto)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Berteotti Chiara\nTipo prova:
+  Scritto\nLista iscrizioni: aperta dal 02 dicembre 2026 al 15 dicembre 202
+ 6\nComponente: 12939 - FISIOLOGIA CELLULARE\nIscrizione su AlmaEsami. Orar
+ io di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA INFORMATICA ZOOLOGIA Accesso da via Selmi\, 3
+END:VEVENT
+END:VCALENDAR

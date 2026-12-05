@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Anatomia (Fiume Roberta)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7eee6ca649ad199e01d56c8d857eb24239e6d60a@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T083000
+DTEND;TZID=Europe/Rome:20261217T103000
+SUMMARY:Esame: Anatomia (orale)
+DESCRIPTION:37213 ANATOMIA (C.I.)\nDocente: Fiume Roberta\nTipo prova: Oral
+ e\nLista iscrizioni: aperta dal 13 novembre 2026 al 15 dicembre 2026\nNote
+ : l'esame si svolgerà in parte il giovedi 17 e in parte venerdi 18\nIscri
+ zione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Sez. anatomia umana\, via Irnerio n48\, aula C
+END:VEVENT
+BEGIN:VEVENT
+UID:2b175161a29cb48812e2e94baab91d1da778eee3@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261218T083000
+DTEND;TZID=Europe/Rome:20261218T103000
+SUMMARY:Esame: Anatomia (orale)
+DESCRIPTION:37213 ANATOMIA (C.I.)\nDocente: Fiume Roberta\nTipo prova: Oral
+ e\nLista iscrizioni: aperta dal 13 ottobre 2026 al 16 dicembre 2026\nIscri
+ zione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Sez. anatomia umana\, via Irnerio n48\, aula C
+END:VEVENT
+END:VCALENDAR

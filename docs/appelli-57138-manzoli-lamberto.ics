@@ -1,0 +1,101 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Igiene Generale e Applicata (Manzoli Lamberto)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e693e81c589cb801b629494705978caa7420dc18@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261221T110000
+DTEND;TZID=Europe/Rome:20261221T130000
+SUMMARY:Esame: Igiene Generale e Applicata (orale)
+DESCRIPTION:57138 IGIENE GENERALE E APPLICATA\nDocente: Manzoli Lamberto\nT
+ ipo prova: Orale\nLista iscrizioni: aperta dal 16 ottobre 2026 al 16 dicem
+ bre 2026\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Istituto di Igiene\, via San Giacomo 12
+END:VEVENT
+BEGIN:VEVENT
+UID:1ab5f07091263a083d46d8f18beb2ba34080c68f@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270209T110000
+DTEND;TZID=Europe/Rome:20270209T130000
+SUMMARY:Esame: Igiene Generale e Applicata (orale)
+DESCRIPTION:57138 IGIENE GENERALE E APPLICATA\nDocente: Manzoli Lamberto\nT
+ ipo prova: Orale\nLista iscrizioni: aperta dal 16 ottobre 2026 al 04 febbr
+ aio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Istituto di Igiene\, via San Giacomo 12
+END:VEVENT
+BEGIN:VEVENT
+UID:3883daf1ca4b009cdeec12664c5ebfc735aec2fb@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270210T110000
+DTEND;TZID=Europe/Rome:20270210T130000
+SUMMARY:Esame: Igiene Generale e Applicata (orale)
+DESCRIPTION:57138 IGIENE GENERALE E APPLICATA\nDocente: Manzoli Lamberto\nT
+ ipo prova: Orale\nLista iscrizioni: aperta dal 16 ottobre 2026 al 04 febbr
+ aio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Istituto di Igiene\, via San Giacomo 12
+END:VEVENT
+BEGIN:VEVENT
+UID:63eb3dab2b19809ffe64f3d401e1544008fe2684@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270223T110000
+DTEND;TZID=Europe/Rome:20270223T130000
+SUMMARY:Esame: Igiene Generale e Applicata (orale)
+DESCRIPTION:57138 IGIENE GENERALE E APPLICATA\nDocente: Manzoli Lamberto\nT
+ ipo prova: Orale\nLista iscrizioni: aperta dal 16 ottobre 2026 al 18 febbr
+ aio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Istituto di Igiene\, via San Giacomo 12
+END:VEVENT
+BEGIN:VEVENT
+UID:a202b4161ef4219130d43d4eb27f34b3bb87d15c@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270224T110000
+DTEND;TZID=Europe/Rome:20270224T130000
+SUMMARY:Esame: Igiene Generale e Applicata (orale)
+DESCRIPTION:57138 IGIENE GENERALE E APPLICATA\nDocente: Manzoli Lamberto\nT
+ ipo prova: Orale\nLista iscrizioni: aperta dal 16 ottobre 2026 al 18 febbr
+ aio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Istituto di Igiene\, via San Giacomo 12
+END:VEVENT
+BEGIN:VEVENT
+UID:a0f69d2cc4bed88255e9648e7c6689c42fa62aad@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270226T100000
+DTEND;TZID=Europe/Rome:20270226T120000
+SUMMARY:Esame: Igiene Generale e Applicata (scritto)
+DESCRIPTION:57138 IGIENE GENERALE E APPLICATA\nDocente: Manzoli Lamberto\nT
+ ipo prova: Scritto\nLista iscrizioni: aperta dal 16 ottobre 2026 al 25 feb
+ braio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Non dovete venire in presenza\, è sufficiente iscriversi
+END:VEVENT
+END:VCALENDAR

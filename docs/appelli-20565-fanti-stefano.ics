@@ -1,0 +1,108 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Diagnostica per Immagini e Radioterapia (Fanti Stefan
+ o)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7a656144a268819d13933ea5670a51408dd4e4aa@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261210T113000
+DTEND;TZID=Europe/Rome:20261210T133000
+SUMMARY:Esame: Diagnostica per Immagini e Radioterapia (scritto)
+DESCRIPTION:20565 DIAGNOSTICA PER IMMAGINI E RADIOTERAPIA C.I.\nDocente: Fa
+ nti Stefano\nTipo prova: Scritto\nLista iscrizioni: aperta dal 10 novembre
+  2026 al 08 dicembre 2026\nIscrizione su AlmaEsami. Orario di fine indicat
+ ivo.
+CATEGORIES:Esame
+LOCATION:LAB INF SAN GIACOMO via san giacomo 9/2
+END:VEVENT
+BEGIN:VEVENT
+UID:06fddb7f6fafd5710610e772df84003404a4a7ec@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261210T123000
+DTEND;TZID=Europe/Rome:20261210T143000
+SUMMARY:Esame: Diagnostica per Immagini e Radioterapia (scritto)
+DESCRIPTION:20565 DIAGNOSTICA PER IMMAGINI E RADIOTERAPIA C.I.\nDocente: Fa
+ nti Stefano\nTipo prova: Scritto\nLista iscrizioni: aperta dal 10 novembre
+  2026 al 08 dicembre 2026\nIscrizione su AlmaEsami. Orario di fine indicat
+ ivo.
+CATEGORIES:Esame
+LOCATION:LAB INF SAN GIACOMO via san giacomo 9/2
+END:VEVENT
+BEGIN:VEVENT
+UID:de4b1ac3627fbd5a4718ff61984ebbec133b3045@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261218T133000
+DTEND;TZID=Europe/Rome:20261218T153000
+SUMMARY:Esame: Diagnostica per Immagini e Radioterapia (orale)
+DESCRIPTION:20565 DIAGNOSTICA PER IMMAGINI E RADIOTERAPIA C.I.\nDocente: Fa
+ nti Stefano\nTipo prova: Orale\nLista iscrizioni: aperta dal 10 dicembre 2
+ 026 al 16 dicembre 2026\nIscrizione su AlmaEsami. Orario di fine indicativ
+ o.
+CATEGORIES:Esame
+LOCATION:Aula Magna "M.T. Chiantore"\, pad. 8\, S.Orsola-Malpighi
+END:VEVENT
+BEGIN:VEVENT
+UID:ac76790b662383a2eec966d80dbc88ec3c192ef6@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270208T110000
+DTEND;TZID=Europe/Rome:20270208T130000
+SUMMARY:Esame: Diagnostica per Immagini e Radioterapia (scritto)
+DESCRIPTION:20565 DIAGNOSTICA PER IMMAGINI E RADIOTERAPIA C.I.\nDocente: Fa
+ nti Stefano\nTipo prova: Scritto\nLista iscrizioni: aperta dal 24 novembre
+  2026 al 06 febbraio 2027\nIscrizione su AlmaEsami. Orario di fine indicat
+ ivo.
+CATEGORIES:Esame
+LOCATION:LAB INF SAN GIACOMO via san giacomo 9/2
+END:VEVENT
+BEGIN:VEVENT
+UID:6b68975fd5f8591289076cd817b563af6d2bce4f@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270208T120000
+DTEND;TZID=Europe/Rome:20270208T140000
+SUMMARY:Esame: Diagnostica per Immagini e Radioterapia (scritto)
+DESCRIPTION:20565 DIAGNOSTICA PER IMMAGINI E RADIOTERAPIA C.I.\nDocente: Fa
+ nti Stefano\nTipo prova: Scritto\nLista iscrizioni: aperta dal 24 novembre
+  2026 al 06 febbraio 2027\nIscrizione su AlmaEsami. Orario di fine indicat
+ ivo.
+CATEGORIES:Esame
+LOCATION:LAB INF SAN GIACOMO via san giacomo 9/2
+END:VEVENT
+BEGIN:VEVENT
+UID:d9f4c0f6f39427770975a4f8f71250cb0079289c@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270210T130000
+DTEND;TZID=Europe/Rome:20270210T150000
+SUMMARY:Esame: Diagnostica per Immagini e Radioterapia (orale)
+DESCRIPTION:20565 DIAGNOSTICA PER IMMAGINI E RADIOTERAPIA C.I.\nDocente: Fa
+ nti Stefano\nTipo prova: Orale\nLista iscrizioni: aperta dal 01 febbraio 2
+ 027 al 08 febbraio 2027\nIscrizione su AlmaEsami. Orario di fine indicativ
+ o.
+CATEGORIES:Esame
+LOCATION:Aula Magna "M.T. Chiantore"\, pad. 8\, S.Orsola-Malpighi
+END:VEVENT
+END:VCALENDAR

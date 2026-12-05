@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Medicina Interna\, dell'Invecchiamento e di Comunita'
+  (Domenicali Marco)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:582489277553487956b220e38cec2261bb80f7a7@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T090000
+DTEND;TZID=Europe/Rome:20261217T110000
+SUMMARY:Esame: Medicina Interna\, dell'Invecchiamento e di Comunita' (orale
+ )
+DESCRIPTION:37341 MEDICINA INTERNA\, DELL'INVECCHIAMENTO E DI COMUNITA' (C.
+ I.)\nDocente: Domenicali Marco\nTipo prova: Orale\nLista iscrizioni: apert
+ a dal 02 dicembre 2026 al 15 dicembre 2026\nIscrizione su AlmaEsami. Orari
+ o di fine indicativo.
+CATEGORIES:Esame
+LOCATION:da definire
+END:VEVENT
+BEGIN:VEVENT
+UID:e5aed8c3ecbea7e16a6c1fd5bc24a2e7573c6e79@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270119T090000
+DTEND;TZID=Europe/Rome:20270119T110000
+SUMMARY:Esame: Medicina Interna\, dell'Invecchiamento e di Comunita' (orale
+ )
+DESCRIPTION:37341 MEDICINA INTERNA\, DELL'INVECCHIAMENTO E DI COMUNITA' (C.
+ I.)\nDocente: Domenicali Marco\nTipo prova: Orale\nLista iscrizioni: apert
+ a dal 04 gennaio 2027 al 17 gennaio 2027\nIscrizione su AlmaEsami. Orario 
+ di fine indicativo.
+CATEGORIES:Esame
+LOCATION:da definire
+END:VEVENT
+BEGIN:VEVENT
+UID:f32ab7e83cf85c8aae4ae100349fce354501997e@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270209T090000
+DTEND;TZID=Europe/Rome:20270209T110000
+SUMMARY:Esame: Medicina Interna\, dell'Invecchiamento e di Comunita' (orale
+ )
+DESCRIPTION:37341 MEDICINA INTERNA\, DELL'INVECCHIAMENTO E DI COMUNITA' (C.
+ I.)\nDocente: Domenicali Marco\nTipo prova: Orale\nLista iscrizioni: apert
+ a dal 25 gennaio 2027 al 07 febbraio 2027\nIscrizione su AlmaEsami. Orario
+  di fine indicativo.
+CATEGORIES:Esame
+LOCATION:da definire
+END:VEVENT
+END:VCALENDAR

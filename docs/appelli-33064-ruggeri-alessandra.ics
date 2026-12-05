@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Anatomia del Dolore Riferito (Ruggeri Alessandra)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4183736ac504f3a609b93eb2d24135a20b19c454@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261209T090000
+DTEND;TZID=Europe/Rome:20261209T110000
+SUMMARY:Esame: Anatomia del Dolore Riferito (orale)
+DESCRIPTION:33064 ANATOMIA DEL DOLORE RIFERITO\nDocente: Ruggeri Alessandra
+ \nTipo prova: Orale\nLista iscrizioni: aperta dal 24 novembre 2026 al 07 d
+ icembre 2026\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA DIBINEM - Anatomia Umana - via Irnerio 48 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:7b98540eec02b65a52d49efc657fe6f4646a4898@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270209T090000
+DTEND;TZID=Europe/Rome:20270209T110000
+SUMMARY:Esame: Anatomia del Dolore Riferito (orale)
+DESCRIPTION:33064 ANATOMIA DEL DOLORE RIFERITO\nDocente: Ruggeri Alessandra
+ \nTipo prova: Orale\nLista iscrizioni: aperta dal 25 gennaio 2027 al 07 fe
+ bbraio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA DIBINEM - Anatomia Umana - via Irnerio 48 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:ad5bc0c87e2f520f97dbd6936f4cd3f52b571327@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270223T090000
+DTEND;TZID=Europe/Rome:20270223T110000
+SUMMARY:Esame: Anatomia del Dolore Riferito (orale)
+DESCRIPTION:33064 ANATOMIA DEL DOLORE RIFERITO\nDocente: Ruggeri Alessandra
+ \nTipo prova: Orale\nLista iscrizioni: aperta dal 08 febbraio 2027 al 21 f
+ ebbraio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA DIBINEM - Anatomia Umana - via Irnerio 48 - Bologna
+END:VEVENT
+END:VCALENDAR

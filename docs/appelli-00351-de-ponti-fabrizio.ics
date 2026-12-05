@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Farmacologia (De Ponti Fabrizio)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c680b5c6c8eac8b94882b76cd7e13558671c3596@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261221T093000
+DTEND;TZID=Europe/Rome:20261221T113000
+SUMMARY:Esame: Farmacologia (orale)
+DESCRIPTION:00351 FARMACOLOGIA\nDocente: De Ponti Fabrizio\nTipo prova: Ora
+ le\nLista iscrizioni: aperta dal 01 dicembre 2026 al 14 dicembre 2026\nNot
+ e: Riservato a studenti del Canale A (cognome lettere A-K)\nIscrizione su 
+ AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula B Farmacologia\, via Irnerio 48
+END:VEVENT
+BEGIN:VEVENT
+UID:5119e23cf6df707c833ed8ea339ab210b6444936@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270118T093000
+DTEND;TZID=Europe/Rome:20270118T113000
+SUMMARY:Esame: Farmacologia (orale)
+DESCRIPTION:00351 FARMACOLOGIA\nDocente: De Ponti Fabrizio\nTipo prova: Ora
+ le\nLista iscrizioni: aperta dal 03 gennaio 2027 al 13 gennaio 2027\nNote:
+  Riservato a studenti del Canale A (cognome lettere A-K)\nIscrizione su Al
+ maEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula da confermare
+END:VEVENT
+BEGIN:VEVENT
+UID:922d29f85d640e9dab409161a270a9a95b48d2c4@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270222T093000
+DTEND;TZID=Europe/Rome:20270222T113000
+SUMMARY:Esame: Farmacologia (orale)
+DESCRIPTION:00351 FARMACOLOGIA\nDocente: De Ponti Fabrizio\nTipo prova: Ora
+ le\nLista iscrizioni: aperta dal 07 febbraio 2027 al 17 febbraio 2027\nNot
+ e: Riservato a studenti del Canale A (cognome lettere A-K)\nIscrizione su 
+ AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula da confermare
+END:VEVENT
+BEGIN:VEVENT
+UID:489657b22046f948d5a3e62e0f992dd14800aa51@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270331T093000
+DTEND;TZID=Europe/Rome:20270331T113000
+SUMMARY:Esame: Farmacologia (orale)
+DESCRIPTION:00351 FARMACOLOGIA\nDocente: De Ponti Fabrizio\nTipo prova: Ora
+ le\nLista iscrizioni: aperta dal 09 marzo 2027 al 24 marzo 2027\nNote: Ris
+ ervato a studenti del Canale A (cognome lettere A-K)\nIscrizione su AlmaEs
+ ami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula da confermare
+END:VEVENT
+END:VCALENDAR

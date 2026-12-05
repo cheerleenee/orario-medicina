@@ -1,0 +1,148 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Laboratorio di Patologia Generale (Bolognesi Andrea)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c88c64a769bd5dfba922f3410ec67882ca66e56b@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261218T090000
+DTEND;TZID=Europe/Rome:20261218T110000
+SUMMARY:Esame: Laboratorio di Patologia Generale (orale)
+DESCRIPTION:90316 LABORATORIO DI PATOLOGIA GENERALE\nDocente: Bolognesi And
+ rea\nTipo prova: Orale\nLista iscrizioni: aperta dal 03 dicembre 2026 al 1
+ 6 dicembre 2026\nNote: Esame orale consistente di due domande da parte di 
+ due diversi commissari\, di cui una con riconoscimento e descrizione di un
+  preparato microscopico.\nIscrizione su AlmaEsami. Orario di fine indicati
+ vo.
+CATEGORIES:Esame
+LOCATION:AULA L BELMELORO - Via Beniamino Andreatta\, 8 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:0343bfa8101473d8f2b7be843653e2da91439257@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270119T090000
+DTEND;TZID=Europe/Rome:20270119T110000
+SUMMARY:Esame: Laboratorio di Patologia Generale (orale)
+DESCRIPTION:90316 LABORATORIO DI PATOLOGIA GENERALE\nDocente: Bolognesi And
+ rea\nTipo prova: Orale\nLista iscrizioni: aperta dal 07 gennaio 2027 al 17
+  gennaio 2027\nNote: Esame orale consistente di due domande da parte di du
+ e diversi commissari\, di cui una con riconoscimento e descrizione di un p
+ reparato microscopico.\nIscrizione su AlmaEsami. Orario di fine indicativo
+ .
+CATEGORIES:Esame
+LOCATION:AULA MAGNA PATOLOGIA GENERALE (Aula 1) - Via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:76087705f51b7f03c75c31c5a089e34a428516ed@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270120T090000
+DTEND;TZID=Europe/Rome:20270120T110000
+SUMMARY:Esame: Laboratorio di Patologia Generale (orale)
+DESCRIPTION:90316 LABORATORIO DI PATOLOGIA GENERALE\nDocente: Bolognesi And
+ rea\nTipo prova: Orale\nLista iscrizioni: aperta dal 07 gennaio 2027 al 17
+  gennaio 2027\nNote: Esame orale consistente di due domande da parte di du
+ e diversi commissari\, di cui una con riconoscimento e descrizione di un p
+ reparato microscopico.\nIscrizione su AlmaEsami. Orario di fine indicativo
+ .
+CATEGORIES:Esame
+LOCATION:AULA A. RUFFINI - Accesso da Via Belmeloro 8/2
+END:VEVENT
+BEGIN:VEVENT
+UID:c5369432fd10da63a88b9bd754827ce3c36427d7@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270209T090000
+DTEND;TZID=Europe/Rome:20270209T110000
+SUMMARY:Esame: Laboratorio di Patologia Generale (orale)
+DESCRIPTION:90316 LABORATORIO DI PATOLOGIA GENERALE\nDocente: Bolognesi And
+ rea\nTipo prova: Orale\nLista iscrizioni: aperta dal 21 gennaio 2027 al 07
+  febbraio 2027\nNote: Esame orale consistente di due domande da parte di d
+ ue diversi commissari\, di cui una con riconoscimento e descrizione di un 
+ preparato microscopico.\nIscrizione su AlmaEsami. Orario di fine indicativ
+ o.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA PATOLOGIA GENERALE (Aula 1) - Via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:5c6b7da04e6fd7722432aa0a3a13f8a0c7f5c353@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270210T090000
+DTEND;TZID=Europe/Rome:20270210T110000
+SUMMARY:Esame: Laboratorio di Patologia Generale (orale)
+DESCRIPTION:90316 LABORATORIO DI PATOLOGIA GENERALE\nDocente: Bolognesi And
+ rea\nTipo prova: Orale\nLista iscrizioni: aperta dal 21 gennaio 2027 al 07
+  febbraio 2027\nNote: Esame orale consistente di due domande da parte di d
+ ue diversi commissari\, di cui una con riconoscimento e descrizione di un 
+ preparato microscopico.\nIscrizione su AlmaEsami. Orario di fine indicativ
+ o.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA PATOLOGIA GENERALE (Aula 1) - Via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:f10288ea593b32b2b65f42ca4cc45a4bd77cfefb@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270223T090000
+DTEND;TZID=Europe/Rome:20270223T110000
+SUMMARY:Esame: Laboratorio di Patologia Generale (orale)
+DESCRIPTION:90316 LABORATORIO DI PATOLOGIA GENERALE\nDocente: Bolognesi And
+ rea\nTipo prova: Orale\nLista iscrizioni: aperta dal 11 febbraio 2027 al 2
+ 1 febbraio 2027\nNote: Esame orale consistente di due domande da parte di 
+ due diversi commissari\, di cui una con riconoscimento e descrizione di un
+  preparato microscopico.\nIscrizione su AlmaEsami. Orario di fine indicati
+ vo.
+CATEGORIES:Esame
+LOCATION:AULA C FISIOLOGIA (accesso da Piazza di Porta S. Donato\, 2)
+END:VEVENT
+BEGIN:VEVENT
+UID:abe80fc4087ff618ababad4eeac36d3134e772ec@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270224T090000
+DTEND;TZID=Europe/Rome:20270224T110000
+SUMMARY:Esame: Laboratorio di Patologia Generale (orale)
+DESCRIPTION:90316 LABORATORIO DI PATOLOGIA GENERALE\nDocente: Bolognesi And
+ rea\nTipo prova: Orale\nLista iscrizioni: aperta dal 11 febbraio 2027 al 2
+ 1 febbraio 2027\nNote: Esame orale consistente di due domande da parte di 
+ due diversi commissari\, di cui una con riconoscimento e descrizione di un
+  preparato microscopico.\nIscrizione su AlmaEsami. Orario di fine indicati
+ vo.
+CATEGORIES:Esame
+LOCATION:AULA C FISIOLOGIA (accesso da Piazza di Porta S. Donato\, 2)
+END:VEVENT
+BEGIN:VEVENT
+UID:ee914764952a8146088b272cbeae4c78cb429449@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270401T090000
+DTEND;TZID=Europe/Rome:20270401T110000
+SUMMARY:Esame: Laboratorio di Patologia Generale (orale)
+DESCRIPTION:90316 LABORATORIO DI PATOLOGIA GENERALE\nDocente: Bolognesi And
+ rea\nTipo prova: Orale\nLista iscrizioni: aperta dal 26 febbraio 2027 al 3
+ 0 marzo 2027\nNote: Esame orale consistente di due domande da parte di due
+  diversi commissari\, di cui una con riconoscimento e descrizione di un pr
+ eparato microscopico.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA A. RUFFINI - Accesso da Via Belmeloro 8/2
+END:VEVENT
+END:VCALENDAR

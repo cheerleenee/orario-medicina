@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Medicina Interna\, dell'Invecchiamento e di Comunita'
+  (Forti Paola)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3d03a828cc1f1506d9be1b4d8db8dae9609b1e5c@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261221T143000
+DTEND;TZID=Europe/Rome:20261221T163000
+SUMMARY:Esame: Medicina Interna\, dell'Invecchiamento e di Comunita' (orale
+ )
+DESCRIPTION:37341 MEDICINA INTERNA\, DELL'INVECCHIAMENTO E DI COMUNITA' (C.
+ I.)\nDocente: Forti Paola\nTipo prova: Orale\nLista iscrizioni: aperta dal
+  06 dicembre 2026 al 19 dicembre 2026\nIscrizione su AlmaEsami. Orario di 
+ fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula D'Addato Pad. 5
+END:VEVENT
+BEGIN:VEVENT
+UID:c93c4305c09818d4a4d6c1833658d8250ccdd1b7@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270215T143000
+DTEND;TZID=Europe/Rome:20270215T163000
+SUMMARY:Esame: Medicina Interna\, dell'Invecchiamento e di Comunita' (orale
+ )
+DESCRIPTION:37341 MEDICINA INTERNA\, DELL'INVECCHIAMENTO E DI COMUNITA' (C.
+ I.)\nDocente: Forti Paola\nTipo prova: Orale\nLista iscrizioni: aperta dal
+  31 gennaio 2027 al 13 febbraio 2027\nIscrizione su AlmaEsami. Orario di f
+ ine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula D'Addato Pad. 5
+END:VEVENT
+BEGIN:VEVENT
+UID:f989a0350a4de4b74cef8ffb2dba8e378c916dc7@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270325T143000
+DTEND;TZID=Europe/Rome:20270325T163000
+SUMMARY:Esame: Medicina Interna\, dell'Invecchiamento e di Comunita' (orale
+ )
+DESCRIPTION:37341 MEDICINA INTERNA\, DELL'INVECCHIAMENTO E DI COMUNITA' (C.
+ I.)\nDocente: Forti Paola\nTipo prova: Orale\nLista iscrizioni: aperta dal
+  10 marzo 2027 al 23 marzo 2027\nIscrizione su AlmaEsami. Orario di fine i
+ ndicativo.
+CATEGORIES:Esame
+LOCATION:Aula D'Addato Pad. 5
+END:VEVENT
+END:VCALENDAR

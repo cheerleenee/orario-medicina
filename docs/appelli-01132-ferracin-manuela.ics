@@ -1,0 +1,83 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Patologia Molecolare (Ferracin Manuela)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d5892ca5629ddcafd65fa154c012b17dc5fb3198@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261218T090000
+DTEND;TZID=Europe/Rome:20261218T110000
+SUMMARY:Esame: Patologia Molecolare (orale)
+DESCRIPTION:01132 PATOLOGIA MOLECOLARE\nDocente: Ferracin Manuela\nTipo pro
+ va: Orale\nLista iscrizioni: aperta dal 01 settembre 2026 al 15 dicembre 2
+ 026\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA PATOLOGIA GENERALE - AULA 1\, via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:bcbf67cf12a1051f84abc823be99f97e101839c5@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270128T091500
+DTEND;TZID=Europe/Rome:20270128T111500
+SUMMARY:Esame: Patologia Molecolare (orale)
+DESCRIPTION:01132 PATOLOGIA MOLECOLARE\nDocente: Ferracin Manuela\nTipo pro
+ va: Orale\nLista iscrizioni: aperta dal 21 dicembre 2026 al 25 gennaio 202
+ 7\nNote: Per gli studenti del corso 6733 l'esame comprende i moduli di Gen
+ etica Medica\, Patologia Genetica e Oncologia Molecolare.\nIscrizione su A
+ lmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA PATOLOGIA GENERALE - AULA 1\, via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:5078782e63ba56d6df477123174961857d6b6623@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270218T091500
+DTEND;TZID=Europe/Rome:20270218T111500
+SUMMARY:Esame: Patologia Molecolare (orale)
+DESCRIPTION:01132 PATOLOGIA MOLECOLARE\nDocente: Ferracin Manuela\nTipo pro
+ va: Orale\nLista iscrizioni: aperta dal 21 dicembre 2026 al 15 febbraio 20
+ 27\nNote: Per gli studenti del corso 6733 l'esame comprende i moduli di Ge
+ netica Medica\, Patologia Genetica e Oncologia Molecolare\nIscrizione su A
+ lmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA PATOLOGIA GENERALE - AULA 1\, via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:bf6d343b94f2abbe41acc4ee434d9567f6a730a4@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270331T091500
+DTEND;TZID=Europe/Rome:20270331T111500
+SUMMARY:Esame: Patologia Molecolare (orale)
+DESCRIPTION:01132 PATOLOGIA MOLECOLARE\nDocente: Ferracin Manuela\nTipo pro
+ va: Orale\nLista iscrizioni: aperta dal 01 febbraio 2027 al 29 marzo 2027\
+ nNote: Per gli studenti del corso 6733 l'esame comprende i moduli di Genet
+ ica Medica\, Patologia Genetica e Oncologia Molecolare\nIscrizione su Alma
+ Esami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:LAB DID SPERIMENTALE - via San Giacomo 14\, Bologna
+END:VEVENT
+END:VCALENDAR

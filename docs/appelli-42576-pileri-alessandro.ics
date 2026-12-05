@@ -1,0 +1,142 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Malattie Infettive\, Dermatologia e Malattie Veneree 
+ (Pileri Alessandro)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c715695fba6a2bb45a7fecb16ed46c7cf202e222@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T140000
+DTEND;TZID=Europe/Rome:20261217T160000
+SUMMARY:Esame: Malattie Infettive\, Dermatologia e Malattie Veneree (orale)
+DESCRIPTION:42576 MALATTIE INFETTIVE\, DERMATOLOGIA E MALATTIE VENEREE (CI)
+ \nDocente: Pileri Alessandro\nTipo prova: Orale\nLista iscrizioni: aperta 
+ dal 23 novembre 2026 al 15 dicembre 2026\nNote: 1) L'esame si effettua pre
+ sso le aule comunicate per ogni appello inserito su Alma esami. 2) Si comu
+ nica che non saranno MAI accettati studenti che non siano in debito di esa
+ me ad un appello esclusivamente riservato a loro. 3) Per gli studenti Eras
+ mus\, a meno che nel loro piano di studi sia riportata la prova integrata 
+ come nel nostro Corso di Laurea\, possono iscriversi a Dermatologia e/o Ma
+ lattie Infettive\, ma separatamente e dovranno sostenere la prova orale un
+ a per la Dermatologia ed una per le Malattie Infettive. IMPORTANTE VERBALI
+ ZZAZIONE Date le numerose richieste di chiarimenti segnaliamo alcuni dati 
+ relativi alla verbalizzazione degli esami. Gli esiti degli esami\, che sar
+ anno svolti esclusivamente oralmente\, entro 7 gg dalla data dell’appell
+ o saranno verbalizzati.\nIscrizione su AlmaEsami. Orario di fine indicativ
+ o.
+CATEGORIES:Esame
+LOCATION:Aula Magna Dermatologia - Pad. 29 Via Massarenti 1. Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:8eb9ae8cc2198f0a19b8771f62a4cd50795208fc@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270113T090000
+DTEND;TZID=Europe/Rome:20270113T110000
+SUMMARY:Esame: Malattie Infettive\, Dermatologia e Malattie Veneree (orale)
+DESCRIPTION:42576 MALATTIE INFETTIVE\, DERMATOLOGIA E MALATTIE VENEREE (CI)
+ \nDocente: Pileri Alessandro\nTipo prova: Orale\nLista iscrizioni: aperta 
+ dal 21 dicembre 2026 al 11 gennaio 2027\nNote: 1) L'esame si effettua pres
+ so le aule comunicate per ogni appello inserito su Alma esami. 2) Gli stud
+ enti iscrittisi con numero di iscrizione superiore a 120 si dovranno prese
+ ntare\, presso la medesima sede alle 11. 3) Si comunica che non saranno MA
+ I accettati studenti che non siano in debito di esame ad un appello esclus
+ ivamente riservato a loro. IMPORTANTE VERBALIZZAZIONE Date le numerose ric
+ hieste di chiarimenti segnaliamo alcuni dati relativi alla verbalizzazione
+  degli esami. Gli esiti degli esami\, che saranno svolti esclusivamente or
+ almente\, verranno pubblicati sul sito del docente per due giorni. Entro 7
+  gg dalla data dell’appello saranno verbalizzati.\nIscrizione su AlmaEsa
+ mi. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Dermatologia - pad. 29 - via Massarenti 1 - primo piano
+END:VEVENT
+BEGIN:VEVENT
+UID:f97017d606695c62d3a65e036fc1033d34b324f3@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270126T090000
+DTEND;TZID=Europe/Rome:20270126T110000
+SUMMARY:Esame: Malattie Infettive\, Dermatologia e Malattie Veneree (orale)
+DESCRIPTION:42576 MALATTIE INFETTIVE\, DERMATOLOGIA E MALATTIE VENEREE (CI)
+ \nDocente: Pileri Alessandro\nTipo prova: Orale\nLista iscrizioni: aperta 
+ dal 14 gennaio 2027 al 24 gennaio 2027\nNote: 1) L'esame si effettua press
+ o le aule comunicate per ogni appello inserito su Alma esami. 2) Gli stude
+ nti iscrittisi con numero di iscrizione superiore a 120 si dovranno presen
+ tare\, presso la medesima sede alle 11. 3) Si comunica che non saranno MAI
+  accettati studenti che non siano in debito di esame ad un appello esclusi
+ vamente riservato a loro. IMPORTANTE VERBALIZZAZIONE Date le numerose rich
+ ieste di chiarimenti segnaliamo alcuni dati relativi alla verbalizzazione 
+ degli esami. Gli esiti degli esami\, che saranno svolti esclusivamente ora
+ lmente\, verranno pubblicati sul sito del docente per due giorni. Entro 7 
+ gg dalla data dell’appello saranno verbalizzati.\nIscrizione su AlmaEsam
+ i. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula magna dermatologia - pad. 29 - via Massarenti 1\, primo piano
+END:VEVENT
+BEGIN:VEVENT
+UID:3b04d6649b323fb04d4adb1af99e3277c16bc34e@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270216T090000
+DTEND;TZID=Europe/Rome:20270216T110000
+SUMMARY:Esame: Malattie Infettive\, Dermatologia e Malattie Veneree (orale)
+DESCRIPTION:42576 MALATTIE INFETTIVE\, DERMATOLOGIA E MALATTIE VENEREE (CI)
+ \nDocente: Pileri Alessandro\nTipo prova: Orale\nLista iscrizioni: aperta 
+ dal 01 febbraio 2027 al 14 febbraio 2027\nNote: 1) L'esame si effettua pre
+ sso le aule comunicate per ogni appello inserito su Alma esami. 2) Gli stu
+ denti iscrittisi con numero di iscrizione superiore a 120 si dovranno pres
+ entare\, presso la medesima sede alle 11. 3) Si comunica che non saranno M
+ AI accettati studenti che non siano in debito di esame ad un appello esclu
+ sivamente riservato a loro. IMPORTANTE VERBALIZZAZIONE Date le numerose ri
+ chieste di chiarimenti segnaliamo alcuni dati relativi alla verbalizzazion
+ e degli esami. Gli esiti degli esami\, che saranno svolti esclusivamente o
+ ralmente\, verranno pubblicati sul sito del docente per due giorni. Entro 
+ 7 gg dalla data dell’appello saranno verbalizzati.\nIscrizione su AlmaEs
+ ami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna dermatologia pad. 29 - Via Massarenti 1 - primo piano
+END:VEVENT
+BEGIN:VEVENT
+UID:1a5082f792c2e11c477d3a6c5d4d83da664933fa@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270331T090000
+DTEND;TZID=Europe/Rome:20270331T110000
+SUMMARY:Esame: Malattie Infettive\, Dermatologia e Malattie Veneree (orale)
+DESCRIPTION:42576 MALATTIE INFETTIVE\, DERMATOLOGIA E MALATTIE VENEREE (CI)
+ \nDocente: Pileri Alessandro\nTipo prova: Orale\nLista iscrizioni: aperta 
+ dal 02 marzo 2027 al 29 marzo 2027\nNote: 1) L'esame si effettua presso le
+  aule comunicate per ogni appello inserito su Alma esami. 2) Gli studenti 
+ iscrittisi con numero di iscrizione superiore a 120 si dovranno presentare
+ \, presso la medesima sede alle 11. 3) Si comunica che non saranno MAI acc
+ ettati studenti che non siano in debito di esame ad un appello esclusivame
+ nte riservato a loro. IMPORTANTE VERBALIZZAZIONE Date le numerose richiest
+ e di chiarimenti segnaliamo alcuni dati relativi alla verbalizzazione degl
+ i esami. Gli esiti degli esami\, che saranno svolti esclusivamente oralmen
+ te\, verranno pubblicati sul sito del docente per due giorni. Entro 7 gg d
+ alla data dell’appello saranno verbalizzati.\nIscrizione su AlmaEsami. O
+ rario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula magna dermatologia - pad. 29 via Massarenti 1 - piano primo
+END:VEVENT
+END:VCALENDAR

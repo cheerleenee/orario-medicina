@@ -1,0 +1,141 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Patologia Generale (Bolognesi Andrea)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2f23806e0a7c86ec16d9bdbbee4eff2ac6fd8cd1@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261218T090000
+DTEND;TZID=Europe/Rome:20261218T110000
+SUMMARY:Esame: Patologia Generale (orale)
+DESCRIPTION:14778 PATOLOGIA GENERALE (C.I.)\nDocente: Bolognesi Andrea\nTip
+ o prova: Orale\nLista iscrizioni: aperta dal 03 dicembre 2026 al 16 dicemb
+ re 2026\nNote: Esame orale consistente di due domande da parte di due dive
+ rsi commissari\, di cui una con riconoscimento e descrizione di un prepara
+ to microscopico.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA L BELMELORO - Via Beniamino Andreatta\, 8 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:6dc74e7e2989cdf362fb19f30def227a19a4c897@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270119T090000
+DTEND;TZID=Europe/Rome:20270119T110000
+SUMMARY:Esame: Patologia Generale (orale)
+DESCRIPTION:14778 PATOLOGIA GENERALE (C.I.)\nDocente: Bolognesi Andrea\nTip
+ o prova: Orale\nLista iscrizioni: aperta dal 07 gennaio 2027 al 17 gennaio
+  2027\nNote: Esame orale consistente di due domande da parte di due divers
+ i commissari\, di cui una con riconoscimento e descrizione di un preparato
+  microscopico.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA PATOLOGIA GENERALE (Aula 1) - Via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:b4feee33be626fa5784b532cad44fa7755ec8f82@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270120T090000
+DTEND;TZID=Europe/Rome:20270120T110000
+SUMMARY:Esame: Patologia Generale (orale)
+DESCRIPTION:14778 PATOLOGIA GENERALE (C.I.)\nDocente: Bolognesi Andrea\nTip
+ o prova: Orale\nLista iscrizioni: aperta dal 07 gennaio 2027 al 17 gennaio
+  2027\nNote: Esame orale consistente di due domande da parte di due divers
+ i commissari\, di cui una con riconoscimento e descrizione di un preparato
+  microscopico.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA A. RUFFINI - Accesso da Via Belmeloro 8/2
+END:VEVENT
+BEGIN:VEVENT
+UID:233a91ccb3a2c6d2da373aa938a9b37485503360@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270209T090000
+DTEND;TZID=Europe/Rome:20270209T110000
+SUMMARY:Esame: Patologia Generale (orale)
+DESCRIPTION:14778 PATOLOGIA GENERALE (C.I.)\nDocente: Bolognesi Andrea\nTip
+ o prova: Orale\nLista iscrizioni: aperta dal 21 gennaio 2027 al 07 febbrai
+ o 2027\nNote: Esame orale consistente di due domande da parte di due diver
+ si commissari\, di cui una con riconoscimento e descrizione di un preparat
+ o microscopico.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA PATOLOGIA GENERALE (Aula 1) - Via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:872b85ffdd0f56f409f81836bc7230fa94df2c8f@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270210T090000
+DTEND;TZID=Europe/Rome:20270210T110000
+SUMMARY:Esame: Patologia Generale (orale)
+DESCRIPTION:14778 PATOLOGIA GENERALE (C.I.)\nDocente: Bolognesi Andrea\nTip
+ o prova: Orale\nLista iscrizioni: aperta dal 21 gennaio 2027 al 07 febbrai
+ o 2027\nNote: Esame orale consistente di due domande da parte di due diver
+ si commissari\, di cui una con riconoscimento e descrizione di un preparat
+ o microscopico.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA PATOLOGIA GENERALE (Aula 1) - Via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:c0078caa725279f061656e1812178de57f1c976a@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270223T090000
+DTEND;TZID=Europe/Rome:20270223T110000
+SUMMARY:Esame: Patologia Generale (orale)
+DESCRIPTION:14778 PATOLOGIA GENERALE (C.I.)\nDocente: Bolognesi Andrea\nTip
+ o prova: Orale\nLista iscrizioni: aperta dal 11 febbraio 2027 al 21 febbra
+ io 2027\nNote: Esame orale consistente di due domande da parte di due dive
+ rsi commissari\, di cui una con riconoscimento e descrizione di un prepara
+ to microscopico.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA C FISIOLOGIA (accesso da Piazza di Porta S. Donato\, 2)
+END:VEVENT
+BEGIN:VEVENT
+UID:93725344800bd341f6d8a358b29790ded178fcbc@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270224T090000
+DTEND;TZID=Europe/Rome:20270224T110000
+SUMMARY:Esame: Patologia Generale (orale)
+DESCRIPTION:14778 PATOLOGIA GENERALE (C.I.)\nDocente: Bolognesi Andrea\nTip
+ o prova: Orale\nLista iscrizioni: aperta dal 11 febbraio 2027 al 21 febbra
+ io 2027\nNote: Esame orale consistente di due domande da parte di due dive
+ rsi commissari\, di cui una con riconoscimento e descrizione di un prepara
+ to microscopico.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA C FISIOLOGIA (accesso da Piazza di Porta S. Donato\, 2)
+END:VEVENT
+BEGIN:VEVENT
+UID:35ef5f2d8d4ae41b3f3a1d7bd83512d1a4418974@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270401T090000
+DTEND;TZID=Europe/Rome:20270401T110000
+SUMMARY:Esame: Patologia Generale (orale)
+DESCRIPTION:14778 PATOLOGIA GENERALE (C.I.)\nDocente: Bolognesi Andrea\nTip
+ o prova: Orale\nLista iscrizioni: aperta dal 26 febbraio 2027 al 30 marzo 
+ 2027\nNote: Esame orale consistente di due domande da parte di due diversi
+  commissari\, di cui una con riconoscimento e descrizione di un preparato 
+ microscopico.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA A. RUFFINI - Accesso da Via Belmeloro 8/2
+END:VEVENT
+END:VCALENDAR

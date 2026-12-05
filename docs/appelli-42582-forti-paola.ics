@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Medicina Interna e dell'Invecchiamento (Forti Paola)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a38a91e15c80edd5b54677c4413a2d76a20a24a2@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261221T143000
+DTEND;TZID=Europe/Rome:20261221T163000
+SUMMARY:Esame: Medicina Interna e dell'Invecchiamento (orale)
+DESCRIPTION:42582 MEDICINA INTERNA E DELL'INVECCHIAMENTO (CI)\nDocente: For
+ ti Paola\nTipo prova: Orale\nLista iscrizioni: aperta dal 06 dicembre 2026
+  al 19 dicembre 2026\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula D'Addato Pad. 5
+END:VEVENT
+BEGIN:VEVENT
+UID:b31fb4045a865d69becaf3a2e1abecdfaebe7c1c@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270215T143000
+DTEND;TZID=Europe/Rome:20270215T163000
+SUMMARY:Esame: Medicina Interna e dell'Invecchiamento (orale)
+DESCRIPTION:42582 MEDICINA INTERNA E DELL'INVECCHIAMENTO (CI)\nDocente: For
+ ti Paola\nTipo prova: Orale\nLista iscrizioni: aperta dal 31 gennaio 2027 
+ al 13 febbraio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula D'Addato Pad. 5
+END:VEVENT
+BEGIN:VEVENT
+UID:92fae2312278f0fd5fe8435459f7186dc813a80a@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270325T143000
+DTEND;TZID=Europe/Rome:20270325T163000
+SUMMARY:Esame: Medicina Interna e dell'Invecchiamento (orale)
+DESCRIPTION:42582 MEDICINA INTERNA E DELL'INVECCHIAMENTO (CI)\nDocente: For
+ ti Paola\nTipo prova: Orale\nLista iscrizioni: aperta dal 10 marzo 2027 al
+  23 marzo 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula D'Addato Pad. 5
+END:VEVENT
+END:VCALENDAR

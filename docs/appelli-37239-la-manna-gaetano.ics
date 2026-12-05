@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Malattie dell'Apparato Urinario (La Manna Gaetano)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d96e697e1353fcd219cb57fb1fd454de2f81399e@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261214T140000
+DTEND;TZID=Europe/Rome:20261214T160000
+SUMMARY:Esame: Malattie dell'Apparato Urinario (orale)
+DESCRIPTION:37239 MALATTIE DELL'APPARATO URINARIO (C.I.)\nDocente: La Manna
+  Gaetano\nTipo prova: Orale\nLista iscrizioni: aperta dal 01 dicembre 2026
+  al 10 dicembre 2026\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Corrado\, PAD 1\, via Pelagio Pelagi 9
+END:VEVENT
+BEGIN:VEVENT
+UID:75b43b5b2f274fc797a274138ec7be544188f648@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270118T140000
+DTEND;TZID=Europe/Rome:20270118T160000
+SUMMARY:Esame: Malattie dell'Apparato Urinario (orale)
+DESCRIPTION:37239 MALATTIE DELL'APPARATO URINARIO (C.I.)\nDocente: La Manna
+  Gaetano\nTipo prova: Orale\nLista iscrizioni: aperta dal 03 gennaio 2027 
+ al 14 gennaio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula nefrologia pad 15 piano terra
+END:VEVENT
+BEGIN:VEVENT
+UID:bc130558b1046428c782ffdab6a1ca08cd94026d@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270215T140000
+DTEND;TZID=Europe/Rome:20270215T160000
+SUMMARY:Esame: Malattie dell'Apparato Urinario (orale)
+DESCRIPTION:37239 MALATTIE DELL'APPARATO URINARIO (C.I.)\nDocente: La Manna
+  Gaetano\nTipo prova: Orale\nLista iscrizioni: aperta dal 31 gennaio 2027 
+ al 11 febbraio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula nefrologia pad 15 piano terra
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Oncologia Medica (Pantaleo Maria Abbondanza)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:80890b8e073eec96adcc9d2fa29c0d7a79673be0@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261216T090000
+DTEND;TZID=Europe/Rome:20261216T110000
+SUMMARY:Esame: Oncologia Medica (scritto)
+DESCRIPTION:04982 ONCOLOGIA MEDICA\nDocente: Pantaleo Maria Abbondanza\nTip
+ o prova: Scritto\nLista iscrizioni: aperta dal 02 dicembre 2026 al 10 dice
+ mbre 2026\nNote: Data di appello valido anche per gli studenti Erasmus e p
+ er gli studenti dei corsi precedenti. In caso di prove su singole discipli
+ ne o di corsi precedenti si prega di scrivere una mail a maria.pantaleo@un
+ ibo.it con oggetto: "richiesta per appello in data 16/12/2026"\nIscrizione
+  su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna\, in Via Irnerio 46
+END:VEVENT
+BEGIN:VEVENT
+UID:be178f74e58c401467f591842cf5a439e200fe93@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270128T090000
+DTEND;TZID=Europe/Rome:20270128T110000
+SUMMARY:Esame: Oncologia Medica (scritto)
+DESCRIPTION:04982 ONCOLOGIA MEDICA\nDocente: Pantaleo Maria Abbondanza\nTip
+ o prova: Scritto\nLista iscrizioni: aperta dal 13 gennaio 2027 al 21 genna
+ io 2027\nNote: Data di appello valido anche per gli studenti Erasmus e per
+  gli studenti dei corsi precedenti. In caso di prove su singole discipline
+  o di corsi precedenti si prega di scrivere una mail a maria.pantaleo@unib
+ o.it con oggetto: "richiesta per appello in data 28/01/2027"\nIscrizione s
+ u AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA ANATOMIA PATOLOGICA (100 posti\, 951 - Sant'Orsola - Pa
+ d. 18
+END:VEVENT
+BEGIN:VEVENT
+UID:18d96d24db92f5ab1769bab30aac2a56af746410@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270225T090000
+DTEND;TZID=Europe/Rome:20270225T110000
+SUMMARY:Esame: Oncologia Medica (scritto)
+DESCRIPTION:04982 ONCOLOGIA MEDICA\nDocente: Pantaleo Maria Abbondanza\nTip
+ o prova: Scritto\nLista iscrizioni: aperta dal 10 febbraio 2027 al 18 febb
+ raio 2027\nNote: Data di appello valido anche per gli studenti Erasmus e p
+ er gli studenti dei corsi precedenti. In caso di prove su singole discipli
+ ne o di corsi precedenti si prega di scrivere una mail a maria.pantaleo@un
+ ibo.it con oggetto: "richiesta per appello in data 25/02/2027"\nIscrizione
+  su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA ANATOMIA PATOLOGICA (100 posti\, 951 - Sant'Orsola - Pa
+ d. 18
+END:VEVENT
+END:VCALENDAR

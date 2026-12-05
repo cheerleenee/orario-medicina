@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Biochimica Metabolica e Molecolare (Baracca Alessandr
+ a)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:afa5437902c983ff391d4473469f04e1c8462b9d@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261215T150000
+DTEND;TZID=Europe/Rome:20261215T170000
+SUMMARY:Esame: Biochimica Metabolica e Molecolare - (orale)
+DESCRIPTION:55976 BIOCHIMICA METABOLICA E MOLECOLARE - C.I.\nDocente: Barac
+ ca Alessandra\nTipo prova: Orale\nLista iscrizioni: aperta dal 03 novembre
+  2026 al 13 dicembre 2026\nIscrizione su AlmaEsami. Orario di fine indicat
+ ivo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Biochimica-via Irnerio 48
+END:VEVENT
+BEGIN:VEVENT
+UID:e1628408535468f53d98a423bbcad126fcca300f@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270121T100000
+DTEND;TZID=Europe/Rome:20270121T120000
+SUMMARY:Esame: Biochimica Metabolica e Molecolare - (orale)
+DESCRIPTION:55976 BIOCHIMICA METABOLICA E MOLECOLARE - C.I.\nDocente: Barac
+ ca Alessandra\nTipo prova: Orale\nLista iscrizioni: aperta dal 06 gennaio 
+ 2027 al 19 gennaio 2027\nIscrizione su AlmaEsami. Orario di fine indicativ
+ o.
+CATEGORIES:Esame
+LOCATION:Aula Magna Biochimica\, viaIrnerio 48
+END:VEVENT
+BEGIN:VEVENT
+UID:54d2e133b288fc3dd9014e440e88ceda58cad430@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270209T100000
+DTEND;TZID=Europe/Rome:20270209T120000
+SUMMARY:Esame: Biochimica Metabolica e Molecolare - (orale)
+DESCRIPTION:55976 BIOCHIMICA METABOLICA E MOLECOLARE - C.I.\nDocente: Barac
+ ca Alessandra\nTipo prova: Orale\nLista iscrizioni: aperta dal 25 gennaio 
+ 2027 al 07 febbraio 2027\nIscrizione su AlmaEsami. Orario di fine indicati
+ vo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Biochimica\, viaIrnerio 48
+END:VEVENT
+BEGIN:VEVENT
+UID:576b9ba2789114859bd4dc7ec53ef89d7eea4482@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270225T100000
+DTEND;TZID=Europe/Rome:20270225T120000
+SUMMARY:Esame: Biochimica Metabolica e Molecolare - (orale)
+DESCRIPTION:55976 BIOCHIMICA METABOLICA E MOLECOLARE - C.I.\nDocente: Barac
+ ca Alessandra\nTipo prova: Orale\nLista iscrizioni: aperta dal 10 febbraio
+  2027 al 23 febbraio 2027\nIscrizione su AlmaEsami. Orario di fine indicat
+ ivo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Biochimica\, viaIrnerio 48
+END:VEVENT
+END:VCALENDAR

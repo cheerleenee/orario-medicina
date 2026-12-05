@@ -1,0 +1,140 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Dermatologia e Chirurgia Plastica (Pileri Alessandro)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c2a3145e3adfa65864c76d34682adedd7283be56@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T140000
+DTEND;TZID=Europe/Rome:20261217T160000
+SUMMARY:Esame: Dermatologia e Chirurgia Plastica (orale)
+DESCRIPTION:99187 DERMATOLOGIA E CHIRURGIA PLASTICA (C.I.)\nDocente: Pileri
+  Alessandro\nTipo prova: Orale\nLista iscrizioni: aperta dal 23 novembre 2
+ 026 al 15 dicembre 2026\nNote: 1) L'esame si effettua presso le aule comun
+ icate per ogni appello inserito su Alma esami. 2) Si comunica che non sara
+ nno MAI accettati studenti che non siano in debito di esame ad un appello 
+ esclusivamente riservato a loro. 3) Per gli studenti Erasmus\, a meno che 
+ nel loro piano di studi sia riportata la prova integrata come nel nostro C
+ orso di Laurea\, possono iscriversi a Dermatologia e/o Malattie Infettive\
+ , ma separatamente e dovranno sostenere la prova orale una per la Dermatol
+ ogia ed una per le Malattie Infettive. IMPORTANTE VERBALIZZAZIONE Date le 
+ numerose richieste di chiarimenti segnaliamo alcuni dati relativi alla ver
+ balizzazione degli esami. Gli esiti degli esami\, che saranno svolti esclu
+ sivamente oralmente\, entro 7 gg dalla data dell’appello saranno verbali
+ zzati.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Dermatologia - Pad. 29 Via Massarenti 1. Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:00db7fc23c3535f38a17fbe330e1974f13380629@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270113T090000
+DTEND;TZID=Europe/Rome:20270113T110000
+SUMMARY:Esame: Dermatologia e Chirurgia Plastica (orale)
+DESCRIPTION:99187 DERMATOLOGIA E CHIRURGIA PLASTICA (C.I.)\nDocente: Pileri
+  Alessandro\nTipo prova: Orale\nLista iscrizioni: aperta dal 21 dicembre 2
+ 026 al 11 gennaio 2027\nNote: 1) L'esame si effettua presso le aule comuni
+ cate per ogni appello inserito su Alma esami. 2) Gli studenti iscrittisi c
+ on numero di iscrizione superiore a 120 si dovranno presentare\, presso la
+  medesima sede alle 11. 3) Si comunica che non saranno MAI accettati stude
+ nti che non siano in debito di esame ad un appello esclusivamente riservat
+ o a loro. IMPORTANTE VERBALIZZAZIONE Date le numerose richieste di chiarim
+ enti segnaliamo alcuni dati relativi alla verbalizzazione degli esami. Gli
+  esiti degli esami\, che saranno svolti esclusivamente oralmente\, verrann
+ o pubblicati sul sito del docente per due giorni. Entro 7 gg dalla data de
+ ll’appello saranno verbalizzati.\nIscrizione su AlmaEsami. Orario di fin
+ e indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Dermatologia - pad. 29 - via Massarenti 1 - primo piano
+END:VEVENT
+BEGIN:VEVENT
+UID:3922776293445144ae36964b99b5d6ae5e6ada9c@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270126T090000
+DTEND;TZID=Europe/Rome:20270126T110000
+SUMMARY:Esame: Dermatologia e Chirurgia Plastica (orale)
+DESCRIPTION:99187 DERMATOLOGIA E CHIRURGIA PLASTICA (C.I.)\nDocente: Pileri
+  Alessandro\nTipo prova: Orale\nLista iscrizioni: aperta dal 14 gennaio 20
+ 27 al 24 gennaio 2027\nNote: 1) L'esame si effettua presso le aule comunic
+ ate per ogni appello inserito su Alma esami. 2) Gli studenti iscrittisi co
+ n numero di iscrizione superiore a 120 si dovranno presentare\, presso la 
+ medesima sede alle 11. 3) Si comunica che non saranno MAI accettati studen
+ ti che non siano in debito di esame ad un appello esclusivamente riservato
+  a loro. IMPORTANTE VERBALIZZAZIONE Date le numerose richieste di chiarime
+ nti segnaliamo alcuni dati relativi alla verbalizzazione degli esami. Gli 
+ esiti degli esami\, che saranno svolti esclusivamente oralmente\, verranno
+  pubblicati sul sito del docente per due giorni. Entro 7 gg dalla data del
+ l’appello saranno verbalizzati.\nIscrizione su AlmaEsami. Orario di fine
+  indicativo.
+CATEGORIES:Esame
+LOCATION:aula magna dermatologia - pad. 29 - via Massarenti 1\, primo piano
+END:VEVENT
+BEGIN:VEVENT
+UID:76bf2cc027fe47e7b5331dd2635aecfff631a783@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270216T090000
+DTEND;TZID=Europe/Rome:20270216T110000
+SUMMARY:Esame: Dermatologia e Chirurgia Plastica (orale)
+DESCRIPTION:99187 DERMATOLOGIA E CHIRURGIA PLASTICA (C.I.)\nDocente: Pileri
+  Alessandro\nTipo prova: Orale\nLista iscrizioni: aperta dal 01 febbraio 2
+ 027 al 14 febbraio 2027\nNote: 1) L'esame si effettua presso le aule comun
+ icate per ogni appello inserito su Alma esami. 2) Gli studenti iscrittisi 
+ con numero di iscrizione superiore a 120 si dovranno presentare\, presso l
+ a medesima sede alle 11. 3) Si comunica che non saranno MAI accettati stud
+ enti che non siano in debito di esame ad un appello esclusivamente riserva
+ to a loro. IMPORTANTE VERBALIZZAZIONE Date le numerose richieste di chiari
+ menti segnaliamo alcuni dati relativi alla verbalizzazione degli esami. Gl
+ i esiti degli esami\, che saranno svolti esclusivamente oralmente\, verran
+ no pubblicati sul sito del docente per due giorni. Entro 7 gg dalla data d
+ ell’appello saranno verbalizzati.\nIscrizione su AlmaEsami. Orario di fi
+ ne indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna dermatologia pad. 29 - Via Massarenti 1 - primo piano
+END:VEVENT
+BEGIN:VEVENT
+UID:e14d21ae29d46a144a50aec2019fe92a356fe0c7@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270331T090000
+DTEND;TZID=Europe/Rome:20270331T110000
+SUMMARY:Esame: Dermatologia e Chirurgia Plastica (orale)
+DESCRIPTION:99187 DERMATOLOGIA E CHIRURGIA PLASTICA (C.I.)\nDocente: Pileri
+  Alessandro\nTipo prova: Orale\nLista iscrizioni: aperta dal 02 marzo 2027
+  al 29 marzo 2027\nNote: 1) L'esame si effettua presso le aule comunicate 
+ per ogni appello inserito su Alma esami. 2) Gli studenti iscrittisi con nu
+ mero di iscrizione superiore a 120 si dovranno presentare\, presso la mede
+ sima sede alle 11. 3) Si comunica che non saranno MAI accettati studenti c
+ he non siano in debito di esame ad un appello esclusivamente riservato a l
+ oro. IMPORTANTE VERBALIZZAZIONE Date le numerose richieste di chiarimenti 
+ segnaliamo alcuni dati relativi alla verbalizzazione degli esami. Gli esit
+ i degli esami\, che saranno svolti esclusivamente oralmente\, verranno pub
+ blicati sul sito del docente per due giorni. Entro 7 gg dalla data dell’
+ appello saranno verbalizzati.\nIscrizione su AlmaEsami. Orario di fine ind
+ icativo.
+CATEGORIES:Esame
+LOCATION:Aula magna dermatologia - pad. 29 via Massarenti 1 - piano primo
+END:VEVENT
+END:VCALENDAR

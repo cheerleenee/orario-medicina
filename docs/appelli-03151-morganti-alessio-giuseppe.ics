@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Radioterapia (Morganti Alessio Giuseppe)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b22208b79f5f873af110b8e414be3f5daeb9fec4@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261218T133000
+DTEND;TZID=Europe/Rome:20261218T153000
+SUMMARY:Esame: Radioterapia (orale)
+DESCRIPTION:03151 RADIOTERAPIA\nDocente: Morganti Alessio Giuseppe\nTipo pr
+ ova: Orale\nLista iscrizioni: aperta dal 10 dicembre 2026 al 16 dicembre 2
+ 026\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna "M.T. Chiantore"\, pad. 8\, S.Orsola-Malpighi
+END:VEVENT
+BEGIN:VEVENT
+UID:b90e9d132815fb84cae2aaf15ef647766d16857d@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270210T130000
+DTEND;TZID=Europe/Rome:20270210T150000
+SUMMARY:Esame: Radioterapia (orale)
+DESCRIPTION:03151 RADIOTERAPIA\nDocente: Morganti Alessio Giuseppe\nTipo pr
+ ova: Orale\nLista iscrizioni: aperta dal 01 febbraio 2027 al 08 febbraio 2
+ 027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna "M.T. Chiantore"\, pad. 8\, S.Orsola-Malpighi
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,85 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Metodologia Clinica e Sistematica Medico-chirurgica (
+ Trere' Davide)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:da945c63bc6a889ae124e7cce93cc80c374c8767@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T140000
+DTEND;TZID=Europe/Rome:20261217T160000
+SUMMARY:Esame: Metodologia Clinica e Sistematica Medico-chirurgica (orale)
+DESCRIPTION:37222 METODOLOGIA CLINICA E SISTEMATICA MEDICO-CHIRURGICA (C.I.
+ )\nDocente: Trere' Davide\nTipo prova: Orale\nLista iscrizioni: aperta dal
+  02 dicembre 2026 al 15 dicembre 2026\nIscrizione su AlmaEsami. Orario di 
+ fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula Magna Clinica Medica "Viola"\, piano terra pad. 11\, S. Orsol
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:61c1814d0e69c8af88429fb7a32c489149c9b35e@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270120T140000
+DTEND;TZID=Europe/Rome:20270120T160000
+SUMMARY:Esame: Metodologia Clinica e Sistematica Medico-chirurgica (orale)
+DESCRIPTION:37222 METODOLOGIA CLINICA E SISTEMATICA MEDICO-CHIRURGICA (C.I.
+ )\nDocente: Trere' Davide\nTipo prova: Orale\nLista iscrizioni: aperta dal
+  04 gennaio 2027 al 17 gennaio 2027\nIscrizione su AlmaEsami. Orario di fi
+ ne indicativo.
+CATEGORIES:Esame
+LOCATION:aula Magna Clinica Medica "Viola"\, piano terra pad. 11\, S. Orsol
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:63a95475d55f6e86296e2d4d6bf7962801371e54@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270217T140000
+DTEND;TZID=Europe/Rome:20270217T160000
+SUMMARY:Esame: Metodologia Clinica e Sistematica Medico-chirurgica (orale)
+DESCRIPTION:37222 METODOLOGIA CLINICA E SISTEMATICA MEDICO-CHIRURGICA (C.I.
+ )\nDocente: Trere' Davide\nTipo prova: Orale\nLista iscrizioni: aperta dal
+  01 febbraio 2027 al 14 febbraio 2027\nIscrizione su AlmaEsami. Orario di 
+ fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula Magna Clinica Medica "Viola"\, piano terra pad. 11\, S. Orsol
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:ce1d651bbf56f5de561ccc4344fd1bc779354bb7@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270331T140000
+DTEND;TZID=Europe/Rome:20270331T160000
+SUMMARY:Esame: Metodologia Clinica e Sistematica Medico-chirurgica (orale)
+DESCRIPTION:37222 METODOLOGIA CLINICA E SISTEMATICA MEDICO-CHIRURGICA (C.I.
+ )\nDocente: Trere' Davide\nTipo prova: Orale\nLista iscrizioni: aperta dal
+  15 marzo 2027 al 29 marzo 2027\nIscrizione su AlmaEsami. Orario di fine i
+ ndicativo.
+CATEGORIES:Esame
+LOCATION:aula Massimo D'Addato\, piano terra pad. 5\, S. Orsola
+END:VEVENT
+END:VCALENDAR

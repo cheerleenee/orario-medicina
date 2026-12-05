@@ -1,0 +1,138 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Malattie Infettive\, Dermatologia e Malattie Veneree 
+ (Dika Emi)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2bfff16530aaf50c41f606192e90f96d9d095388@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T140000
+DTEND;TZID=Europe/Rome:20261217T160000
+SUMMARY:Esame: Malattie Infettive\, Dermatologia e Malattie Veneree (orale)
+DESCRIPTION:42576 MALATTIE INFETTIVE\, DERMATOLOGIA E MALATTIE VENEREE (CI)
+ \nDocente: Dika Emi\nTipo prova: Orale\nLista iscrizioni: aperta dal 23 no
+ vembre 2026 al 15 dicembre 2026\nNote: 1) L'esame si effettua presso le au
+ le comunicate per ogni appello inserito su Alma esami. 2) Si comunica che 
+ non saranno MAI accettati studenti che non siano in debito di esame ad un 
+ appello esclusivamente riservato a loro. IMPORTANTE VERBALIZZAZIONE Date l
+ e numerose richieste di chiarimenti segnaliamo alcuni dati relativi alla v
+ erbalizzazione degli esami. Gli esiti degli esami\, che saranno svolti esc
+ lusivamente oralmente\, entro 7 gg dalla data dell’appello saranno verba
+ lizzati.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Dermatologia - Pad. 29 Via Massarenti 1. Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:21ea8e8b45a6f923f84bd9a6edaaff612a6ed13f@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270113T090000
+DTEND;TZID=Europe/Rome:20270113T110000
+SUMMARY:Esame: Malattie Infettive\, Dermatologia e Malattie Veneree (orale)
+DESCRIPTION:42576 MALATTIE INFETTIVE\, DERMATOLOGIA E MALATTIE VENEREE (CI)
+ \nDocente: Dika Emi\nTipo prova: Orale\nLista iscrizioni: aperta dal 21 di
+ cembre 2026 al 11 gennaio 2027\nNote: 1) L'esame si effettua presso le aul
+ e comunicate per ogni appello inserito su Alma esami. 2) Gli studenti iscr
+ ittisi con numero di iscrizione superiore a 120 si dovranno presentare\, p
+ resso la medesima sede alle 11. 3) Si comunica che non saranno MAI accetta
+ ti studenti che non siano in debito di esame ad un appello esclusivamente 
+ riservato a loro. IMPORTANTE VERBALIZZAZIONE Date le numerose richieste di
+  chiarimenti segnaliamo alcuni dati relativi alla verbalizzazione degli es
+ ami. Gli esiti degli esami\, che saranno svolti esclusivamente oralmente\,
+  verranno pubblicati sul sito del docente per due giorni. Entro 7 gg dalla
+  data dell’appello saranno verbalizzati.\nIscrizione su AlmaEsami. Orari
+ o di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna dermatologia - pad. 29 - via Massarenti\, 1 - piano pri
+ mo
+END:VEVENT
+BEGIN:VEVENT
+UID:0c25bed9e06a4882ba16558e7fdd7ad7c29c52f9@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270126T090000
+DTEND;TZID=Europe/Rome:20270126T110000
+SUMMARY:Esame: Malattie Infettive\, Dermatologia e Malattie Veneree (orale)
+DESCRIPTION:42576 MALATTIE INFETTIVE\, DERMATOLOGIA E MALATTIE VENEREE (CI)
+ \nDocente: Dika Emi\nTipo prova: Orale\nLista iscrizioni: aperta dal 14 ge
+ nnaio 2027 al 24 gennaio 2027\nNote: 1) L'esame si effettua presso le aule
+  comunicate per ogni appello inserito su Alma esami. 2) Gli studenti iscri
+ ttisi con numero di iscrizione superiore a 120 si dovranno presentare\, pr
+ esso la medesima sede alle 11. 3) Si comunica che non saranno MAI accettat
+ i studenti che non siano in debito di esame ad un appello esclusivamente r
+ iservato a loro. IMPORTANTE VERBALIZZAZIONE Date le numerose richieste di 
+ chiarimenti segnaliamo alcuni dati relativi alla verbalizzazione degli esa
+ mi. Gli esiti degli esami\, che saranno svolti esclusivamente oralmente\, 
+ verranno pubblicati sul sito del docente per due giorni. Entro 7 gg dalla 
+ data dell’appello saranno verbalizzati.\nIscrizione su AlmaEsami. Orario
+  di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula magna dermatologia pad. 29 - via Massarenti\, 1 piano primo
+END:VEVENT
+BEGIN:VEVENT
+UID:bd2f909c29f68e3eeb949d69ca2fabb663e75c0b@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270216T090000
+DTEND;TZID=Europe/Rome:20270216T110000
+SUMMARY:Esame: Malattie Infettive\, Dermatologia e Malattie Veneree (orale)
+DESCRIPTION:42576 MALATTIE INFETTIVE\, DERMATOLOGIA E MALATTIE VENEREE (CI)
+ \nDocente: Dika Emi\nTipo prova: Orale\nLista iscrizioni: aperta dal 01 fe
+ bbraio 2027 al 14 febbraio 2027\nNote: 1) L'esame si effettua presso le au
+ le comunicate per ogni appello inserito su Alma esami. 2) Gli studenti isc
+ rittisi con numero di iscrizione superiore a 120 si dovranno presentare\, 
+ presso la medesima sede alle 11. 3) Si comunica che non saranno MAI accett
+ ati studenti che non siano in debito di esame ad un appello esclusivamente
+  riservato a loro. IMPORTANTE VERBALIZZAZIONE Date le numerose richieste d
+ i chiarimenti segnaliamo alcuni dati relativi alla verbalizzazione degli e
+ sami. Gli esiti degli esami\, che saranno svolti esclusivamente oralmente\
+ , verranno pubblicati sul sito del docente per due giorni. Entro 7 gg dall
+ a data dell’appello saranno verbalizzati.\nIscrizione su AlmaEsami. Orar
+ io di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula magna dermatologia pad. 29 - via Massarenti\, 1 piano primo
+END:VEVENT
+BEGIN:VEVENT
+UID:51baa73c235831ab36699e3779c72e63f3ec86e1@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270331T090000
+DTEND;TZID=Europe/Rome:20270331T110000
+SUMMARY:Esame: Malattie Infettive\, Dermatologia e Malattie Veneree (orale)
+DESCRIPTION:42576 MALATTIE INFETTIVE\, DERMATOLOGIA E MALATTIE VENEREE (CI)
+ \nDocente: Dika Emi\nTipo prova: Orale\nLista iscrizioni: aperta dal 02 ma
+ rzo 2027 al 29 marzo 2027\nNote: 1) L'esame si effettua presso le aule com
+ unicate per ogni appello inserito su Alma esami. 2) Gli studenti iscrittis
+ i con numero di iscrizione superiore a 120 si dovranno presentare\, presso
+  la medesima sede alle 11. 3) Si comunica che non saranno MAI accettati st
+ udenti che non siano in debito di esame ad un appello esclusivamente riser
+ vato a loro. IMPORTANTE VERBALIZZAZIONE Date le numerose richieste di chia
+ rimenti segnaliamo alcuni dati relativi alla verbalizzazione degli esami. 
+ Gli esiti degli esami\, che saranno svolti esclusivamente oralmente\, verr
+ anno pubblicati sul sito del docente per due giorni. Entro 7 gg dalla data
+  dell’appello saranno verbalizzati.\nIscrizione su AlmaEsami. Orario di 
+ fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula magna dermatologia pad. 29 - via Massarenti\, 1 piano primo
+END:VEVENT
+END:VCALENDAR

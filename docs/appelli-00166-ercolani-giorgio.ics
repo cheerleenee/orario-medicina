@@ -1,0 +1,89 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Clinica Chirurgica (Ercolani Giorgio)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4731189f9d46df88e77d7766990450a5d2b6f584@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261222T153000
+DTEND;TZID=Europe/Rome:20261222T173000
+SUMMARY:Esame: Clinica Chirurgica (orale)
+DESCRIPTION:00166 CLINICA CHIRURGICA\nDocente: Ercolani Giorgio\nTipo prova
+ : Orale\nLista iscrizioni: aperta dal 07 dicembre 2026 al 20 dicembre 2026
+ \nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula didattica- Nuovo Polo Chirurgico- Pad. 5\, II piano\, ala H
+END:VEVENT
+BEGIN:VEVENT
+UID:4b50de551beda37910fdad6b383dbfe70bdfd1bb@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270119T160000
+DTEND;TZID=Europe/Rome:20270119T180000
+SUMMARY:Esame: Clinica Chirurgica (orale)
+DESCRIPTION:00166 CLINICA CHIRURGICA\nDocente: Ercolani Giorgio\nTipo prova
+ : Orale\nLista iscrizioni: aperta dal 04 gennaio 2027 al 17 gennaio 2027\n
+ Iscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula didattica- Nuovo Polo Chirurgico- Pad. 5\, II piano\, ala H
+END:VEVENT
+BEGIN:VEVENT
+UID:1f43d9127ad0244358243756828329b9053dd1ab@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270216T153000
+DTEND;TZID=Europe/Rome:20270216T173000
+SUMMARY:Esame: Clinica Chirurgica (orale)
+DESCRIPTION:00166 CLINICA CHIRURGICA\nDocente: Ercolani Giorgio\nTipo prova
+ : Orale\nLista iscrizioni: aperta dal 01 febbraio 2027 al 14 febbraio 2027
+ \nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula didattica- Nuovo Polo Chirurgico- Pad. 5\, II piano\, ala H
+END:VEVENT
+BEGIN:VEVENT
+UID:817919d6bd0e6dfbcac75978242fc6eb25ef7d74@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270420T153000
+DTEND;TZID=Europe/Rome:20270420T173000
+SUMMARY:Esame: Clinica Chirurgica (orale)
+DESCRIPTION:00166 CLINICA CHIRURGICA\nDocente: Ercolani Giorgio\nTipo prova
+ : Orale\nLista iscrizioni: aperta dal 05 aprile 2027 al 18 aprile 2027\nIs
+ crizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula didattica- Nuovo Polo Chirurgico- Pad. 5\, II piano\, ala H
+END:VEVENT
+BEGIN:VEVENT
+UID:a7224cce2c54ffbdbcef109b7a6da2f37647b171@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270518T153000
+DTEND;TZID=Europe/Rome:20270518T173000
+SUMMARY:Esame: Clinica Chirurgica (orale)
+DESCRIPTION:00166 CLINICA CHIRURGICA\nDocente: Ercolani Giorgio\nTipo prova
+ : Orale\nLista iscrizioni: aperta dal 03 maggio 2027 al 16 maggio 2027\nIs
+ crizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula didattica- Nuovo Polo Chirurgico- Pad. 5\, II piano\, ala H
+END:VEVENT
+END:VCALENDAR

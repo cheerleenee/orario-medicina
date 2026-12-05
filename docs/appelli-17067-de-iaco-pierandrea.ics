@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Ginecologia e Ostetricia (De Iaco Pierandrea)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:574f140737b417c524a27f7f1bd4b9a9d3f8781a@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T090000
+DTEND;TZID=Europe/Rome:20261217T110000
+SUMMARY:Esame: Ginecologia e Ostetricia (orale)
+DESCRIPTION:17067 GINECOLOGIA E OSTETRICIA\nDocente: De Iaco Pierandrea\nTi
+ po prova: Orale\nLista iscrizioni: aperta dal 02 dicembre 2026 al 11 dicem
+ bre 2026\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula magna pad 4
+END:VEVENT
+BEGIN:VEVENT
+UID:60556d7795bec7577c02a5f3ee2bde74ec42f0c4@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270209T090000
+DTEND;TZID=Europe/Rome:20270209T110000
+SUMMARY:Esame: Ginecologia e Ostetricia (orale)
+DESCRIPTION:17067 GINECOLOGIA E OSTETRICIA\nDocente: De Iaco Pierandrea\nTi
+ po prova: Orale\nLista iscrizioni: aperta dal 25 gennaio 2027 al 02 febbra
+ io 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula magna pad 4
+END:VEVENT
+BEGIN:VEVENT
+UID:47361e6ec077ae755809b8801350d6d838e0eb03@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270402T090000
+DTEND;TZID=Europe/Rome:20270402T110000
+SUMMARY:Esame: Ginecologia e Ostetricia (orale)
+DESCRIPTION:17067 GINECOLOGIA E OSTETRICIA\nDocente: De Iaco Pierandrea\nTi
+ po prova: Orale\nLista iscrizioni: aperta dal 18 marzo 2027 al 29 marzo 20
+ 27\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula magna pad 4
+END:VEVENT
+END:VCALENDAR

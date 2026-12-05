@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Ematologia (Zinzani Pier Luigi)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3bd02f28c32df6ddf262319ade430319be3a41ad@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T140000
+DTEND;TZID=Europe/Rome:20261217T160000
+SUMMARY:Esame: Ematologia (scritto)
+DESCRIPTION:02404 EMATOLOGIA\nDocente: Zinzani Pier Luigi\nTipo prova: Scri
+ tto\nLista iscrizioni: aperta dal 30 novembre 2026 al 14 dicembre 2026\nNo
+ te: Scritto in presenza. Appello riservato agli studenti ERASMUS. Chi si i
+ scrive e decide di non sostenere l'esame è pregato di CANCELLARE la propr
+ ia iscrizione.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Chiantore pad . 8
+END:VEVENT
+BEGIN:VEVENT
+UID:3bd02f28c32df6ddf262319ade430319be3a41ad@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T140000
+DTEND;TZID=Europe/Rome:20261217T160000
+SUMMARY:Esame: Ematologia (scritto)
+DESCRIPTION:02404 EMATOLOGIA\nDocente: Zinzani Pier Luigi\nTipo prova: Scri
+ tto\nLista iscrizioni: aperta dal 30 novembre 2026 al 14 dicembre 2026\nNo
+ te: Scritto in presenza. Appello per gli studenti in debito d'esame. Chi s
+ i iscrive e decide di non sostenere l'esame è pregato di CANCELLARE la pr
+ opria iscrizione.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:EICR C.I. Aula Chiantore
+END:VEVENT
+BEGIN:VEVENT
+UID:304c955bcd82f0a0b3b6b53981211dacb21b3b11@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270121T140000
+DTEND;TZID=Europe/Rome:20270121T160000
+SUMMARY:Esame: Ematologia (scritto)
+DESCRIPTION:02404 EMATOLOGIA\nDocente: Zinzani Pier Luigi\nTipo prova: Scri
+ tto\nLista iscrizioni: aperta dal 05 gennaio 2027 al 18 gennaio 2027\nNote
+ : Scritto in presenza. Chi si iscrive e decide di non sostenere l'esame è
+  pregato di CANCELLARE la propria iscrizione.\nIscrizione su AlmaEsami. Or
+ ario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:EICR C.I. Aula Magna Nuove Patologie Pad.5
+END:VEVENT
+BEGIN:VEVENT
+UID:e45f28853afbda3fdae93beb6b27104b7d98a33a@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270205T140000
+DTEND;TZID=Europe/Rome:20270205T160000
+SUMMARY:Esame: Ematologia (scritto)
+DESCRIPTION:02404 EMATOLOGIA\nDocente: Zinzani Pier Luigi\nTipo prova: Scri
+ tto\nLista iscrizioni: aperta dal 19 gennaio 2027 al 01 febbraio 2027\nNot
+ e: Scritto in presenza. Chi si iscrive e decide di non sostenere l'esame 
+ è pregato di CANCELLARE la propria iscrizione.\nIscrizione su AlmaEsami. 
+ Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:EICR C.I. Aula Chiantore Pad.8
+END:VEVENT
+BEGIN:VEVENT
+UID:7df227abeb5986dbe7bb11b642474ae41ecf1d8c@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270218T140000
+DTEND;TZID=Europe/Rome:20270218T160000
+SUMMARY:Esame: Ematologia (scritto)
+DESCRIPTION:02404 EMATOLOGIA\nDocente: Zinzani Pier Luigi\nTipo prova: Scri
+ tto\nLista iscrizioni: aperta dal 01 febbraio 2027 al 15 febbraio 2027\nNo
+ te: Scritto in presenza. Chi si iscrive e decide di non sostenere l'esame 
+ è pregato di CANCELLARE la propria iscrizione.\nIscrizione su AlmaEsami. 
+ Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:EICR C.I. Aula Chiantore Pad.8
+END:VEVENT
+BEGIN:VEVENT
+UID:82655ac31402c1871b6f8416533c2fa0082a2a38@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270401T140000
+DTEND;TZID=Europe/Rome:20270401T160000
+SUMMARY:Esame: Ematologia (scritto)
+DESCRIPTION:02404 EMATOLOGIA\nDocente: Zinzani Pier Luigi\nTipo prova: Scri
+ tto\nLista iscrizioni: aperta dal 15 marzo 2027 al 29 marzo 2027\nNote: Sc
+ ritto in presenza. Chi si iscrive e decide di non sostenere l'esame è pre
+ gato di CANCELLARE la propria iscrizione.\nIscrizione su AlmaEsami. Orario
+  di fine indicativo.
+CATEGORIES:Esame
+LOCATION:EICR C.I. Aula Magna Nuove Patologie Pad.5
+END:VEVENT
+END:VCALENDAR

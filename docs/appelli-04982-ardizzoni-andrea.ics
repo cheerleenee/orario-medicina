@@ -1,0 +1,74 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Oncologia Medica (Ardizzoni Andrea)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:25d6ab6d1d772dff7f7a9d2441c83fc8a938438d@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261216T110000
+DTEND;TZID=Europe/Rome:20261216T130000
+SUMMARY:Esame: Oncologia Medica (scritto)
+DESCRIPTION:04982 ONCOLOGIA MEDICA\nDocente: Ardizzoni Andrea\nTipo prova: 
+ Scritto\nLista iscrizioni: aperta dal 05 dicembre 2026 al 11 dicembre 2026
+ \nNote: All'appello possono iscriversi anche gli studenti Erasmus e gli st
+ udenti in debito di eame (per questi ultimi l'esame sarà basato sui conte
+ nuti del vecchio corso (ord. 8415: Oncologia + Radioterapia + Anestesiolog
+ ia + Pedagogia)\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula magna via Irnerio 46
+END:VEVENT
+BEGIN:VEVENT
+UID:2db88d5a31e1cc710a1190860e263457a6cf671c@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270128T110000
+DTEND;TZID=Europe/Rome:20270128T130000
+SUMMARY:Esame: Oncologia Medica (scritto)
+DESCRIPTION:04982 ONCOLOGIA MEDICA\nDocente: Ardizzoni Andrea\nTipo prova: 
+ Scritto\nLista iscrizioni: aperta dal 08 gennaio 2027 al 22 gennaio 2027\n
+ Note: All'appello possono iscriversi anche gli studenti Erasmus e gli stud
+ enti in debito di eame (per questi ultimi l'esame sarà basato sui contenu
+ ti del vecchio corso (ord. 8415: Oncologia + Radioterapia + Anestesiologia
+  + Pedagogia)\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Anatomia Patologica
+END:VEVENT
+BEGIN:VEVENT
+UID:90ee6085eba92d6e196035ec4407562250dc1c1d@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270225T110000
+DTEND;TZID=Europe/Rome:20270225T130000
+SUMMARY:Esame: Oncologia Medica (scritto)
+DESCRIPTION:04982 ONCOLOGIA MEDICA\nDocente: Ardizzoni Andrea\nTipo prova: 
+ Scritto\nLista iscrizioni: aperta dal 05 febbraio 2027 al 19 febbraio 2027
+ \nNote: All'appello possono iscriversi anche gli studenti Erasmus e gli st
+ udenti in debito di eame (per questi ultimi l'esame sarà basato sui conte
+ nuti del vecchio corso (ord. 8415: Oncologia + Radioterapia + Anestesiolog
+ ia + Pedagogia)\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Anatomia Patologica
+END:VEVENT
+END:VCALENDAR

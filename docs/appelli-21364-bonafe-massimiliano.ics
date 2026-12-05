@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Patologia e Fisiopatologia Generale (Bonafe' Massimil
+ iano)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6992a0f8a348c2d086840e6a3d153d36c2072392@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261218T090000
+DTEND;TZID=Europe/Rome:20261218T110000
+SUMMARY:Esame: Patologia e Fisiopatologia Generale (orale)
+DESCRIPTION:21364 PATOLOGIA E FISIOPATOLOGIA GENERALE (C.I.)\nDocente: Bona
+ fe' Massimiliano\nTipo prova: Orale\nLista iscrizioni: aperta dal 28 ottob
+ re 2026 al 16 dicembre 2026\nIscrizione su AlmaEsami. Orario di fine indic
+ ativo.
+CATEGORIES:Esame
+LOCATION:AULA ROSSA IGIENE (48 posti) - Bologna\, Via San Giacomo\, 12
+END:VEVENT
+BEGIN:VEVENT
+UID:e3e7959f8b61da02b08fde7a92761f40730fe625@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270121T090000
+DTEND;TZID=Europe/Rome:20270121T110000
+SUMMARY:Esame: Patologia e Fisiopatologia Generale (orale)
+DESCRIPTION:21364 PATOLOGIA E FISIOPATOLOGIA GENERALE (C.I.)\nDocente: Bona
+ fe' Massimiliano\nTipo prova: Orale\nLista iscrizioni: aperta dal 03 dicem
+ bre 2026 al 19 gennaio 2027\nIscrizione su AlmaEsami. Orario di fine indic
+ ativo.
+CATEGORIES:Esame
+LOCATION:AULA A. RUFFINI - Accesso da Via Belmeloro 8/2
+END:VEVENT
+BEGIN:VEVENT
+UID:41996e2c4ccf08edbbaed0c6d600dd155b953499@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270210T090000
+DTEND;TZID=Europe/Rome:20270210T110000
+SUMMARY:Esame: Patologia e Fisiopatologia Generale (orale)
+DESCRIPTION:21364 PATOLOGIA E FISIOPATOLOGIA GENERALE (C.I.)\nDocente: Bona
+ fe' Massimiliano\nTipo prova: Orale\nLista iscrizioni: aperta dal 02 dicem
+ bre 2026 al 08 febbraio 2027\nIscrizione su AlmaEsami. Orario di fine indi
+ cativo.
+CATEGORIES:Esame
+LOCATION:AULA 2 - PATOLOGIA GENERALE via san giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:edc30d90c37c2e02d42d960bbb1da650c296049f@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270225T090000
+DTEND;TZID=Europe/Rome:20270225T110000
+SUMMARY:Esame: Patologia e Fisiopatologia Generale (orale)
+DESCRIPTION:21364 PATOLOGIA E FISIOPATOLOGIA GENERALE (C.I.)\nDocente: Bona
+ fe' Massimiliano\nTipo prova: Orale\nLista iscrizioni: aperta dal 02 dicem
+ bre 2026 al 23 febbraio 2027\nIscrizione su AlmaEsami. Orario di fine indi
+ cativo.
+CATEGORIES:Esame
+LOCATION:LAB DID SPERIMENTALE - Via San Giacomo 14
+END:VEVENT
+END:VCALENDAR

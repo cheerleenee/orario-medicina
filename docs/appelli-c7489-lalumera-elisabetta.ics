@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Storia e Filosofia della Medicina e della Ricerca Cli
+ nica (Lalumera Elisabetta)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:23ccd8cb0231c55159679f9781f4269df52b77bf@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270122T100000
+DTEND;TZID=Europe/Rome:20270122T120000
+SUMMARY:Esame: Storia e Filosofia della Medicina e della Ricerca Clinica (s
+ critto)
+DESCRIPTION:C7489 STORIA E FILOSOFIA DELLA MEDICINA E DELLA RICERCA CLINICA
+ \nDocente: Lalumera Elisabetta\nTipo prova: Scritto\nLista iscrizioni: ape
+ rta dal 07 gennaio 2027 al 19 gennaio 2027\nIscrizione su AlmaEsami. Orari
+ o di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula bianca igiene via san giacomo
+END:VEVENT
+BEGIN:VEVENT
+UID:ecc7185888f370fb79724024ba3cc4067d7b0200@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270219T100000
+DTEND;TZID=Europe/Rome:20270219T120000
+SUMMARY:Esame: Storia e Filosofia della Medicina e della Ricerca Clinica (s
+ critto)
+DESCRIPTION:C7489 STORIA E FILOSOFIA DELLA MEDICINA E DELLA RICERCA CLINICA
+ \nDocente: Lalumera Elisabetta\nTipo prova: Scritto\nLista iscrizioni: ape
+ rta dal 04 febbraio 2027 al 16 febbraio 2027\nIscrizione su AlmaEsami. Ora
+ rio di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula piccinini polo murri
+END:VEVENT
+END:VCALENDAR

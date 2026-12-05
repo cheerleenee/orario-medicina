@@ -1,0 +1,121 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Psichiatria e Psicologia Clinica (corso Integrato) (M
+ enchetti Marco)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a1eb354d71ed7f2be43ce3726d9ffe7693093b7a@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T090000
+DTEND;TZID=Europe/Rome:20261217T110000
+SUMMARY:Esame: Psichiatria e Psicologia Clinica (orale)
+DESCRIPTION:53149 PSICHIATRIA E PSICOLOGIA CLINICA (CORSO INTEGRATO)\nDocen
+ te: Menchetti Marco\nTipo prova: Orale\nLista iscrizioni: aperta dal 02 di
+ cembre 2026 al 14 dicembre 2026\nIscrizione su AlmaEsami. Orario di fine i
+ ndicativo.
+CATEGORIES:Esame
+LOCATION:Aula Ferrari\, Via S. Isaia 90
+END:VEVENT
+BEGIN:VEVENT
+UID:beeaf375ab824c5f3762ed20c44a1da8dd163261@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T120000
+DTEND;TZID=Europe/Rome:20261217T140000
+SUMMARY:Esame: Psichiatria e Psicologia Clinica (orale)
+DESCRIPTION:53149 PSICHIATRIA E PSICOLOGIA CLINICA (CORSO INTEGRATO)\nDocen
+ te: Menchetti Marco\nTipo prova: Orale\nLista iscrizioni: aperta dal 01 di
+ cembre 2026 al 14 dicembre 2026\nIscrizione su AlmaEsami. Orario di fine i
+ ndicativo.
+CATEGORIES:Esame
+LOCATION:Aula Ferrari\, Via S. Isaia 90
+END:VEVENT
+BEGIN:VEVENT
+UID:957dd5535ff58c72fa40b31702cf44ba35543c00@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270121T090000
+DTEND;TZID=Europe/Rome:20270121T110000
+SUMMARY:Esame: Psichiatria e Psicologia Clinica (orale)
+DESCRIPTION:53149 PSICHIATRIA E PSICOLOGIA CLINICA (CORSO INTEGRATO)\nDocen
+ te: Menchetti Marco\nTipo prova: Orale\nLista iscrizioni: aperta dal 06 ge
+ nnaio 2027 al 18 gennaio 2027\nIscrizione su AlmaEsami. Orario di fine ind
+ icativo.
+CATEGORIES:Esame
+LOCATION:Aula Brugia\, Via S. Isaia 90
+END:VEVENT
+BEGIN:VEVENT
+UID:dc2ca1cb7792edd3ef927d90fa3e353bb793bdde@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270121T103000
+DTEND;TZID=Europe/Rome:20270121T123000
+SUMMARY:Esame: Psichiatria e Psicologia Clinica (orale)
+DESCRIPTION:53149 PSICHIATRIA E PSICOLOGIA CLINICA (CORSO INTEGRATO)\nDocen
+ te: Menchetti Marco\nTipo prova: Orale\nLista iscrizioni: aperta dal 06 ge
+ nnaio 2027 al 18 gennaio 2027\nIscrizione su AlmaEsami. Orario di fine ind
+ icativo.
+CATEGORIES:Esame
+LOCATION:Aula Brugia\, Via S. Isaia 90
+END:VEVENT
+BEGIN:VEVENT
+UID:2c2bc180b612f09fa563da72173eec21569acce2@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270121T120000
+DTEND;TZID=Europe/Rome:20270121T140000
+SUMMARY:Esame: Psichiatria e Psicologia Clinica (orale)
+DESCRIPTION:53149 PSICHIATRIA E PSICOLOGIA CLINICA (CORSO INTEGRATO)\nDocen
+ te: Menchetti Marco\nTipo prova: Orale\nLista iscrizioni: aperta dal 06 ge
+ nnaio 2027 al 18 gennaio 2027\nIscrizione su AlmaEsami. Orario di fine ind
+ icativo.
+CATEGORIES:Esame
+LOCATION:Aula Brugia\, Via S. Isaia 90
+END:VEVENT
+BEGIN:VEVENT
+UID:7780e6dcaed67368abad632c526a99964f280df6@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270225T090000
+DTEND;TZID=Europe/Rome:20270225T110000
+SUMMARY:Esame: Psichiatria e Psicologia Clinica (orale)
+DESCRIPTION:53149 PSICHIATRIA E PSICOLOGIA CLINICA (CORSO INTEGRATO)\nDocen
+ te: Menchetti Marco\nTipo prova: Orale\nLista iscrizioni: aperta dal 10 fe
+ bbraio 2027 al 22 febbraio 2027\nIscrizione su AlmaEsami. Orario di fine i
+ ndicativo.
+CATEGORIES:Esame
+LOCATION:Aula Ferrari\, Via S. Isaia 90
+END:VEVENT
+BEGIN:VEVENT
+UID:91a380e53e01d231c9158d9808f767b8240c4984@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270401T090000
+DTEND;TZID=Europe/Rome:20270401T110000
+SUMMARY:Esame: Psichiatria e Psicologia Clinica (orale)
+DESCRIPTION:53149 PSICHIATRIA E PSICOLOGIA CLINICA (CORSO INTEGRATO)\nDocen
+ te: Menchetti Marco\nTipo prova: Orale\nLista iscrizioni: aperta dal 17 ma
+ rzo 2027 al 29 marzo 2027\nIscrizione su AlmaEsami. Orario di fine indicat
+ ivo.
+CATEGORIES:Esame
+LOCATION:Aula Ferrari\, Via S. Isaia 90
+END:VEVENT
+END:VCALENDAR

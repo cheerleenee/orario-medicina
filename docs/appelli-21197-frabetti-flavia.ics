@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Biologia e Genetica (Frabetti Flavia)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b491d6a14bd90f6ae7b6886828a87a87f54eb5f5@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261214T090000
+DTEND;TZID=Europe/Rome:20261214T110000
+SUMMARY:Esame: Biologia e Genetica (scritto)
+DESCRIPTION:21197 BIOLOGIA E GENETICA (C.I.)\nDocente: Frabetti Flavia\nTip
+ o prova: Scritto\nLista iscrizioni: aperta dal 29 novembre 2026 al 12 dice
+ mbre 2026\nComponente: B9729 - BIOLOGIA MOLECOLARE\nIscrizione su AlmaEsam
+ i. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Rossa Igiene - Via San Giacomo 12
+END:VEVENT
+BEGIN:VEVENT
+UID:45d01ebdd744363cd42b2195eabf8ced02586557@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261215T090000
+DTEND;TZID=Europe/Rome:20261215T110000
+SUMMARY:Esame: Biologia e Genetica (orale)
+DESCRIPTION:21197 BIOLOGIA E GENETICA (C.I.)\nDocente: Frabetti Flavia\nTip
+ o prova: Orale\nLista iscrizioni: aperta dal 30 novembre 2026 al 13 dicemb
+ re 2026\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula B di Via Filippo Re 6
+END:VEVENT
+BEGIN:VEVENT
+UID:38ae035ac819160622d3977fb549574963b23d0b@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270120T090000
+DTEND;TZID=Europe/Rome:20270120T110000
+SUMMARY:Esame: Biologia e Genetica (scritto)
+DESCRIPTION:21197 BIOLOGIA E GENETICA (C.I.)\nDocente: Frabetti Flavia\nTip
+ o prova: Scritto\nLista iscrizioni: aperta dal 05 gennaio 2027 al 18 genna
+ io 2027\nComponente: B9729 - BIOLOGIA MOLECOLARE\nIscrizione su AlmaEsami.
+  Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Rossa Igiene - Via San Giacomo 12
+END:VEVENT
+BEGIN:VEVENT
+UID:0a539bcca56b73943b1a6cf407c8d0c371b26a61@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270121T090000
+DTEND;TZID=Europe/Rome:20270121T110000
+SUMMARY:Esame: Biologia e Genetica (orale)
+DESCRIPTION:21197 BIOLOGIA E GENETICA (C.I.)\nDocente: Frabetti Flavia\nTip
+ o prova: Orale\nLista iscrizioni: aperta dal 06 gennaio 2027 al 19 gennaio
+  2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Carinci c/o DIMEC Via Belmeloro 8
+END:VEVENT
+BEGIN:VEVENT
+UID:59d08995b701bbdbc2655679f6bcf8766e86920b@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270210T090000
+DTEND;TZID=Europe/Rome:20270210T110000
+SUMMARY:Esame: Biologia e Genetica (scritto)
+DESCRIPTION:21197 BIOLOGIA E GENETICA (C.I.)\nDocente: Frabetti Flavia\nTip
+ o prova: Scritto\nLista iscrizioni: aperta dal 26 gennaio 2027 al 08 febbr
+ aio 2027\nComponente: B9729 - BIOLOGIA MOLECOLARE\nIscrizione su AlmaEsami
+ . Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Bianca Igiene - Via San Giacomo 12
+END:VEVENT
+BEGIN:VEVENT
+UID:f4e0eab47ab3d25e1f46df60ebe4dc4e51df62ac@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270211T090000
+DTEND;TZID=Europe/Rome:20270211T110000
+SUMMARY:Esame: Biologia e Genetica (orale)
+DESCRIPTION:21197 BIOLOGIA E GENETICA (C.I.)\nDocente: Frabetti Flavia\nTip
+ o prova: Orale\nLista iscrizioni: aperta dal 27 gennaio 2027 al 09 febbrai
+ o 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Carinci c/o DIMEC Via Belmeloro 8
+END:VEVENT
+END:VCALENDAR

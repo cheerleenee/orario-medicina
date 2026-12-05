@@ -1,0 +1,96 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Dermatologia Integrata e Chirurgia Plastica (Pileri A
+ lessandro)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:29af792797ea6284cda85a4111b2497d7d3b1513@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270126T090000
+DTEND;TZID=Europe/Rome:20270126T110000
+SUMMARY:Esame: Dermatologia Integrata e Chirurgia Plastica (orale)
+DESCRIPTION:99902 DERMATOLOGIA INTEGRATA E CHIRURGIA PLASTICA\nDocente: Pil
+ eri Alessandro\nTipo prova: Orale\nLista iscrizioni: aperta dal 14 gennaio
+  2027 al 24 gennaio 2027\nNote: 1) L'esame si effettua presso le aule comu
+ nicate per ogni appello inserito su Alma esami. 2) Gli studenti iscrittisi
+  con numero di iscrizione superiore a 120 si dovranno presentare\, presso 
+ la medesima sede alle 11. 3) Si comunica che non saranno MAI accettati stu
+ denti che non siano in debito di esame ad un appello esclusivamente riserv
+ ato a loro. IMPORTANTE VERBALIZZAZIONE Date le numerose richieste di chiar
+ imenti segnaliamo alcuni dati relativi alla verbalizzazione degli esami. G
+ li esiti degli esami\, che saranno svolti esclusivamente oralmente\, verra
+ nno pubblicati sul sito del docente per due giorni. Entro 7 gg dalla data 
+ dell’appello saranno verbalizzati.\nIscrizione su AlmaEsami. Orario di f
+ ine indicativo.
+CATEGORIES:Esame
+LOCATION:aula magna dermatologia - pad. 29 - via Massarenti 1\, primo piano
+END:VEVENT
+BEGIN:VEVENT
+UID:0dc66473115de25b77a01eca05c605d21f827570@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270216T090000
+DTEND;TZID=Europe/Rome:20270216T110000
+SUMMARY:Esame: Dermatologia Integrata e Chirurgia Plastica (orale)
+DESCRIPTION:99902 DERMATOLOGIA INTEGRATA E CHIRURGIA PLASTICA\nDocente: Pil
+ eri Alessandro\nTipo prova: Orale\nLista iscrizioni: aperta dal 01 febbrai
+ o 2027 al 14 febbraio 2027\nNote: 1) L'esame si effettua presso le aule co
+ municate per ogni appello inserito su Alma esami. 2) Gli studenti iscritti
+ si con numero di iscrizione superiore a 120 si dovranno presentare\, press
+ o la medesima sede alle 11. 3) Si comunica che non saranno MAI accettati s
+ tudenti che non siano in debito di esame ad un appello esclusivamente rise
+ rvato a loro. IMPORTANTE VERBALIZZAZIONE Date le numerose richieste di chi
+ arimenti segnaliamo alcuni dati relativi alla verbalizzazione degli esami.
+  Gli esiti degli esami\, che saranno svolti esclusivamente oralmente\, ver
+ ranno pubblicati sul sito del docente per due giorni. Entro 7 gg dalla dat
+ a dell’appello saranno verbalizzati.\nIscrizione su AlmaEsami. Orario di
+  fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna dermatologia pad. 29 - Via Massarenti 1 - primo piano
+END:VEVENT
+BEGIN:VEVENT
+UID:90d981954d0b0b8823ba725b3cdf68ccaae62c31@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270331T090000
+DTEND;TZID=Europe/Rome:20270331T110000
+SUMMARY:Esame: Dermatologia Integrata e Chirurgia Plastica (orale)
+DESCRIPTION:99902 DERMATOLOGIA INTEGRATA E CHIRURGIA PLASTICA\nDocente: Pil
+ eri Alessandro\nTipo prova: Orale\nLista iscrizioni: aperta dal 02 marzo 2
+ 027 al 29 marzo 2027\nNote: 1) L'esame si effettua presso le aule comunica
+ te per ogni appello inserito su Alma esami. 2) Gli studenti iscrittisi con
+  numero di iscrizione superiore a 120 si dovranno presentare\, presso la m
+ edesima sede alle 11. 3) Si comunica che non saranno MAI accettati student
+ i che non siano in debito di esame ad un appello esclusivamente riservato 
+ a loro. IMPORTANTE VERBALIZZAZIONE Date le numerose richieste di chiarimen
+ ti segnaliamo alcuni dati relativi alla verbalizzazione degli esami. Gli e
+ siti degli esami\, che saranno svolti esclusivamente oralmente\, verranno 
+ pubblicati sul sito del docente per due giorni. Entro 7 gg dalla data dell
+ ’appello saranno verbalizzati.\nIscrizione su AlmaEsami. Orario di fine 
+ indicativo.
+CATEGORIES:Esame
+LOCATION:Aula magna dermatologia - pad. 29 via Massarenti 1 - piano primo
+END:VEVENT
+END:VCALENDAR

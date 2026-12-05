@@ -1,0 +1,125 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Anatomia (Billi Anna Maria)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:124633360ee3c17293655b1b87cc2d93a8bd179f@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261216T130000
+DTEND;TZID=Europe/Rome:20261216T150000
+SUMMARY:Esame: Anatomia (scritto)
+DESCRIPTION:37213 ANATOMIA (C.I.)\nDocente: Billi Anna Maria\nTipo prova: S
+ critto\nLista iscrizioni: aperta dal 01 novembre 2026 al 14 dicembre 2026\
+ nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula Anatomia
+END:VEVENT
+BEGIN:VEVENT
+UID:3e22745f9e0489a8fe035f450b5662e3fd4fd94f@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20261217T090000
+DTEND;TZID=Europe/Rome:20261217T110000
+SUMMARY:Esame: Anatomia (orale)
+DESCRIPTION:37213 ANATOMIA (C.I.)\nDocente: Billi Anna Maria\nTipo prova: O
+ rale\nLista iscrizioni: aperta dal 02 dicembre 2026 al 15 dicembre 2026\nI
+ scrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Anatomia
+END:VEVENT
+BEGIN:VEVENT
+UID:cdc673304321aa6c2b3832cfc3f09b7f3c838c0a@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270120T090000
+DTEND;TZID=Europe/Rome:20270120T110000
+SUMMARY:Esame: Anatomia (scritto)
+DESCRIPTION:37213 ANATOMIA (C.I.)\nDocente: Billi Anna Maria\nTipo prova: S
+ critto\nLista iscrizioni: aperta dal 01 gennaio 2027 al 18 gennaio 2027\nI
+ scrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula C
+END:VEVENT
+BEGIN:VEVENT
+UID:d28d7699423505ea47dacd8134c8e95fc5d4b174@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270126T090000
+DTEND;TZID=Europe/Rome:20270126T110000
+SUMMARY:Esame: Anatomia (orale)
+DESCRIPTION:37213 ANATOMIA (C.I.)\nDocente: Billi Anna Maria\nTipo prova: O
+ rale\nLista iscrizioni: aperta dal 01 gennaio 2027 al 24 gennaio 2027\nIsc
+ rizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula C
+END:VEVENT
+BEGIN:VEVENT
+UID:bb61ce2d2d6f2eccaddf61818f80f8916182c162@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270218T090000
+DTEND;TZID=Europe/Rome:20270218T110000
+SUMMARY:Esame: Anatomia (scritto)
+DESCRIPTION:37213 ANATOMIA (C.I.)\nDocente: Billi Anna Maria\nTipo prova: S
+ critto\nLista iscrizioni: aperta dal 01 gennaio 2027 al 16 febbraio 2027\n
+ Iscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula C
+END:VEVENT
+BEGIN:VEVENT
+UID:95ec48154ee6399ac6683ec3488fb5961ab7beb4@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270222T090000
+DTEND;TZID=Europe/Rome:20270222T110000
+SUMMARY:Esame: Anatomia (orale)
+DESCRIPTION:37213 ANATOMIA (C.I.)\nDocente: Billi Anna Maria\nTipo prova: O
+ rale\nLista iscrizioni: aperta dal 01 gennaio 2027 al 20 febbraio 2027\nIs
+ crizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula C
+END:VEVENT
+BEGIN:VEVENT
+UID:f2f243e3519479f2edf8faea315c350471f1a1be@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270324T090000
+DTEND;TZID=Europe/Rome:20270324T110000
+SUMMARY:Esame: Anatomia (scritto)
+DESCRIPTION:37213 ANATOMIA (C.I.)\nDocente: Billi Anna Maria\nTipo prova: S
+ critto\nLista iscrizioni: aperta dal 01 gennaio 2027 al 22 marzo 2027\nIsc
+ rizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula C
+END:VEVENT
+BEGIN:VEVENT
+UID:5cc226387ac594aae87ff169094ffc294039a8f1@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270402T090000
+DTEND;TZID=Europe/Rome:20270402T110000
+SUMMARY:Esame: Anatomia (orale)
+DESCRIPTION:37213 ANATOMIA (C.I.)\nDocente: Billi Anna Maria\nTipo prova: O
+ rale\nLista iscrizioni: aperta dal 01 gennaio 2027 al 31 marzo 2027\nIscri
+ zione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula C
+END:VEVENT
+END:VCALENDAR

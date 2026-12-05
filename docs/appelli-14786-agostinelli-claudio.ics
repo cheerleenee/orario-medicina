@@ -1,0 +1,65 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Anatomia Patologica (Agostinelli Claudio)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 05/12/2026 12:5
+ 1
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8168c058de71a4557a2dbd749fe8f2b20e0ab135@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270120T083000
+DTEND;TZID=Europe/Rome:20270120T103000
+SUMMARY:Esame: Anatomia Patologica (orale)
+DESCRIPTION:14786 ANATOMIA PATOLOGICA (C.I.)\nDocente: Agostinelli Claudio\
+ nTipo prova: Orale\nLista iscrizioni: aperta dal 20 dicembre 2026 al 15 ge
+ nnaio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula magna anatomia patologica\, Pad.18
+END:VEVENT
+BEGIN:VEVENT
+UID:5b373a4cf39f9eef83f72a4e33ef28fda9213c44@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270224T083000
+DTEND;TZID=Europe/Rome:20270224T103000
+SUMMARY:Esame: Anatomia Patologica (orale)
+DESCRIPTION:14786 ANATOMIA PATOLOGICA (C.I.)\nDocente: Agostinelli Claudio\
+ nTipo prova: Orale\nLista iscrizioni: aperta dal 24 gennaio 2027 al 19 feb
+ braio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula magna anatomia patologica\, Pad.18
+END:VEVENT
+BEGIN:VEVENT
+UID:b40d3dee1485755d7a1a3fc3854995a53241e8d6@orario-unibo
+DTSTAMP:20261205T115148Z
+DTSTART;TZID=Europe/Rome:20270331T083000
+DTEND;TZID=Europe/Rome:20270331T103000
+SUMMARY:Esame: Anatomia Patologica (orale)
+DESCRIPTION:14786 ANATOMIA PATOLOGICA (C.I.)\nDocente: Agostinelli Claudio\
+ nTipo prova: Orale\nLista iscrizioni: aperta dal 28 febbraio 2027 al 26 ma
+ rzo 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula magna anatomia patologica\, Pad.18
+END:VEVENT
+END:VCALENDAR
