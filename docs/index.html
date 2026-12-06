@@ -160,9 +160,9 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 @media (min-width:760px){.stato>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2em .9em}}
 </style></head><body>
 <h2>Orario lezioni – Medicina e Chirurgia (UniBo)</h2>
-<div id="stato" class="stato" role="status" data-agg="2026-12-06T13:30+01:00" data-prossimo="2026-12-06T19:30+01:00" data-errori="0">
+<div id="stato" class="stato" role="status" data-agg="2026-12-06T14:55+01:00" data-prossimo="2026-12-06T19:30+01:00" data-errori="0">
   <span class="icona" id="stato-icona" aria-hidden="true">✅</span>
-  <div><div>Orario aggiornato il <span class="quando">06/12/2026 alle 13:30</span></div>
+  <div><div>Orario aggiornato il <span class="quando">06/12/2026 alle 14:55</span></div>
   <div class="dettagli" id="stato-prossimo"></div></div>
 </div>
 <div class="barra">
@@ -330,7 +330,10 @@ Strumento non ufficiale: in caso di dubbio fa fede l'orario ufficiale del corso.
 <div id="dlg-ios" class="dlg" role="dialog" aria-modal="true" aria-labelledby="ios-tit" onclick="if(event.target===this)chiudiDlg(this)"><div class="box">
   <h3 id="ios-tit" style="margin-top:0">📲 Installa come app</h3>
   <p><b>iPhone/iPad (Safari)</b>: tocca il pulsante <b>Condividi</b> (il quadrato con la freccia in su) → <b>Aggiungi alla schermata Home</b>.</p>
-  <p><b>Android (Chrome)</b>: menu <b>⋮</b> → <b>Installa app</b> (o <i>Aggiungi a schermata Home</i>).</p>
+  <p><b>Android (Chrome)</b>: menu <b>⋮</b> → <b>Installa app</b> (o <i>Aggiungi a schermata Home</i>).<br>
+  <b>Android (Samsung Internet)</b>: menu <b>≡</b> → <b>Aggiungi pagina a</b> → <b>Schermata Home</b>.<br>
+  <b>Android (Firefox)</b>: menu <b>⋮</b> → <b>Installa</b> (o <i>Aggiungi alla schermata principale</i>).</p>
+  <p><b>Computer (Chrome o Edge)</b>: icona <b>Installa</b> a destra nella barra degli indirizzi, oppure menu <b>⋮</b> → <i>Trasmetti, salva e condividi</i> → <b>Installa pagina come app</b>. Firefox e Safari per computer non installano app web.</p>
   <p class="nota">L'app è questa stessa pagina: si apre a schermo intero e mostra l'ultimo orario salvato anche senza rete. Per avere le lezioni nel calendario del telefono usa comunque <i>Aggiungi al mio calendario</i>.</p>
   <button onclick="chiudiDlg(this.closest('.dlg'))">Chiudi</button>
 </div></div>
@@ -356,7 +359,7 @@ Compare poi anche nell'app sul telefono (Google aggiorna questi calendari ogni q
 <div id="errori"></div>
 <p><small>Le aperture delle iscrizioni ai tirocini (con promemoria il giorno prima e 15 minuti prima) sono nei calendari dell'anno corrispondente. Le attività elettive ("a scelta dello studente" nel piano didattico della coorte che frequenta ciascun anno) sono in una sezione a parte. Le scadenze (tasse, ISEE…) valgono dal 2° anno in poi: controlla sempre su Studenti Online. Gli appelli sono abbinati ad anno e canale in base al nome dell'insegnamento e al docente; l'orario di fine è indicativo e l'iscrizione si fa su AlmaEsami. I frazionamenti di un insegnamento riportano "(fraz. X)" nel titolo, i laboratori "(gruppo X)"; le lezioni comuni a entrambi i canali compaiono in tutti e due.
 In caso di dubbio fa fede l'<a href="https://corsi.unibo.it/magistralecu/MedicinaChirurgia/orario-lezioni">orario ufficiale</a>.
-Ultimo aggiornamento: 06/12/2026 alle 13:30. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
+Ultimo aggiornamento: 06/12/2026 alle 14:55. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
 
 <script>
 const CONTEGGI = {"medicina-anno1-ak": 0, "medicina-anno1-lz": 0, "medicina-anno2-ak": 132, "medicina-anno2-lz": 156, "medicina-anno3-ak": 125, "medicina-anno3-lz": 118, "medicina-anno4-ak": 91, "medicina-anno4-lz": 94, "medicina-anno5-ak": 85, "medicina-anno5-lz": 83, "medicina-anno6-ak": 82, "medicina-anno6-lz": 66};
@@ -369,7 +372,8 @@ let _installa = null;
 const standalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone;
 window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); _installa = e; document.getElementById('b-installa').style.display = ''; });
 window.addEventListener('appinstalled', () => { _installa = null; document.getElementById('b-installa').style.display = 'none'; });
-if (!standalone() && /iphone|ipad|ipod/i.test(navigator.userAgent)) document.getElementById('b-installa').style.display = '';
+// il pulsante c'è sempre (tranne dentro l'app già installata): dove il browser non offre l'installazione diretta mostra le istruzioni
+if (!standalone()) document.getElementById('b-installa').style.display = '';
 function installa(){
   if (_installa) { _installa.prompt(); _installa.userChoice.finally(() => { _installa = null; }); }
   else apriDlg('dlg-ios');
