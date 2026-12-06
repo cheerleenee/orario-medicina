@@ -101,11 +101,24 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 @media (max-width:600px){.fc .fc-toolbar{flex-direction:column;gap:.4em}}
 
 /* --- organizzazione della pagina: barra, pulsanti delle funzioni, pannelli --- */
-.schede{display:flex;gap:.4em;overflow-x:auto;padding:.2em 0 .5em;margin:.2em 0 .4em;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
-.schede button{flex:0 0 auto;border:1px solid #c9d3e3;background:#f5f7fb;color:#163f73;border-radius:18px;padding:.35em .85em;font-size:.95em;white-space:nowrap}
+.schede-box{display:flex;align-items:center;gap:.6em;margin:.2em 0 .5em}
+.schede-etichetta{flex:0 0 auto;font-size:.9em;font-weight:600;color:#444}
+.schede-scorri{position:relative;flex:1 1 auto;min-width:0}
+.schede{display:flex;gap:.45em;overflow-x:auto;padding:.25em .1em .45em;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.schede button{flex:0 0 auto;border:1.5px solid #9fb6da;background:#fff;color:#163f73;border-radius:18px;padding:.35em .75em .35em .85em;
+  font-size:.95em;white-space:nowrap;box-shadow:0 1px 2px rgba(22,63,115,.15);cursor:pointer;transition:background .15s,border-color .15s}
+.schede button:hover{background:#eef3fb;border-color:#1f5fa8}
+.schede button:focus-visible{outline:3px solid #9fb6da;outline-offset:1px}
+.schede button::after{content:"▾";margin-left:.4em;font-size:.85em;opacity:.8}
 .schede button[aria-expanded="true"]{background:#1f5fa8;border-color:#1f5fa8;color:#fff}
+.schede button[aria-expanded="true"]::after{content:"▴"}
 .schede .cnt{display:inline-block;margin-left:.35em;min-width:1.3em;padding:0 .35em;border-radius:9px;background:#163f73;color:#fff;font-size:.8em;text-align:center}
 .schede button[aria-expanded="true"] .cnt{background:#fff;color:#163f73}.schede .cnt:empty{display:none}
+/* sfumatura a destra se ci sono altri pulsanti da scorrere (telefono) */
+.schede-scorri::after{content:"";position:absolute;top:0;right:0;bottom:.3em;width:2.2em;pointer-events:none;
+  background:linear-gradient(to right,rgba(255,255,255,0),#fff);opacity:0;transition:opacity .2s}
+.schede-scorri.altro::after{opacity:1}
+@media (max-width:600px){.schede-box{display:block}.schede-etichetta{display:block;margin-bottom:.15em;font-size:.85em}}
 .pannello{margin:.2em 0 1em;padding:.2em 0}.pannello>section,.pannello>div{margin-top:0}
 #guida{padding:.6em 1em;border:1px solid #d6dbe4;border-radius:8px;background:#fafbfd}#guida h3{margin:.1em 0 .3em;color:#163f73;font-size:1.05em}
 #promemoria:empty{display:none}
@@ -120,9 +133,9 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 @media (min-width:760px){.stato>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2em .9em}}
 </style></head><body>
 <h2>Orario lezioni – Medicina e Chirurgia (UniBo)</h2>
-<div id="stato" class="stato" role="status" data-agg="2026-12-06T11:58+01:00" data-prossimo="2026-12-06T12:30+01:00" data-errori="0">
+<div id="stato" class="stato" role="status" data-agg="2026-12-06T12:15+01:00" data-prossimo="2026-12-06T12:30+01:00" data-errori="0">
   <span class="icona" id="stato-icona" aria-hidden="true">✅</span>
-  <div><div>Orario aggiornato il <span class="quando">06/12/2026 alle 11:58</span></div>
+  <div><div>Orario aggiornato il <span class="quando">06/12/2026 alle 12:15</span></div>
   <div class="dettagli" id="stato-prossimo"></div></div>
 </div>
 <div class="barra">
@@ -131,8 +144,11 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
   <button class="prim" onclick="mostraLink()">📅 Aggiungi al mio calendario</button>
   <button id="cs-etichetta" class="etichetta-cs" style="display:none" onclick="spegniCorsi()" title="Torna al calendario completo dell'anno">📚 Solo corsi scelti ✕</button>
 </div>
-<nav class="schede" id="schede" aria-label="Altre funzioni">
-  <button data-p="pan-scadenze" id="t-scadenze">⏰ Prossime date</button>
+<div class="schede-box">
+<span class="schede-etichetta" id="schede-etichetta">Altre sezioni:</span>
+<div class="schede-scorri">
+<nav class="schede" id="schede" aria-labelledby="schede-etichetta">
+  <button data-p="pan-scadenze" id="t-scadenze">⏰ Scadenze e appelli</button>
   <button data-p="pan-tirocini" id="t-tirocini" style="display:none">🩺 Tirocini</button>
   <button data-p="pan-semestre" id="t-semestre" style="display:none">📚 Semestre aperto</button>
   <button data-p="pan-elettivi" id="t-elettivi">🎓 Elettivi<span class="cnt" id="c-elettivi"></span></button>
@@ -140,7 +156,10 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
   <button data-p="pan-corsi" id="t-corsi" style="display:none">📚 Corsi singoli<span class="cnt" id="c-corsi"></span></button>
   <button data-p="pan-guida" id="t-guida">ℹ️ Guida</button>
 </nav>
+</div>
+</div>
 <div class="pannello" id="pan-scadenze" hidden>
+  <p class="nota" style="margin-top:0">Scadenze amministrative (tasse, ISEE…), aperture delle iscrizioni ai tirocini e prossimi appelli d'esame dell'anno e canale scelti.</p>
   <div id="pm-tutti"></div>
   <div id="prossimi"></div>
   <div id="avvisi"></div>
@@ -197,8 +216,8 @@ per avere i corsi sul telefono tocca <b>📅 Aggiungi al telefono</b> accanto a 
 </div>
 </section></div>
 <div class="pannello" id="pan-guida" hidden><div id="guida"><h3>ℹ️ Come funziona questa pagina</h3>
-<p>In alto trovi il calendario dell'anno e del canale scelti. Le altre funzioni si aprono dai <b>pulsanti sotto la barra</b>
-(Prossime date, Tirocini, Elettivi, Debiti d'esame, Corsi singoli, Guida): toccane uno per aprirlo, toccalo di nuovo per chiuderlo.
+<p>In alto trovi il calendario dell'anno e del canale scelti. Le altre funzioni si aprono dai <b>pulsanti "Altre sezioni" sotto la barra</b>
+(Scadenze e appelli, Tirocini, Elettivi, Debiti d'esame, Corsi singoli, Guida): toccane uno per aprirlo, toccalo di nuovo per chiuderlo.
 Il numero accanto a un pulsante indica quante scelte hai attive. Sopra il calendario compaiono gli avvisi delle scadenze e delle aperture
 delle iscrizioni ai tirocini dei prossimi 14 giorni: puoi nasconderli con ✕.</p>
 <h4>Cosa trovi nel calendario</h4>
@@ -269,7 +288,7 @@ Compare poi anche nell'app sul telefono (Google aggiorna questi calendari ogni q
 <div id="errori"></div>
 <p><small>Le aperture delle iscrizioni ai tirocini (con promemoria il giorno prima e 15 minuti prima) sono nei calendari dell'anno corrispondente. Le attività elettive ("a scelta dello studente" nel piano didattico della coorte che frequenta ciascun anno) sono in una sezione a parte. Le scadenze (tasse, ISEE…) valgono dal 2° anno in poi: controlla sempre su Studenti Online. Gli appelli sono abbinati ad anno e canale in base al nome dell'insegnamento e al docente; l'orario di fine è indicativo e l'iscrizione si fa su AlmaEsami. Le lezioni divise in gruppi riportano "(fraz. X)" nel titolo; quelle comuni a entrambi i canali compaiono in tutti e due.
 In caso di dubbio fa fede l'<a href="https://corsi.unibo.it/magistralecu/MedicinaChirurgia/orario-lezioni">orario ufficiale</a>.
-Ultimo aggiornamento: 06/12/2026 alle 11:58. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
+Ultimo aggiornamento: 06/12/2026 alle 12:15. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
 
 <script>
 const CONTEGGI = {"medicina-anno1-ak": 0, "medicina-anno1-lz": 0, "medicina-anno2-ak": 132, "medicina-anno2-lz": 156, "medicina-anno3-ak": 125, "medicina-anno3-lz": 118, "medicina-anno4-ak": 91, "medicina-anno4-lz": 94, "medicina-anno5-ak": 85, "medicina-anno5-lz": 83, "medicina-anno6-ak": 82, "medicina-anno6-lz": 66};
@@ -480,7 +499,7 @@ function prossimiEsami(ev){
   box.innerHTML = '';
   if (!es.length) return;
   const f = d => new Date(d).toLocaleString('it-IT', { weekday:'short', day:'numeric', month:'short', hour:'2-digit', minute:'2-digit' });
-  box.innerHTML = '<b>Prossimi appelli</b><ul>' + es.map((e, i) =>
+  box.innerHTML = '<b>Prossimi appelli d\'esame</b><ul>' + es.map((e, i) =>
     `<li><a href="#" data-i="${i}">${esc(f(e.start))} – ${esc(e.title.replace(/^Esame: /, ''))}</a>` +
     (e.extendedProps.iscrizioni ? ` <small>(lista iscrizioni ${esc(e.extendedProps.iscrizioni)})</small>` : '') + '</li>').join('') + '</ul>';
   box.querySelectorAll('a').forEach(a => a.onclick = ev2 => { ev2.preventDefault(); const e = es[a.dataset.i];
@@ -528,7 +547,7 @@ fetch('avvisi.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).th
   const quando = d => { const g = giorni(d); return g === 0 ? 'oggi' : g === 1 ? 'domani' : `tra ${g} giorni`; };
   const fd = d => new Date(d + 'T00:00').toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' });
   let h = '';
-  if (prossime.length) h += '<b>⚠ Scadenze</b><ul>' + prossime.map(s =>
+  if (prossime.length) h += '<b>Tutte le scadenze</b><ul>' + prossime.map(s =>
     `<li><b>${esc(fd(s.data))}${s.ora ? ' ore ' + esc(s.ora) : ''}</b> <small>(${quando(s.data)})</small> – ` +
     `<a href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.titolo)}</a></li>`).join('') + '</ul>';
   if (av.da_verificare && av.da_verificare.length) h += '<details class="verifica"><summary>Altre date trovate sulle pagine ufficiali (da verificare)</summary><ul>' +
@@ -549,6 +568,12 @@ document.querySelectorAll('#schede button').forEach(b => {
   b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-controls', b.dataset.p);
   b.onclick = () => apriPannello(b.getAttribute('aria-expanded') === 'true' ? null : b.dataset.p);
 });
+(function indicatoreScorrimento(){
+  const nav = document.getElementById('schede'), box = nav.parentElement;
+  const agg = () => box.classList.toggle('altro', nav.scrollWidth - nav.clientWidth - nav.scrollLeft > 4);
+  nav.addEventListener('scroll', agg, { passive: true }); window.addEventListener('resize', agg);
+  new MutationObserver(agg).observe(nav, { attributes: true, subtree: true, childList: true }); setTimeout(agg, 0);
+})();
 function contatori(){
   const imp = (id, n) => { const e = document.getElementById(id); if (e) e.textContent = n ? n : ''; };
   imp('c-elettivi', typeof elScelti !== 'undefined' ? elScelti.size : 0);
