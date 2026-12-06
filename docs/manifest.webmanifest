@@ -1,0 +1,29 @@
+{
+ "name": "Orario Medicina e Chirurgia UniBo",
+ "short_name": "Orario Medicina",
+ "description": "Orario delle lezioni, appelli e scadenze di Medicina e Chirurgia (UniBo), aggiornato due volte al giorno.",
+ "lang": "it",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#1d4e89",
+ "icons": [
+  {
+   "src": "icona-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icona-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icona-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

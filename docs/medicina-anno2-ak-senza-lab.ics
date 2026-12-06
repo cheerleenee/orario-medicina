@@ -1,0 +1,1721 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Medicina 2° anno - canale A-K, senza laboratori
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Orario Medicina e Chirurgia UniBo (strumento non ufficiale). U
+ ltimo aggiornamento: 06/12/2026 12:59
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:58a2fc7eee65fac3bedf7eacc733892156b6c082@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261001T090000
+DTEND;TZID=Europe/Rome:20261001T110000
+SUMMARY:Anatomia 1
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 1 / (AK) / (1) Anatomia 1-AKa\nDocen
+ te: Giulia Ramazzotti\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:0c6f25a0328dd8ac9410b7fac1483ea3052e75df@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261001T110000
+DTEND;TZID=Europe/Rome:20261001T130000
+SUMMARY:Patologia Molecolare (fraz. A)
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / PATOLOGIA MOLECOLAR
+ E / (AK) / (1) Frazionamento A\nDocente: Paolo Garagnani\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:c8858d08f0462832322d8458c5bfeb2cd1d4e846@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261002T090000
+DTEND;TZID=Europe/Rome:20261002T110000
+SUMMARY:Immunologia
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / IMMUNOLOGIA  / (AK)
+ \nDocente: Miriam Capri\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:ec677c1bb44bd1f7e2b7425cc4cc7a1b2b2bc226@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261002T110000
+DTEND;TZID=Europe/Rome:20261002T130000
+SUMMARY:Anatomia 1
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 1 / (AK) / (1) Anatomia 1-AKa\nDocen
+ te: Giulia Ramazzotti\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:0882a3e38b5913635586e6ba6a2c2552c1938159@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261005T090000
+DTEND;TZID=Europe/Rome:20261005T110000
+SUMMARY:Anatomia 1
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 1 / (AK) / (1) Anatomia 1-AKa\nDocen
+ te: Giulia Ramazzotti\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:a6c4c09b8320123b0c78f04b06854385876e918d@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261005T110000
+DTEND;TZID=Europe/Rome:20261005T140000
+SUMMARY:Immunologia
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / IMMUNOLOGIA  / (AK)
+ \nDocente: Miriam Capri\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:c5907b838114cdfe12940c8d11268db71b903ac5@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261006T083000
+DTEND;TZID=Europe/Rome:20261006T110000
+SUMMARY:Fisiologia Cellulare (fraz. A)
+DESCRIPTION:FISIOLOGIA (C.I.) / FISIOLOGIA CELLULARE / (A-K) / (1) Fraziona
+ mento A\nDocente: Stefano Bastianini\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:c91168395fdf5fe4d137eefe147b9a5947560ba1@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261006T110000
+DTEND;TZID=Europe/Rome:20261006T133000
+SUMMARY:Anatomia 1
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 1 / (AK) / (1) Anatomia 1-AKa\nDocen
+ te: Giulia Ramazzotti\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:acc6c5aa6ed702557e25c464b318138d22417419@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261006T133000
+DTEND;TZID=Europe/Rome:20261006T140000
+SUMMARY:Anatomia 2 (fraz. B)
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 2 / (AK) / (2) Frazionamento B\nDoce
+ nte: Giulia Ramazzotti\nCFU: 7
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:17af2cd4af21b92e33fffba179c9549b81e2ebc8@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261007T090000
+DTEND;TZID=Europe/Rome:20261007T110000
+SUMMARY:Patologia Molecolare (fraz. A)
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / PATOLOGIA MOLECOLAR
+ E / (AK) / (1) Frazionamento A\nDocente: Paolo Garagnani\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:cf3b8438b14b19f397fa4fc5d6a9409cfd594b60@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261007T110000
+DTEND;TZID=Europe/Rome:20261007T140000
+SUMMARY:Anatomia 2 (fraz. B)
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 2 / (AK) / (2) Frazionamento B\nDoce
+ nte: Giulia Ramazzotti\nCFU: 7
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:12f0050c967afdb08433ada31ca5efa325481d18@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261008T090000
+DTEND;TZID=Europe/Rome:20261008T110000
+SUMMARY:Anatomia 2 (fraz. B)
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 2 / (AK) / (2) Frazionamento B\nDoce
+ nte: Giulia Ramazzotti\nCFU: 7
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:11ed6fa6313566bf14b1808ed33d35123dd19068@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261008T110000
+DTEND;TZID=Europe/Rome:20261008T140000
+SUMMARY:Patologia Molecolare (fraz. A)
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / PATOLOGIA MOLECOLAR
+ E / (AK) / (1) Frazionamento A\nDocente: Paolo Garagnani\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:6f769064db811f3d055b8c8716926c8bf20ca45c@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261009T090000
+DTEND;TZID=Europe/Rome:20261009T110000
+SUMMARY:Immunologia
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / IMMUNOLOGIA  / (AK)
+ \nDocente: Miriam Capri\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:78ed64d4195aa533a3ea7226793d48aca40ec5bf@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261009T110000
+DTEND;TZID=Europe/Rome:20261009T140000
+SUMMARY:Fisiologia Cellulare (fraz. A)
+DESCRIPTION:FISIOLOGIA (C.I.) / FISIOLOGIA CELLULARE / (A-K) / (1) Fraziona
+ mento A\nDocente: Stefano Bastianini\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:786ad0563dc7e51c7be95d0dee96559c0b77669a@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261012T090000
+DTEND;TZID=Europe/Rome:20261012T110000
+SUMMARY:Anatomia 2 (fraz. B)
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 2 / (AK) / (2) Frazionamento B\nDoce
+ nte: Giulia Ramazzotti\nCFU: 7
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:a18a5d524594bc5860292c5b4dc91638cf74267c@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261012T110000
+DTEND;TZID=Europe/Rome:20261012T140000
+SUMMARY:Immunologia
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / IMMUNOLOGIA  / (AK)
+ \nDocente: Miriam Capri\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:0666e1ad0bebd7ac7c00a304ba06c51984ee0882@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261013T090000
+DTEND;TZID=Europe/Rome:20261013T110000
+SUMMARY:Fisiologia Cellulare (fraz. B)
+DESCRIPTION:FISIOLOGIA (C.I.) / FISIOLOGIA CELLULARE / (A-K) / (2) Fraziona
+ mento B\nDocente: Davide Martelli\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:248f96d745aa0f43c581890762b71e636bce481d@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261013T110000
+DTEND;TZID=Europe/Rome:20261013T120000
+SUMMARY:Anatomia 2 (fraz. B)
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 2 / (AK) / (2) Frazionamento B\nDoce
+ nte: Giulia Ramazzotti\nCFU: 7
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:a57fa6ff25bc2108131f2d9fdfe28e597c7552be@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261013T120000
+DTEND;TZID=Europe/Rome:20261013T140000
+SUMMARY:Anatomia 1
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 1 / (AK) / (2) Anatomia 1-AKb\nDocen
+ te: Lucia Manzoli\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:b60ec39310c9e57fd4a4ac24eec4097c6131927f@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261014T090000
+DTEND;TZID=Europe/Rome:20261014T110000
+SUMMARY:Genetica Medica 1
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / GENETICA MEDICA 1 /
+  (AK)\nDocente: Elena Bonora\nCFU: 1
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:e07b58ab97fa3543b7543e147c831b43295c4d3a@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261014T110000
+DTEND;TZID=Europe/Rome:20261014T130000
+SUMMARY:Anatomia 1
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 1 / (AK) / (2) Anatomia 1-AKb\nDocen
+ te: Lucia Manzoli\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:50af06e94fad721439941c44a603b6efb0936e37@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261015T090000
+DTEND;TZID=Europe/Rome:20261015T110000
+SUMMARY:Anatomia 1
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 1 / (AK) / (2) Anatomia 1-AKb\nDocen
+ te: Lucia Manzoli\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:3a4bf1d243f13151fdbe68da235f36d9bb358405@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261015T110000
+DTEND;TZID=Europe/Rome:20261015T130000
+SUMMARY:Patologia Molecolare (fraz. A)
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / PATOLOGIA MOLECOLAR
+ E / (AK) / (1) Frazionamento A\nDocente: Paolo Garagnani\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:b55dff99460675e4501d1e67119117c1639eb7ea@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261016T090000
+DTEND;TZID=Europe/Rome:20261016T110000
+SUMMARY:Immunologia
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / IMMUNOLOGIA  / (AK)
+ \nDocente: Miriam Capri\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:c30669fecf571762f676a1e65b4939b743fea4ea@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261016T110000
+DTEND;TZID=Europe/Rome:20261016T140000
+SUMMARY:Fisiologia Cellulare (fraz. A)
+DESCRIPTION:FISIOLOGIA (C.I.) / FISIOLOGIA CELLULARE / (A-K) / (1) Fraziona
+ mento A\nDocente: Stefano Bastianini\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:921a4dc05a6687055760c4a74e5ba0b7ae5a2493@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261019T090000
+DTEND;TZID=Europe/Rome:20261019T110000
+SUMMARY:Anatomia 1
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 1 / (AK) / (2) Anatomia 1-AKb\nDocen
+ te: Lucia Manzoli\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:1c7d95f6851bfd041c19bf51e9056e7405a9a160@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261019T110000
+DTEND;TZID=Europe/Rome:20261019T140000
+SUMMARY:Immunologia
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / IMMUNOLOGIA  / (AK)
+ \nDocente: Miriam Capri\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:f66ca6714949eb5a88a146c3028e3d306ccdb795@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261020T090000
+DTEND;TZID=Europe/Rome:20261020T110000
+SUMMARY:Genetica Medica 1
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / GENETICA MEDICA 1 /
+  (AK)\nDocente: Elena Bonora\nCFU: 1
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:8b90c2ca9e90508d3d413258e40ce68160face05@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261020T110000
+DTEND;TZID=Europe/Rome:20261020T140000
+SUMMARY:Anatomia 1
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 1 / (AK) / (2) Anatomia 1-AKb\nDocen
+ te: Lucia Manzoli\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:a8e679e0fc2c24df3aaa074e118a293b770972d2@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261021T090000
+DTEND;TZID=Europe/Rome:20261021T110000
+SUMMARY:Genetica Medica 1
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / GENETICA MEDICA 1 /
+  (AK)\nDocente: Elena Bonora\nCFU: 1
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:2c2677c856ff9a5c7cc63107a5211b04582b3a82@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261021T110000
+DTEND;TZID=Europe/Rome:20261021T130000
+SUMMARY:Anatomia 1
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 1 / (AK) / (2) Anatomia 1-AKb\nDocen
+ te: Lucia Manzoli\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:6f68c32c0562dd8b1e565865fd2b97e7f36e3f12@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261022T090000
+DTEND;TZID=Europe/Rome:20261022T110000
+SUMMARY:Anatomia 1
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 1 / (AK) / (2) Anatomia 1-AKb\nDocen
+ te: Lucia Manzoli\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:65b5359b9c21ba25e0024cfd997b538b6bccf3b0@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261022T110000
+DTEND;TZID=Europe/Rome:20261022T133000
+SUMMARY:Genetica Medica 1
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / GENETICA MEDICA 1 /
+  (AK)\nDocente: Elena Bonora\nCFU: 1
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:c41e1ba4d36da9d7d4a5e375d99b14ade0ce9d5d@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261023T090000
+DTEND;TZID=Europe/Rome:20261023T110000
+SUMMARY:Immunologia
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / IMMUNOLOGIA  / (AK)
+ \nDocente: Miriam Capri\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:e2b0eaa8dcd4145040392391ad9b1048b08864e7@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261023T110000
+DTEND;TZID=Europe/Rome:20261023T140000
+SUMMARY:Fisiologia Cellulare (fraz. B)
+DESCRIPTION:FISIOLOGIA (C.I.) / FISIOLOGIA CELLULARE / (A-K) / (2) Fraziona
+ mento B\nDocente: Davide Martelli\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:e03929adf1c9585d0dfabc3c1d17d7c5ef8cb4ad@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261026T090000
+DTEND;TZID=Europe/Rome:20261026T110000
+SUMMARY:Anatomia 1
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 1 / (AK) / (2) Anatomia 1-AKb\nDocen
+ te: Lucia Manzoli\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:8961273636526bc2c68e5c2075a62f802f41bd11@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261026T110000
+DTEND;TZID=Europe/Rome:20261026T140000
+SUMMARY:Immunologia
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / IMMUNOLOGIA  / (AK)
+ \nDocente: Miriam Capri\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:98bcd5b2923e59e69ac9d47d99cbab0ee4b25f51@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261027T080000
+DTEND;TZID=Europe/Rome:20261027T110000
+SUMMARY:Fisiologia Cellulare (fraz. A)
+DESCRIPTION:FISIOLOGIA (C.I.) / FISIOLOGIA CELLULARE / (A-K) / (1) Fraziona
+ mento A\nDocente: Stefano Bastianini\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:590e5273c1132bf717016442e271a1f454579772@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261027T110000
+DTEND;TZID=Europe/Rome:20261027T140000
+SUMMARY:Anatomia 1
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 1 / (AK) / (4) Anatomia 1-AKd\nDocen
+ te: Stefano Ratti\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:e83f813852622b68c7bb0aaa04886cc225f1e9c8@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261028T080000
+DTEND;TZID=Europe/Rome:20261028T110000
+SUMMARY:Fisiologia Cellulare (fraz. A)
+DESCRIPTION:FISIOLOGIA (C.I.) / FISIOLOGIA CELLULARE / (A-K) / (1) Fraziona
+ mento A\nDocente: Stefano Bastianini\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:e428d8326aeeaa4bc7b7ac1734beb270994c304f@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261028T110000
+DTEND;TZID=Europe/Rome:20261028T130000
+SUMMARY:Anatomia 1
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 1 / (AK) / (4) Anatomia 1-AKd\nDocen
+ te: Stefano Ratti\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:ec08e69984018cc76a4c93d7f57adb2306fc932c@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261029T090000
+DTEND;TZID=Europe/Rome:20261029T110000
+SUMMARY:Anatomia 1
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 1 / (AK) / (4) Anatomia 1-AKd\nDocen
+ te: Stefano Ratti\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:cc80e905e6b2173ce6f4ab3dd2c4ea500550530b@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261029T110000
+DTEND;TZID=Europe/Rome:20261029T130000
+SUMMARY:Patologia Molecolare (fraz. A)
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / PATOLOGIA MOLECOLAR
+ E / (AK) / (1) Frazionamento A\nDocente: Paolo Garagnani\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:f80024f7f8d8fdb95c28abfe834c60549a0b1d1b@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261030T090000
+DTEND;TZID=Europe/Rome:20261030T110000
+SUMMARY:Immunologia
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / IMMUNOLOGIA  / (AK)
+ \nDocente: Miriam Capri\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:c015e164a71111c819c18e52e3f54849aeb14b01@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261030T110000
+DTEND;TZID=Europe/Rome:20261030T140000
+SUMMARY:Fisiologia Cellulare (fraz. B)
+DESCRIPTION:FISIOLOGIA (C.I.) / FISIOLOGIA CELLULARE / (A-K) / (2) Fraziona
+ mento B\nDocente: Davide Martelli\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:15c865ed9fa3f99d9c0cc3e03f2dea7e330b2e41@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261102T090000
+DTEND;TZID=Europe/Rome:20261102T110000
+SUMMARY:Anatomia 1
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 1 / (AK) / (4) Anatomia 1-AKd\nDocen
+ te: Stefano Ratti\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:92433b18bb37206ef17b6f544cc3d56009c193c3@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261102T110000
+DTEND;TZID=Europe/Rome:20261102T140000
+SUMMARY:Immunologia
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / IMMUNOLOGIA  / (AK)
+ \nDocente: Miriam Capri\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:0097977f08dd5a491e6388009d487a26bd4e4ef7@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261103T090000
+DTEND;TZID=Europe/Rome:20261103T110000
+SUMMARY:Fisiologia Cellulare (fraz. A)
+DESCRIPTION:FISIOLOGIA (C.I.) / FISIOLOGIA CELLULARE / (A-K) / (1) Fraziona
+ mento A\nDocente: Stefano Bastianini\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:816932f44bc8ac41363e9ab69b29c3f4b864b3c7@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261103T110000
+DTEND;TZID=Europe/Rome:20261103T140000
+SUMMARY:Anatomia 1
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 1 / (AK) / (4) Anatomia 1-AKd\nDocen
+ te: Stefano Ratti\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:bae8b44535708b6226675e1dbf1a04ce33baf139@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261104T090000
+DTEND;TZID=Europe/Rome:20261104T110000
+SUMMARY:Patologia Molecolare (fraz. A)
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / PATOLOGIA MOLECOLAR
+ E / (AK) / (1) Frazionamento A\nDocente: Paolo Garagnani\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:0adde69531fd072022aa905720f603eb2dad2469@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261104T110000
+DTEND;TZID=Europe/Rome:20261104T130000
+SUMMARY:Anatomia 1
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 1 / (AK) / (4) Anatomia 1-AKd\nDocen
+ te: Stefano Ratti\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:eed316910f5b1f80c2d58dabdab3a534f19fd592@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261105T090000
+DTEND;TZID=Europe/Rome:20261105T110000
+SUMMARY:Anatomia 1
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 1 / (AK) / (4) Anatomia 1-AKd\nDocen
+ te: Stefano Ratti\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:05999789f9921f2891ed1258c6a4b81f3ea57de1@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261105T110000
+DTEND;TZID=Europe/Rome:20261105T130000
+SUMMARY:Patologia Molecolare (fraz. A)
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / PATOLOGIA MOLECOLAR
+ E / (AK) / (1) Frazionamento A\nDocente: Paolo Garagnani\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:e3487f081dc0e74f9309f981f0ae4f8b7c699828@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261106T090000
+DTEND;TZID=Europe/Rome:20261106T110000
+SUMMARY:Immunologia
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / IMMUNOLOGIA  / (AK)
+ \nDocente: Miriam Capri\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:4fa0ddf10c5a6732c8ee1fa2e7abfd206f165f21@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261106T110000
+DTEND;TZID=Europe/Rome:20261106T140000
+SUMMARY:Fisiologia Cellulare (fraz. A)
+DESCRIPTION:FISIOLOGIA (C.I.) / FISIOLOGIA CELLULARE / (A-K) / (1) Fraziona
+ mento A\nDocente: Stefano Bastianini\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:2152ef63e840af9b89f000ac6308cf876a563721@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261109T090000
+DTEND;TZID=Europe/Rome:20261109T100000
+SUMMARY:Anatomia 1
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 1 / (AK) / (4) Anatomia 1-AKd\nDocen
+ te: Stefano Ratti\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:77052f0ddf98fe380128b9ac062cc437af681c7b@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261109T100000
+DTEND;TZID=Europe/Rome:20261109T110000
+SUMMARY:Anatomia 1
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 1 / (AK) / (3) Anatomia 1-AKc\nDocen
+ te: Stefano Ratti\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:dad7953130cb90b0f55027192db73b4bd56640a4@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261109T110000
+DTEND;TZID=Europe/Rome:20261109T140000
+SUMMARY:Immunologia
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / IMMUNOLOGIA  / (AK)
+ \nDocente: Miriam Capri\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:028f2252e78047236794016eba41e98e9807a2ca@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261112T120000
+DTEND;TZID=Europe/Rome:20261112T130000
+SUMMARY:Patologia Molecolare (fraz. B)
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / PATOLOGIA MOLECOLAR
+ E / (AK) / (2) Frazionamento B\nDocente: Giulia Gallerani\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:9bc7ce69e721143d350aabbfbcdf4fa54e8e07ea@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261113T090000
+DTEND;TZID=Europe/Rome:20261113T110000
+SUMMARY:Immunologia
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / IMMUNOLOGIA  / (AK)
+ \nDocente: Miriam Capri\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna\; AULA A BELMELORO\, Edificio i
+ n Bo - via Beniamino Andreatta 8 "aule Belmeloro"\, Via Beniamino Andreatt
+ a\, 8 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:f841b3a075942087549dc08f106b5ba2ac15a418@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261113T110000
+DTEND;TZID=Europe/Rome:20261113T140000
+SUMMARY:Fisiologia Cellulare (fraz. B)
+DESCRIPTION:FISIOLOGIA (C.I.) / FISIOLOGIA CELLULARE / (A-K) / (2) Fraziona
+ mento B\nDocente: Davide Martelli\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna\; AULA MAGNA ANATOMIA OLIVO\, E
+ dificio in Bo - via Irnerio 48\, Via Irnerio\, 48 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:f1ab0576936e667d10132558dc9c4c9f08b14abd@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261116T090000
+DTEND;TZID=Europe/Rome:20261116T110000
+SUMMARY:Anatomia 1
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 1 / (AK) / (3) Anatomia 1-AKc\nDocen
+ te: Stefano Ratti\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:b76fa59244b07e5ebd133f233735b5dfc458b77b@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261116T110000
+DTEND;TZID=Europe/Rome:20261116T140000
+SUMMARY:Immunologia
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / IMMUNOLOGIA  / (AK)
+ \nDocente: Miriam Capri\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:0a5af15f57a92229b030b05b551172e0c22c6d2f@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261116T140000
+DTEND;TZID=Europe/Rome:20261116T160000
+SUMMARY:Patologia Molecolare (fraz. A)
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / PATOLOGIA MOLECOLAR
+ E / (AK) / (1) Frazionamento A\nDocente: Paolo Garagnani\nCFU: 5
+LOCATION:AULA MAGNA\, edificio in Bo - via Filippo Re 10\, Via Filippo Re\,
+  10 - Bologna\; AULA MAGNA\, Edificio in Bo - viale Berti Pichat 5\, Viale
+  Carlo Berti Pichat\, 5 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:29d10a9eb70048b8c0babf68c5231525ae8e3fbf@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261117T090000
+DTEND;TZID=Europe/Rome:20261117T110000
+SUMMARY:Fisiologia Cellulare (fraz. B)
+DESCRIPTION:FISIOLOGIA (C.I.) / FISIOLOGIA CELLULARE / (A-K) / (2) Fraziona
+ mento B\nDocente: Davide Martelli\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:1ac6d3019aee12e324f67ce2bb12cc5a2512e4e8@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261117T110000
+DTEND;TZID=Europe/Rome:20261117T130000
+SUMMARY:Anatomia 2 (fraz. A)
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 2 / (AK) / (1) Frazionamento A\nDoce
+ nte: Roberta Fiume\nCFU: 7
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:05ba3d6c48b3d74f6a28e6d3b5268a970c0a7aff@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261118T090000
+DTEND;TZID=Europe/Rome:20261118T110000
+SUMMARY:Patologia Molecolare (fraz. B)
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / PATOLOGIA MOLECOLAR
+ E / (AK) / (2) Frazionamento B\nDocente: Giulia Gallerani\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:98f16963b877f116e25a8a9000d322899a7b10a1@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261118T110000
+DTEND;TZID=Europe/Rome:20261118T130000
+SUMMARY:Anatomia 2 (fraz. A)
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 2 / (AK) / (1) Frazionamento A\nDoce
+ nte: Roberta Fiume\nCFU: 7
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:c96e8d025dea62928227a85f66d414eec3bf3110@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261119T080000
+DTEND;TZID=Europe/Rome:20261119T110000
+SUMMARY:Fisiologia Cellulare (fraz. B)
+DESCRIPTION:FISIOLOGIA (C.I.) / FISIOLOGIA CELLULARE / (A-K) / (2) Fraziona
+ mento B\nDocente: Davide Martelli\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:a1fdab6012da3b79185990d07d103eef1858de41@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261119T110000
+DTEND;TZID=Europe/Rome:20261119T130000
+SUMMARY:Patologia Molecolare (fraz. B)
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / PATOLOGIA MOLECOLAR
+ E / (AK) / (2) Frazionamento B\nDocente: Giulia Gallerani\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:18192d5ee130d6a526ef6deb2d30967f8a0f06ed@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261120T090000
+DTEND;TZID=Europe/Rome:20261120T110000
+SUMMARY:Immunologia
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / IMMUNOLOGIA  / (AK)
+ \nDocente: Miriam Capri\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:4d3025082c3ff29668643a52f99edaf1bad74b61@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261120T110000
+DTEND;TZID=Europe/Rome:20261120T130000
+SUMMARY:Anatomia 2 (fraz. A)
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 2 / (AK) / (1) Frazionamento A\nDoce
+ nte: Roberta Fiume\nCFU: 7
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:20c869809331d3b67e634656bf0f67cc7def2e12@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261123T090000
+DTEND;TZID=Europe/Rome:20261123T110000
+SUMMARY:Anatomia 2 (fraz. A)
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 2 / (AK) / (1) Frazionamento A\nDoce
+ nte: Roberta Fiume\nCFU: 7
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:f474b3f80204e69bfd0ce89c28489a58ffacb9f9@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261123T110000
+DTEND;TZID=Europe/Rome:20261123T130000
+SUMMARY:Immunologia
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / IMMUNOLOGIA  / (AK)
+ \nDocente: Miriam Capri\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:ae1bd4a2e129b330984c1aebf6e90a1fb481b59f@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261124T090000
+DTEND;TZID=Europe/Rome:20261124T110000
+SUMMARY:Fisiologia Cellulare (fraz. B)
+DESCRIPTION:FISIOLOGIA (C.I.) / FISIOLOGIA CELLULARE / (A-K) / (2) Fraziona
+ mento B\nDocente: Davide Martelli\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:d5d1b94c21b3a240b889d2e009f98c5cef6b8e43@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261124T110000
+DTEND;TZID=Europe/Rome:20261124T130000
+SUMMARY:Anatomia 2 (fraz. A)
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 2 / (AK) / (1) Frazionamento A\nDoce
+ nte: Roberta Fiume\nCFU: 7
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:a151fa3b9bb500ffc96a196b0cf3458c39305ce3@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261125T090000
+DTEND;TZID=Europe/Rome:20261125T110000
+SUMMARY:Patologia Molecolare (fraz. B)
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / PATOLOGIA MOLECOLAR
+ E / (AK) / (2) Frazionamento B\nDocente: Giulia Gallerani\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:a8c3d2fc7cd62a3075b3c04caf89257561fb3e88@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261125T110000
+DTEND;TZID=Europe/Rome:20261125T130000
+SUMMARY:Anatomia 2 (fraz. A)
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 2 / (AK) / (1) Frazionamento A\nDoce
+ nte: Roberta Fiume\nCFU: 7
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:d121bd9fa8c1b1b78ac08fed79e19a3dc96de3a5@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261126T090000
+DTEND;TZID=Europe/Rome:20261126T110000
+SUMMARY:Anatomia 2 (fraz. A)
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 2 / (AK) / (1) Frazionamento A\nDoce
+ nte: Roberta Fiume\nCFU: 7
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:934472fbef32b53e3312dafd499067f8f5aea06e@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261126T110000
+DTEND;TZID=Europe/Rome:20261126T130000
+SUMMARY:Patologia Molecolare (fraz. B)
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / PATOLOGIA MOLECOLAR
+ E / (AK) / (2) Frazionamento B\nDocente: Giulia Gallerani\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:5d01abbe4c0ec5e53b15c37056910dbf56dca726@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261127T090000
+DTEND;TZID=Europe/Rome:20261127T110000
+SUMMARY:Immunologia
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / IMMUNOLOGIA  / (AK)
+ \nDocente: Miriam Capri\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:53d06510f001d5a74ffbb7075d6c1d0531c687a5@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261127T110000
+DTEND;TZID=Europe/Rome:20261127T140000
+SUMMARY:Fisiologia Cellulare (fraz. A)
+DESCRIPTION:FISIOLOGIA (C.I.) / FISIOLOGIA CELLULARE / (A-K) / (1) Fraziona
+ mento A\nDocente: Stefano Bastianini\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:81bee3798e149e20cb8f255b9364e34567ef12b4@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261130T090000
+DTEND;TZID=Europe/Rome:20261130T110000
+SUMMARY:Anatomia 2 (fraz. A)
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 2 / (AK) / (1) Frazionamento A\nDoce
+ nte: Roberta Fiume\nCFU: 7
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:8e85e6e598c525159173d94ceae68447becbaad0@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261130T110000
+DTEND;TZID=Europe/Rome:20261130T123000
+SUMMARY:Immunologia
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / IMMUNOLOGIA  / (AK)
+ \nDocente: Miriam Capri\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:32142044fe3a1f3d7d6079e382eff60172f83193@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261201T083000
+DTEND;TZID=Europe/Rome:20261201T110000
+SUMMARY:Fisiologia Cellulare (fraz. B)
+DESCRIPTION:FISIOLOGIA (C.I.) / FISIOLOGIA CELLULARE / (A-K) / (2) Fraziona
+ mento B\nDocente: Davide Martelli\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:33f18a05e0ebd573d51166794f7f2033c37ea7c6@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261201T110000
+DTEND;TZID=Europe/Rome:20261201T130000
+SUMMARY:Anatomia 2 (fraz. A)
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 2 / (AK) / (1) Frazionamento A\nDoce
+ nte: Roberta Fiume\nCFU: 7
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:9feeb69bffc0cc3c4a281f0b00e86ee92766677d@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261202T090000
+DTEND;TZID=Europe/Rome:20261202T110000
+SUMMARY:Patologia Molecolare (fraz. B)
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / PATOLOGIA MOLECOLAR
+ E / (AK) / (2) Frazionamento B\nDocente: Giulia Gallerani\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:baf7ce7b61ebea8f6fd3889a8f34c22c5c257bb4@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261202T110000
+DTEND;TZID=Europe/Rome:20261202T130000
+SUMMARY:Anatomia 2 (fraz. A)
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 2 / (AK) / (1) Frazionamento A\nDoce
+ nte: Roberta Fiume\nCFU: 7
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:976f4f1922e9cdaf8e5424510315dcd8e3505785@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261203T090000
+DTEND;TZID=Europe/Rome:20261203T110000
+SUMMARY:Anatomia 2 (fraz. A)
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 2 / (AK) / (1) Frazionamento A\nDoce
+ nte: Roberta Fiume\nCFU: 7
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:5ab8717ad58ec3f2ac05e84092c85ed563872cb2@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261203T110000
+DTEND;TZID=Europe/Rome:20261203T130000
+SUMMARY:Patologia Molecolare (fraz. B)
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / PATOLOGIA MOLECOLAR
+ E / (AK) / (2) Frazionamento B\nDocente: Giulia Gallerani\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:aa0f756a1f073591d126c19be00e768ef5177a97@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261204T090000
+DTEND;TZID=Europe/Rome:20261204T110000
+SUMMARY:Patologia Molecolare (fraz. B)
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / PATOLOGIA MOLECOLAR
+ E / (AK) / (2) Frazionamento B\nDocente: Giulia Gallerani\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:24fcbb6018bb7ed4d87ad7cab52c41242fb9176c@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261204T110000
+DTEND;TZID=Europe/Rome:20261204T140000
+SUMMARY:Fisiologia Cellulare (fraz. B)
+DESCRIPTION:FISIOLOGIA (C.I.) / FISIOLOGIA CELLULARE / (A-K) / (2) Fraziona
+ mento B\nDocente: Davide Martelli\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:ac1d4abff95f88273fbf05faea39f8914eb11127@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261209T090000
+DTEND;TZID=Europe/Rome:20261209T110000
+SUMMARY:Patologia Molecolare (fraz. B)
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / PATOLOGIA MOLECOLAR
+ E / (AK) / (2) Frazionamento B\nDocente: Giulia Gallerani\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:742ee5bf3bf3297d9ca5921cff6f25aae4ec9ee9@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261209T110000
+DTEND;TZID=Europe/Rome:20261209T130000
+SUMMARY:Anatomia 2 (fraz. A)
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 2 / (AK) / (1) Frazionamento A\nDoce
+ nte: Roberta Fiume\nCFU: 7
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:84b295f7e4e8099dc4363e8a0c7dd0bc7020bab7@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261210T090000
+DTEND;TZID=Europe/Rome:20261210T110000
+SUMMARY:Anatomia 2 (fraz. A)
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 2 / (AK) / (1) Frazionamento A\nDoce
+ nte: Roberta Fiume\nCFU: 7
+LOCATION:AULA MAGNA CLINICA MEDICA 'VIOLA' - PAD. 11\, 957 - Sant'Orsola - 
+ Pad. 9-11-14\, Via Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:7d440d94da3609c41de5b78d41937191d34b0423@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261210T110000
+DTEND;TZID=Europe/Rome:20261210T130000
+SUMMARY:Patologia Molecolare (fraz. B)
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / PATOLOGIA MOLECOLAR
+ E / (AK) / (2) Frazionamento B\nDocente: Giulia Gallerani\nCFU: 5
+LOCATION:AULA MAGNA CLINICA MEDICA 'VIOLA' - PAD. 11\, 957 - Sant'Orsola - 
+ Pad. 9-11-14\, Via Giuseppe Massarenti\, 9 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:0a09fb1670175f043dea3d57a0459f6e6d2c395a@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261211T090000
+DTEND;TZID=Europe/Rome:20261211T110000
+SUMMARY:Patologia Molecolare (fraz. B)
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / PATOLOGIA MOLECOLAR
+ E / (AK) / (2) Frazionamento B\nDocente: Giulia Gallerani\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:f75f7a44b4a3e65dd4deb7c736c5be8ae104ca7c@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261211T110000
+DTEND;TZID=Europe/Rome:20261211T140000
+SUMMARY:Fisiologia Cellulare (fraz. A)
+DESCRIPTION:FISIOLOGIA (C.I.) / FISIOLOGIA CELLULARE / (A-K) / (1) Fraziona
+ mento A\nDocente: Stefano Bastianini\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:0be76ceee0444f3e8b67a5b477af805ffd0fa5dd@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261214T090000
+DTEND;TZID=Europe/Rome:20261214T110000
+SUMMARY:Anatomia 2 (fraz. A)
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 2 / (AK) / (1) Frazionamento A\nDoce
+ nte: Roberta Fiume\nCFU: 7
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:83cf533e9e60af9c4549598bbb481c4457d0c83b@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261214T110000
+DTEND;TZID=Europe/Rome:20261214T130000
+SUMMARY:Patologia Molecolare (fraz. B)
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / PATOLOGIA MOLECOLAR
+ E / (AK) / (2) Frazionamento B\nDocente: Giulia Gallerani\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:c6941097ff10ceff6222952f79d1a1d79419bf9e@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261215T090000
+DTEND;TZID=Europe/Rome:20261215T110000
+SUMMARY:Fisiologia Cellulare (fraz. B)
+DESCRIPTION:FISIOLOGIA (C.I.) / FISIOLOGIA CELLULARE / (A-K) / (2) Fraziona
+ mento B\nDocente: Davide Martelli\nCFU: 6
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:f99ee867cad7bdc0f15171dee8e311d66d3b5135@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261215T110000
+DTEND;TZID=Europe/Rome:20261215T130000
+SUMMARY:Anatomia 2 (fraz. A)
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 2 / (AK) / (1) Frazionamento A\nDoce
+ nte: Roberta Fiume\nCFU: 7
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:c2a95ff54877aaaedd4403ea08ebf5b42db69504@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261216T090000
+DTEND;TZID=Europe/Rome:20261216T110000
+SUMMARY:Patologia Molecolare (fraz. B)
+DESCRIPTION:IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.) / PATOLOGIA MOLECOLAR
+ E / (AK) / (2) Frazionamento B\nDocente: Giulia Gallerani\nCFU: 5
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:684570749d91572f0d0abb60df54386db31b2405@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261216T110000
+DTEND;TZID=Europe/Rome:20261216T130000
+SUMMARY:Anatomia 2 (fraz. A)
+DESCRIPTION:ANATOMIA (C.I.) / ANATOMIA 2 / (AK) / (1) Frazionamento A\nDoce
+ nte: Roberta Fiume\nCFU: 7
+LOCATION:AULA B BERTI PICHAT\, Edificio in Bo - viale Berti Pichat 6-6/2\, 
+ Viale Carlo Berti Pichat\, 6-6/2 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:1c78a467286b5f9f7cc606bb7746341cd6213c39@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261209T150000
+DTEND;TZID=Europe/Rome:20261209T170000
+SUMMARY:Esame: Fisiologia (scritto)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Zoccoli Giovanna\nTipo prova:
+  Scritto\nLista iscrizioni: aperta dal 25 gennaio 2026 al 05 febbraio 2026
+ \nComponente: 12939 - FISIOLOGIA CELLULARE\nIscrizione su AlmaEsami. Orari
+ o di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Laboratori Informatici N e O complesso Belmeloro\, via Andreatta
+END:VEVENT
+BEGIN:VEVENT
+UID:4ac64fe09059f0a68aa18dc74457331d38442e17@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261217T083000
+DTEND;TZID=Europe/Rome:20261217T103000
+SUMMARY:Esame: Laboratorio di Anatomia 2 (orale)
+DESCRIPTION:37215 LABORATORIO DI ANATOMIA 2\nDocente: Fiume Roberta\nTipo p
+ rova: Orale\nLista iscrizioni: aperta dal 13 novembre 2026 al 15 dicembre 
+ 2026\nNote: l'esame si svolgerà in parte il giovedi 17 e in parte venerdi
+  18\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Sez. anatomia umana\, via Irnerio n48\, aula C
+END:VEVENT
+BEGIN:VEVENT
+UID:3de12f3a8755a91701345064601b4eaf19fd6eb8@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261217T090000
+DTEND;TZID=Europe/Rome:20261217T110000
+SUMMARY:Esame: Fisiologia (orale)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Zoccoli Giovanna\nTipo prova:
+  Orale\nLista iscrizioni: aperta dal 02 dicembre 2026 al 14 dicembre 2026\
+ nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula D - Fisiologia Piazza di Porta S. Donato 2
+END:VEVENT
+BEGIN:VEVENT
+UID:5058a3531a7bf1ea15f9657238e7d587f0db1ce7@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261217T140000
+DTEND;TZID=Europe/Rome:20261217T160000
+SUMMARY:Esame: Fisiologia (scritto)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Berteotti Chiara\nTipo prova:
+  Scritto\nLista iscrizioni: aperta dal 02 dicembre 2026 al 15 dicembre 202
+ 6\nComponente: 12939 - FISIOLOGIA CELLULARE\nIscrizione su AlmaEsami. Orar
+ io di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA INFORMATICA ZOOLOGIA Accesso da via Selmi\, 3
+END:VEVENT
+BEGIN:VEVENT
+UID:8f6df35925e3c321b252035f6d33eb1358128685@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261217T140000
+DTEND;TZID=Europe/Rome:20261217T160000
+SUMMARY:Esame: Fisiologia (scritto)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Zoccoli Giovanna\nTipo prova:
+  Scritto\nLista iscrizioni: aperta dal 01 dicembre 2026 al 15 dicembre 202
+ 6\nComponente: 12939 - FISIOLOGIA CELLULARE\nIscrizione su AlmaEsami. Orar
+ io di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA INFORMATICA ZOOLOGIA Accesso da via Selmi\, 3
+END:VEVENT
+BEGIN:VEVENT
+UID:b70bb111ad22c0961e717b0a04444f60c60e1459@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261217T150000
+DTEND;TZID=Europe/Rome:20261217T170000
+SUMMARY:Esame: Fisiologia (scritto)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Berteotti Chiara\nTipo prova:
+  Scritto\nLista iscrizioni: aperta dal 02 dicembre 2026 al 15 dicembre 202
+ 6\nComponente: 12939 - FISIOLOGIA CELLULARE\nIscrizione su AlmaEsami. Orar
+ io di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA INFORMATICA ZOOLOGIA Accesso da via Selmi\, 3
+END:VEVENT
+BEGIN:VEVENT
+UID:c3e042b646194d6587b8607b9053e88fe7d7f7cc@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261217T150000
+DTEND;TZID=Europe/Rome:20261217T170000
+SUMMARY:Esame: Fisiologia (scritto)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Zoccoli Giovanna\nTipo prova:
+  Scritto\nLista iscrizioni: aperta dal 01 dicembre 2026 al 15 dicembre 202
+ 6\nComponente: 12939 - FISIOLOGIA CELLULARE\nIscrizione su AlmaEsami. Orar
+ io di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA INFORMATICA ZOOLOGIA Accesso da via Selmi\, 3
+END:VEVENT
+BEGIN:VEVENT
+UID:c447c2b688f0759d8e56f316874b918bdea3d65e@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261217T160000
+DTEND;TZID=Europe/Rome:20261217T180000
+SUMMARY:Esame: Fisiologia (scritto)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Berteotti Chiara\nTipo prova:
+  Scritto\nLista iscrizioni: aperta dal 02 dicembre 2026 al 15 dicembre 202
+ 6\nComponente: 12939 - FISIOLOGIA CELLULARE\nIscrizione su AlmaEsami. Orar
+ io di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA INFORMATICA ZOOLOGIA Accesso da via Selmi\, 3
+END:VEVENT
+BEGIN:VEVENT
+UID:118b3a90a00eba214de2ae438f4f80197fb348e2@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261217T160000
+DTEND;TZID=Europe/Rome:20261217T180000
+SUMMARY:Esame: Fisiologia (scritto)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Zoccoli Giovanna\nTipo prova:
+  Scritto\nLista iscrizioni: aperta dal 01 dicembre 2026 al 15 dicembre 202
+ 6\nComponente: 12939 - FISIOLOGIA CELLULARE\nIscrizione su AlmaEsami. Orar
+ io di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA INFORMATICA ZOOLOGIA Accesso da via Selmi\, 3
+END:VEVENT
+BEGIN:VEVENT
+UID:b6e34104de0b128258507538050205f3abed852e@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261217T170000
+DTEND;TZID=Europe/Rome:20261217T190000
+SUMMARY:Esame: Fisiologia (scritto)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Berteotti Chiara\nTipo prova:
+  Scritto\nLista iscrizioni: aperta dal 02 dicembre 2026 al 15 dicembre 202
+ 6\nComponente: 12939 - FISIOLOGIA CELLULARE\nIscrizione su AlmaEsami. Orar
+ io di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA INFORMATICA ZOOLOGIA Accesso da via Selmi\, 3
+END:VEVENT
+BEGIN:VEVENT
+UID:f2676503e5afa6c3759b15af42ffa3f1579ebe20@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261217T170000
+DTEND;TZID=Europe/Rome:20261217T190000
+SUMMARY:Esame: Fisiologia (scritto)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Zoccoli Giovanna\nTipo prova:
+  Scritto\nLista iscrizioni: aperta dal 01 dicembre 2026 al 15 dicembre 202
+ 6\nComponente: 12939 - FISIOLOGIA CELLULARE\nIscrizione su AlmaEsami. Orar
+ io di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA INFORMATICA ZOOLOGIA Accesso da via Selmi\, 3
+END:VEVENT
+BEGIN:VEVENT
+UID:ea7c6c09e1eb4c863f8b44df9037de09befd95f4@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261218T083000
+DTEND;TZID=Europe/Rome:20261218T103000
+SUMMARY:Esame: Laboratorio di Anatomia 2 (orale)
+DESCRIPTION:37215 LABORATORIO DI ANATOMIA 2\nDocente: Fiume Roberta\nTipo p
+ rova: Orale\nLista iscrizioni: aperta dal 13 ottobre 2026 al 16 dicembre 2
+ 026\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Sez. anatomia umana\, via Irnerio n48\, aula C
+END:VEVENT
+BEGIN:VEVENT
+UID:02433f142db89610041470be1107f1bd57d4fd80@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261218T090000
+DTEND;TZID=Europe/Rome:20261218T110000
+SUMMARY:Esame: Fisiologia (orale)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Zoccoli Giovanna\nTipo prova:
+  Orale\nLista iscrizioni: aperta dal 02 dicembre 2026 al 14 dicembre 2026\
+ nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula A - Fisiologia Piazza di Porta S. Donato 2
+END:VEVENT
+BEGIN:VEVENT
+UID:6c664c43992202de677796e73ece8c3166ee0bcb@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261218T093000
+DTEND;TZID=Europe/Rome:20261218T113000
+SUMMARY:Esame: Patologia Molecolare (orale)
+DESCRIPTION:01132 PATOLOGIA MOLECOLARE\nDocente: Lollini Pier Luigi\nTipo p
+ rova: Orale\nLista iscrizioni: aperta dal 05 ottobre 2026 al 16 dicembre 2
+ 026\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA ROSSA IGIENE (48 posti) - Bologna\, Via San Giacomo\, 12
+END:VEVENT
+BEGIN:VEVENT
+UID:cfee7343e74c9131e08d8988becb720c285200d9@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261218T100000
+DTEND;TZID=Europe/Rome:20261218T120000
+SUMMARY:Esame: Immunologia e Patologia Molecolare (scritto)
+DESCRIPTION:90182 IMMUNOLOGIA E PATOLOGIA MOLECOLARE\nDocente: Capri Miriam
+ \nTipo prova: Scritto\nLista iscrizioni: aperta dal 03 dicembre 2026 al 16
+  dicembre 2026\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA FISIOLOGIA- Istituto di Fisiologia Piazza Porta San Don
+ ato
+END:VEVENT
+BEGIN:VEVENT
+UID:e0da42d5b32a17e6998009c57cd2a744f5509797@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20261221T090000
+DTEND;TZID=Europe/Rome:20261221T110000
+SUMMARY:Esame: Anatomia 1 (orale)
+DESCRIPTION:37198 ANATOMIA 1\nDocente: Manzoli Lucia\nTipo prova: Orale\nLi
+ sta iscrizioni: aperta dal 06 dicembre 2026 al 19 dicembre 2026\nIscrizion
+ e su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula C o D Istituto di Anatomia
+END:VEVENT
+BEGIN:VEVENT
+UID:86046efb8e06ea1966b5b0e52687c846bf4d37d9@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20270112T090000
+DTEND;TZID=Europe/Rome:20270112T110000
+SUMMARY:Esame: Fisiologia (orale)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Zoccoli Giovanna\nTipo prova:
+  Orale\nLista iscrizioni: aperta dal 28 dicembre 2026 al 09 gennaio 2027\n
+ Iscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula A Fisiologia\, Piazza di Porta San Donato 2
+END:VEVENT
+BEGIN:VEVENT
+UID:d25ff346f6b33618fbcb8226aca9e00238170fe1@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20270113T090000
+DTEND;TZID=Europe/Rome:20270113T110000
+SUMMARY:Esame: Fisiologia (orale)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Zoccoli Giovanna\nTipo prova:
+  Orale\nLista iscrizioni: aperta dal 28 dicembre 2026 al 09 gennaio 2027\n
+ Iscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula A Fisiologia\, Piazza di Porta San Donato 2
+END:VEVENT
+BEGIN:VEVENT
+UID:66100f8a5f20ace79a97c99435c29e57a664948e@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20270122T100000
+DTEND;TZID=Europe/Rome:20270122T120000
+SUMMARY:Esame: Immunologia e Patologia Molecolare (scritto)
+DESCRIPTION:90181 IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.)\nDocente: Capri
+  Miriam\nTipo prova: Scritto\nLista iscrizioni: aperta dal 07 gennaio 2027
+  al 20 gennaio 2027\nComponente: B9751 - IMMUNOLOGIA\nIscrizione su AlmaEs
+ ami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna -Via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:cadee6d2de9bfb52970ebb2576c2248c56a78684@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20270126T090000
+DTEND;TZID=Europe/Rome:20270126T110000
+SUMMARY:Esame: Immunologia e Patologia Molecolare (orale)
+DESCRIPTION:90181 IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.)\nDocente: Capri
+  Miriam\nTipo prova: Orale\nLista iscrizioni: aperta dal 21 dicembre 2026 
+ al 24 gennaio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA PATOLOGIA GENERALE - AULA 1 via S. Giacomo\, 14
+END:VEVENT
+BEGIN:VEVENT
+UID:17f9875df9aac29bd2063f02b6c484957356cbce@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20270215T110000
+DTEND;TZID=Europe/Rome:20270215T130000
+SUMMARY:Esame: Fisiologia (scritto)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Zoccoli Giovanna\nTipo prova:
+  Scritto\nLista iscrizioni: aperta dal 31 gennaio 2027 al 11 febbraio 2027
+ \nComponente: 12939 - FISIOLOGIA CELLULARE\nIscrizione su AlmaEsami. Orari
+ o di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA INFORMATICA ZOOLOGIA Accesso da via Selmi\, 3
+END:VEVENT
+BEGIN:VEVENT
+UID:4e968182754fd45909bd86582f578f623e53eace@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20270215T120000
+DTEND;TZID=Europe/Rome:20270215T140000
+SUMMARY:Esame: Fisiologia (scritto)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Zoccoli Giovanna\nTipo prova:
+  Scritto\nLista iscrizioni: aperta dal 31 gennaio 2027 al 11 febbraio 2027
+ \nComponente: 12939 - FISIOLOGIA CELLULARE\nIscrizione su AlmaEsami. Orari
+ o di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA INFORMATICA ZOOLOGIA Accesso da via Selmi\, 3
+END:VEVENT
+BEGIN:VEVENT
+UID:bf7e3d5049abf558f0dbb14d7025886835c9f6e5@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20270216T090000
+DTEND;TZID=Europe/Rome:20270216T110000
+SUMMARY:Esame: Fisiologia (orale)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Zoccoli Giovanna\nTipo prova:
+  Orale\nLista iscrizioni: aperta dal 01 febbraio 2027 al 13 febbraio 2027\
+ nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula C Fisiologia\, Piazza di Porta San Donato 2
+END:VEVENT
+BEGIN:VEVENT
+UID:330b4ba94efb7304caaeec7939ee7d55996f80f4@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20270216T100000
+DTEND;TZID=Europe/Rome:20270216T120000
+SUMMARY:Esame: Immunologia e Patologia Molecolare (scritto)
+DESCRIPTION:90181 IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.)\nDocente: Capri
+  Miriam\nTipo prova: Scritto\nLista iscrizioni: aperta dal 01 febbraio 202
+ 7 al 14 febbraio 2027\nComponente: B9751 - IMMUNOLOGIA\nIscrizione su Alma
+ Esami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna -Via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:8d02c5df3f3ec0b19992984bd275c922e995a6c0@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20270217T090000
+DTEND;TZID=Europe/Rome:20270217T110000
+SUMMARY:Esame: Fisiologia (orale)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Zoccoli Giovanna\nTipo prova:
+  Orale\nLista iscrizioni: aperta dal 01 febbraio 2027 al 13 febbraio 2027\
+ nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula C Fisiologia\, Piazza di Porta San Donato 2
+END:VEVENT
+BEGIN:VEVENT
+UID:a47059c3473bc1b62411621b15bec4249ab0aaa6@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20270223T090000
+DTEND;TZID=Europe/Rome:20270223T110000
+SUMMARY:Esame: Immunologia e Patologia Molecolare (orale)
+DESCRIPTION:90181 IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.)\nDocente: Capri
+  Miriam\nTipo prova: Orale\nLista iscrizioni: aperta dal 21 dicembre 2026 
+ al 21 febbraio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA PATOLOGIA GENERALE - AULA 1 via S. Giacomo\, 14
+END:VEVENT
+BEGIN:VEVENT
+UID:3faaaca72c6d4a0053308f50f59f1ba243c7dc2c@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20270331T090000
+DTEND;TZID=Europe/Rome:20270331T110000
+SUMMARY:Esame: Fisiologia (scritto)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Zoccoli Giovanna\nTipo prova:
+  Scritto\nLista iscrizioni: aperta dal 16 marzo 2027 al 29 marzo 2027\nCom
+ ponente: 12939 - FISIOLOGIA CELLULARE\nIscrizione su AlmaEsami. Orario di 
+ fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA INFORMATICA ZOOLOGIA Accesso da via Selmi\, 3
+END:VEVENT
+BEGIN:VEVENT
+UID:6315b5d4939299bb6956ba9817dfb524f9040460@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20270331T100000
+DTEND;TZID=Europe/Rome:20270331T120000
+SUMMARY:Esame: Fisiologia (scritto)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Zoccoli Giovanna\nTipo prova:
+  Scritto\nLista iscrizioni: aperta dal 16 marzo 2027 al 29 marzo 2027\nCom
+ ponente: 12939 - FISIOLOGIA CELLULARE\nIscrizione su AlmaEsami. Orario di 
+ fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA INFORMATICA ZOOLOGIA Accesso da via Selmi\, 3
+END:VEVENT
+BEGIN:VEVENT
+UID:bc33de128cc7635f60d13b9a006ea01765b7ccf5@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20270331T140000
+DTEND;TZID=Europe/Rome:20270331T160000
+SUMMARY:Esame: Fisiologia (orale)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Zoccoli Giovanna\nTipo prova:
+  Orale\nLista iscrizioni: aperta dal 16 marzo 2027 al 29 marzo 2027\nIscri
+ zione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula A Fisiologia\, Piazza di Porta San Donato 2
+END:VEVENT
+BEGIN:VEVENT
+UID:031b60179c22491d8adf4cb809ff859b00a87a4c@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20270401T090000
+DTEND;TZID=Europe/Rome:20270401T110000
+SUMMARY:Esame: Immunologia e Patologia Molecolare (orale)
+DESCRIPTION:90181 IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.)\nDocente: Capri
+  Miriam\nTipo prova: Orale\nLista iscrizioni: aperta dal 21 dicembre 2026 
+ al 30 marzo 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:LAB DID SPERIMENTALE - AREA MEDICA\, Via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:40bae8b0ee39efdd92a5b9694c878a81d3762020@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20270401T090000
+DTEND;TZID=Europe/Rome:20270401T110000
+SUMMARY:Esame: Fisiologia (orale)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Zoccoli Giovanna\nTipo prova:
+  Orale\nLista iscrizioni: aperta dal 16 marzo 2027 al 29 marzo 2027\nIscri
+ zione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula A Fisiologia\, Piazza di Porta San Donato 2
+END:VEVENT
+BEGIN:VEVENT
+UID:a797f2cb04b512d18b7752ada5ee2e66a2c4d77b@orario-unibo
+DTSTAMP:20261206T115920Z
+DTSTART;TZID=Europe/Rome:20270401T100000
+DTEND;TZID=Europe/Rome:20270401T120000
+SUMMARY:Esame: Immunologia e Patologia Molecolare (scritto)
+DESCRIPTION:90181 IMMUNOLOGIA E PATOLOGIA MOLECOLARE (C.I.)\nDocente: Capri
+  Miriam\nTipo prova: Scritto\nLista iscrizioni: aperta dal 12 febbraio 202
+ 7 al 29 marzo 2027\nComponente: B9751 - IMMUNOLOGIA\nIscrizione su AlmaEsa
+ mi. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna -Via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:43af1cb45d9db373820aa9a74d1a0faed8703660@orario-unibo
+DTSTAMP:20261206T115242Z
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:⚠ Tasse: prima rata (157\,04 €)
+DESCRIPTION:Prima rata di 157\,04 € per chi ha chiesto le esenzioni (paga
+ bile da fine luglio). Chi non chiede esenzioni può pagare entro questa da
+ ta tutto in un'unica soluzione oppure la prima rata. Si paga solo con Pago
+ PA da Studenti Online.\nhttps://www.unibo.it/it/studiare/iscrizioni-tasse-
+ e-altre-procedure/lauree-e-lauree-magistrali/tasse-e-contributi
+CATEGORIES:Scadenza
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚠ Tasse: prima rata (157\,04 €)
+TRIGGER:-PT15H
+END:VALARM
+URL:https://www.unibo.it/it/studiare/iscrizioni-tasse-e-altre-procedure/lau
+ ree-e-lauree-magistrali/tasse-e-contributi
+END:VEVENT
+BEGIN:VEVENT
+UID:96cd6367c265852c5717b81acba9af10cad1a344@orario-unibo
+DTSTAMP:20261206T115242Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+SUMMARY:⚠ ISEE / dati economici su ER.GO (entro le 18:00)
+DESCRIPTION:Compilare la sezione "Dati personali ed economici" sui servizi 
+ online ER.GO entro le 18:00 per avere le esenzioni. È possibile farlo in 
+ ritardo fino al 16 novembre 2026 alle 18:00 pagando una mora di 100 €.\n
+ https://www.unibo.it/it/studiare/iscrizioni-tasse-e-altre-procedure/lauree
+ -e-lauree-magistrali/tasse-e-contributi/ISEE-documenti-redditi-esteri-per-
+ esenzioni-tasse-universitarie
+CATEGORIES:Scadenza
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚠ ISEE / dati economici su ER.GO (entro le 18:00)
+TRIGGER:-PT15H
+END:VALARM
+URL:https://www.unibo.it/it/studiare/iscrizioni-tasse-e-altre-procedure/lau
+ ree-e-lauree-magistrali/tasse-e-contributi/ISEE-documenti-redditi-esteri-p
+ er-esenzioni-tasse-universitarie
+END:VEVENT
+BEGIN:VEVENT
+UID:1dfb09949bea125257690ee9ff1a620287d59ad0@orario-unibo
+DTSTAMP:20261206T115242Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:⚠ ISEE / dati economici su ER.GO – termine in ritardo (mora 100
+  €) (entro le 18:00)
+DESCRIPTION:Ultimo termine per compilare i dati economici su ER.GO\, con un
+ a mora di 100 €.\nhttps://www.unibo.it/it/studiare/iscrizioni-tasse-e-al
+ tre-procedure/lauree-e-lauree-magistrali/tasse-e-contributi/ISEE-documenti
+ -redditi-esteri-per-esenzioni-tasse-universitarie
+CATEGORIES:Scadenza
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚠ ISEE / dati economici su ER.GO – termine in ritardo (mora
+  100 €) (entro le 18:00)
+TRIGGER:-PT15H
+END:VALARM
+URL:https://www.unibo.it/it/studiare/iscrizioni-tasse-e-altre-procedure/lau
+ ree-e-lauree-magistrali/tasse-e-contributi/ISEE-documenti-redditi-esteri-p
+ er-esenzioni-tasse-universitarie
+END:VEVENT
+BEGIN:VEVENT
+UID:b054e13b68c428b8a9b287e1225218a57bf31078@orario-unibo
+DTSTAMP:20261206T115242Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:⚠ Documenti per redditi/patrimoni esteri a ER.GO
+DESCRIPTION:Solo per chi ha redditi o patrimoni all'estero: inviare la docu
+ mentazione a ER.GO dal Dossier utente\, sezione "Corrispondenza/Invia docu
+ mentazione".\nhttps://www.unibo.it/it/studiare/iscrizioni-tasse-e-altre-pr
+ ocedure/lauree-e-lauree-magistrali/tasse-e-contributi/ISEE-documenti-reddi
+ ti-esteri-per-esenzioni-tasse-universitarie
+CATEGORIES:Scadenza
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚠ Documenti per redditi/patrimoni esteri a ER.GO
+TRIGGER:-PT15H
+END:VALARM
+URL:https://www.unibo.it/it/studiare/iscrizioni-tasse-e-altre-procedure/lau
+ ree-e-lauree-magistrali/tasse-e-contributi/ISEE-documenti-redditi-esteri-p
+ er-esenzioni-tasse-universitarie
+END:VEVENT
+BEGIN:VEVENT
+UID:6b23e206eb26a9a68e69fce03858ee9d081742f0@orario-unibo
+DTSTAMP:20261206T115242Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:⚠ Tasse: seconda rata
+DESCRIPTION:Seconda rata (per chi ha chiesto le esenzioni solo se dovuta). 
+ Si paga con PagoPA: importo e stato su Studenti Online\, sezione "Situazio
+ ne tasse - iscrizione". In ritardo: carriera bloccata e mora di 30 € fin
+ o a 30 giorni\, 150 € oltre.\nhttps://www.unibo.it/it/studiare/iscrizion
+ i-tasse-e-altre-procedure/lauree-e-lauree-magistrali/tasse-e-contributi
+CATEGORIES:Scadenza
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚠ Tasse: seconda rata
+TRIGGER:-PT15H
+END:VALARM
+URL:https://www.unibo.it/it/studiare/iscrizioni-tasse-e-altre-procedure/lau
+ ree-e-lauree-magistrali/tasse-e-contributi
+END:VEVENT
+BEGIN:VEVENT
+UID:49bf1ed14fe0d41b924463e45829723fa0b23ebe@orario-unibo
+DTSTAMP:20261206T115242Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:⚠ Tasse: terza rata
+DESCRIPTION:Terza rata (per chi ha chiesto le esenzioni solo se dovuta). Si
+  paga con PagoPA: importo e stato su Studenti Online\, sezione "Situazione
+  tasse - iscrizione". In ritardo: carriera bloccata e mora di 30 € fino 
+ a 30 giorni\, 150 € oltre.\nhttps://www.unibo.it/it/studiare/iscrizioni-
+ tasse-e-altre-procedure/lauree-e-lauree-magistrali/tasse-e-contributi
+CATEGORIES:Scadenza
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚠ Tasse: terza rata
+TRIGGER:-PT15H
+END:VALARM
+URL:https://www.unibo.it/it/studiare/iscrizioni-tasse-e-altre-procedure/lau
+ ree-e-lauree-magistrali/tasse-e-contributi
+END:VEVENT
+END:VCALENDAR

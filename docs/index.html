@@ -2,6 +2,13 @@
 <html lang="it"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Orario lezioni Medicina e Chirurgia UniBo</title>
+<meta name="description" content="Orario delle lezioni, appelli e scadenze di Medicina e Chirurgia (UniBo), aggiornato due volte al giorno.">
+<meta name="theme-color" content="#1d4e89">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Orario Medicina">
 <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/index.global.min.js"></script>
 <style>
 :root{--blu:#1d4e89}
@@ -28,6 +35,12 @@ button.prim{background:var(--blu);color:#fff;border-color:var(--blu)}
 details{margin-top:2em;border-top:1px solid #ddd;padding-top:1em}
 #guida{margin:0 0 1em;padding:.5em 1em;border:1px solid #d6dbe4;border-radius:8px;background:#fafbfd}
 #guida summary{font-weight:600;color:#163f73;cursor:pointer}#guida h4{margin:.9em 0 .2em;color:#163f73}#guida p,#guida li{font-size:.95em}
+#offline{margin:.2em 0 .5em;padding:.45em .8em;border-radius:8px;background:#fff4e5;border:1px solid #f0c27a;color:#5c3a00}
+.dlg{display:none;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:11;align-items:center;justify-content:center;padding:1em}
+.dlg .box{background:#fff;border-radius:10px;max-width:30em;width:100%;padding:1.2em 1.4em;box-shadow:0 8px 30px rgba(0,0,0,.25);max-height:92vh;overflow:auto}
+.dlg input{width:100%;font-family:monospace;padding:.4em;margin:.4em 0}
+#cond-qr{display:flex;justify-content:center;margin:.6em 0}#cond-qr img,#cond-qr svg{width:220px;height:220px;image-rendering:pixelated}
+.segnala{float:right;font-size:.9em;color:#555;margin-top:.5em}
 #dlg-link{display:none;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:11;align-items:center;justify-content:center;padding:1em}
 #dlg-link .box{background:#fff;border-radius:10px;max-width:32em;width:100%;padding:1.2em 1.4em;box-shadow:0 8px 30px rgba(0,0,0,.25)}
 #dlg-link input{width:100%;font-family:monospace;padding:.4em;margin:.4em 0}#dlg-link li{margin:.3em 0;font-size:.95em}
@@ -48,6 +61,7 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 .fc .fc-list-event.tirocinio td{background:#e0f2f1}.fc .fc-list-event.tirocinio .fc-list-event-dot{border-color:var(--tir)}
 .fc .fc-bg-event.sospensione{background:repeating-linear-gradient(45deg,#e6e6e6 0 6px,#f4f4f4 6px 12px);opacity:1}
 .fc .fc-bg-event.sospensione .fc-event-title{color:#444;font-style:normal;font-size:.75em;margin:.2em}
+.fc .fc-timegrid-col .fc-bg-event.sospensione .fc-event-title{display:none}
 #semestre{margin:1em 0;padding:.6em 1em;background:#eef3fb;border-left:4px solid #1f5fa8;border-radius:8px}#semestre:empty{display:none}
 #semestre h3{margin:.1em 0 .3em;font-size:1.05em;color:#163f73}#semestre select{margin:0 .4em}
 #tirocini{margin:1em 0;padding:.6em 1em;background:#eef7f6;border-left:4px solid #00695c;border-radius:8px}#tirocini:empty{display:none}
@@ -122,6 +136,19 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 .pannello{margin:.2em 0 1em;padding:.2em 0}.pannello>section,.pannello>div{margin-top:0}
 #guida{padding:.6em 1em;border:1px solid #d6dbe4;border-radius:8px;background:#fafbfd}#guida h3{margin:.1em 0 .3em;color:#163f73;font-size:1.05em}
 #promemoria:empty{display:none}
+#adesso:empty{display:none}#adesso{display:flex;flex-wrap:wrap;gap:.3em 1em;margin:.2em 0 .5em;padding:.45em .8em;border-radius:8px;background:#f1f5fb;border:1px solid #d6e0f0;color:#163f73;font-size:.95em}
+#adesso b{color:#0f2f57}#adesso a{color:inherit}
+.fc .fc-event.conflitto{outline:3px solid #b3261e;outline-offset:-3px}
+.conflitto-nota{color:#8c1d18;font-weight:600;margin-bottom:.3em}
+#pan-lab{padding:.5em 1em;border:1px solid #c9d3e3;border-radius:8px;background:#f7f9fd}
+#lab-scelte label{display:block;margin:.4em 0}#lab-scelte select{margin-left:.4em}
+#dlg-extra{margin:.2em 0 .6em}#dlg-extra p{margin:.4em 0 .1em;font-size:.9em}#dlg-extra input{width:100%;font-family:monospace;padding:.3em;margin:0}
+#pan-novita{padding:.5em 1em;border:1px solid #c9d3e3;border-radius:8px;background:#f7f9fd}#pan-novita h4{margin:.7em 0 .2em;color:#163f73;font-size:.95em}
+#pan-novita ul{margin:.2em 0 .6em;padding-left:1.2em}#pan-novita li{margin:.25em 0}
+#promemoria .pm.mod{background:#eef3fb;border-left-color:#1f5fa8;color:#163f73}#promemoria .pm.mod.conf{background:#fdecea;border-left-color:#b3261e;color:#5f1410}
+.fc .fc-event.modificata{box-shadow:0 0 0 2px #e08600 inset}
+.fc .fc-event.annullata,.fc .fc-event.annullata .fc-event-main{background:#f1f1f1;border:1px dashed #888;color:#444;text-decoration:line-through}
+.fc .fc-list-event.annullata td{background:#f4f4f4;color:#555;text-decoration:line-through}
 #pm-tutti ul,#prossimi ul,#avvisi ul{margin:.3em 0 .8em}#pan-scadenze #avvisi{background:none;border:none;padding:0;margin:0}
 #pan-scadenze{padding:.5em 1em;border:1px solid #ecd9bd;border-radius:8px;background:#fffaf2}
 #promemoria .pm{display:flex;align-items:center;gap:.6em;margin:.3em 0;padding:.45em .7em;border-radius:8px;background:#fff1dc;border-left:5px solid #9a4f00;color:#4a2b00}
@@ -133,22 +160,26 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 @media (min-width:760px){.stato>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2em .9em}}
 </style></head><body>
 <h2>Orario lezioni – Medicina e Chirurgia (UniBo)</h2>
-<div id="stato" class="stato" role="status" data-agg="2026-12-06T12:15+01:00" data-prossimo="2026-12-06T12:30+01:00" data-errori="0">
+<div id="stato" class="stato" role="status" data-agg="2026-12-06T12:59+01:00" data-prossimo="2026-12-06T19:30+01:00" data-errori="0">
   <span class="icona" id="stato-icona" aria-hidden="true">✅</span>
-  <div><div>Orario aggiornato il <span class="quando">06/12/2026 alle 12:15</span></div>
+  <div><div>Orario aggiornato il <span class="quando">06/12/2026 alle 12:59</span></div>
   <div class="dettagli" id="stato-prossimo"></div></div>
 </div>
 <div class="barra">
   <span><label for="anno">Anno</label> <select id="anno"><option value='1'>1°</option><option value='2'>2°</option><option value='3'>3°</option><option value='4'>4°</option><option value='5'>5°</option><option value='6'>6°</option></select></span>
   <span><label for="canale">Canale</label> <select id="canale"><option value='ak'>A-K</option><option value='lz'>L-Z</option></select></span>
   <button class="prim" onclick="mostraLink()">📅 Aggiungi al mio calendario</button>
+  <button onclick="condividi()" title="Manda la pagina ai compagni di corso">🔗 Condividi</button>
+  <button id="b-installa" onclick="installa()" style="display:none" title="Aggiungi l'orario alla schermata Home: si apre come un'app e funziona anche senza rete">📲 Installa app</button>
   <button id="cs-etichetta" class="etichetta-cs" style="display:none" onclick="spegniCorsi()" title="Torna al calendario completo dell'anno">📚 Solo corsi scelti ✕</button>
 </div>
 <div class="schede-box">
 <span class="schede-etichetta" id="schede-etichetta">Altre sezioni:</span>
 <div class="schede-scorri">
 <nav class="schede" id="schede" aria-labelledby="schede-etichetta">
+  <button data-p="pan-novita" id="t-novita">🔄 Novità<span class="cnt" id="c-novita"></span></button>
   <button data-p="pan-scadenze" id="t-scadenze">⏰ Scadenze e appelli</button>
+  <button data-p="pan-lab" id="t-lab" style="display:none">🧪 Laboratori<span class="cnt" id="c-lab"></span></button>
   <button data-p="pan-tirocini" id="t-tirocini" style="display:none">🩺 Tirocini</button>
   <button data-p="pan-semestre" id="t-semestre" style="display:none">📚 Semestre aperto</button>
   <button data-p="pan-elettivi" id="t-elettivi">🎓 Elettivi<span class="cnt" id="c-elettivi"></span></button>
@@ -158,12 +189,22 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 </nav>
 </div>
 </div>
+<div class="pannello" id="pan-novita" hidden>
+  <p class="nota" style="margin-top:0">Modifiche all'orario del tuo anno e canale (e degli elettivi) rilevate negli ultimi giorni,
+  confrontando ogni aggiornamento con il precedente. Nel calendario le lezioni cambiate hanno il simbolo 🔄 e quelle annullate sono barrate.</p>
+  <div id="novita-lista"></div>
+</div>
 <div class="pannello" id="pan-scadenze" hidden>
   <p class="nota" style="margin-top:0">Scadenze amministrative (tasse, ISEE…), aperture delle iscrizioni ai tirocini e prossimi appelli d'esame dell'anno e canale scelti.</p>
   <div id="pm-tutti"></div>
   <div id="prossimi"></div>
   <div id="avvisi"></div>
   <p class="nota" id="scad-vuoto">Nessuna data in arrivo.</p>
+</div>
+<div class="pannello" id="pan-lab" hidden>
+  <p class="nota" style="margin-top:0">I laboratori si seguono a piccoli gruppi. Scegli il tuo gruppo per ogni laboratorio: nel calendario
+  restano solo le lezioni del tuo gruppo (le altre lezioni, compresi i frazionamenti, non cambiano).</p>
+  <div id="lab-scelte"></div>
 </div>
 <div class="pannello" id="pan-tirocini" hidden><div id="tirocini"></div></div>
 <div class="pannello" id="pan-semestre" hidden><div id="semestre"></div></div>
@@ -217,12 +258,20 @@ per avere i corsi sul telefono tocca <b>📅 Aggiungi al telefono</b> accanto a 
 </section></div>
 <div class="pannello" id="pan-guida" hidden><div id="guida"><h3>ℹ️ Come funziona questa pagina</h3>
 <p>In alto trovi il calendario dell'anno e del canale scelti. Le altre funzioni si aprono dai <b>pulsanti "Altre sezioni" sotto la barra</b>
-(Scadenze e appelli, Tirocini, Elettivi, Debiti d'esame, Corsi singoli, Guida): toccane uno per aprirlo, toccalo di nuovo per chiuderlo.
-Il numero accanto a un pulsante indica quante scelte hai attive. Sopra il calendario compaiono gli avvisi delle scadenze e delle aperture
+(Novità, Scadenze e appelli, Laboratori, Tirocini, Elettivi, Debiti d'esame, Corsi singoli, Guida): toccane uno per aprirlo, toccalo di nuovo per chiuderlo.
+Il numero accanto a un pulsante indica quante scelte hai attive. In <b>🔄 Novità</b> trovi le lezioni spostate, aggiunte o annullate rilevate negli ultimi giorni (nel calendario sono segnate con 🔄 o barrate).
+Sopra il calendario compaiono gli avvisi delle modifiche delle ultime 48 ore, delle scadenze e delle aperture
 delle iscrizioni ai tirocini dei prossimi 14 giorni: puoi nasconderli con ✕.</p>
+<p>La riga <b>⏭️ Prossima</b> ti dice qual è la prossima lezione (o quella in corso) e in che aula; toccando una lezione trovi anche il link
+<b>Apri in Maps</b> per l'aula. Se un elettivo, un corso singolo o un appello che hai scelto <b>si sovrappone</b> a un'altra lezione,
+compare con il bordo rosso e un avviso in alto (i laboratori contano solo se hai scelto il tuo gruppo).</p>
+<p><b>🔗 Condividi</b> crea un link (e un codice QR) che apre la pagina già sul tuo anno e canale. <b>📲 Installa app</b> (quando il telefono lo permette)
+aggiunge l'orario alla schermata Home: si apre come un'app e, senza rete, mostra l'ultima copia salvata.</p>
 <h4>Cosa trovi nel calendario</h4>
 <ul>
-<li><b>Lezioni obbligatorie</b> dell'anno e del canale scelti in alto, con gli <b>appelli d'esame</b> dei relativi corsi.</li>
+<li><b>Lezioni obbligatorie</b> dell'anno e del canale scelti in alto, con gli <b>appelli d'esame</b> dei relativi corsi.
+I <b>frazionamenti</b> ("fraz. A") sono parti dello stesso corso con docenti diversi e restano visibili a tutti; i <b>laboratori</b> invece
+si seguono a gruppi: in <b>🧪 Laboratori</b> scegli il tuo gruppo per vedere solo le tue lezioni.</li>
 <li><b>Scadenze</b> amministrative (tasse, ISEE…) e, per gli anni con tirocini, le <b>aperture delle iscrizioni ai tirocini</b>.</li>
 <li><b>Attività elettive</b>: compaiono solo quelle che scegli nella sezione "I miei elettivi", in qualunque anno tu stia guardando.</li>
 <li>Al 1° anno, le lezioni e gli esami del <b>semestre aperto</b>, per l'aula scelta o per chi segue online.</li>
@@ -250,15 +299,19 @@ non c'è nessun account e niente viene inviato da nessuna parte. Per questo:</p>
 Google Calendar ricarica i calendari aggiunti da indirizzo ogni qualche ora, quindi può mostrare le modifiche con un po' di ritardo.
 Strumento non ufficiale: in caso di dubbio fa fede l'orario ufficiale del corso.</p>
 </div></div>
+<div id="offline" role="status" style="display:none">📴 Sei offline: stai vedendo l'ultima copia dell'orario salvata su questo dispositivo.</div>
+<div id="adesso" aria-live="polite"></div>
 <div id="promemoria" role="status"></div>
 <div id="avviso" class="nota"></div>
 <div id="cal"></div>
 <p class="legenda legenda-sotto"><span style="background:#1f5fa8"></span>Lezioni<span style="background:#b3261e"></span>Esami<span style="background:#9a4f00"></span>Scadenze<span style="background:#2e7d32"></span>Elettivi<span style="background:#00695c"></span>Tirocini</p>
+<p class="nota piede" style="display:none">Hai trovato un errore o hai un suggerimento? <a id="piede-segnala" href="#" target="_blank" rel="noopener">✉️ Segnalalo qui</a>. Per gli errori su una lezione, aprila e usa <i>Segnala un errore</i>: i dettagli vengono compilati da soli.</p>
 
 <div id="dlg-link" role="dialog" aria-modal="true" aria-labelledby="dlg-nome" onclick="if(event.target===this)chiudiLink()"><div class="box">
   <h3 id="dlg-nome" style="margin-top:0;color:#1b5e20"></h3>
   <p>Copia questo indirizzo e aggiungilo alla tua app calendario: il calendario si aggiornerà da solo.</p>
   <input id="dlg-url" readonly onclick="this.select()" aria-label="Indirizzo del calendario"> <small id="dlg-ok" class="nota"></small>
+  <div id="dlg-extra"></div>
   <ul>
   <li><b>Android</b>: installa <i>ICSx⁵</i>, tocca <b>+</b> e incolla l'indirizzo; il calendario comparirà nell'app calendario (es. Google Calendar).</li>
   <li><b>iPhone</b>: Impostazioni → Calendario → Account → Aggiungi account → Altro → <i>Aggiungi calendario sottoscritto</i>.</li>
@@ -266,10 +319,25 @@ Strumento non ufficiale: in caso di dubbio fa fede l'orario ufficiale del corso.
   </ul>
   <button onclick="chiudiLink()">Chiudi</button>
 </div></div>
+<div id="dlg-cond" class="dlg" role="dialog" aria-modal="true" aria-labelledby="cond-tit" onclick="if(event.target===this)chiudiDlg(this)"><div class="box">
+  <h3 id="cond-tit" style="margin-top:0">🔗 Condividi l'orario</h3>
+  <p>Il link apre la pagina già su <b id="cond-cosa"></b>. Chi lo apre può poi cambiare anno e canale.</p>
+  <input id="cond-url" readonly onclick="this.select()" aria-label="Link alla pagina"> <small id="cond-ok" class="nota"></small>
+  <div id="cond-qr" aria-label="Codice QR del link"></div>
+  <p class="nota">Inquadra il codice con la fotocamera del telefono (utile in aula, proiettato o su un foglio).</p>
+  <button id="cond-nativo" class="prim" style="display:none">📤 Invia con…</button> <button onclick="chiudiDlg(this.closest('.dlg'))">Chiudi</button>
+</div></div>
+<div id="dlg-ios" class="dlg" role="dialog" aria-modal="true" aria-labelledby="ios-tit" onclick="if(event.target===this)chiudiDlg(this)"><div class="box">
+  <h3 id="ios-tit" style="margin-top:0">📲 Installa come app</h3>
+  <p><b>iPhone/iPad (Safari)</b>: tocca il pulsante <b>Condividi</b> (il quadrato con la freccia in su) → <b>Aggiungi alla schermata Home</b>.</p>
+  <p><b>Android (Chrome)</b>: menu <b>⋮</b> → <b>Installa app</b> (o <i>Aggiungi a schermata Home</i>).</p>
+  <p class="nota">L'app è questa stessa pagina: si apre a schermo intero e mostra l'ultimo orario salvato anche senza rete. Per avere le lezioni nel calendario del telefono usa comunque <i>Aggiungi al mio calendario</i>.</p>
+  <button onclick="chiudiDlg(this.closest('.dlg'))">Chiudi</button>
+</div></div>
 <div id="dettaglio" onclick="if(event.target===this)chiudi()"><div class="box">
   <h3 id="d-titolo"></h3><p id="d-quando"></p><p id="d-luogo"></p><p id="d-docente"></p>
   <p id="d-iscr"></p><p id="d-completo" class="nota"></p><p id="d-note"></p>
-  <button onclick="chiudi()">Chiudi</button>
+  <button onclick="chiudi()">Chiudi</button> <a id="d-segnala" class="segnala" href="#" target="_blank" rel="noopener" style="display:none">✉️ Segnala un errore</a>
 </div></div>
 
 <details id="sez-link">
@@ -286,12 +354,59 @@ Compare poi anche nell'app sul telefono (Google aggiorna questi calendari ogni q
 <table><tr><th></th><th>Canale A-K</th><th>Canale L-Z</th></tr><tr><th>1° anno</th><td><a href='medicina-anno1-ak.ics'>A-K</a> <small>(0)</small></td><td><a href='medicina-anno1-lz.ics'>L-Z</a> <small>(0)</small></td></tr><tr><th>2° anno</th><td><a href='medicina-anno2-ak.ics'>A-K</a> <small>(132)</small></td><td><a href='medicina-anno2-lz.ics'>L-Z</a> <small>(156)</small></td></tr><tr><th>3° anno</th><td><a href='medicina-anno3-ak.ics'>A-K</a> <small>(125)</small></td><td><a href='medicina-anno3-lz.ics'>L-Z</a> <small>(118)</small></td></tr><tr><th>4° anno</th><td><a href='medicina-anno4-ak.ics'>A-K</a> <small>(91)</small></td><td><a href='medicina-anno4-lz.ics'>L-Z</a> <small>(94)</small></td></tr><tr><th>5° anno</th><td><a href='medicina-anno5-ak.ics'>A-K</a> <small>(85)</small></td><td><a href='medicina-anno5-lz.ics'>L-Z</a> <small>(83)</small></td></tr><tr><th>6° anno</th><td><a href='medicina-anno6-ak.ics'>A-K</a> <small>(82)</small></td><td><a href='medicina-anno6-lz.ics'>L-Z</a> <small>(66)</small></td></tr></table>
 </details>
 <div id="errori"></div>
-<p><small>Le aperture delle iscrizioni ai tirocini (con promemoria il giorno prima e 15 minuti prima) sono nei calendari dell'anno corrispondente. Le attività elettive ("a scelta dello studente" nel piano didattico della coorte che frequenta ciascun anno) sono in una sezione a parte. Le scadenze (tasse, ISEE…) valgono dal 2° anno in poi: controlla sempre su Studenti Online. Gli appelli sono abbinati ad anno e canale in base al nome dell'insegnamento e al docente; l'orario di fine è indicativo e l'iscrizione si fa su AlmaEsami. Le lezioni divise in gruppi riportano "(fraz. X)" nel titolo; quelle comuni a entrambi i canali compaiono in tutti e due.
+<p><small>Le aperture delle iscrizioni ai tirocini (con promemoria il giorno prima e 15 minuti prima) sono nei calendari dell'anno corrispondente. Le attività elettive ("a scelta dello studente" nel piano didattico della coorte che frequenta ciascun anno) sono in una sezione a parte. Le scadenze (tasse, ISEE…) valgono dal 2° anno in poi: controlla sempre su Studenti Online. Gli appelli sono abbinati ad anno e canale in base al nome dell'insegnamento e al docente; l'orario di fine è indicativo e l'iscrizione si fa su AlmaEsami. I frazionamenti di un insegnamento riportano "(fraz. X)" nel titolo, i laboratori "(gruppo X)"; le lezioni comuni a entrambi i canali compaiono in tutti e due.
 In caso di dubbio fa fede l'<a href="https://corsi.unibo.it/magistralecu/MedicinaChirurgia/orario-lezioni">orario ufficiale</a>.
-Ultimo aggiornamento: 06/12/2026 alle 12:15. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
+Ultimo aggiornamento: 06/12/2026 alle 12:59. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
 
 <script>
 const CONTEGGI = {"medicina-anno1-ak": 0, "medicina-anno1-lz": 0, "medicina-anno2-ak": 132, "medicina-anno2-lz": 156, "medicina-anno3-ak": 125, "medicina-anno3-lz": 118, "medicina-anno4-ak": 91, "medicina-anno4-lz": 94, "medicina-anno5-ak": 85, "medicina-anno5-lz": 83, "medicina-anno6-ak": 82, "medicina-anno6-lz": 66};
+const LAB = {"medicina-anno1-ak": [], "medicina-anno1-lz": [], "medicina-anno2-ak": [{"id": "laboratorio-di-anatomia-1", "nome": "Laboratorio di Anatomia 1", "gruppi": ["A", "B", "C", "D"]}, {"id": "laboratorio-di-anatomia-2", "nome": "Laboratorio di Anatomia 2", "gruppi": ["A", "C"]}], "medicina-anno2-lz": [{"id": "laboratorio-di-anatomia-1", "nome": "Laboratorio di Anatomia 1", "gruppi": ["A", "B", "C"]}, {"id": "laboratorio-di-anatomia-2", "nome": "Laboratorio di Anatomia 2", "gruppi": ["A", "B"]}], "medicina-anno3-ak": [{"id": "laboratorio-di-patologia-generale", "nome": "Laboratorio di Patologia Generale", "gruppi": ["A", "B"]}], "medicina-anno3-lz": [{"id": "laboratorio-di-patologia-generale", "nome": "Laboratorio di Patologia Generale", "gruppi": ["A", "B"]}], "medicina-anno4-ak": [], "medicina-anno4-lz": [], "medicina-anno5-ak": [], "medicina-anno5-lz": [], "medicina-anno6-ak": [], "medicina-anno6-lz": []};
+const SEGNALA = "https://forms.gle/n7exuXF9Ct6wWd889";
+
+// ---- app installabile e offline
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) navigator.serviceWorker.register('sw.js').catch(() => {});
+let _installa = null;
+const standalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); _installa = e; document.getElementById('b-installa').style.display = ''; });
+window.addEventListener('appinstalled', () => { _installa = null; document.getElementById('b-installa').style.display = 'none'; });
+if (!standalone() && /iphone|ipad|ipod/i.test(navigator.userAgent)) document.getElementById('b-installa').style.display = '';
+function installa(){
+  if (_installa) { _installa.prompt(); _installa.userChoice.finally(() => { _installa = null; }); }
+  else apriDlg('dlg-ios');
+}
+function statoRete(){ document.getElementById('offline').style.display = navigator.onLine ? 'none' : ''; }
+addEventListener('online', statoRete); addEventListener('offline', statoRete); statoRete();
+
+function linkSegnala(oggetto, testo){
+  if (!SEGNALA) return '';
+  if (/^[^@\s/]+@[^@\s/]+$/.test(SEGNALA)) return `mailto:${SEGNALA}?subject=${encodeURIComponent(oggetto)}&body=${encodeURIComponent(testo)}`;
+  return SEGNALA;  // indirizzo di un modulo (es. Google Moduli)
+}
+if (SEGNALA) { const a = document.getElementById('piede-segnala'); a.href = linkSegnala('Segnalazione sull\'orario di Medicina', ''); a.parentElement.style.display = ''; }
+function apriDlg(id){ document.getElementById(id).style.display = 'flex'; }
+function chiudiDlg(el){ if (el) el.style.display = 'none'; }
+
+// ---- condividi: link con anno e canale + codice QR
+function caricaScript(src){ return new Promise((ok, ko) => { const s = document.createElement('script'); s.src = src; s.onload = ok; s.onerror = ko; document.head.append(s); }); }
+function condividi(){
+  const u = new URL(location.pathname, location.origin);
+  u.searchParams.set('anno', selAnno.value); u.searchParams.set('canale', selCanale.value);
+  const cosa = `${selAnno.value}° anno, canale ${selCanale.value === 'ak' ? 'A-K' : 'L-Z'}`;
+  document.getElementById('cond-cosa').textContent = cosa;
+  const i = document.getElementById('cond-url'); i.value = u.href;
+  const ok = document.getElementById('cond-ok'); ok.textContent = '';
+  try { navigator.clipboard.writeText(u.href).then(() => ok.textContent = '✓ Link copiato', () => {}); } catch(e){}
+  const nat = document.getElementById('cond-nativo');
+  const dati = { title: 'Orario Medicina UniBo', text: `Orario lezioni Medicina – ${cosa}`, url: u.href };
+  nat.style.display = navigator.share ? '' : 'none';
+  nat.onclick = () => navigator.share(dati).catch(() => {});
+  const qr = document.getElementById('cond-qr'); qr.textContent = '';
+  const disegna = () => { const q = qrcode(0, 'M'); q.addData(u.href); q.make(); qr.innerHTML = q.createSvgTag({ cellSize: 6, margin: 3, scalable: true }); };
+  (window.qrcode ? Promise.resolve() : caricaScript('https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js'))
+    .then(disegna).catch(() => { qr.innerHTML = '<p class="nota">Codice QR non disponibile senza rete.</p>'; });
+  apriDlg('dlg-cond'); i.select();
+}
+
 (function statoAggiornamento(){
   // Il riquadro mostra data e ora dell'ultimo aggiornamento; il colore indica lo stato:
   // verde = tutto aggiornato, giallo = alcuni dati non aggiornati, rosso = aggiornamenti fermi.
@@ -350,6 +465,8 @@ const cal = new FullCalendar.Calendar(document.getElementById('cal'), {
     return true;  // vista mese: aspetto predefinito
   },
   eventClick: info => apri(info.event),
+  eventClassNames: arg => arg.event.extendedProps.conflitto ? ['conflitto'] : [],
+  eventsSet: () => { clearTimeout(window._ricalcolo); window._ricalcolo = setTimeout(() => { sovrapposizioni(); prossimaLezione(); }, 50); },
 });
 cal.render();
 
@@ -367,7 +484,8 @@ function carica(){
   fetch(nome() + '.json', { cache: 'no-cache' })
     .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(ev => {
-      cal.addEventSource(ev);
+      EV_ANNO = ev;
+      cal.addEventSource({ id: 'anno', events: filtraLab(ev) });
       prossimiEsami(ev);
       if (!ev.length) { avviso.textContent = 'Nessuna lezione pubblicata per questo anno e canale.'; return; }
       // se nel periodo visualizzato non c'è nulla, salta alla prossima lezione
@@ -380,6 +498,107 @@ function carica(){
     })
     .catch(() => { avviso.textContent = 'Impossibile caricare il calendario, riprova più tardi.'; });
 }
+
+// ---- ora/prossima lezione
+function prossimaLezione(){
+  const box = document.getElementById('adesso'); if (!box) return;
+  const ora = new Date(), limite = new Date(ora.getTime() + 7 * 864e5);
+  const lez = cal.getEvents().filter(e => !e.allDay && e.display !== 'background' && e.end && e.end > ora && e.start < limite
+      && !e.extendedProps.annullata).sort((a, b) => a.start - b.start);
+  if (!lez.length) { box.innerHTML = ''; return; }
+  const hm = d => d.toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit' });
+  const giorno = d => { const g = new Date(d); g.setHours(0, 0, 0, 0); const o = new Date(ora); o.setHours(0, 0, 0, 0);
+    const diff = Math.round((g - o) / 864e5); return diff === 0 ? 'oggi' : diff === 1 ? 'domani' : d.toLocaleDateString('it-IT', { weekday: 'long', day: 'numeric' }); };
+  const nome = e => e.title.replace(/^(🔄 |⚠️ )/, '');
+  const aula = e => e.extendedProps.aula ? ` · ${e.extendedProps.aula}` : '';
+  const voce = (pref, e, testo) => `<span>${pref} <a href="#" data-id="${esc(e.id || '')}" data-s="${+e.start}"><b>${esc(nome(e))}</b></a> ${testo}${esc(aula(e))}</span>`;
+  const inCorso = lez.filter(e => e.start <= ora);
+  const dopo = lez.filter(e => e.start > ora);
+  let h = '';
+  if (inCorso.length) h += voce('▶️ Ora:', inCorso[0], `fino alle ${hm(inCorso[0].end)}`);
+  if (dopo.length) h += voce(inCorso.length ? '⏭️ Poi:' : '⏭️ Prossima:', dopo[0], `${giorno(dopo[0].start)} alle ${hm(dopo[0].start)}`);
+  box.innerHTML = h;
+  box.querySelectorAll('a').forEach(a => a.onclick = ev => { ev.preventDefault();
+    const e = lez.find(x => +x.start === +a.dataset.s); if (e) { cal.gotoDate(e.start); apri(e); } });
+}
+setInterval(prossimaLezione, 60000);
+
+// ---- sovrapposizioni: lezioni/appelli scelti (elettivi, corsi singoli, debiti, semestre) che si accavallano con altri
+function sovrapposizioni(){
+  // i laboratori contano solo se hai scelto il gruppo (altrimenti non sappiamo quale frequenti)
+  const ev = cal.getEvents().filter(e => !e.allDay && e.display !== 'background' && e.end && !e.extendedProps.annullata
+      && !(e.extendedProps.lab && !gruppoScelto(e.extendedProps.lab)));
+  const scelti = new Set(['elettivi', 'arretrati', 'corsi', 'semestre']);
+  const fonte = e => e.source ? e.source.id : '';
+  const conflitti = new Map();
+  const k = e => (e.source ? e.source.id : '') + '|' + e.title + '|' + (+e.start);
+  ev.sort((a, b) => a.start - b.start);
+  for (let i = 0; i < ev.length; i++) for (let j = i + 1; j < ev.length && ev[j].start < ev[i].end; j++) {
+    const a = ev[i], b = ev[j];
+    if (fonte(a) === fonte(b) && !scelti.has(fonte(a))) continue;      // dentro lo stesso calendario dell'anno: è l'orario ufficiale
+    if (!scelti.has(fonte(a)) && !scelti.has(fonte(b))) continue;
+    if (a.title === b.title && +a.start === +b.start) continue;           // stesso evento da due fonti
+    for (const [x, y] of [[a, b], [b, a]]) if (scelti.has(fonte(x))) {
+      const t = y.title.replace(/^(🔄 |⚠️ )/, '') + ` (${y.start.toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit' })})`;
+      conflitti.set(k(x), (conflitti.get(k(x)) ? conflitti.get(k(x)) + '; ' : '') + t);
+    }
+  }
+  const ora = new Date(); let n = 0;
+  cal.getEvents().forEach(e => { const c = conflitti.get(k(e)) || ''; if (c && e.end > ora) n++; if ((e.extendedProps.conflitto || '') !== c) e.setExtendedProp('conflitto', c); });
+  window._nConflitti = n; promemoria();
+}
+
+// ---- laboratori: scelta del gruppo per ogni laboratorio
+let EV_ANNO = [];
+const chiaveLab = id => `lab|${nome()}|${id}`;
+const gruppoScelto = id => leggi(chiaveLab(id)) || '';
+function filtraLab(ev){
+  return ev.filter(e => { const p = e.extendedProps || {}; if (!p.lab) return true;
+    const g = gruppoScelto(p.lab); return !g || g === p.gruppo; });
+}
+function mostraLab(){
+  const labs = LAB[nome()] || [];
+  mostraScheda('t-lab', labs.length > 0);
+  document.getElementById('c-lab').textContent = labs.filter(l => gruppoScelto(l.id)).length || '';
+  document.getElementById('lab-scelte').innerHTML = labs.map(l => `<label>${esc(l.nome)}
+    <select data-lab="${esc(l.id)}"><option value="">tutti i gruppi</option>${l.gruppi.map(g => `<option value="${esc(g)}" ${gruppoScelto(l.id) === g ? 'selected' : ''}>gruppo ${esc(g)}</option>`).join('')}</select></label>`).join('');
+  document.querySelectorAll('#lab-scelte select').forEach(sel => sel.onchange = () => {
+    salva(chiaveLab(sel.dataset.lab), sel.value);
+    const src = cal.getEventSourceById('anno'); if (src) { src.remove(); cal.addEventSource({ id: 'anno', events: filtraLab(EV_ANNO) }); }
+    mostraLab();
+  });
+}
+
+// ---- novità: modifiche all'orario
+let MOD = null;
+function mostraNovita(){
+  const box = document.getElementById('novita-lista');
+  if (!MOD) { box.innerHTML = ''; return; }
+  const cal_ = `${selAnno.value}-${selCanale.value}`;
+  const mie = MOD.modifiche.filter(v => v.calendario === cal_ || v.calendario === 'elettivi').sort((a, b) => b.quando.localeCompare(a.quando));
+  const fdt = x => new Date(x).toLocaleString('it-IT', { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+  const fd = x => new Date(x).toLocaleDateString('it-IT', { weekday: 'long', day: 'numeric', month: 'long' });
+  const voce = v => {
+    const el = v.calendario === 'elettivi' ? ' <small>(elettivo)</small>' : '';
+    if (v.tipo === 'spostata') return `🔄 <b>${esc(v.dopo.t)}</b>${el}: spostata da ${esc(fdt(v.prima.s))} a <b>${esc(fdt(v.dopo.s))}</b>${v.prima.a !== v.dopo.a ? `, aula ${esc(v.dopo.a)}` : ''}`;
+    if (v.tipo === 'aula') return `🔄 <b>${esc(v.dopo.t)}</b>${el} di ${esc(fdt(v.dopo.s))}: cambio aula da ${esc(v.prima.a || '—')} a <b>${esc(v.dopo.a || '—')}</b>`;
+    if (v.tipo === 'annullata') return `✖ <b>${esc(v.prima.t)}</b>${el} di ${esc(fdt(v.prima.s))}: <b>non è più in orario</b>`;
+    if (v.tipo === 'nuova') return `➕ <b>${esc(v.dopo.t)}</b>${el}: nuova lezione ${esc(fdt(v.dopo.s))}`;
+    if (v.tipo === 'pubblicate') return `🆕 Pubblicate <b>${v.n} nuove lezioni</b>${el} dal ${esc(new Date(v.dal).toLocaleDateString('it-IT'))} al ${esc(new Date(v.al).toLocaleDateString('it-IT'))}`;
+    return '';
+  };
+  if (!mie.length) { box.innerHTML = `<p class="nota">Nessuna modifica negli ultimi ${MOD.giorni} giorni.</p>`; }
+  else {
+    const gruppi = {};
+    mie.forEach(v => (gruppi[v.quando.slice(0, 10)] = gruppi[v.quando.slice(0, 10)] || []).push(v));
+    box.innerHTML = Object.entries(gruppi).map(([g, vs]) => `<h4>Rilevate ${esc(fd(g))}</h4><ul>${vs.map(v => `<li>${voce(v)}</li>`).join('')}</ul>`).join('');
+  }
+  const settimana = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 16);
+  const recenti = mie.filter(v => v.quando >= settimana).length;
+  document.getElementById('c-novita').textContent = recenti || '';
+  promemoria();
+}
+fetch('modifiche.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => { MOD = d; mostraNovita(); }).catch(() => {});
 
 // ---- tutti gli appelli (esami arretrati)
 let AR = null;
@@ -510,15 +729,30 @@ function clearProssimi(){ document.getElementById('prossimi').innerHTML = ''; }
 function apri(e){
   const p = e.extendedProps, f = d => d.toLocaleString('it-IT', { weekday:'long', day:'numeric', month:'long', hour:'2-digit', minute:'2-digit' });
   document.getElementById('d-titolo').textContent = e.title;
+  const sg = document.getElementById('d-segnala');
+  if (SEGNALA) {
+    const q = e.start.toLocaleString('it-IT', { dateStyle: 'short', timeStyle: 'short' });
+    sg.href = linkSegnala(`Errore orario: ${e.title.replace(/^(🔄 |⚠️ )/, '')} (${q})`,
+      `Pagina: ${selAnno.value}° anno, canale ${selCanale.value.toUpperCase()}\nEvento: ${e.title}\nQuando: ${q}\nAula: ${p.aula || p.luogo || '-'}\n\nCosa non torna:\n`);
+    sg.style.display = '';
+  } else sg.style.display = 'none';
   document.getElementById('d-quando').textContent = e.allDay
     ? `📅 ${e.start.toLocaleDateString('it-IT', { weekday:'long', day:'numeric', month:'long', year:'numeric' })}`
     : `🕑 ${f(e.start)} – ${e.end.toLocaleTimeString('it-IT', {hour:'2-digit', minute:'2-digit'})}`;
-  document.getElementById('d-luogo').textContent = p.luogo ? `📍 ${p.luogo}` : '';
+  const dl = document.getElementById('d-luogo'); dl.textContent = '';
+  if (p.luogo && !/^online/i.test(p.luogo)) {
+    dl.append(`📍 ${p.luogo} `);
+    const m = document.createElement('a'); m.target = '_blank'; m.rel = 'noopener';
+    m.href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(p.luogo + (/bologna/i.test(p.luogo) ? '' : ', Bologna'));
+    m.textContent = 'Apri in Maps'; dl.append(m);
+  } else if (p.luogo) dl.textContent = `📍 ${p.luogo}`;
   document.getElementById('d-docente').textContent = p.docente ? `👤 ${p.docente}` : '';
   document.getElementById('d-iscr').textContent = p.iscrizioni ? `✍️ Lista iscrizioni ${p.iscrizioni} (su AlmaEsami)` : '';
   document.getElementById('d-completo').textContent = p.completo;
   const n = document.getElementById('d-note'); n.textContent = '';
   if (p.note) n.append(`📝 ${p.note} `);
+  if (p.nota_modifica) { const m = document.createElement('b'); m.textContent = p.nota_modifica + ' '; n.prepend(m); }
+  if (p.conflitto) { const c = document.createElement('div'); c.className = 'conflitto-nota'; c.textContent = '⚠️ Si sovrappone a: ' + p.conflitto; n.prepend(c); }
   if (p.link) { const a = document.createElement('a'); a.href = p.link; a.target = '_blank'; a.textContent = 'Pagina ufficiale'; n.append(a); }
   if (p.teams) { const a = document.createElement('a'); a.href = p.teams; a.target = '_blank'; a.textContent = 'Link Teams'; n.append(a); }
   document.getElementById('dettaglio').style.display = 'flex';
@@ -526,7 +760,13 @@ function apri(e){
 function chiudi(){ document.getElementById('dettaglio').style.display = 'none'; }
 document.addEventListener('keydown', e => { if (e.key === 'Escape') chiudi(); });
 
-function mostraLink(){ copiaLink(nome() + '.ics', `Medicina – ${selAnno.value}° anno, canale ${selCanale.value === 'ak' ? 'A-K' : 'L-Z'}`); }
+function mostraLink(){
+  const titolo = `Medicina – ${selAnno.value}° anno, canale ${selCanale.value === 'ak' ? 'A-K' : 'L-Z'}`;
+  const scelti = (LAB[nome()] || []).map(l => ({ l, g: gruppoScelto(l.id) })).filter(x => x.g);
+  if (!scelti.length) return copiaLink(nome() + '.ics', titolo);
+  copiaLink(nome() + '-senza-lab.ics', titolo + ' (senza laboratori)',
+    scelti.map(({ l, g }) => ({ file: `${nome()}-lab-${l.id}-${g.toLowerCase()}.ics`, nome: `${l.nome} – gruppo ${g}` })));
+}
 function copiaUrl(){
   const i = document.getElementById('url'); i.select();
   const ok = () => document.getElementById('copiato').textContent = 'Copiato!';
@@ -594,12 +834,20 @@ function promemoria(){
   if (typeof TIR !== 'undefined' && TIR) TIR.tirocini.filter(t => t.anno === selAnno.value && t.apertura).forEach(t =>
     voci.push({ k: 't|' + t.apertura + '|' + t.nome, g: tra(t.apertura), cls: 'tir',
       testo: `aprono le iscrizioni al tirocinio ${t.nome.charAt(0) + t.nome.slice(1).toLowerCase()}${t.ora ? ' alle ' + t.ora : ''}`, pannello: 'pan-tirocini' }));
-  const vis = voci.filter(v => v.g >= 0 && v.g <= GIORNI_PROMEMORIA && !chiusi.includes(v.k)).sort((a, b) => a.g - b.g);
-  const tutte = voci.filter(v => v.g >= 0 && v.g <= GIORNI_PROMEMORIA).sort((a, b) => a.g - b.g);
+  if (typeof MOD !== 'undefined' && MOD) {
+    const cal_ = `${selAnno.value}-${selCanale.value}`, lim = new Date(Date.now() - 48 * 36e5).toISOString().slice(0, 16);
+    const rec = MOD.modifiche.filter(v => (v.calendario === cal_ || v.calendario === 'elettivi') && v.quando >= lim);
+    if (rec.length) voci.push({ k: 'm|' + cal_ + '|' + rec.map(v => v.quando).sort().pop() + '|' + rec.length, g: -1, cls: 'mod',
+      testo: `${rec.length === 1 ? '1 modifica' : rec.length + ' modifiche'} all'orario nelle ultime 48 ore`, pannello: 'pan-novita' });
+  }
+  if (window._nConflitti) voci.push({ k: 'c|' + window._nConflitti + '|' + new Date().toISOString().slice(0, 10), g: -1, cls: 'mod conf',
+      testo: `${window._nConflitti === 1 ? 'una lezione o un appello che hai scelto si sovrappone' : window._nConflitti + ' lezioni o appelli che hai scelto si sovrappongono'} ad altre lezioni (bordo rosso nel calendario)` });
+  const vis = voci.filter(v => (v.g >= 0 || v.cls.startsWith('mod')) && v.g <= GIORNI_PROMEMORIA && !chiusi.includes(v.k)).sort((a, b) => a.g - b.g);
+  const tutte = voci.filter(v => v.g >= 0 && v.g <= GIORNI_PROMEMORIA && !v.cls.startsWith('mod')).sort((a, b) => a.g - b.g);
   document.getElementById('pm-tutti').innerHTML = tutte.length ? `<b>Nei prossimi ${GIORNI_PROMEMORIA} giorni</b><ul>` +
     tutte.map(v => `<li>${v.cls ? '🩺' : '⚠️'} <b>${quando(v.g)}</b>: ${esc(v.testo)}${v.link ? ` – <a href="${esc(v.link)}" target="_blank" rel="noopener">dettagli</a>` : ''}</li>`).join('') + '</ul>' : '';
   const MAX = 2, altri = vis.length - MAX;
-  box.innerHTML = vis.slice(0, MAX).map(v => `<div class="pm ${v.cls}"><span>${v.cls ? '🩺' : '⚠️'} <b>${quando(v.g)}</b>: ${esc(v.testo)}
+  box.innerHTML = vis.slice(0, MAX).map(v => `<div class="pm ${v.cls}"><span>${v.cls === 'mod conf' ? '⚠️ <b>Sovrapposizioni</b>' : v.cls === 'mod' ? '🔄 <b>Novità</b>' : (v.cls ? '🩺' : '⚠️') + ` <b>${quando(v.g)}</b>`}: ${esc(v.testo)}
      ${v.link ? ` – <a href="${esc(v.link)}" target="_blank" rel="noopener">dettagli</a>` : ''}${v.pannello ? ` – <a href="#" data-pan="${v.pannello}">dettagli</a>` : ''}</span>
      <button data-k="${esc(v.k)}" aria-label="Nascondi questo avviso" title="Nascondi">✕</button></div>`).join('') +
     (altri > 0 ? `<p class="pm-altri"><a href="#" data-pan="pan-scadenze">e ${altri === 1 ? 'un\'altra data' : 'altre ' + altri + ' date'} nei prossimi ${GIORNI_PROMEMORIA} giorni</a></p>` : '');
@@ -623,17 +871,21 @@ function aggiornaVuotoScadenze(){
 let EL = null;
 const elScelti = new Set(JSON.parse(leggi('elettivi2') || '[]'));
 const daCodice = id => EL && EL.elenco.find(e => e.id === id);
-function copiaLink(file, nome){
+function copiaLink(file, nome, extra){
   const u = new URL(file, location.href).href;
   document.getElementById('dlg-nome').textContent = nome ? `Calendario: ${nome}` : 'Calendario';
   const i = document.getElementById('dlg-url'); i.value = u;
   const ok = document.getElementById('dlg-ok'); ok.textContent = '';
+  // calendari in più da aggiungere (es. i gruppi di laboratorio scelti)
+  const ex = document.getElementById('dlg-extra');
+  ex.innerHTML = (extra && extra.length) ? '<p><b>Aggiungi anche questi calendari</b> (uno per ogni laboratorio, solo il tuo gruppo):</p>' +
+    extra.map(x => `<p>${esc(x.nome)}</p><input readonly onclick="this.select()" value="${esc(new URL(x.file, location.href).href)}" aria-label="${esc(x.nome)}">`).join('') : '';
   document.getElementById('dlg-link').style.display = 'flex';
   i.select();
   try { navigator.clipboard.writeText(u).then(() => ok.textContent = '✓ Indirizzo copiato', () => {}); } catch(e){}
 }
 function chiudiLink(){ document.getElementById('dlg-link').style.display = 'none'; }
-document.addEventListener('keydown', e => { if (e.key === 'Escape') chiudiLink(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { chiudiLink(); document.querySelectorAll('.dlg').forEach(chiudiDlg); } });
 function infoElettivo(e){
   const fd = x => new Date(x + 'T00:00').toLocaleDateString('it-IT', { day: 'numeric', month: 'short' });
   const p = [];
@@ -737,7 +989,7 @@ function mostraSemestre(){
 }
 fetch('semestre.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => { SA = d; mostraSemestre(); }).catch(() => {});
 
-selAnno.onchange = selCanale.onchange = () => { carica(); mostraTirocini(); mostraSemestre(); promemoria(); };
-impostaModo(); contatori(); aggiornaSchede();
+selAnno.onchange = selCanale.onchange = () => { carica(); mostraTirocini(); mostraSemestre(); mostraNovita(); mostraLab(); promemoria(); };
+impostaModo(); contatori(); aggiornaSchede(); mostraLab();
 </script>
 </body></html>
