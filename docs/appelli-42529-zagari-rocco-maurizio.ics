@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Gastroenterologia\, Endocrinologia e Malattie del Met
  abolismo (Zagari Rocco Maurizio)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 06/12/2026 02:1
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 06/12/2026 11:5
  8
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:25ea4c65eaa69efb67508d4ef750ef2fe7f25e26@orario-unibo
-DTSTAMP:20261206T011859Z
+DTSTAMP:20261206T105851Z
 DTSTART;TZID=Europe/Rome:20261217T140000
 DTEND;TZID=Europe/Rome:20261217T160000
 SUMMARY:Esame: Gastroenterologia\, Endocrinologia e Malattie del Metabolism
@@ -43,7 +43,7 @@ LOCATION:Aula Magna Nuove Patologie
 END:VEVENT
 BEGIN:VEVENT
 UID:7ecf4f80759ddb0ae7a9bf3e1080ecce1edb1488@orario-unibo
-DTSTAMP:20261206T011859Z
+DTSTAMP:20261206T105851Z
 DTSTART;TZID=Europe/Rome:20270114T140000
 DTEND;TZID=Europe/Rome:20270114T160000
 SUMMARY:Esame: Gastroenterologia\, Endocrinologia e Malattie del Metabolism
@@ -57,7 +57,7 @@ LOCATION:Aula Magna Anatomia Patologica
 END:VEVENT
 BEGIN:VEVENT
 UID:7c4fcf1e37669892dad22eb6cb1ec650d99db91b@orario-unibo
-DTSTAMP:20261206T011859Z
+DTSTAMP:20261206T105851Z
 DTSTART;TZID=Europe/Rome:20270204T140000
 DTEND;TZID=Europe/Rome:20270204T160000
 SUMMARY:Esame: Gastroenterologia\, Endocrinologia e Malattie del Metabolism
@@ -71,7 +71,7 @@ LOCATION:Aula Magna CLINICA MEDICA "vIOLA" PAD 11
 END:VEVENT
 BEGIN:VEVENT
 UID:44b67f7fd26eaebfb87583aa5805affc7316dccf@orario-unibo
-DTSTAMP:20261206T011859Z
+DTSTAMP:20261206T105851Z
 DTSTART;TZID=Europe/Rome:20270225T140000
 DTEND;TZID=Europe/Rome:20270225T160000
 SUMMARY:Esame: Gastroenterologia\, Endocrinologia e Malattie del Metabolism
@@ -85,7 +85,7 @@ LOCATION:Aula Magna Anatomia Patologica
 END:VEVENT
 BEGIN:VEVENT
 UID:489fe01a2886aa4c9a33c70855d16478cc84e523@orario-unibo
-DTSTAMP:20261206T011859Z
+DTSTAMP:20261206T105851Z
 DTSTART;TZID=Europe/Rome:20270401T140000
 DTEND;TZID=Europe/Rome:20270401T160000
 SUMMARY:Esame: Gastroenterologia\, Endocrinologia e Malattie del Metabolism

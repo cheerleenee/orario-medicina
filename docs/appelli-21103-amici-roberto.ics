@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Fisiologia (Amici Roberto)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 06/12/2026 02:1
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 06/12/2026 11:5
  8
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -28,20 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3471808d0b1484453aa6e1827ae97083124a6fd7@orario-unibo
-DTSTAMP:20261206T011859Z
-DTSTART;TZID=Europe/Rome:20261217T090000
-DTEND;TZID=Europe/Rome:20261217T110000
-SUMMARY:Esame: Fisiologia (orale)
-DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Amici Roberto\nTipo prova: Or
- ale\nLista iscrizioni: aperta dal 02 dicembre 2026 al 11 dicembre 2026\nNo
- te: Prova per chi non ha sostenuto la prova parziale di Fisiologia Cellula
- re\nIscrizione su AlmaEsami. Orario di fine indicativo.
-CATEGORIES:Esame
-LOCATION:Aula D Fisiologia
-END:VEVENT
-BEGIN:VEVENT
-UID:3471808d0b1484453aa6e1827ae97083124a6fd7@orario-unibo
-DTSTAMP:20261206T011859Z
+DTSTAMP:20261206T105851Z
 DTSTART;TZID=Europe/Rome:20261217T090000
 DTEND;TZID=Europe/Rome:20261217T110000
 SUMMARY:Esame: Fisiologia (scritto)
@@ -53,8 +40,21 @@ CATEGORIES:Esame
 LOCATION:Aule N e O Plesso Belmeloro Via Andreatta 8
 END:VEVENT
 BEGIN:VEVENT
+UID:3471808d0b1484453aa6e1827ae97083124a6fd7@orario-unibo
+DTSTAMP:20261206T105851Z
+DTSTART;TZID=Europe/Rome:20261217T090000
+DTEND;TZID=Europe/Rome:20261217T110000
+SUMMARY:Esame: Fisiologia (orale)
+DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Amici Roberto\nTipo prova: Or
+ ale\nLista iscrizioni: aperta dal 02 dicembre 2026 al 11 dicembre 2026\nNo
+ te: Prova per chi ha già sostenuto la prova parziale di Fisiologia Cellul
+ are\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula D Fisiologia
+END:VEVENT
+BEGIN:VEVENT
 UID:531aea49b99d697823f46d798ba05c0106c0fa43@orario-unibo
-DTSTAMP:20261206T011859Z
+DTSTAMP:20261206T105851Z
 DTSTART;TZID=Europe/Rome:20261217T100000
 DTEND;TZID=Europe/Rome:20261217T120000
 SUMMARY:Esame: Fisiologia (scritto)
@@ -67,7 +67,7 @@ LOCATION:Aule N e O Plesso Belmeloro Via Andreatta 8
 END:VEVENT
 BEGIN:VEVENT
 UID:57661f37d2c93549fe1a58e77cb1500f938daaaf@orario-unibo
-DTSTAMP:20261206T011859Z
+DTSTAMP:20261206T105851Z
 DTSTART;TZID=Europe/Rome:20261217T110000
 DTEND;TZID=Europe/Rome:20261217T130000
 SUMMARY:Esame: Fisiologia (scritto)
@@ -80,7 +80,7 @@ LOCATION:Aule N e O Plesso Belmeloro Via Andreatta 8
 END:VEVENT
 BEGIN:VEVENT
 UID:eff25c0c7b3d273b54b66dcfcbcbc3a8bb7cc313@orario-unibo
-DTSTAMP:20261206T011859Z
+DTSTAMP:20261206T105851Z
 DTSTART;TZID=Europe/Rome:20261217T120000
 DTEND;TZID=Europe/Rome:20261217T140000
 SUMMARY:Esame: Fisiologia (scritto)
@@ -93,7 +93,7 @@ LOCATION:Aule N e O Plesso Belmeloro Via Andreatta 8
 END:VEVENT
 BEGIN:VEVENT
 UID:e5c88bdd6adc3ea175be2e561f43ca4a2805895f@orario-unibo
-DTSTAMP:20261206T011859Z
+DTSTAMP:20261206T105851Z
 DTSTART;TZID=Europe/Rome:20270112T090000
 DTEND;TZID=Europe/Rome:20270112T110000
 SUMMARY:Esame: Fisiologia (orale)
@@ -106,7 +106,7 @@ LOCATION:Aula D Fisiologia
 END:VEVENT
 BEGIN:VEVENT
 UID:5171de6b5c7dcf2771fb7ecc5d7fd2381fb10199@orario-unibo
-DTSTAMP:20261206T011859Z
+DTSTAMP:20261206T105851Z
 DTSTART;TZID=Europe/Rome:20270215T090000
 DTEND;TZID=Europe/Rome:20270215T110000
 SUMMARY:Esame: Fisiologia (scritto)
@@ -119,7 +119,7 @@ LOCATION:Aula Informatica Zoologia Via Selmi
 END:VEVENT
 BEGIN:VEVENT
 UID:20936c2fc4ac83fb3bad27fe98bf17f153f3b399@orario-unibo
-DTSTAMP:20261206T011859Z
+DTSTAMP:20261206T105851Z
 DTSTART;TZID=Europe/Rome:20270215T100000
 DTEND;TZID=Europe/Rome:20270215T120000
 SUMMARY:Esame: Fisiologia (scritto)
@@ -132,20 +132,20 @@ LOCATION:Aula Informatica Zoologia Via Selmi
 END:VEVENT
 BEGIN:VEVENT
 UID:2bdaec69eb35337bb99a8220ecfc40ad6a8cf40d@orario-unibo
-DTSTAMP:20261206T011859Z
+DTSTAMP:20261206T105851Z
 DTSTART;TZID=Europe/Rome:20270216T090000
 DTEND;TZID=Europe/Rome:20270216T110000
 SUMMARY:Esame: Fisiologia (orale)
 DESCRIPTION:21103 FISIOLOGIA (C.I.)\nDocente: Amici Roberto\nTipo prova: Or
  ale\nLista iscrizioni: aperta dal 01 febbraio 2027 al 11 febbraio 2027\nNo
- te: Prova per chi non ha sostenuto la prova parziale di Fisiologia Cellula
- re\nIscrizione su AlmaEsami. Orario di fine indicativo.
+ te: Prova per chi ha già sostenuto la prova parziale di Fisiologia Cellul
+ are\nIscrizione su AlmaEsami. Orario di fine indicativo.
 CATEGORIES:Esame
 LOCATION:Aula D Fisiologia
 END:VEVENT
 BEGIN:VEVENT
 UID:b1bd630229f4a56280319570320fae24d044dcbf@orario-unibo
-DTSTAMP:20261206T011859Z
+DTSTAMP:20261206T105851Z
 DTSTART;TZID=Europe/Rome:20270331T110000
 DTEND;TZID=Europe/Rome:20270331T130000
 SUMMARY:Esame: Fisiologia (scritto)
@@ -158,7 +158,7 @@ LOCATION:Aula Informatica Zoologia Via Selmi
 END:VEVENT
 BEGIN:VEVENT
 UID:fe8de47ac2ba421ac2c385bd17a2be9c71cbef0a@orario-unibo
-DTSTAMP:20261206T011859Z
+DTSTAMP:20261206T105851Z
 DTSTART;TZID=Europe/Rome:20270331T120000
 DTEND;TZID=Europe/Rome:20270331T140000
 SUMMARY:Esame: Fisiologia (scritto)

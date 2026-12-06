@@ -8,7 +8,7 @@
 *{box-sizing:border-box}
 body{font-family:system-ui,-apple-system,sans-serif;max-width:72em;margin:0 auto;padding:1em;line-height:1.5;color:#222}
 h2{margin:.2em 0 .2em;color:var(--blu)}
-.stato{display:flex;align-items:flex-start;gap:.7em;flex-wrap:nowrap;margin:.3em 0 1em;padding:.6em .9em;border-radius:10px;
+.stato{display:flex;align-items:flex-start;gap:.7em;flex-wrap:nowrap;margin:.3em 0 .8em;padding:.5em .9em;border-radius:10px;
   background:#e8f5e9;border:1px solid #a5d6a7;border-left:6px solid #2e7d32;color:#1b3d1f;font-size:1.05em}
 .stato .icona{font-size:1.4em;line-height:1.2;flex:0 0 auto}.stato>div{flex:1 1 auto;min-width:0}.stato .quando{font-size:1.15em;font-weight:700}.stato .dettagli{font-size:.9em;color:#2f4a33}
 .stato.parziale{background:#fff8e1;border-color:#ffd54f;border-left-color:#9a4f00;color:#4a2b00}.stato.parziale .dettagli{color:#4a2b00}
@@ -99,21 +99,108 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 .fc .fc-timegrid-event .fc-event-main{font-size:.82em;line-height:1.25}
 .fc .fc-toolbar-title{font-size:1.2em;text-transform:capitalize}
 @media (max-width:600px){.fc .fc-toolbar{flex-direction:column;gap:.4em}}
+
+/* --- organizzazione della pagina: barra, pulsanti delle funzioni, pannelli --- */
+.schede{display:flex;gap:.4em;overflow-x:auto;padding:.2em 0 .5em;margin:.2em 0 .4em;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.schede button{flex:0 0 auto;border:1px solid #c9d3e3;background:#f5f7fb;color:#163f73;border-radius:18px;padding:.35em .85em;font-size:.95em;white-space:nowrap}
+.schede button[aria-expanded="true"]{background:#1f5fa8;border-color:#1f5fa8;color:#fff}
+.schede .cnt{display:inline-block;margin-left:.35em;min-width:1.3em;padding:0 .35em;border-radius:9px;background:#163f73;color:#fff;font-size:.8em;text-align:center}
+.schede button[aria-expanded="true"] .cnt{background:#fff;color:#163f73}.schede .cnt:empty{display:none}
+.pannello{margin:.2em 0 1em;padding:.2em 0}.pannello>section,.pannello>div{margin-top:0}
+#guida{padding:.6em 1em;border:1px solid #d6dbe4;border-radius:8px;background:#fafbfd}#guida h3{margin:.1em 0 .3em;color:#163f73;font-size:1.05em}
+#promemoria:empty{display:none}
+#pm-tutti ul,#prossimi ul,#avvisi ul{margin:.3em 0 .8em}#pan-scadenze #avvisi{background:none;border:none;padding:0;margin:0}
+#pan-scadenze{padding:.5em 1em;border:1px solid #ecd9bd;border-radius:8px;background:#fffaf2}
+#promemoria .pm{display:flex;align-items:center;gap:.6em;margin:.3em 0;padding:.45em .7em;border-radius:8px;background:#fff1dc;border-left:5px solid #9a4f00;color:#4a2b00}
+#promemoria .pm.tir{background:#e0f2f1;border-left-color:#00695c;color:#00352f}
+#promemoria .pm span{flex:1}#promemoria .pm-altri{margin:.1em 0 .4em .2em;font-size:.9em}#promemoria .pm-altri a{color:#4a2b00}#promemoria .pm a{color:inherit;font-weight:600}
+#promemoria .pm button{border:none;background:none;font-size:1em;padding:.1em .4em;color:inherit;cursor:pointer}
+.etichetta-cs{border:1px solid #1f5fa8;background:#eef3fb;color:#163f73;border-radius:18px;padding:.3em .8em;font-weight:600}
+.legenda-sotto{font-size:.85em;color:#444;margin:.5em 0 0}
+@media (min-width:760px){.stato>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2em .9em}}
 </style></head><body>
 <h2>Orario lezioni – Medicina e Chirurgia (UniBo)</h2>
-<div id="stato" class="stato" role="status" data-agg="2026-12-06T02:19+01:00" data-prossimo="2026-12-06T12:30+01:00" data-errori="0">
+<div id="stato" class="stato" role="status" data-agg="2026-12-06T11:58+01:00" data-prossimo="2026-12-06T12:30+01:00" data-errori="0">
   <span class="icona" id="stato-icona" aria-hidden="true">✅</span>
-  <div><div>Orario aggiornato il <span class="quando">06/12/2026 alle 02:19</span></div>
+  <div><div>Orario aggiornato il <span class="quando">06/12/2026 alle 11:58</span></div>
   <div class="dettagli" id="stato-prossimo"></div></div>
 </div>
 <div class="barra">
   <span><label for="anno">Anno</label> <select id="anno"><option value='1'>1°</option><option value='2'>2°</option><option value='3'>3°</option><option value='4'>4°</option><option value='5'>5°</option><option value='6'>6°</option></select></span>
   <span><label for="canale">Canale</label> <select id="canale"><option value='ak'>A-K</option><option value='lz'>L-Z</option></select></span>
   <button class="prim" onclick="mostraLink()">📅 Aggiungi al mio calendario</button>
-  <span class="legenda"><span style="background:#1f5fa8"></span>Lezioni<span style="background:#b3261e"></span>Esami<span style="background:#9a4f00"></span>Scadenze<span style="background:#2e7d32"></span>Elettivi<span style="background:#00695c"></span>Tirocini</span>
+  <button id="cs-etichetta" class="etichetta-cs" style="display:none" onclick="spegniCorsi()" title="Torna al calendario completo dell'anno">📚 Solo corsi scelti ✕</button>
 </div>
-<details id="guida">
-<summary>ℹ️ Come funziona questa pagina</summary>
+<nav class="schede" id="schede" aria-label="Altre funzioni">
+  <button data-p="pan-scadenze" id="t-scadenze">⏰ Prossime date</button>
+  <button data-p="pan-tirocini" id="t-tirocini" style="display:none">🩺 Tirocini</button>
+  <button data-p="pan-semestre" id="t-semestre" style="display:none">📚 Semestre aperto</button>
+  <button data-p="pan-elettivi" id="t-elettivi">🎓 Elettivi<span class="cnt" id="c-elettivi"></span></button>
+  <button data-p="pan-debiti" id="t-debiti" style="display:none">📝 Debiti d'esame<span class="cnt" id="c-debiti"></span></button>
+  <button data-p="pan-corsi" id="t-corsi" style="display:none">📚 Corsi singoli<span class="cnt" id="c-corsi"></span></button>
+  <button data-p="pan-guida" id="t-guida">ℹ️ Guida</button>
+</nav>
+<div class="pannello" id="pan-scadenze" hidden>
+  <div id="pm-tutti"></div>
+  <div id="prossimi"></div>
+  <div id="avvisi"></div>
+  <p class="nota" id="scad-vuoto">Nessuna data in arrivo.</p>
+</div>
+<div class="pannello" id="pan-tirocini" hidden><div id="tirocini"></div></div>
+<div class="pannello" id="pan-semestre" hidden><div id="semestre"></div></div>
+<div class="pannello" id="pan-elettivi" hidden><section id="sez-elettivi">
+<h3>🎓 I miei elettivi <small id="el-conto"></small></h3>
+<p class="nota" id="el-vuoto">Non hai scelto attività elettive. Apri l'offerta qui sotto e seleziona quelle che segui:
+compariranno nel calendario di questa pagina (in verde) qualunque anno tu stia guardando.</p>
+<ul id="el-miei"></ul>
+<p class="nota" id="el-telefono" style="display:none">Le attività scelte qui compaiono solo nel calendario di questa pagina e solo su questo dispositivo.
+Per averle anche nel calendario del telefono, tocca <b>📅 Aggiungi al telefono</b> accanto a ciascuna: ogni elettivo ha il suo calendario, che si aggiorna da solo.</p>
+<details id="el-offerta">
+<summary>Scegli dall'offerta di attività a scelta <small id="el-tot"></small></summary>
+<p class="nota">Elenco preso dai piani didattici: le attività a scelta si possono seguire anche in anni diversi da quello indicato.
+Quelle senza lezioni in orario compariranno nel calendario appena l'università le pubblica.</p>
+<div class="el-filtri">
+  <input id="el-cerca" type="search" placeholder="Cerca per nome, modulo o docente" aria-label="Cerca attività elettive">
+  <label><input type="checkbox" id="el-solo-lez"> solo con lezioni in orario</label>
+  <label><input type="checkbox" id="el-ct"> mostra competenze trasversali</label>
+</div>
+<div id="el-lista" aria-live="polite"><p class="nota">Caricamento…</p></div>
+</details>
+</section></div>
+<div class="pannello" id="pan-debiti" hidden><section id="sez-arretrati">
+<h3>📝 Debiti d'esame – appelli di tutti gli insegnamenti <small id="ar-conto"></small></h3>
+<p><b>Hai ancora da sostenere esami di anni precedenti?</b> Qui trovi gli appelli di <b>tutti gli insegnamenti</b>, anche di corsi
+che non hanno più lezioni (per esempio quelli del vecchio primo anno, sostituito dal semestre aperto) o di ordinamenti precedenti.</p>
+<p class="nota">Cerca l'insegnamento (per nome, codice o docente) e spuntalo: i suoi appelli compaiono nel calendario qui sotto,
+qualunque anno tu stia guardando. Con <b>📅 Aggiungi al telefono</b> li hai anche nell'app calendario.</p>
+<ul id="ar-miei" class="chips"></ul>
+<details id="ar-offerta">
+<summary>Cerca e scegli gli insegnamenti <small id="ar-tot"></small></summary>
+<input id="ar-cerca" type="search" placeholder="Cerca per insegnamento, codice o docente" aria-label="Cerca appelli">
+<div id="ar-lista"></div>
+</details>
+</section></div>
+<div class="pannello" id="pan-corsi" hidden><section id="sez-corsi">
+<h3>📚 Corsi singoli <small id="cs-conto"></small></h3>
+<label class="cs-switch"><input type="checkbox" id="cs-attivo"> <b>Mostra solo i corsi che scelgo</b>
+<span class="nota">(per esempio per chi è in Erasmus o deve seguire solo alcuni corsi)</span></label>
+<div id="cs-corpo" style="display:none">
+<p class="nota">Il calendario mostra solo le lezioni e gli appelli dei corsi scelti qui, di qualunque anno, nel canale indicato;
+anno e canale in alto non filtrano il calendario finché questa modalità è attiva. Anche questa scelta resta solo su questo dispositivo:
+per avere i corsi sul telefono tocca <b>📅 Aggiungi al telefono</b> accanto a ciascuno.</p>
+<ul id="cs-miei" class="chips"></ul>
+<details id="cs-offerta" open>
+<summary>Scegli i corsi</summary>
+<input id="cs-cerca" type="search" placeholder="Cerca per nome del corso o docente" aria-label="Cerca corsi">
+<div id="cs-lista"></div>
+</details>
+</div>
+</section></div>
+<div class="pannello" id="pan-guida" hidden><div id="guida"><h3>ℹ️ Come funziona questa pagina</h3>
+<p>In alto trovi il calendario dell'anno e del canale scelti. Le altre funzioni si aprono dai <b>pulsanti sotto la barra</b>
+(Prossime date, Tirocini, Elettivi, Debiti d'esame, Corsi singoli, Guida): toccane uno per aprirlo, toccalo di nuovo per chiuderlo.
+Il numero accanto a un pulsante indica quante scelte hai attive. Sopra il calendario compaiono gli avvisi delle scadenze e delle aperture
+delle iscrizioni ai tirocini dei prossimi 14 giorni: puoi nasconderli con ✕.</p>
 <h4>Cosa trovi nel calendario</h4>
 <ul>
 <li><b>Lezioni obbligatorie</b> dell'anno e del canale scelti in alto, con gli <b>appelli d'esame</b> dei relativi corsi.</li>
@@ -143,64 +230,11 @@ non c'è nessun account e niente viene inviato da nessuna parte. Per questo:</p>
 <p>I dati vengono letti dai siti ufficiali dell'Università due volte al giorno (intorno alle 12:30 e alle 19:30).
 Google Calendar ricarica i calendari aggiunti da indirizzo ogni qualche ora, quindi può mostrare le modifiche con un po' di ritardo.
 Strumento non ufficiale: in caso di dubbio fa fede l'orario ufficiale del corso.</p>
-</details>
-<p id="ar-richiamo" class="richiamo" style="display:none">📝 <b>Debiti d'esame?</b> Gli appelli di tutti gli insegnamenti, anche di anni precedenti e vecchi ordinamenti,
-sono nella sezione <a href="#sez-arretrati" onclick="document.getElementById('ar-offerta').open = true">Debiti d'esame</a>.</p>
-<div id="avvisi"></div>
-<div id="tirocini"></div>
-<div id="semestre"></div>
-<div id="prossimi"></div>
+</div></div>
+<div id="promemoria" role="status"></div>
 <div id="avviso" class="nota"></div>
-<p id="cs-nota-barra" class="nota" style="display:none">📚 Modalità corsi singoli attiva: il calendario mostra solo i corsi scelti.</p>
-<section id="sez-corsi" style="display:none">
-<h3>📚 Corsi singoli <small id="cs-conto"></small></h3>
-<label class="cs-switch"><input type="checkbox" id="cs-attivo"> <b>Mostra solo i corsi che scelgo</b>
-<span class="nota">(per esempio per chi è in Erasmus o deve seguire solo alcuni corsi)</span></label>
-<div id="cs-corpo" style="display:none">
-<p class="nota">Il calendario mostra solo le lezioni e gli appelli dei corsi scelti qui, di qualunque anno, nel canale indicato;
-anno e canale in alto non filtrano il calendario finché questa modalità è attiva. Anche questa scelta resta solo su questo dispositivo:
-per avere i corsi sul telefono tocca <b>📅 Aggiungi al telefono</b> accanto a ciascuno.</p>
-<ul id="cs-miei" class="chips"></ul>
-<details id="cs-offerta" open>
-<summary>Scegli i corsi</summary>
-<input id="cs-cerca" type="search" placeholder="Cerca per nome del corso o docente" aria-label="Cerca corsi">
-<div id="cs-lista"></div>
-</details>
-</div>
-</section>
-<section id="sez-elettivi">
-<h3>🎓 I miei elettivi <small id="el-conto"></small></h3>
-<p class="nota" id="el-vuoto">Non hai scelto attività elettive. Apri l'offerta qui sotto e seleziona quelle che segui:
-compariranno nel calendario di questa pagina (in verde) qualunque anno tu stia guardando.</p>
-<ul id="el-miei"></ul>
-<p class="nota" id="el-telefono" style="display:none">Le attività scelte qui compaiono solo nel calendario di questa pagina e solo su questo dispositivo.
-Per averle anche nel calendario del telefono, tocca <b>📅 Aggiungi al telefono</b> accanto a ciascuna: ogni elettivo ha il suo calendario, che si aggiorna da solo.</p>
-<details id="el-offerta">
-<summary>Scegli dall'offerta di attività a scelta <small id="el-tot"></small></summary>
-<p class="nota">Elenco preso dai piani didattici: le attività a scelta si possono seguire anche in anni diversi da quello indicato.
-Quelle senza lezioni in orario compariranno nel calendario appena l'università le pubblica.</p>
-<div class="el-filtri">
-  <input id="el-cerca" type="search" placeholder="Cerca per nome, modulo o docente" aria-label="Cerca attività elettive">
-  <label><input type="checkbox" id="el-solo-lez"> solo con lezioni in orario</label>
-  <label><input type="checkbox" id="el-ct"> mostra competenze trasversali</label>
-</div>
-<div id="el-lista" aria-live="polite"><p class="nota">Caricamento…</p></div>
-</details>
-</section>
-<section id="sez-arretrati" style="display:none">
-<h3>📝 Debiti d'esame – appelli di tutti gli insegnamenti <small id="ar-conto"></small></h3>
-<p><b>Hai ancora da sostenere esami di anni precedenti?</b> Qui trovi gli appelli di <b>tutti gli insegnamenti</b>, anche di corsi
-che non hanno più lezioni (per esempio quelli del vecchio primo anno, sostituito dal semestre aperto) o di ordinamenti precedenti.</p>
-<p class="nota">Cerca l'insegnamento (per nome, codice o docente) e spuntalo: i suoi appelli compaiono nel calendario qui sotto,
-qualunque anno tu stia guardando. Con <b>📅 Aggiungi al telefono</b> li hai anche nell'app calendario.</p>
-<ul id="ar-miei" class="chips"></ul>
-<details id="ar-offerta">
-<summary>Cerca e scegli gli insegnamenti <small id="ar-tot"></small></summary>
-<input id="ar-cerca" type="search" placeholder="Cerca per insegnamento, codice o docente" aria-label="Cerca appelli">
-<div id="ar-lista"></div>
-</details>
-</section>
 <div id="cal"></div>
+<p class="legenda legenda-sotto"><span style="background:#1f5fa8"></span>Lezioni<span style="background:#b3261e"></span>Esami<span style="background:#9a4f00"></span>Scadenze<span style="background:#2e7d32"></span>Elettivi<span style="background:#00695c"></span>Tirocini</p>
 
 <div id="dlg-link" role="dialog" aria-modal="true" aria-labelledby="dlg-nome" onclick="if(event.target===this)chiudiLink()"><div class="box">
   <h3 id="dlg-nome" style="margin-top:0;color:#1b5e20"></h3>
@@ -235,7 +269,7 @@ Compare poi anche nell'app sul telefono (Google aggiorna questi calendari ogni q
 <div id="errori"></div>
 <p><small>Le aperture delle iscrizioni ai tirocini (con promemoria il giorno prima e 15 minuti prima) sono nei calendari dell'anno corrispondente. Le attività elettive ("a scelta dello studente" nel piano didattico della coorte che frequenta ciascun anno) sono in una sezione a parte. Le scadenze (tasse, ISEE…) valgono dal 2° anno in poi: controlla sempre su Studenti Online. Gli appelli sono abbinati ad anno e canale in base al nome dell'insegnamento e al docente; l'orario di fine è indicativo e l'iscrizione si fa su AlmaEsami. Le lezioni divise in gruppi riportano "(fraz. X)" nel titolo; quelle comuni a entrambi i canali compaiono in tutti e due.
 In caso di dubbio fa fede l'<a href="https://corsi.unibo.it/magistralecu/MedicinaChirurgia/orario-lezioni">orario ufficiale</a>.
-Ultimo aggiornamento: 06/12/2026 alle 02:19. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
+Ultimo aggiornamento: 06/12/2026 alle 11:58. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
 
 <script>
 const CONTEGGI = {"medicina-anno1-ak": 0, "medicina-anno1-lz": 0, "medicina-anno2-ak": 132, "medicina-anno2-lz": 156, "medicina-anno3-ak": 125, "medicina-anno3-lz": 118, "medicina-anno4-ak": 91, "medicina-anno4-lz": 94, "medicina-anno5-ak": 85, "medicina-anno5-lz": 83, "medicina-anno6-ak": 82, "medicina-anno6-lz": 66};
@@ -332,7 +366,7 @@ function carica(){
 let AR = null;
 const arScelti = new Set(JSON.parse(leggi('appelli_scelti') || '[]'));
 function aggiornaArretrati(){
-  salva('appelli_scelti', JSON.stringify([...arScelti]));
+  salva('appelli_scelti', JSON.stringify([...arScelti])); contatori();
   const src = cal.getEventSourceById('arretrati'); if (src) src.remove();
   if (!AR) return;
   const miei = AR.elenco.filter(e => arScelti.has(e.id));
@@ -365,8 +399,7 @@ function disegnaArretrati(){
 document.getElementById('ar-cerca').addEventListener('input', disegnaArretrati);
 fetch('appelli.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => {
   if (!d || !d.elenco.length) return;
-  AR = d; document.getElementById('sez-arretrati').style.display = '';
-  document.getElementById('ar-richiamo').style.display = '';
+  AR = d; mostraScheda('t-debiti', true);
   document.getElementById('ar-tot').textContent = `(${d.elenco.length})`;
   disegnaArretrati(); aggiornaArretrati();
 }).catch(() => {});
@@ -395,7 +428,7 @@ function caricaCorsi(){
       }
     }).catch(() => {});
 }
-function salvaCorsi(){ salva('corsi_scelti', JSON.stringify([...csScelti])); }
+function salvaCorsi(){ salva('corsi_scelti', JSON.stringify([...csScelti])); contatori(); }
 function disegnaMieiCorsi(){
   if (!CS) return;
   const miei = [...csScelti].map(k => { const [id, ch] = k.split('|'); const c = CS.elenco.find(x => x.id === id); return c && c.canali[ch] ? { c, ch, k } : null; }).filter(Boolean);
@@ -429,15 +462,15 @@ function impostaModo(){
   const on = csAttivo();
   document.getElementById('cs-attivo').checked = on;
   document.getElementById('cs-corpo').style.display = on ? '' : 'none';
-  document.getElementById('cs-nota-barra').style.display = on ? '' : 'none';
+  document.getElementById('cs-etichetta').style.display = on ? '' : 'none';
   if (!on) { const src = cal.getEventSourceById('corsi'); if (src) src.remove(); }
   carica();
 }
-document.getElementById('cs-attivo').onchange = ev => { salva('cs_attivo', ev.target.checked ? '1' : '0'); impostaModo(); };
+document.getElementById('cs-attivo').onchange = ev => { salva('cs_attivo', ev.target.checked ? '1' : '0'); impostaModo(); contatori(); };
 document.getElementById('cs-cerca').addEventListener('input', disegnaCorsi);
 fetch('corsi.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => {
   if (!d || !d.elenco.length) return;
-  CS = d; document.getElementById('sez-corsi').style.display = '';
+  CS = d; mostraScheda('t-corsi', true);
   disegnaCorsi(); disegnaMieiCorsi();
 }).catch(() => {});
 
@@ -474,7 +507,7 @@ function apri(e){
 function chiudi(){ document.getElementById('dettaglio').style.display = 'none'; }
 document.addEventListener('keydown', e => { if (e.key === 'Escape') chiudi(); });
 
-function mostraLink(){ const d = document.getElementById('sez-link'); d.open = true; d.scrollIntoView({ behavior: 'smooth' }); }
+function mostraLink(){ copiaLink(nome() + '.ics', `Medicina – ${selAnno.value}° anno, canale ${selCanale.value === 'ak' ? 'A-K' : 'L-Z'}`); }
 function copiaUrl(){
   const i = document.getElementById('url'); i.select();
   const ok = () => document.getElementById('copiato').textContent = 'Copiato!';
@@ -501,7 +534,65 @@ fetch('avvisi.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).th
   if (av.da_verificare && av.da_verificare.length) h += '<details class="verifica"><summary>Altre date trovate sulle pagine ufficiali (da verificare)</summary><ul>' +
     av.da_verificare.map(s => `<li><b>${esc(fd(s.data))}</b>: ${esc(s.frase)} – <a href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.fonte)}</a></li>`).join('') + '</ul></details>';
   document.getElementById('avvisi').innerHTML = h;
+  PM_SCAD = av.scadenze || []; promemoria();
 }).catch(() => {});
+
+// ---- pulsanti delle funzioni e pannelli (uno aperto alla volta)
+function mostraScheda(id, si){ const b = document.getElementById(id); if (!b) return; b.style.display = si ? '' : 'none';
+  if (!si && b.getAttribute('aria-expanded') === 'true') apriPannello(null); }
+function apriPannello(id){
+  document.querySelectorAll('#schede button').forEach(b => {
+    const on = b.dataset.p === id; b.setAttribute('aria-expanded', on ? 'true' : 'false');
+    document.getElementById(b.dataset.p).hidden = !on; });
+}
+document.querySelectorAll('#schede button').forEach(b => {
+  b.setAttribute('aria-expanded', 'false'); b.setAttribute('aria-controls', b.dataset.p);
+  b.onclick = () => apriPannello(b.getAttribute('aria-expanded') === 'true' ? null : b.dataset.p);
+});
+function contatori(){
+  const imp = (id, n) => { const e = document.getElementById(id); if (e) e.textContent = n ? n : ''; };
+  imp('c-elettivi', typeof elScelti !== 'undefined' ? elScelti.size : 0);
+  imp('c-debiti', typeof arScelti !== 'undefined' ? arScelti.size : 0);
+  imp('c-corsi', typeof csAttivo === 'function' && csAttivo() && typeof csScelti !== 'undefined' ? csScelti.size || '✓' : 0);
+}
+function spegniCorsi(){ salva('cs_attivo', '0'); impostaModo(); contatori(); }
+// promemoria: scadenze e aperture delle iscrizioni ai tirocini entro 14 giorni (chiudibili)
+const GIORNI_PROMEMORIA = 14;
+let PM_SCAD = [];
+function promemoria(){
+  const box = document.getElementById('promemoria'), oggi = new Date(); oggi.setHours(0, 0, 0, 0);
+  let chiusi = []; try { chiusi = JSON.parse(leggi('pm_chiusi') || '[]'); } catch(e){}
+  const tra = d => Math.round((new Date(d + 'T00:00') - oggi) / 864e5);
+  const quando = g => g === 0 ? 'Oggi' : g === 1 ? 'Domani' : `Tra ${g} giorni`;
+  const voci = [];
+  PM_SCAD.forEach(s => voci.push({ k: 's|' + s.data + '|' + s.titolo, g: tra(s.data), cls: '', testo: `${s.titolo}${s.ora ? ' (entro le ' + s.ora + ')' : ''}`, link: s.link }));
+  if (typeof TIR !== 'undefined' && TIR) TIR.tirocini.filter(t => t.anno === selAnno.value && t.apertura).forEach(t =>
+    voci.push({ k: 't|' + t.apertura + '|' + t.nome, g: tra(t.apertura), cls: 'tir',
+      testo: `aprono le iscrizioni al tirocinio ${t.nome.charAt(0) + t.nome.slice(1).toLowerCase()}${t.ora ? ' alle ' + t.ora : ''}`, pannello: 'pan-tirocini' }));
+  const vis = voci.filter(v => v.g >= 0 && v.g <= GIORNI_PROMEMORIA && !chiusi.includes(v.k)).sort((a, b) => a.g - b.g);
+  const tutte = voci.filter(v => v.g >= 0 && v.g <= GIORNI_PROMEMORIA).sort((a, b) => a.g - b.g);
+  document.getElementById('pm-tutti').innerHTML = tutte.length ? `<b>Nei prossimi ${GIORNI_PROMEMORIA} giorni</b><ul>` +
+    tutte.map(v => `<li>${v.cls ? '🩺' : '⚠️'} <b>${quando(v.g)}</b>: ${esc(v.testo)}${v.link ? ` – <a href="${esc(v.link)}" target="_blank" rel="noopener">dettagli</a>` : ''}</li>`).join('') + '</ul>' : '';
+  const MAX = 2, altri = vis.length - MAX;
+  box.innerHTML = vis.slice(0, MAX).map(v => `<div class="pm ${v.cls}"><span>${v.cls ? '🩺' : '⚠️'} <b>${quando(v.g)}</b>: ${esc(v.testo)}
+     ${v.link ? ` – <a href="${esc(v.link)}" target="_blank" rel="noopener">dettagli</a>` : ''}${v.pannello ? ` – <a href="#" data-pan="${v.pannello}">dettagli</a>` : ''}</span>
+     <button data-k="${esc(v.k)}" aria-label="Nascondi questo avviso" title="Nascondi">✕</button></div>`).join('') +
+    (altri > 0 ? `<p class="pm-altri"><a href="#" data-pan="pan-scadenze">e ${altri === 1 ? 'un\'altra data' : 'altre ' + altri + ' date'} nei prossimi ${GIORNI_PROMEMORIA} giorni</a></p>` : '');
+  box.querySelectorAll('[data-pan]').forEach(a => a.onclick = ev => { ev.preventDefault(); apriPannello(a.dataset.pan); });
+  box.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { chiusi.push(b.dataset.k); salva('pm_chiusi', JSON.stringify(chiusi.slice(-50))); promemoria(); });
+}
+// i pulsanti di Tirocini e Semestre aperto compaiono solo se il loro pannello ha contenuto per l'anno scelto
+function aggiornaSchede(){
+  mostraScheda('t-tirocini', !!document.getElementById('tirocini').innerHTML.trim());
+  mostraScheda('t-semestre', !!document.getElementById('semestre').innerHTML.trim());
+  aggiornaVuotoScadenze();
+}
+['tirocini', 'semestre', 'prossimi', 'avvisi', 'pm-tutti'].forEach(id =>
+  new MutationObserver(aggiornaSchede).observe(document.getElementById(id), { childList: true, subtree: true }));
+function aggiornaVuotoScadenze(){
+  const pieno = ['prossimi', 'avvisi', 'pm-tutti'].some(id => document.getElementById(id).innerHTML.trim());
+  document.getElementById('scad-vuoto').style.display = pieno ? 'none' : '';
+}
 
 // attività elettive
 let EL = null;
@@ -530,7 +621,7 @@ function infoElettivo(e){
   return p.join(' · ');
 }
 function aggiornaElettivi(){
-  salva('elettivi2', JSON.stringify([...elScelti]));
+  salva('elettivi2', JSON.stringify([...elScelti])); contatori();
   const src = cal.getEventSourceById('elettivi'); if (src) src.remove();
   if (!EL) return;
   const scelti = EL.elenco.filter(e => elScelti.has(e.id));
@@ -594,7 +685,7 @@ function mostraTirocini(){
     (sosp ? `<p class="nota">Tirocini sospesi: ${esc(sosp)}.</p>` : '') +
     `<p class="nota">Iscrizione da Studenti Online (icona "Tirocinio Medicina"). Fa fede il <a href="${esc(TIR.link)}" target="_blank" rel="noopener">calendario ufficiale</a>, diviso per anno di immatricolazione.</p>`;
 }
-fetch('tirocini.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => { TIR = d; mostraTirocini(); }).catch(() => {});
+fetch('tirocini.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => { TIR = d; mostraTirocini(); promemoria(); }).catch(() => {});
 
 // semestre aperto (1° anno): lezioni per aula o online, ed esami
 let SA = null;
@@ -621,7 +712,7 @@ function mostraSemestre(){
 }
 fetch('semestre.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => { SA = d; mostraSemestre(); }).catch(() => {});
 
-selAnno.onchange = selCanale.onchange = () => { carica(); mostraTirocini(); mostraSemestre(); };
-impostaModo();
+selAnno.onchange = selCanale.onchange = () => { carica(); mostraTirocini(); mostraSemestre(); promemoria(); };
+impostaModo(); contatori(); aggiornaSchede();
 </script>
 </body></html>
