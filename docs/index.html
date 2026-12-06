@@ -160,9 +160,9 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 @media (min-width:760px){.stato>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2em .9em}}
 </style></head><body>
 <h2>Orario lezioni – Medicina e Chirurgia (UniBo)</h2>
-<div id="stato" class="stato" role="status" data-agg="2026-12-06T12:59+01:00" data-prossimo="2026-12-06T19:30+01:00" data-errori="0">
+<div id="stato" class="stato" role="status" data-agg="2026-12-06T13:30+01:00" data-prossimo="2026-12-06T19:30+01:00" data-errori="0">
   <span class="icona" id="stato-icona" aria-hidden="true">✅</span>
-  <div><div>Orario aggiornato il <span class="quando">06/12/2026 alle 12:59</span></div>
+  <div><div>Orario aggiornato il <span class="quando">06/12/2026 alle 13:30</span></div>
   <div class="dettagli" id="stato-prossimo"></div></div>
 </div>
 <div class="barra">
@@ -263,8 +263,8 @@ Il numero accanto a un pulsante indica quante scelte hai attive. In <b>🔄 Novi
 Sopra il calendario compaiono gli avvisi delle modifiche delle ultime 48 ore, delle scadenze e delle aperture
 delle iscrizioni ai tirocini dei prossimi 14 giorni: puoi nasconderli con ✕.</p>
 <p>La riga <b>⏭️ Prossima</b> ti dice qual è la prossima lezione (o quella in corso) e in che aula; toccando una lezione trovi anche il link
-<b>Apri in Maps</b> per l'aula. Se un elettivo, un corso singolo o un appello che hai scelto <b>si sovrappone</b> a un'altra lezione,
-compare con il bordo rosso e un avviso in alto (i laboratori contano solo se hai scelto il tuo gruppo).</p>
+<b>Apri in Maps</b> per l'aula. Se una lezione di un elettivo o di un corso singolo che hai scelto <b>si sovrappone</b> a un'altra lezione,
+compare con il bordo rosso e un avviso in alto (i laboratori contano solo se hai scelto il tuo gruppo; gli appelli d'esame non vengono controllati).</p>
 <p><b>🔗 Condividi</b> crea un link (e un codice QR) che apre la pagina già sul tuo anno e canale. <b>📲 Installa app</b> (quando il telefono lo permette)
 aggiunge l'orario alla schermata Home: si apre come un'app e, senza rete, mostra l'ultima copia salvata.</p>
 <h4>Cosa trovi nel calendario</h4>
@@ -356,12 +356,12 @@ Compare poi anche nell'app sul telefono (Google aggiorna questi calendari ogni q
 <div id="errori"></div>
 <p><small>Le aperture delle iscrizioni ai tirocini (con promemoria il giorno prima e 15 minuti prima) sono nei calendari dell'anno corrispondente. Le attività elettive ("a scelta dello studente" nel piano didattico della coorte che frequenta ciascun anno) sono in una sezione a parte. Le scadenze (tasse, ISEE…) valgono dal 2° anno in poi: controlla sempre su Studenti Online. Gli appelli sono abbinati ad anno e canale in base al nome dell'insegnamento e al docente; l'orario di fine è indicativo e l'iscrizione si fa su AlmaEsami. I frazionamenti di un insegnamento riportano "(fraz. X)" nel titolo, i laboratori "(gruppo X)"; le lezioni comuni a entrambi i canali compaiono in tutti e due.
 In caso di dubbio fa fede l'<a href="https://corsi.unibo.it/magistralecu/MedicinaChirurgia/orario-lezioni">orario ufficiale</a>.
-Ultimo aggiornamento: 06/12/2026 alle 12:59. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
+Ultimo aggiornamento: 06/12/2026 alle 13:30. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
 
 <script>
 const CONTEGGI = {"medicina-anno1-ak": 0, "medicina-anno1-lz": 0, "medicina-anno2-ak": 132, "medicina-anno2-lz": 156, "medicina-anno3-ak": 125, "medicina-anno3-lz": 118, "medicina-anno4-ak": 91, "medicina-anno4-lz": 94, "medicina-anno5-ak": 85, "medicina-anno5-lz": 83, "medicina-anno6-ak": 82, "medicina-anno6-lz": 66};
 const LAB = {"medicina-anno1-ak": [], "medicina-anno1-lz": [], "medicina-anno2-ak": [{"id": "laboratorio-di-anatomia-1", "nome": "Laboratorio di Anatomia 1", "gruppi": ["A", "B", "C", "D"]}, {"id": "laboratorio-di-anatomia-2", "nome": "Laboratorio di Anatomia 2", "gruppi": ["A", "C"]}], "medicina-anno2-lz": [{"id": "laboratorio-di-anatomia-1", "nome": "Laboratorio di Anatomia 1", "gruppi": ["A", "B", "C"]}, {"id": "laboratorio-di-anatomia-2", "nome": "Laboratorio di Anatomia 2", "gruppi": ["A", "B"]}], "medicina-anno3-ak": [{"id": "laboratorio-di-patologia-generale", "nome": "Laboratorio di Patologia Generale", "gruppi": ["A", "B"]}], "medicina-anno3-lz": [{"id": "laboratorio-di-patologia-generale", "nome": "Laboratorio di Patologia Generale", "gruppi": ["A", "B"]}], "medicina-anno4-ak": [], "medicina-anno4-lz": [], "medicina-anno5-ak": [], "medicina-anno5-lz": [], "medicina-anno6-ak": [], "medicina-anno6-lz": []};
-const SEGNALA = "https://forms.gle/n7exuXF9Ct6wWd889";
+const SEGNALA = "https://docs.google.com/forms/d/e/1FAIpQLScrAy9Amqhie-VgkvTZ93Zf8lY5sa4PTvK38o2X1riIrx0pTg/viewform?usp=pp_url&entry.518944247=ANNO&entry.1305772231=LEZIONE";
 
 // ---- app installabile e offline
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) navigator.serviceWorker.register('sw.js').catch(() => {});
@@ -377,12 +377,27 @@ function installa(){
 function statoRete(){ document.getElementById('offline').style.display = navigator.onLine ? 'none' : ''; }
 addEventListener('online', statoRete); addEventListener('offline', statoRete); statoRete();
 
-function linkSegnala(oggetto, testo){
+function linkSegnala(oggetto, testo, campi){
   if (!SEGNALA) return '';
   if (/^[^@\s/]+@[^@\s/]+$/.test(SEGNALA)) return `mailto:${SEGNALA}?subject=${encodeURIComponent(oggetto)}&body=${encodeURIComponent(testo)}`;
-  return SEGNALA;  // indirizzo di un modulo (es. Google Moduli)
+  // Modulo (es. Google Moduli). Se è un link precompilato con i valori di prova ANNO e LEZIONE,
+  // quei valori vengono sostituiti con i dati della pagina/della lezione (o tolti, se non c'è una lezione).
+  try {
+    const u = new URL(SEGNALA);
+    for (const [k, v] of [...u.searchParams]) {
+      const nuovo = (campi || {})[v.trim().toUpperCase()];
+      if (['ANNO', 'LEZIONE'].includes(v.trim().toUpperCase())) { if (nuovo) u.searchParams.set(k, nuovo); else u.searchParams.delete(k); }
+    }
+    return u.href;
+  } catch (e) { return SEGNALA; }
 }
-if (SEGNALA) { const a = document.getElementById('piede-segnala'); a.href = linkSegnala('Segnalazione sull\'orario di Medicina', ''); a.parentElement.style.display = ''; }
+if (SEGNALA) {
+  const a = document.getElementById('piede-segnala'); a.parentElement.style.display = '';
+  const agg = () => { a.href = linkSegnala('Segnalazione sull\'orario di Medicina', '',
+    { ANNO: `${selAnno.value}° anno, canale ${selCanale.value === 'ak' ? 'A-K' : 'L-Z'}` }); };
+  a.href = linkSegnala('Segnalazione sull\'orario di Medicina', '', {});
+  a.addEventListener('click', agg); a.addEventListener('contextmenu', agg);
+}
 function apriDlg(id){ document.getElementById(id).style.display = 'flex'; }
 function chiudiDlg(el){ if (el) el.style.display = 'none'; }
 
@@ -523,10 +538,12 @@ function prossimaLezione(){
 }
 setInterval(prossimaLezione, 60000);
 
-// ---- sovrapposizioni: lezioni/appelli scelti (elettivi, corsi singoli, debiti, semestre) che si accavallano con altri
+// ---- sovrapposizioni: lezioni scelte (elettivi, corsi singoli, semestre aperto) che si accavallano con altre lezioni
 function sovrapposizioni(){
   // i laboratori contano solo se hai scelto il gruppo (altrimenti non sappiamo quale frequenti)
+  // solo lezioni: gli appelli si scelgono tra date alternative (e la loro durata è indicativa), quindi non contano
   const ev = cal.getEvents().filter(e => !e.allDay && e.display !== 'background' && e.end && !e.extendedProps.annullata
+      && !e.extendedProps.esame && !e.extendedProps.sa_esame
       && !(e.extendedProps.lab && !gruppoScelto(e.extendedProps.lab)));
   const scelti = new Set(['elettivi', 'arretrati', 'corsi', 'semestre']);
   const fonte = e => e.source ? e.source.id : '';
@@ -733,7 +750,9 @@ function apri(e){
   if (SEGNALA) {
     const q = e.start.toLocaleString('it-IT', { dateStyle: 'short', timeStyle: 'short' });
     sg.href = linkSegnala(`Errore orario: ${e.title.replace(/^(🔄 |⚠️ )/, '')} (${q})`,
-      `Pagina: ${selAnno.value}° anno, canale ${selCanale.value.toUpperCase()}\nEvento: ${e.title}\nQuando: ${q}\nAula: ${p.aula || p.luogo || '-'}\n\nCosa non torna:\n`);
+      `Pagina: ${selAnno.value}° anno, canale ${selCanale.value.toUpperCase()}\nEvento: ${e.title}\nQuando: ${q}\nAula: ${p.aula || p.luogo || '-'}\n\nCosa non torna:\n`,
+      { ANNO: `${selAnno.value}° anno, canale ${selCanale.value === 'ak' ? 'A-K' : 'L-Z'}`,
+        LEZIONE: `${e.title.replace(/^(🔄 |⚠️ )/, '')} – ${q}${p.aula ? ' – ' + p.aula : ''}${p.docente ? ' – ' + p.docente : ''}` });
     sg.style.display = '';
   } else sg.style.display = 'none';
   document.getElementById('d-quando').textContent = e.allDay
@@ -841,7 +860,7 @@ function promemoria(){
       testo: `${rec.length === 1 ? '1 modifica' : rec.length + ' modifiche'} all'orario nelle ultime 48 ore`, pannello: 'pan-novita' });
   }
   if (window._nConflitti) voci.push({ k: 'c|' + window._nConflitti + '|' + new Date().toISOString().slice(0, 10), g: -1, cls: 'mod conf',
-      testo: `${window._nConflitti === 1 ? 'una lezione o un appello che hai scelto si sovrappone' : window._nConflitti + ' lezioni o appelli che hai scelto si sovrappongono'} ad altre lezioni (bordo rosso nel calendario)` });
+      testo: `${window._nConflitti === 1 ? 'una lezione che hai scelto si sovrappone' : window._nConflitti + ' lezioni che hai scelto si sovrappongono'} ad altre lezioni (bordo rosso nel calendario)` });
   const vis = voci.filter(v => (v.g >= 0 || v.cls.startsWith('mod')) && v.g <= GIORNI_PROMEMORIA && !chiusi.includes(v.k)).sort((a, b) => a.g - b.g);
   const tutte = voci.filter(v => v.g >= 0 && v.g <= GIORNI_PROMEMORIA && !v.cls.startsWith('mod')).sort((a, b) => a.g - b.g);
   document.getElementById('pm-tutti').innerHTML = tutte.length ? `<b>Nei prossimi ${GIORNI_PROMEMORIA} giorni</b><ul>` +

@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Elettivo: Differenze di Genere/sesso in Cardiologia
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 06/12/2026 12:5
- 9
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 06/12/2026 13:3
+ 0
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
