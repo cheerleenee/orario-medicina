@@ -136,6 +136,20 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 .pannello{margin:.2em 0 1em;padding:.2em 0}.pannello>section,.pannello>div{margin-top:0}
 #guida{padding:.6em 1em;border:1px solid #d6dbe4;border-radius:8px;background:#fafbfd}#guida h3{margin:.1em 0 .3em;color:#163f73;font-size:1.05em}
 #promemoria:empty{display:none}
+.stu-filtri{display:flex;flex-wrap:wrap;gap:.4em .6em;align-items:center;margin:.4em 0}
+.stu-filtri input[type=search]{flex:1 1 14em;padding:.4em;border:1px solid #bbb;border-radius:6px}
+.stu-filtri select,.stu-filtri button{padding:.35em .5em;border:1px solid #bbb;border-radius:6px;background:#fff}
+.stu-chip{display:flex;flex-wrap:wrap;gap:.3em .8em}.stu-chip label{white-space:nowrap}
+#stu-mappa{height:340px;border-radius:8px;margin:.4em 0;border:1px solid #ccc}
+#stu-lista{list-style:none;padding:0;margin:.3em 0}
+.stu{border:1px solid #e2e2e2;border-radius:8px;padding:.55em .75em;margin:.45em 0;background:#fff}
+.stu-t{display:flex;flex-wrap:wrap;gap:.3em .5em;align-items:baseline}
+.stu-badge{font-size:.78em;padding:.05em .45em;border-radius:8px;background:#eef1f5;color:#333;white-space:nowrap}
+.stu-badge.medicina{background:#e7f3ec;color:#14532d}.stu-badge.comune{background:#f3ecf8;color:#4a1d6b}
+.stu-s{margin:.15em 0;font-weight:600}.stu-s.si{color:#1b5e20}.stu-s.no{color:#8c1d18}.stu-s.forse,.stu-s.boh{color:#7a5300}
+.stu-i{font-size:.92em;color:#444}.stu details{margin-top:.25em}.stu summary{cursor:pointer;color:#1f5fa8}
+.stu table{border-collapse:collapse;margin:.3em 0;font-size:.92em}.stu td{padding:.1em .7em .1em 0}
+.stu tr.oggi td{font-weight:700}.stu .avv{color:#5c3a00;background:#fff7e6;border-radius:6px;padding:.3em .5em;margin:.3em 0;font-size:.92em}
 #adesso:empty{display:none}#adesso{display:flex;flex-wrap:wrap;gap:.3em 1em;margin:.2em 0 .5em;padding:.45em .8em;border-radius:8px;background:#f1f5fb;border:1px solid #d6e0f0;color:#163f73;font-size:.95em}
 #adesso b{color:#0f2f57}#adesso a{color:inherit}
 .fc .fc-event.conflitto{outline:3px solid #b3261e;outline-offset:-3px}
@@ -160,9 +174,9 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 @media (min-width:760px){.stato>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2em .9em}}
 </style></head><body>
 <h2>Orario lezioni – Medicina e Chirurgia (UniBo)</h2>
-<div id="stato" class="stato" role="status" data-agg="2026-12-07T09:09+01:00" data-prossimo="2026-12-07T12:30+01:00" data-errori="0">
+<div id="stato" class="stato" role="status" data-agg="2026-12-07T12:38+01:00" data-prossimo="2026-12-07T19:30+01:00" data-errori="0">
   <span class="icona" id="stato-icona" aria-hidden="true">✅</span>
-  <div><div>Orario aggiornato il <span class="quando">07/12/2026 alle 09:09</span></div>
+  <div><div>Orario aggiornato il <span class="quando">07/12/2026 alle 12:38</span></div>
   <div class="dettagli" id="stato-prossimo"></div></div>
 </div>
 <div class="barra">
@@ -185,6 +199,7 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
   <button data-p="pan-elettivi" id="t-elettivi">🎓 Elettivi<span class="cnt" id="c-elettivi"></span></button>
   <button data-p="pan-debiti" id="t-debiti" style="display:none">📝 Debiti d'esame<span class="cnt" id="c-debiti"></span></button>
   <button data-p="pan-corsi" id="t-corsi" style="display:none">📚 Corsi singoli<span class="cnt" id="c-corsi"></span></button>
+  <button data-p="pan-studio" id="t-studio" style="display:none">📖 Biblioteche e aule studio</button>
   <button data-p="pan-guida" id="t-guida">ℹ️ Guida</button>
 </nav>
 </div>
@@ -207,6 +222,30 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
   <div id="lab-scelte"></div>
 </div>
 <div class="pannello" id="pan-tirocini" hidden><div id="tirocini"></div></div>
+<div class="pannello" id="pan-studio" hidden><section id="sez-studio">
+<h3>📖 Biblioteche e aule studio a Bologna <small id="stu-agg"></small></h3>
+<p class="nota" style="margin-top:0">Biblioteche e sale studio dell'Università, del corso di Medicina e del Comune, con gli orari di oggi.
+I <b>posti liberi in tempo reale</b> si vedono con <a id="stu-affl" href="https://affluences.com/sites?categories=1" target="_blank" rel="noopener">Affluences</a> (solo per i luoghi che lo usano).</p>
+<div class="stu-filtri">
+  <input id="stu-q" type="search" placeholder="Cerca per nome o via…" aria-label="Cerca un luogo">
+  <select id="stu-gruppo" aria-label="Tipo di luogo">
+    <option value="">Tutti i luoghi</option><option value="medicina">Medicina e Sant'Orsola</option>
+    <option value="unibo-sale">Sale studio UniBo ed ER.GO</option><option value="unibo-bib">Biblioteche UniBo</option>
+    <option value="comune">Biblioteche comunali</option></select>
+  <select id="stu-ordina" aria-label="Ordina">
+    <option value="policlinico">Più vicini al Sant'Orsola</option><option value="me">Più vicini a me</option>
+    <option value="chiude">Aperti fino a più tardi</option><option value="nome">Per nome</option></select>
+  <span class="stu-chip"><label><input type="checkbox" id="stu-aperti"> Aperti ora</label>
+  <label><input type="checkbox" id="stu-sera"> Aperti dopo le 20</label>
+  <label><input type="checkbox" id="stu-sab"> Sabato</label>
+  <label><input type="checkbox" id="stu-dom"> Domenica</label></span>
+  <button id="stu-b-mappa" type="button">🗺️ Mappa</button>
+</div>
+<div id="stu-mappa" hidden></div>
+<p id="stu-conto" class="nota"></p>
+<ul id="stu-lista"></ul>
+<p class="nota" id="stu-fonti"></p>
+</section></div>
 <div class="pannello" id="pan-semestre" hidden><div id="semestre"></div></div>
 <div class="pannello" id="pan-elettivi" hidden><section id="sez-elettivi">
 <h3>🎓 I miei elettivi <small id="el-conto"></small></h3>
@@ -265,6 +304,9 @@ delle iscrizioni ai tirocini dei prossimi 14 giorni: puoi nasconderli con ✕.</
 <p>La riga <b>⏭️ Prossima</b> ti dice qual è la prossima lezione (o quella in corso) e in che aula; toccando una lezione trovi anche il link
 <b>Apri in Maps</b> per l'aula. Se una lezione di un elettivo o di un corso singolo che hai scelto <b>si sovrappone</b> a un'altra lezione,
 compare con il bordo rosso e un avviso in alto (i laboratori contano solo se hai scelto il tuo gruppo; gli appelli d'esame non vengono controllati).</p>
+<p><b>📖 Biblioteche e aule studio</b> raccoglie biblioteche e sale studio di UniBo, del corso di Medicina e del Comune, con l'indicazione se sono
+aperte adesso, le chiusure dei prossimi giorni, la distanza dal Sant'Orsola (o da te) e una mappa. Gli orari si aggiornano una volta al giorno
+dalle pagine ufficiali; nei giorni festivi conviene controllare la pagina del luogo.</p>
 <p><b>🔗 Condividi</b> crea un link (e un codice QR) che apre la pagina già sul tuo anno e canale. <b>📲 Installa app</b> (quando il telefono lo permette)
 aggiunge l'orario alla schermata Home: si apre come un'app e, senza rete, mostra l'ultima copia salvata.</p>
 <h4>Cosa trovi nel calendario</h4>
@@ -359,7 +401,7 @@ Compare poi anche nell'app sul telefono (Google aggiorna questi calendari ogni q
 <div id="errori"></div>
 <p><small>Le aperture delle iscrizioni ai tirocini (con promemoria il giorno prima e 15 minuti prima) sono nei calendari dell'anno corrispondente. Le attività elettive ("a scelta dello studente" nel piano didattico della coorte che frequenta ciascun anno) sono in una sezione a parte. Le scadenze (tasse, ISEE…) valgono dal 2° anno in poi: controlla sempre su Studenti Online. Gli appelli sono abbinati ad anno e canale in base al nome dell'insegnamento e al docente; l'orario di fine è indicativo e l'iscrizione si fa su AlmaEsami. I frazionamenti di un insegnamento riportano "(fraz. X)" nel titolo, i laboratori "(gruppo X)"; le lezioni comuni a entrambi i canali compaiono in tutti e due.
 In caso di dubbio fa fede l'<a href="https://corsi.unibo.it/magistralecu/MedicinaChirurgia/orario-lezioni">orario ufficiale</a>.
-Ultimo aggiornamento: 07/12/2026 alle 09:09. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
+Ultimo aggiornamento: 07/12/2026 alle 12:38. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
 
 <script>
 const CONTEGGI = {"medicina-anno1-ak": 0, "medicina-anno1-lz": 0, "medicina-anno2-ak": 132, "medicina-anno2-lz": 156, "medicina-anno3-ak": 125, "medicina-anno3-lz": 118, "medicina-anno4-ak": 91, "medicina-anno4-lz": 94, "medicina-anno5-ak": 85, "medicina-anno5-lz": 83, "medicina-anno6-ak": 82, "medicina-anno6-lz": 66};
@@ -470,7 +512,7 @@ const cal = new FullCalendar.Calendar(document.getElementById('cal'), {
     : { left: 'prev,next today', center: 'title', right: 'timeGridWeek,dayGridMonth,listWeek' },
   buttonText: { today: 'Oggi', week: 'Settimana', day: 'Giorno', month: 'Mese', list: 'Elenco' },
   allDayText: 'Avvisi', noEventsText: 'Nessuna lezione in questo periodo',
-  hiddenDays: [0], slotMinTime: '08:00:00', slotMaxTime: '20:00:00', allDaySlot: true,
+  hiddenDays: [0, 6], slotMinTime: '08:00:00', slotMaxTime: '20:00:00', allDaySlot: true,
   slotLabelFormat: { hour: '2-digit', minute: '2-digit', hour12: false },
   eventTimeFormat: { hour: '2-digit', minute: '2-digit', hour12: false },
   nowIndicator: true, dayMaxEvents: 4,
@@ -485,8 +527,27 @@ const cal = new FullCalendar.Calendar(document.getElementById('cal'), {
   },
   eventClick: info => apri(info.event),
   eventClassNames: arg => arg.event.extendedProps.conflitto ? ['conflitto'] : [],
-  eventsSet: () => { clearTimeout(window._ricalcolo); window._ricalcolo = setTimeout(() => { sovrapposizioni(); prossimaLezione(); }, 50); },
+  eventsSet: () => { clearTimeout(window._ricalcolo); window._ricalcolo = setTimeout(() => { sovrapposizioni(); prossimaLezione(); fineSettimana(); }, 50); },
+  datesSet: () => setTimeout(fineSettimana, 0),
 });
+
+// ---- sabato e domenica compaiono solo se nel periodo visualizzato c'è qualcosa in quei giorni
+function fineSettimana(){
+  const v = cal.view; if (!v || v.type.startsWith('list') || v.type === 'timeGridDay') return;
+  const da = v.currentStart, a = v.currentEnd, pieni = new Set();
+  for (const e of cal.getEvents()) {
+    if (e.display === 'background' || !e.start) continue;
+    const fine = e.end || new Date(e.start.getTime() + 1);
+    if (fine <= da || e.start >= a) continue;
+    for (let g = new Date(Math.max(e.start, da)); g < fine && g < a; g = new Date(g.getFullYear(), g.getMonth(), g.getDate() + 1)) {
+      const d = g.getDay(); if (d === 0 || d === 6) pieni.add(d);
+      if (pieni.size === 2) break;
+    }
+    if (pieni.size === 2) break;
+  }
+  const nascosti = [0, 6].filter(d => !pieni.has(d));
+  if (String(cal.getOption('hiddenDays')) !== String(nascosti)) cal.setOption('hiddenDays', nascosti);
+}
 cal.render();
 
 function esc(s){ return String(s || '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
@@ -985,6 +1046,121 @@ function mostraTirocini(){
     (sosp ? `<p class="nota">Tirocini sospesi: ${esc(sosp)}.</p>` : '') +
     `<p class="nota">Iscrizione da Studenti Online (icona "Tirocinio Medicina"). Fa fede il <a href="${esc(TIR.link)}" target="_blank" rel="noopener">calendario ufficiale</a>, diviso per anno di immatricolazione.</p>`;
 }
+// ---- dove studiare: biblioteche e sale studio
+let STU = null, stuPos = null, stuMappa = null, stuStrato = null;
+const STU_F = { q: '', gruppo: '', ordina: 'policlinico', aperti: false, sera: false, sab: false, dom: false };
+try { Object.assign(STU_F, JSON.parse(localStorage.getItem('studio-filtri') || '{}'), { q: '' }); } catch (e) {}
+function festivo(d){
+  const md = `${d.getMonth() + 1}-${d.getDate()}`;
+  if (['1-1','1-6','4-25','5-1','6-2','8-15','10-4','11-1','12-8','12-25','12-26'].includes(md)) return true;   // 4 ottobre: San Petronio
+  const y = d.getFullYear(), a = y % 19, b = Math.floor(y / 100), c = y % 100, h = (19 * a + b - Math.floor(b / 4) - Math.floor((b - Math.floor((b + 8) / 25) + 1) / 3) + 15) % 30,
+        l = (32 + 2 * (b % 4) + 2 * Math.floor(c / 4) - h - c % 4) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451),
+        pasqua = new Date(y, Math.floor((h + l - 7 * m + 114) / 31) - 1, (h + l - 7 * m + 114) % 31 + 1);
+  pasqua.setDate(pasqua.getDate() + 1);                                               // lunedì dell'Angelo
+  return d.getMonth() === pasqua.getMonth() && d.getDate() === pasqua.getDate();
+}
+const isoG = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const minuti = s => { const [h, m] = s.split(':').map(Number); return h * 60 + m; };
+const hhmm = m => `${String(Math.floor(m / 60) % 24).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`;
+const chiusoIl = (l, d) => { const s = isoG(d); return (l.chiusure || []).some(([a, b]) => a <= s && s <= b); };
+const fasce = (l, d) => ((l.orari || {})[String(d.getDay())] || []).map(([a, b]) => [minuti(a), minuti(b)]);
+function statoLuogo(l, ora = new Date()){
+  if (l.sospesa) return { cls: 'no', txt: '⛔ Al momento non disponibile', aperto: false };
+  if (!l.orari) return { cls: 'boh', txt: 'ℹ️ Orari: vedi i dettagli', aperto: null };
+  const t = ora.getHours() * 60 + ora.getMinutes(), chiusoOggi = chiusoIl(l, ora);
+  const fest = festivo(ora) && !l.settimana;     // le comunali pubblicano già l'orario vero di questa settimana
+  const ora_in = chiusoOggi ? null : fasce(l, ora).find(([a, b]) => a <= t && t < b);
+  if (ora_in && !fest) return { cls: 'si', txt: `🟢 Aperta ora · chiude alle ${hhmm(ora_in[1])}`, aperto: true, chiude: ora_in[1] };
+  if (ora_in) return { cls: 'forse', txt: `⚠️ Oggi è festivo: di solito è aperta fino alle ${hhmm(ora_in[1])}, meglio verificare`, aperto: null };
+  for (let k = 0; k < 8; k++) {
+    const d = new Date(ora); d.setDate(d.getDate() + k);
+    if (chiusoIl(l, d) || (k > 0 && festivo(d) && !l.settimana)) continue;
+    const ff = fasce(l, d).filter(([a]) => k > 0 || a > t);
+    if (ff.length) return { cls: 'no', aperto: false,
+      txt: `🔴 ${chiusoOggi ? 'Chiusa oggi' : 'Chiusa'} · apre ${k === 0 ? 'oggi' : k === 1 ? 'domani' : d.toLocaleDateString('it-IT', { weekday: 'long' })} alle ${hhmm(ff[0][0])}` };
+  }
+  return { cls: 'no', txt: chiusoOggi ? '🔴 Chiusa oggi' : '🔴 Chiusa', aperto: false };
+}
+function distanzaKm(a, b){
+  if (!a || !b) return null;
+  const r = Math.PI / 180, x = (b[1] - a[1]) * r * Math.cos((a[0] + b[0]) / 2 * r), y = (b[0] - a[0]) * r;
+  return Math.sqrt(x * x + y * y) * 6371;
+}
+const stuNorm = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const STU_GRUPPI = { medicina: 'Medicina', 'unibo-sale': 'Sala studio', 'unibo-bib': 'Biblioteca UniBo', comune: 'Biblioteca comunale' };
+const STU_GG = ['Lunedì', 'Martedì', 'Mercoledì', 'Giovedì', 'Venerdì', 'Sabato', 'Domenica'];
+function fmtData(s){ return new Date(s + 'T12:00').toLocaleDateString('it-IT', { day: 'numeric', month: 'short' }); }
+function mostraStudio(){
+  if (!STU) return;
+  const ora = new Date(), q = stuNorm(STU_F.q || ''), rif = STU_F.ordina === 'me' && stuPos ? stuPos : STU.policlinico;
+  let ls = STU.luoghi.map(l => ({ l, s: statoLuogo(l, ora), km: distanzaKm(rif, l.coord) }));
+  ls = ls.filter(({ l, s }) => (!STU_F.gruppo || l.gruppo === STU_F.gruppo)
+    && (!q || stuNorm(l.nome + ' ' + l.indirizzo).includes(q))
+    && (!STU_F.aperti || s.aperto === true)
+    && (!STU_F.sab || ((l.orari || {})['6'] || []).length) && (!STU_F.dom || ((l.orari || {})['0'] || []).length)
+    && (!STU_F.sera || Object.values(l.orari || {}).some(f => f.some(([, b]) => minuti(b) > 20 * 60))));
+  const perNome = (a, b) => a.l.nome.localeCompare(b.l.nome, 'it');
+  if (STU_F.ordina === 'nome') ls.sort(perNome);
+  else if (STU_F.ordina === 'chiude') ls.sort((a, b) => (b.s.chiude || -1) - (a.s.chiude || -1) || perNome(a, b));
+  else ls.sort((a, b) => (a.km ?? 999) - (b.km ?? 999) || perNome(a, b));
+  const oggiG = (ora.getDay() + 6) % 7, fra14 = isoG(new Date(ora.getTime() + 14 * 864e5));
+  document.getElementById('stu-conto').textContent = `${ls.length} luoghi${STU_F.aperti ? ' aperti adesso' : ''}` +
+    (STU_F.ordina === 'me' && !stuPos ? ' · posizione non disponibile: ordino dal Sant\'Orsola' : '');
+  document.getElementById('stu-lista').innerHTML = ls.map(({ l, s, km }) => {
+    const righe = STU_GG.map((g, i) => { const f = ((l.orari || {})[String((i + 1) % 7)] || []).map(x => x.join('–')).join(', ') || 'chiuso';
+      return `<tr class="${i === oggiG ? 'oggi' : ''}"><td>${g}</td><td>${esc(f)}</td></tr>`; }).join('');
+    const ch = (l.chiusure || []).filter(([a, b]) => a <= fra14 && b >= isoG(ora)).map(([a, b]) => a === b ? fmtData(a) : `${fmtData(a)} – ${fmtData(b)}`);
+    const dist = km == null ? '' : ` · ${km < 1 ? Math.round(km * 1000) + ' m' : km.toFixed(1).replace('.', ',') + ' km'}${STU_F.ordina === 'me' && stuPos ? '' : ' dal Sant\'Orsola'}`;
+    return `<li class="stu"><div class="stu-t"><b>${esc(l.nome)}</b> <span class="stu-badge ${esc(l.gruppo)}">${esc(l.tipo || STU_GRUPPI[l.gruppo] || '')}</span></div>
+      <div class="stu-s ${s.cls}">${esc(s.txt)}</div>
+      ${ch.length ? `<div class="avv">Chiusure nei prossimi giorni: ${esc(ch.join(', '))}</div>` : ''}
+      <div class="stu-i">📍 <a href="${esc(l.maps)}" target="_blank" rel="noopener">${esc(l.indirizzo || 'Apri in Maps')}</a>${esc(dist)}${l.posti ? ` · ${l.posti} posti` : ''}</div>
+      <details><summary>Orari e avvisi</summary>
+        ${l.orari ? `<table>${righe}</table>` : ''}${l.settimana ? '<p class="nota">Orari di questa settimana, comprese le chiusure per festività.</p>' : ''}
+        ${!l.orari && l.orari_testo ? `<p>${esc(l.orari_testo)}</p>` : ''}
+        ${(l.note || []).map(n => `<p class="nota">${esc(n)}</p>`).join('')}
+        <p class="nota">${l.affluences ? `<a href="${esc(STU.affluences)}" target="_blank" rel="noopener">Posti liberi su Affluences</a> · ` : ''}<a href="${esc(l.fonte)}" target="_blank" rel="noopener">Pagina ufficiale</a></p>
+      </details></li>`; }).join('') || '<li class="nota">Nessun luogo con questi filtri.</li>';
+  if (stuMappa) disegnaMappa(ls);
+}
+function caricaCss(href){ if (document.querySelector(`link[href="${href}"]`)) return; const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = href; document.head.append(l); }
+function disegnaMappa(ls){
+  if (!window.L || !stuMappa) return;
+  stuStrato.clearLayers();
+  const col = { si: '#1b5e20', no: '#b3261e', forse: '#b7791f', boh: '#666' };
+  ls.filter(x => x.l.coord).forEach(({ l, s }) => L.circleMarker(l.coord, { radius: 7, color: '#fff', weight: 2, fillColor: col[s.cls], fillOpacity: .95 })
+    .bindPopup(`<b>${esc(l.nome)}</b><br>${esc(s.txt)}<br><a href="${esc(l.maps)}" target="_blank" rel="noopener">Apri in Maps</a>`).addTo(stuStrato));
+  if (STU.policlinico) L.circleMarker(STU.policlinico, { radius: 5, color: '#163f73', fillColor: '#163f73', fillOpacity: 1 }).bindPopup('Policlinico Sant\'Orsola').addTo(stuStrato);
+  if (stuPos) L.circleMarker(stuPos, { radius: 6, color: '#1f5fa8', fillColor: '#4f8fe0', fillOpacity: 1 }).bindPopup('Tu sei qui').addTo(stuStrato);
+}
+document.getElementById('stu-b-mappa').onclick = () => {
+  const box = document.getElementById('stu-mappa'); box.hidden = !box.hidden;
+  if (box.hidden || stuMappa) { if (stuMappa) stuMappa.invalidateSize(); return; }
+  caricaCss('https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css');
+  caricaScript('https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js').then(() => {
+    stuMappa = L.map(box).setView(STU.policlinico || [44.4949, 11.3426], 13);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap' }).addTo(stuMappa);
+    stuStrato = L.layerGroup().addTo(stuMappa); mostraStudio();
+  }).catch(() => { box.textContent = 'Mappa non disponibile senza rete.'; });
+};
+function salvaFiltriStudio(){ try { localStorage.setItem('studio-filtri', JSON.stringify({ ...STU_F, q: '' })); } catch (e) {} mostraStudio(); }
+['aperti', 'sera', 'sab', 'dom'].forEach(k => { const c = document.getElementById('stu-' + k); c.checked = !!STU_F[k]; c.onchange = () => { STU_F[k] = c.checked; salvaFiltriStudio(); }; });
+['gruppo', 'ordina'].forEach(k => { const c = document.getElementById('stu-' + k); c.value = STU_F[k]; c.onchange = () => { STU_F[k] = c.value;
+  if (k === 'ordina' && c.value === 'me' && !stuPos && navigator.geolocation)
+    navigator.geolocation.getCurrentPosition(p => { stuPos = [p.coords.latitude, p.coords.longitude]; mostraStudio(); }, () => mostraStudio(), { timeout: 10000, maximumAge: 300000 });
+  salvaFiltriStudio(); }; });
+document.getElementById('stu-q').oninput = e => { STU_F.q = e.target.value; mostraStudio(); };
+fetch('studio.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => {
+  if (!d || !d.luoghi || !d.luoghi.length) return;
+  STU = d; document.getElementById('t-studio').style.display = '';
+  document.getElementById('stu-agg').textContent = '· orari aggiornati il ' + new Date(d.aggiornato).toLocaleDateString('it-IT', { day: 'numeric', month: 'long' });
+  document.getElementById('stu-fonti').innerHTML = 'Fonti: ' + Object.entries(d.fonti || {}).map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(' · ') +
+    '. Le coordinate vengono da OpenStreetMap. Se un orario non torna, controlla la pagina ufficiale del luogo.';
+  if (STU_F.ordina === 'me') document.getElementById('stu-ordina').onchange();
+  mostraStudio();
+}).catch(() => {});
+setInterval(() => { if (STU && !document.getElementById('pan-studio').hidden) mostraStudio(); }, 60000);
+
 fetch('tirocini.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => { TIR = d; mostraTirocini(); promemoria(); }).catch(() => {});
 
 // semestre aperto (1° anno): lezioni per aula o online, ed esami

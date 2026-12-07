@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Organi di Senso (otorinolaringoiatria\, Oculistica e 
  Odontostomatologia) (Ferri Gian Gaetano)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 07/12/2026 09:0
- 9
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 07/12/2026 12:3
+ 0
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:aa45e2e321223f948ffde80d608fa1206d07e3ef@orario-unibo
-DTSTAMP:20261207T080902Z
+DTSTAMP:20261207T113055Z
 DTSTART;TZID=Europe/Rome:20261218T090000
 DTEND;TZID=Europe/Rome:20261218T110000
 SUMMARY:Esame: Organi di Senso (otorinolaringoiatria\, Oculistica e Odontos
@@ -43,7 +43,7 @@ LOCATION:Aula B Belmeloro
 END:VEVENT
 BEGIN:VEVENT
 UID:3b3a192829c9c1abb65636ccaa83616b90deb95c@orario-unibo
-DTSTAMP:20261207T080902Z
+DTSTAMP:20261207T113055Z
 DTSTART;TZID=Europe/Rome:20270120T090000
 DTEND;TZID=Europe/Rome:20270120T110000
 SUMMARY:Esame: Organi di Senso (otorinolaringoiatria\, Oculistica e Odontos
@@ -57,7 +57,7 @@ LOCATION:Aula Magna di Ostetricia\, Padiglione 4
 END:VEVENT
 BEGIN:VEVENT
 UID:4d5f0a25ad3ab831f3a2d663b28ec82126cfebfc@orario-unibo
-DTSTAMP:20261207T080902Z
+DTSTAMP:20261207T113055Z
 DTSTART;TZID=Europe/Rome:20270217T090000
 DTEND;TZID=Europe/Rome:20270217T110000
 SUMMARY:Esame: Organi di Senso (otorinolaringoiatria\, Oculistica e Odontos
