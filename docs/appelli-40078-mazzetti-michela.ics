@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Psicologia Generale e Antropologia Medica (Mazzetti M
  ichela)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 07/12/2026 12:5
- 6
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 07/12/2026 13:1
+ 9
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f716f0475c3adffdb22ee1d8b7427e4cca998e9b@orario-unibo
-DTSTAMP:20261207T115644Z
+DTSTAMP:20261207T121933Z
 DTSTART;TZID=Europe/Rome:20261215T100000
 DTEND;TZID=Europe/Rome:20261215T120000
 SUMMARY:Esame: Psicologia Generale e Antropologia Medica (scritto)
@@ -42,7 +42,7 @@ LOCATION:Aula Magna Patologia generale-Aula 1 (via San Giacomo)
 END:VEVENT
 BEGIN:VEVENT
 UID:3ee02dd29944c64d7cd99b7ed4bd2d6c3f78e037@orario-unibo
-DTSTAMP:20261207T115644Z
+DTSTAMP:20261207T121933Z
 DTSTART;TZID=Europe/Rome:20261215T150000
 DTEND;TZID=Europe/Rome:20261215T170000
 SUMMARY:Esame: Psicologia Generale e Antropologia Medica (scritto)
