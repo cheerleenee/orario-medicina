@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Programmazione\, Organizzazione e Gestione Sanitaria 
  (Manzoli Lamberto)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 07/12/2026 16:0
- 3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 07/12/2026 16:4
+ 0
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:4e730ee2d8a9baae763c79371e10a4bd48d253a6@orario-unibo
-DTSTAMP:20261207T150334Z
+DTSTAMP:20261207T154044Z
 DTSTART;TZID=Europe/Rome:20261221T110000
 DTEND;TZID=Europe/Rome:20261221T130000
 SUMMARY:Esame: Programmazione\, Organizzazione e Gestione Sanitaria (orale)
@@ -42,7 +42,7 @@ LOCATION:Istituto di Igiene\, via San Giacomo 12
 END:VEVENT
 BEGIN:VEVENT
 UID:7a604ff84adb73a5d142033d46990288a3be72c1@orario-unibo
-DTSTAMP:20261207T150334Z
+DTSTAMP:20261207T154044Z
 DTSTART;TZID=Europe/Rome:20270209T110000
 DTEND;TZID=Europe/Rome:20270209T130000
 SUMMARY:Esame: Programmazione\, Organizzazione e Gestione Sanitaria (orale)
@@ -55,7 +55,7 @@ LOCATION:Istituto di Igiene\, via San Giacomo 12
 END:VEVENT
 BEGIN:VEVENT
 UID:4926347da6e878093530f8e92c07796c14f7185e@orario-unibo
-DTSTAMP:20261207T150334Z
+DTSTAMP:20261207T154044Z
 DTSTART;TZID=Europe/Rome:20270210T110000
 DTEND;TZID=Europe/Rome:20270210T130000
 SUMMARY:Esame: Programmazione\, Organizzazione e Gestione Sanitaria (orale)
@@ -68,7 +68,7 @@ LOCATION:Istituto di Igiene\, via San Giacomo 12
 END:VEVENT
 BEGIN:VEVENT
 UID:60cfa2bf8099b866cd614427e260b69a53c6f042@orario-unibo
-DTSTAMP:20261207T150334Z
+DTSTAMP:20261207T154044Z
 DTSTART;TZID=Europe/Rome:20270223T110000
 DTEND;TZID=Europe/Rome:20270223T130000
 SUMMARY:Esame: Programmazione\, Organizzazione e Gestione Sanitaria (orale)
@@ -81,7 +81,7 @@ LOCATION:Istituto di Igiene\, via San Giacomo 12
 END:VEVENT
 BEGIN:VEVENT
 UID:861106d3f7d4891025f0829f7f7fb5d5ad27a5c0@orario-unibo
-DTSTAMP:20261207T150334Z
+DTSTAMP:20261207T154044Z
 DTSTART;TZID=Europe/Rome:20270224T110000
 DTEND;TZID=Europe/Rome:20270224T130000
 SUMMARY:Esame: Programmazione\, Organizzazione e Gestione Sanitaria (orale)
@@ -94,7 +94,7 @@ LOCATION:Istituto di Igiene\, via San Giacomo 12
 END:VEVENT
 BEGIN:VEVENT
 UID:f002e7559633352233a2c8dfa0bf1dd058e56941@orario-unibo
-DTSTAMP:20261207T150334Z
+DTSTAMP:20261207T154044Z
 DTSTART;TZID=Europe/Rome:20270226T100000
 DTEND;TZID=Europe/Rome:20270226T120000
 SUMMARY:Esame: Programmazione\, Organizzazione e Gestione Sanitaria (scritt

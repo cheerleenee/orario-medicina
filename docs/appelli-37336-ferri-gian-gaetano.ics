@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Clinica Medico-chirurgica degli Organi di Senso (Ferr
  i Gian Gaetano)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 07/12/2026 16:0
- 3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 07/12/2026 16:4
+ 0
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:6f77a9c1eb959ec3673bf3d57c7654487b26e29d@orario-unibo
-DTSTAMP:20261207T150334Z
+DTSTAMP:20261207T154044Z
 DTSTART;TZID=Europe/Rome:20261218T090000
 DTEND;TZID=Europe/Rome:20261218T110000
 SUMMARY:Esame: Clinica Medico-chirurgica degli Organi di Senso (scritto)
@@ -42,7 +42,7 @@ LOCATION:Aula B Belmeloro
 END:VEVENT
 BEGIN:VEVENT
 UID:e40bd89f0def00d692e4558c55352856397ec72d@orario-unibo
-DTSTAMP:20261207T150334Z
+DTSTAMP:20261207T154044Z
 DTSTART;TZID=Europe/Rome:20270120T090000
 DTEND;TZID=Europe/Rome:20270120T110000
 SUMMARY:Esame: Clinica Medico-chirurgica degli Organi di Senso (scritto)
@@ -55,7 +55,7 @@ LOCATION:Aula Magna di Ostetricia\, Padiglione 4
 END:VEVENT
 BEGIN:VEVENT
 UID:f9bef17631a3a7659c5c19ebd7d166066ac676c7@orario-unibo
-DTSTAMP:20261207T150334Z
+DTSTAMP:20261207T154044Z
 DTSTART;TZID=Europe/Rome:20270217T090000
 DTEND;TZID=Europe/Rome:20270217T110000
 SUMMARY:Esame: Clinica Medico-chirurgica degli Organi di Senso (scritto)
