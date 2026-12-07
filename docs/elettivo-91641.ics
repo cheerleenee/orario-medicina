@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Elettivo: La Simulazione nella Acquisizione delle Competenze P
  rofessionali
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 07/12/2026 14:4
- 0
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 07/12/2026 15:3
+ 3
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE

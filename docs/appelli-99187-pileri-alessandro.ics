@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Dermatologia e Chirurgia Plastica (Pileri Alessandro)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 07/12/2026 14:4
- 0
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 07/12/2026 15:3
+ 3
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c2a3145e3adfa65864c76d34682adedd7283be56@orario-unibo
-DTSTAMP:20261207T134030Z
+DTSTAMP:20261207T143313Z
 DTSTART;TZID=Europe/Rome:20261217T140000
 DTEND;TZID=Europe/Rome:20261217T160000
 SUMMARY:Esame: Dermatologia e Chirurgia Plastica (orale)
@@ -51,7 +51,7 @@ LOCATION:Aula Magna Dermatologia - Pad. 29 Via Massarenti 1. Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:00db7fc23c3535f38a17fbe330e1974f13380629@orario-unibo
-DTSTAMP:20261207T134030Z
+DTSTAMP:20261207T143313Z
 DTSTART;TZID=Europe/Rome:20270113T090000
 DTEND;TZID=Europe/Rome:20270113T110000
 SUMMARY:Esame: Dermatologia e Chirurgia Plastica (orale)
@@ -73,7 +73,7 @@ LOCATION:Aula Magna Dermatologia - pad. 29 - via Massarenti 1 - primo piano
 END:VEVENT
 BEGIN:VEVENT
 UID:3922776293445144ae36964b99b5d6ae5e6ada9c@orario-unibo
-DTSTAMP:20261207T134030Z
+DTSTAMP:20261207T143313Z
 DTSTART;TZID=Europe/Rome:20270126T090000
 DTEND;TZID=Europe/Rome:20270126T110000
 SUMMARY:Esame: Dermatologia e Chirurgia Plastica (orale)
@@ -95,7 +95,7 @@ LOCATION:aula magna dermatologia - pad. 29 - via Massarenti 1\, primo piano
 END:VEVENT
 BEGIN:VEVENT
 UID:76bf2cc027fe47e7b5331dd2635aecfff631a783@orario-unibo
-DTSTAMP:20261207T134030Z
+DTSTAMP:20261207T143313Z
 DTSTART;TZID=Europe/Rome:20270216T090000
 DTEND;TZID=Europe/Rome:20270216T110000
 SUMMARY:Esame: Dermatologia e Chirurgia Plastica (orale)
@@ -117,7 +117,7 @@ LOCATION:Aula Magna dermatologia pad. 29 - Via Massarenti 1 - primo piano
 END:VEVENT
 BEGIN:VEVENT
 UID:e14d21ae29d46a144a50aec2019fe92a356fe0c7@orario-unibo
-DTSTAMP:20261207T134030Z
+DTSTAMP:20261207T143313Z
 DTSTART;TZID=Europe/Rome:20270331T090000
 DTEND;TZID=Europe/Rome:20270331T110000
 SUMMARY:Esame: Dermatologia e Chirurgia Plastica (orale)
