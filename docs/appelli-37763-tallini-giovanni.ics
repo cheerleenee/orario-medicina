@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Principi e Metodi in Anatomia Patologica (Tallini Gio
  vanni)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 07/12/2026 15:3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 07/12/2026 16:0
  3
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:86e94eeaf272deef3b8bb5a596f4b6496f605ca5@orario-unibo
-DTSTAMP:20261207T143313Z
+DTSTAMP:20261207T150334Z
 DTSTART;TZID=Europe/Rome:20270120T083000
 DTEND;TZID=Europe/Rome:20270120T103000
 SUMMARY:Esame: Principi e Metodi in Anatomia Patologica (orale)
@@ -41,7 +41,7 @@ LOCATION:Aula magna anatomia patologica\, Pad.18
 END:VEVENT
 BEGIN:VEVENT
 UID:dd23e6e7841014f9182a528ae517dc25093385bf@orario-unibo
-DTSTAMP:20261207T143313Z
+DTSTAMP:20261207T150334Z
 DTSTART;TZID=Europe/Rome:20270224T083000
 DTEND;TZID=Europe/Rome:20270224T103000
 SUMMARY:Esame: Principi e Metodi in Anatomia Patologica (orale)
@@ -53,7 +53,7 @@ LOCATION:Aula magna anatomia patologica\, Pad.18
 END:VEVENT
 BEGIN:VEVENT
 UID:be0febe765c9a8a8976b2cf9721ef159c3ec5258@orario-unibo
-DTSTAMP:20261207T143313Z
+DTSTAMP:20261207T150334Z
 DTSTART;TZID=Europe/Rome:20270331T083000
 DTEND;TZID=Europe/Rome:20270331T103000
 SUMMARY:Esame: Principi e Metodi in Anatomia Patologica (orale)
