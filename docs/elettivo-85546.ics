@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Elettivo: Alimentazione e Stato Nutrizionale Nelle Diverse Eta
  ' della Vita
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 06/12/2026 19:3
- 7
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 07/12/2026 09:0
+ 9
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
