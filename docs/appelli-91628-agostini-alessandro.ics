@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Psicosomatica Clinica: dalla Diagnosi alla Terapia (A
  gostini Alessandro)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 07/12/2026 16:4
- 0
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 07/12/2026 18:2
+ 2
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:17a989aa7433654f6475b6b7dd9ea6fbd4e50902@orario-unibo
-DTSTAMP:20261207T154044Z
+DTSTAMP:20261207T172222Z
 DTSTART;TZID=Europe/Rome:20270225T110000
 DTEND;TZID=Europe/Rome:20270225T130000
 SUMMARY:Esame: Psicosomatica Clinica: dalla Diagnosi alla Terapia (pratico)
