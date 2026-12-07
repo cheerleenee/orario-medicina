@@ -35,6 +35,9 @@ button.prim{background:var(--blu);color:#fff;border-color:var(--blu)}
 details{margin-top:2em;border-top:1px solid #ddd;padding-top:1em}
 #guida{margin:0 0 1em;padding:.5em 1em;border:1px solid #d6dbe4;border-radius:8px;background:#fafbfd}
 #guida summary{font-weight:600;color:#163f73;cursor:pointer}#guida h4{margin:.9em 0 .2em;color:#163f73}#guida p,#guida li{font-size:.95em}
+#annunci .ann{display:flex;gap:.6em;align-items:flex-start;margin:.2em 0 .5em;padding:.55em .8em;border-radius:8px;background:#e8f1fd;border:1px solid #b6cff3;color:#12345a}
+#annunci .ann div{flex:1}#annunci .ann button{border:0;background:none;font-size:1.1em;cursor:pointer;color:#12345a;padding:0 .2em}
+#annunci .ann a.vai{font-weight:600;color:#1f5fa8;white-space:nowrap}
 #offline{margin:.2em 0 .5em;padding:.45em .8em;border-radius:8px;background:#fff4e5;border:1px solid #f0c27a;color:#5c3a00}
 .dlg{display:none;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:11;align-items:center;justify-content:center;padding:1em}
 .dlg .box{background:#fff;border-radius:10px;max-width:30em;width:100%;padding:1.2em 1.4em;box-shadow:0 8px 30px rgba(0,0,0,.25);max-height:92vh;overflow:auto}
@@ -174,9 +177,9 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 @media (min-width:760px){.stato>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2em .9em}}
 </style></head><body>
 <h2>Orario lezioni – Medicina e Chirurgia (UniBo)</h2>
-<div id="stato" class="stato" role="status" data-agg="2026-12-07T13:26+01:00" data-prossimo="2026-12-07T19:30+01:00" data-errori="0">
+<div id="stato" class="stato" role="status" data-agg="2026-12-07T13:40+01:00" data-prossimo="2026-12-07T19:30+01:00" data-errori="0">
   <span class="icona" id="stato-icona" aria-hidden="true">✅</span>
-  <div><div>Orario aggiornato il <span class="quando">07/12/2026 alle 13:26</span></div>
+  <div><div>Orario aggiornato il <span class="quando">07/12/2026 alle 13:40</span></div>
   <div class="dettagli" id="stato-prossimo"></div></div>
 </div>
 <div class="barra">
@@ -341,6 +344,7 @@ non c'è nessun account e niente viene inviato da nessuna parte. Per questo:</p>
 Google Calendar ricarica i calendari aggiunti da indirizzo ogni qualche ora, quindi può mostrare le modifiche con un po' di ritardo.
 Strumento non ufficiale: in caso di dubbio fa fede l'orario ufficiale del corso.</p>
 </div></div>
+<div id="annunci"></div>
 <div id="offline" role="status" style="display:none">📴 Sei offline: stai vedendo l'ultima copia dell'orario salvata su questo dispositivo.</div>
 <div id="adesso" aria-live="polite"></div>
 <div id="promemoria" role="status"></div>
@@ -401,12 +405,31 @@ Compare poi anche nell'app sul telefono (Google aggiorna questi calendari ogni q
 <div id="errori"></div>
 <p><small>Le aperture delle iscrizioni ai tirocini (con promemoria il giorno prima e 15 minuti prima) sono nei calendari dell'anno corrispondente. Le attività elettive ("a scelta dello studente" nel piano didattico della coorte che frequenta ciascun anno) sono in una sezione a parte. Le scadenze (tasse, ISEE…) valgono dal 2° anno in poi: controlla sempre su Studenti Online. Gli appelli sono abbinati ad anno e canale in base al nome dell'insegnamento e al docente; l'orario di fine è indicativo e l'iscrizione si fa su AlmaEsami. I frazionamenti di un insegnamento riportano "(fraz. X)" nel titolo, i laboratori "(gruppo X)"; le lezioni comuni a entrambi i canali compaiono in tutti e due.
 In caso di dubbio fa fede l'<a href="https://corsi.unibo.it/magistralecu/MedicinaChirurgia/orario-lezioni">orario ufficiale</a>.
-Ultimo aggiornamento: 07/12/2026 alle 13:26. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
+Ultimo aggiornamento: 07/12/2026 alle 13:40. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
 
 <script>
 const CONTEGGI = {"medicina-anno1-ak": 0, "medicina-anno1-lz": 0, "medicina-anno2-ak": 132, "medicina-anno2-lz": 156, "medicina-anno3-ak": 125, "medicina-anno3-lz": 118, "medicina-anno4-ak": 91, "medicina-anno4-lz": 94, "medicina-anno5-ak": 85, "medicina-anno5-lz": 83, "medicina-anno6-ak": 82, "medicina-anno6-lz": 66};
 const LAB = {"medicina-anno1-ak": [], "medicina-anno1-lz": [], "medicina-anno2-ak": [{"id": "laboratorio-di-anatomia-1", "nome": "Laboratorio di Anatomia 1", "gruppi": ["A", "B", "C", "D"]}, {"id": "laboratorio-di-anatomia-2", "nome": "Laboratorio di Anatomia 2", "gruppi": ["A", "C"]}], "medicina-anno2-lz": [{"id": "laboratorio-di-anatomia-1", "nome": "Laboratorio di Anatomia 1", "gruppi": ["A", "B", "C"]}, {"id": "laboratorio-di-anatomia-2", "nome": "Laboratorio di Anatomia 2", "gruppi": ["A", "B"]}], "medicina-anno3-ak": [{"id": "laboratorio-di-patologia-generale", "nome": "Laboratorio di Patologia Generale", "gruppi": ["A", "B"]}], "medicina-anno3-lz": [{"id": "laboratorio-di-patologia-generale", "nome": "Laboratorio di Patologia Generale", "gruppi": ["A", "B"]}], "medicina-anno4-ak": [], "medicina-anno4-lz": [], "medicina-anno5-ak": [], "medicina-anno5-lz": [], "medicina-anno6-ak": [], "medicina-anno6-lz": []};
 const SEGNALA = "https://docs.google.com/forms/d/e/1FAIpQLScrAy9Amqhie-VgkvTZ93Zf8lY5sa4PTvK38o2X1riIrx0pTg/viewform?usp=pp_url&entry.518944247=ANNO&entry.1305772231=LEZIONE";
+const ANNUNCI = [{"da": "2026-12-07", "a": "2026-12-21", "testo": "Nuova sezione \"Biblioteche e aule studio\": orari di oggi, chi è aperto adesso, chiusure e mappa di biblioteche e sale studio di UniBo, Medicina e dei Comuni di Bologna, Casalecchio, San Lazzaro e Ozzano.", "sezione": "studio"}];
+
+// ---- annunci di novità (file annunci.txt sul NAS): restano visibili nel periodo indicato, ognuno si può chiudere
+(function mostraAnnunci(){
+  const box = document.getElementById('annunci'), oggi = new Date().toISOString().slice(0, 10);
+  const chiave = a => 'annuncio-chiuso|' + a.da + '|' + a.testo.slice(0, 60);
+  let chiusi = {}; try { chiusi = JSON.parse(localStorage.getItem('annunci-chiusi') || '{}'); } catch (e) {}
+  ANNUNCI.filter(a => a.da <= oggi && oggi <= a.a && !chiusi[chiave(a)]).forEach(a => {
+    const d = document.createElement('div'); d.className = 'ann'; d.setAttribute('role', 'status');
+    const t = document.createElement('div'); t.textContent = '🆕 ' + a.testo + ' ';
+    const tab = a.sezione && document.getElementById('t-' + a.sezione);
+    if (tab) { const v = document.createElement('a'); v.href = '#'; v.className = 'vai'; v.textContent = 'Apri la sezione →';
+      v.onclick = e => { e.preventDefault(); if (tab.style.display === 'none') return; apriPannello(tab.dataset.p); tab.scrollIntoView({ block: 'nearest' }); };
+      t.append(v); }
+    const x = document.createElement('button'); x.textContent = '✕'; x.title = 'Nascondi questo avviso'; x.setAttribute('aria-label', 'Nascondi questo avviso');
+    x.onclick = () => { chiusi[chiave(a)] = 1; try { localStorage.setItem('annunci-chiusi', JSON.stringify(chiusi)); } catch (e) {} d.remove(); };
+    d.append(t, x); box.append(d);
+  });
+})();
 
 // ---- app installabile e offline
 if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) navigator.serviceWorker.register('sw.js').catch(() => {});
