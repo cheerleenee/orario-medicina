@@ -180,9 +180,9 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 @media (min-width:760px){.stato>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2em .9em}}
 </style></head><body>
 <h2>Orario lezioni – Medicina e Chirurgia (UniBo)</h2>
-<div id="stato" class="stato" role="status" data-agg="2026-12-07T14:21+01:00" data-prossimo="2026-12-07T19:30+01:00" data-errori="0">
+<div id="stato" class="stato" role="status" data-agg="2026-12-07T14:46+01:00" data-prossimo="2026-12-07T19:30+01:00" data-errori="0">
   <span class="icona" id="stato-icona" aria-hidden="true">✅</span>
-  <div><div>Orario aggiornato il <span class="quando">07/12/2026 alle 14:21</span></div>
+  <div><div>Orario aggiornato il <span class="quando">07/12/2026 alle 14:46</span></div>
   <div class="dettagli" id="stato-prossimo"></div></div>
 </div>
 <div class="barra">
@@ -431,13 +431,13 @@ Compare poi anche nell'app sul telefono (Google aggiorna questi calendari ogni q
 <div id="errori"></div>
 <p><small>Le aperture delle iscrizioni ai tirocini (con promemoria il giorno prima e 15 minuti prima) sono nei calendari dell'anno corrispondente. Le attività elettive ("a scelta dello studente" nel piano didattico della coorte che frequenta ciascun anno) sono in una sezione a parte. Le scadenze (tasse, ISEE…) valgono dal 2° anno in poi: controlla sempre su Studenti Online. Gli appelli sono abbinati ad anno e canale in base al nome dell'insegnamento e al docente; l'orario di fine è indicativo e l'iscrizione si fa su AlmaEsami. I frazionamenti di un insegnamento riportano "(fraz. X)" nel titolo, i laboratori "(gruppo X)"; le lezioni comuni a entrambi i canali compaiono in tutti e due.
 In caso di dubbio fa fede l'<a href="https://corsi.unibo.it/magistralecu/MedicinaChirurgia/orario-lezioni">orario ufficiale</a>.
-Ultimo aggiornamento: 07/12/2026 alle 14:21. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
+Ultimo aggiornamento: 07/12/2026 alle 14:46. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
 
 <script>
 const CONTEGGI = {"medicina-anno1-ak": 0, "medicina-anno1-lz": 0, "medicina-anno2-ak": 132, "medicina-anno2-lz": 156, "medicina-anno3-ak": 125, "medicina-anno3-lz": 118, "medicina-anno4-ak": 91, "medicina-anno4-lz": 94, "medicina-anno5-ak": 85, "medicina-anno5-lz": 83, "medicina-anno6-ak": 82, "medicina-anno6-lz": 66};
 const LAB = {"medicina-anno1-ak": [], "medicina-anno1-lz": [], "medicina-anno2-ak": [{"id": "laboratorio-di-anatomia-1", "nome": "Laboratorio di Anatomia 1", "gruppi": ["A", "B", "C", "D"]}, {"id": "laboratorio-di-anatomia-2", "nome": "Laboratorio di Anatomia 2", "gruppi": ["A", "C"]}], "medicina-anno2-lz": [{"id": "laboratorio-di-anatomia-1", "nome": "Laboratorio di Anatomia 1", "gruppi": ["A", "B", "C"]}, {"id": "laboratorio-di-anatomia-2", "nome": "Laboratorio di Anatomia 2", "gruppi": ["A", "B"]}], "medicina-anno3-ak": [{"id": "laboratorio-di-patologia-generale", "nome": "Laboratorio di Patologia Generale", "gruppi": ["A", "B"]}], "medicina-anno3-lz": [{"id": "laboratorio-di-patologia-generale", "nome": "Laboratorio di Patologia Generale", "gruppi": ["A", "B"]}], "medicina-anno4-ak": [], "medicina-anno4-lz": [], "medicina-anno5-ak": [], "medicina-anno5-lz": [], "medicina-anno6-ak": [], "medicina-anno6-lz": []};
 const SEGNALA = "https://docs.google.com/forms/d/e/1FAIpQLScrAy9Amqhie-VgkvTZ93Zf8lY5sa4PTvK38o2X1riIrx0pTg/viewform?usp=pp_url&entry.518944247=ANNO&entry.1305772231=LEZIONE";
-const ANNUNCI = [{"da": "2026-12-07", "a": "2026-12-21", "testo": "Nuova sezione \"Biblioteche e aule studio\": orari di oggi, chi è aperto adesso, chiusure e mappa di biblioteche e sale studio di UniBo, Medicina e dei Comuni di Bologna, Casalecchio, San Lazzaro e Ozzano.", "sezione": "studio"}, {"da": "2026-12-08", "a": "2026-12-22", "testo": "Nuova sezione \"Ospedali: reparti e aule\": cerca un reparto del Sant'Orsola, dell'AUSL o del Rizzoli, un padiglione con la sua piantina, un direttore o un'aula delle lezioni.", "sezione": "osp"}, {"da": "2026-12-08", "a": "2026-12-22", "testo": "Nuova sezione \"Docenti e uffici\": e-mail, ricevimento e ultimi avvisi dei docenti, e i contatti degli uffici del corso. Toccando una lezione trovi anche i contatti del docente.", "sezione": "contatti"}];
+const ANNUNCI = [{"da": "2026-12-07", "a": "2026-12-21", "testo": "Nuova sezione \"Biblioteche e aule studio\": orari di oggi, chi è aperto adesso, chiusure e mappa di biblioteche e sale studio di UniBo, Medicina e dei Comuni di Bologna, Casalecchio, San Lazzaro e Ozzano.", "sezione": "studio"}, {"da": "2026-12-07", "a": "2026-12-21", "testo": "Nuova sezione \"Ospedali: reparti e aule\": cerca un reparto del Sant'Orsola, dell'AUSL o del Rizzoli, un padiglione con la sua piantina, un direttore o un'aula delle lezioni.", "sezione": "osp"}, {"da": "2026-12-07", "a": "2026-12-21", "testo": "Nuova sezione \"Docenti e uffici\": e-mail, ricevimento e ultimi avvisi dei docenti, e i contatti degli uffici del corso. Toccando una lezione trovi anche i contatti del docente.", "sezione": "contatti"}];
 
 // ---- annunci di novità (file annunci.txt sul NAS): restano visibili nel periodo indicato, ognuno si può chiudere
 (function mostraAnnunci(){

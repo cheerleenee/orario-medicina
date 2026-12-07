@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Tumori Cutanei Approccio Fisiopatologico\, Clinico e 
  Terapeutico (Dika Emi)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 07/12/2026 14:1
- 7
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 07/12/2026 14:4
+ 0
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:78388a1bed3e9e32bb35e7427777c35e5293b914@orario-unibo
-DTSTAMP:20261207T131726Z
+DTSTAMP:20261207T134031Z
 DTSTART;TZID=Europe/Rome:20261210T090000
 DTEND;TZID=Europe/Rome:20261210T110000
 SUMMARY:Esame: Tumori Cutanei Approccio Fisiopatologico\, Clinico e Terapeu
