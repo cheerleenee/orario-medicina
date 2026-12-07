@@ -144,7 +144,10 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 .stu-filtri select,.stu-filtri button{padding:.35em .5em;border:1px solid #bbb;border-radius:6px;background:#fff}
 .stu-chip{display:flex;flex-wrap:wrap;gap:.3em .8em}.stu-chip label{white-space:nowrap}
 #stu-mappa{height:340px;border-radius:8px;margin:.4em 0;border:1px solid #ccc}
-#stu-lista{list-style:none;padding:0;margin:.3em 0}
+#stu-lista,.lista-card{list-style:none;padding:0;margin:.3em 0}
+.lista-card>li{border:1px solid #e2e2e2;border-radius:8px;padding:.55em .75em;margin:.45em 0;background:#fff}
+.lista-card .sotto{font-size:.92em;color:#444;margin:.15em 0}.lista-card .tag{font-size:.78em;padding:.05em .45em;border-radius:8px;background:#eef1f5;color:#333;white-space:nowrap}
+.lista-card mark{background:#fff1a8;padding:0}.doc-extra{font-size:.95em}
 .stu{border:1px solid #e2e2e2;border-radius:8px;padding:.55em .75em;margin:.45em 0;background:#fff}
 .stu-t{display:flex;flex-wrap:wrap;gap:.3em .5em;align-items:baseline}
 .stu-badge{font-size:.78em;padding:.05em .45em;border-radius:8px;background:#eef1f5;color:#333;white-space:nowrap}
@@ -177,9 +180,9 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 @media (min-width:760px){.stato>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2em .9em}}
 </style></head><body>
 <h2>Orario lezioni – Medicina e Chirurgia (UniBo)</h2>
-<div id="stato" class="stato" role="status" data-agg="2026-12-07T13:40+01:00" data-prossimo="2026-12-07T19:30+01:00" data-errori="0">
+<div id="stato" class="stato" role="status" data-agg="2026-12-07T14:21+01:00" data-prossimo="2026-12-07T19:30+01:00" data-errori="0">
   <span class="icona" id="stato-icona" aria-hidden="true">✅</span>
-  <div><div>Orario aggiornato il <span class="quando">07/12/2026 alle 13:40</span></div>
+  <div><div>Orario aggiornato il <span class="quando">07/12/2026 alle 14:21</span></div>
   <div class="dettagli" id="stato-prossimo"></div></div>
 </div>
 <div class="barra">
@@ -203,6 +206,8 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
   <button data-p="pan-debiti" id="t-debiti" style="display:none">📝 Debiti d'esame<span class="cnt" id="c-debiti"></span></button>
   <button data-p="pan-corsi" id="t-corsi" style="display:none">📚 Corsi singoli<span class="cnt" id="c-corsi"></span></button>
   <button data-p="pan-studio" id="t-studio" style="display:none">📖 Biblioteche e aule studio</button>
+  <button data-p="pan-osp" id="t-osp" style="display:none">🏥 Ospedali: reparti e aule</button>
+  <button data-p="pan-contatti" id="t-contatti" style="display:none">📇 Docenti e uffici</button>
   <button data-p="pan-guida" id="t-guida">ℹ️ Guida</button>
 </nav>
 </div>
@@ -225,6 +230,24 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
   <div id="lab-scelte"></div>
 </div>
 <div class="pannello" id="pan-tirocini" hidden><div id="tirocini"></div></div>
+<div class="pannello" id="pan-osp" hidden><section>
+<h3>🏥 Ospedali di Bologna: reparti, padiglioni e aule <small id="osp-agg"></small></h3>
+<p class="nota" style="margin-top:0">Cerca un reparto (unità operativa), un padiglione, un direttore o un nome dell'équipe; oppure un'aula delle lezioni.
+Sant'Orsola: padiglione con la <b>piantina</b>, direttore, coordinamento, contatti ed équipe. AUSL (Maggiore, Bellaria e ospedali della provincia)
+e Rizzoli: unità operative con i direttori e i contatti del dipartimento, dalle pagine ufficiali.</p>
+<div class="stu-filtri"><input id="osp-q" type="search" placeholder="Es. cardiologia, padiglione 5, Rossi, aula magna…" aria-label="Cerca reparti e aule">
+<select id="osp-osp" aria-label="Ospedale"><option value="">Tutti gli ospedali</option><option>Sant'Orsola</option><option value="AUSL Bologna">AUSL (Maggiore, Bellaria…)</option><option>Rizzoli</option></select>
+<select id="osp-tipo" aria-label="Cosa mostrare"><option value="">Reparti e aule</option><option value="reparti">Solo reparti</option><option value="aule">Solo aule delle lezioni</option></select></div>
+<p id="osp-conto" class="nota"></p><ul id="osp-lista" class="lista-card"></ul>
+<p class="nota" id="osp-fonti"></p></section></div>
+<div class="pannello" id="pan-contatti" hidden><section>
+<h3>📇 Docenti e uffici del corso <small id="con-agg"></small></h3>
+<div class="stu-filtri"><input id="con-q" type="search" placeholder="Cerca un docente, un insegnamento o un ufficio…" aria-label="Cerca docenti e uffici">
+<label><input type="checkbox" id="con-miei"> Solo docenti del mio anno</label></div>
+<details id="con-uffici-box" open><summary><b>Uffici e sportelli</b> <small id="con-n-uff"></small></summary><ul id="con-uffici" class="lista-card"></ul></details>
+<h4 style="margin:.8em 0 .2em">Docenti <small id="con-n-doc" class="nota"></small></h4>
+<ul id="con-docenti" class="lista-card"></ul>
+<p class="nota" id="con-fonti"></p></section></div>
 <div class="pannello" id="pan-studio" hidden><section id="sez-studio">
 <h3>📖 Biblioteche e aule studio a Bologna e dintorni <small id="stu-agg"></small></h3>
 <p class="nota" style="margin-top:0">Biblioteche e sale studio dell'Università, del corso di Medicina e dei Comuni di Bologna, Casalecchio, San Lazzaro e Ozzano, con gli orari di oggi.
@@ -307,6 +330,9 @@ delle iscrizioni ai tirocini dei prossimi 14 giorni: puoi nasconderli con ✕.</
 <p>La riga <b>⏭️ Prossima</b> ti dice qual è la prossima lezione (o quella in corso) e in che aula; toccando una lezione trovi anche il link
 <b>Apri in Maps</b> per l'aula. Se una lezione di un elettivo o di un corso singolo che hai scelto <b>si sovrappone</b> a un'altra lezione,
 compare con il bordo rosso e un avviso in alto (i laboratori contano solo se hai scelto il tuo gruppo; gli appelli d'esame non vengono controllati).</p>
+<p><b>🏥 Ospedali: reparti e aule</b> permette di cercare un reparto del Sant'Orsola, dell'AUSL (Maggiore, Bellaria…) o del Rizzoli, un padiglione (con la piantina), un direttore o un'aula delle lezioni;
+<b>📇 Docenti e uffici</b> raccoglie i contatti pubblicati sul sito UniBo (e-mail, ricevimento, ultimo avviso) e gli uffici del corso.
+Toccando una lezione, il nome del docente porta alla sua pagina UniBo con e-mail e ricevimento.</p>
 <p><b>📖 Biblioteche e aule studio</b> raccoglie biblioteche e sale studio di UniBo, del corso di Medicina e dei Comuni di Bologna, Casalecchio, San Lazzaro e Ozzano, con l'indicazione se sono
 aperte adesso, le chiusure dei prossimi giorni, la distanza dal Sant'Orsola (o da te) e una mappa. Gli orari si aggiornano una volta al giorno
 dalle pagine ufficiali; nei giorni festivi conviene controllare la pagina del luogo.</p>
@@ -405,13 +431,13 @@ Compare poi anche nell'app sul telefono (Google aggiorna questi calendari ogni q
 <div id="errori"></div>
 <p><small>Le aperture delle iscrizioni ai tirocini (con promemoria il giorno prima e 15 minuti prima) sono nei calendari dell'anno corrispondente. Le attività elettive ("a scelta dello studente" nel piano didattico della coorte che frequenta ciascun anno) sono in una sezione a parte. Le scadenze (tasse, ISEE…) valgono dal 2° anno in poi: controlla sempre su Studenti Online. Gli appelli sono abbinati ad anno e canale in base al nome dell'insegnamento e al docente; l'orario di fine è indicativo e l'iscrizione si fa su AlmaEsami. I frazionamenti di un insegnamento riportano "(fraz. X)" nel titolo, i laboratori "(gruppo X)"; le lezioni comuni a entrambi i canali compaiono in tutti e due.
 In caso di dubbio fa fede l'<a href="https://corsi.unibo.it/magistralecu/MedicinaChirurgia/orario-lezioni">orario ufficiale</a>.
-Ultimo aggiornamento: 07/12/2026 alle 13:40. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
+Ultimo aggiornamento: 07/12/2026 alle 14:21. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
 
 <script>
 const CONTEGGI = {"medicina-anno1-ak": 0, "medicina-anno1-lz": 0, "medicina-anno2-ak": 132, "medicina-anno2-lz": 156, "medicina-anno3-ak": 125, "medicina-anno3-lz": 118, "medicina-anno4-ak": 91, "medicina-anno4-lz": 94, "medicina-anno5-ak": 85, "medicina-anno5-lz": 83, "medicina-anno6-ak": 82, "medicina-anno6-lz": 66};
 const LAB = {"medicina-anno1-ak": [], "medicina-anno1-lz": [], "medicina-anno2-ak": [{"id": "laboratorio-di-anatomia-1", "nome": "Laboratorio di Anatomia 1", "gruppi": ["A", "B", "C", "D"]}, {"id": "laboratorio-di-anatomia-2", "nome": "Laboratorio di Anatomia 2", "gruppi": ["A", "C"]}], "medicina-anno2-lz": [{"id": "laboratorio-di-anatomia-1", "nome": "Laboratorio di Anatomia 1", "gruppi": ["A", "B", "C"]}, {"id": "laboratorio-di-anatomia-2", "nome": "Laboratorio di Anatomia 2", "gruppi": ["A", "B"]}], "medicina-anno3-ak": [{"id": "laboratorio-di-patologia-generale", "nome": "Laboratorio di Patologia Generale", "gruppi": ["A", "B"]}], "medicina-anno3-lz": [{"id": "laboratorio-di-patologia-generale", "nome": "Laboratorio di Patologia Generale", "gruppi": ["A", "B"]}], "medicina-anno4-ak": [], "medicina-anno4-lz": [], "medicina-anno5-ak": [], "medicina-anno5-lz": [], "medicina-anno6-ak": [], "medicina-anno6-lz": []};
 const SEGNALA = "https://docs.google.com/forms/d/e/1FAIpQLScrAy9Amqhie-VgkvTZ93Zf8lY5sa4PTvK38o2X1riIrx0pTg/viewform?usp=pp_url&entry.518944247=ANNO&entry.1305772231=LEZIONE";
-const ANNUNCI = [{"da": "2026-12-07", "a": "2026-12-21", "testo": "Nuova sezione \"Biblioteche e aule studio\": orari di oggi, chi è aperto adesso, chiusure e mappa di biblioteche e sale studio di UniBo, Medicina e dei Comuni di Bologna, Casalecchio, San Lazzaro e Ozzano.", "sezione": "studio"}];
+const ANNUNCI = [{"da": "2026-12-07", "a": "2026-12-21", "testo": "Nuova sezione \"Biblioteche e aule studio\": orari di oggi, chi è aperto adesso, chiusure e mappa di biblioteche e sale studio di UniBo, Medicina e dei Comuni di Bologna, Casalecchio, San Lazzaro e Ozzano.", "sezione": "studio"}, {"da": "2026-12-08", "a": "2026-12-22", "testo": "Nuova sezione \"Ospedali: reparti e aule\": cerca un reparto del Sant'Orsola, dell'AUSL o del Rizzoli, un padiglione con la sua piantina, un direttore o un'aula delle lezioni.", "sezione": "osp"}, {"da": "2026-12-08", "a": "2026-12-22", "testo": "Nuova sezione \"Docenti e uffici\": e-mail, ricevimento e ultimi avvisi dei docenti, e i contatti degli uffici del corso. Toccando una lezione trovi anche i contatti del docente.", "sezione": "contatti"}];
 
 // ---- annunci di novità (file annunci.txt sul NAS): restano visibili nel periodo indicato, ognuno si può chiudere
 (function mostraAnnunci(){
@@ -853,7 +879,21 @@ function apri(e){
     m.href = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(p.luogo + (/bologna/i.test(p.luogo) ? '' : ', Bologna'));
     m.textContent = 'Apri in Maps'; dl.append(m);
   } else if (p.luogo) dl.textContent = `📍 ${p.luogo}`;
-  document.getElementById('d-docente').textContent = p.docente ? `👤 ${p.docente}` : '';
+  const dd = document.getElementById('d-docente'); dd.textContent = '';
+  if (p.docente) {
+    dd.append('👤 ');
+    p.docente.split(/\s*[,;]\s*/).forEach((nome, i) => {
+      if (i) dd.append(', ');
+      const doc = docenteDa(nome);
+      if (!doc) { dd.append(nome); return; }
+      const b = document.createElement('a'); b.href = doc.url; b.target = '_blank'; b.rel = 'noopener'; b.textContent = nome; dd.append(b);
+      const sc = doc.scheda || {};
+      const extra = document.createElement('span'); extra.className = 'doc-extra';
+      extra.innerHTML = (sc.email ? ` · <a href="mailto:${esc(sc.email)}">✉️ ${esc(sc.email)}</a>` : '') +
+        (sc.ricevimento ? `<br><small>🕒 Ricevimento: ${esc(sc.ricevimento.length > 220 ? sc.ricevimento.slice(0, 220) + '…' : sc.ricevimento)}</small>` : '');
+      dd.append(extra);
+    });
+  }
   document.getElementById('d-iscr').textContent = p.iscrizioni ? `✍️ Lista iscrizioni ${p.iscrizioni} (su AlmaEsami)` : '';
   document.getElementById('d-completo').textContent = p.completo;
   const n = document.getElementById('d-note'); n.textContent = '';
@@ -1069,6 +1109,86 @@ function mostraTirocini(){
     (sosp ? `<p class="nota">Tirocini sospesi: ${esc(sosp)}.</p>` : '') +
     `<p class="nota">Iscrizione da Studenti Online (icona "Tirocinio Medicina"). Fa fede il <a href="${esc(TIR.link)}" target="_blank" rel="noopener">calendario ufficiale</a>, diviso per anno di immatricolazione.</p>`;
 }
+// ---- docenti, uffici, reparti del Sant'Orsola, aule (contatti.json)
+let CONT = null;
+const nomeNorm = s => stuNormC(s).replace(/[^a-z ]/g, ' ').replace(/\s+/g, ' ').trim();
+function stuNormC(s){ return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+function docenteDa(nome){
+  if (!CONT || !nome) return null;
+  const n = nomeNorm(nome);
+  if (!CONT._idx) { CONT._idx = new Map(); CONT.docenti.forEach(d => CONT._idx.set(nomeNorm(d.nome), d)); }
+  if (CONT._idx.has(n)) return CONT._idx.get(n);
+  const p = n.split(' ');                        // "Mario Rossi" vs "Mario Giovanni Rossi": nome + cognome
+  return CONT.docenti.find(d => { const q = nomeNorm(d.nome).split(' '); return q[0] === p[0] && q[q.length - 1] === p[p.length - 1]; }) || null;
+}
+function evidenzia(t, q){ const s = esc(t); if (!q) return s; const i = stuNormC(t).indexOf(q); return i < 0 ? s : esc(t.slice(0, i)) + '<mark>' + esc(t.slice(i, i + q.length)) + '</mark>' + esc(t.slice(i + q.length)); }
+function linkifica(t){ return esc(t).replace(/([\w.+-]+@[\w-]+\.[\w.]+)/g, '<a href="mailto:$1">$1</a>').replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1" target="_blank" rel="noopener">$1</a>'); }
+function mostraContatti(){
+  if (!CONT) return;
+  const q = stuNormC(document.getElementById('con-q').value.trim());
+  const uff = CONT.uffici.filter(u => !q || stuNormC(u.titolo + ' ' + u.aiuto + ' ' + u.voci.join(' ')).includes(q));
+  document.getElementById('con-n-uff').textContent = `(${uff.length})`;
+  document.getElementById('con-uffici').innerHTML = uff.map(u => `<li><b>${evidenzia(u.titolo, q)}</b>
+    ${u.aiuto ? `<div class="sotto">${esc(u.aiuto)}</div>` : ''}${u.voci.map(v => `<div class="sotto">${linkifica(v)}</div>`).join('')}
+    ${u.link.length ? `<div class="sotto">${u.link.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.testo)}</a>`).join(' · ')}</div>` : ''}</li>`).join('') || '<li class="nota">Nessun ufficio trovato.</li>';
+  const miei = document.getElementById('con-miei').checked;
+  const nomiAnno = miei ? new Set(cal.getEvents().map(e => nomeNorm(e.extendedProps.docente || '')).filter(Boolean)) : null;
+  let doc = CONT.docenti.filter(d => (!q || stuNormC(d.nome + ' ' + (d.insegnamenti || []).join(' ') + ' ' + d.ruolo).includes(q))
+    && (!miei || nomiAnno.has(nomeNorm(d.nome))));
+  doc.sort((a, b) => a.nome.split(' ').pop().localeCompare(b.nome.split(' ').pop(), 'it') || a.nome.localeCompare(b.nome, 'it'));
+  document.getElementById('con-n-doc').textContent = `${doc.length} su ${CONT.docenti.length}`;
+  document.getElementById('con-docenti').innerHTML = doc.slice(0, 150).map(d => { const sc = d.scheda || {};
+    return `<li><b><a href="${esc(d.url)}" target="_blank" rel="noopener">${evidenzia(d.nome, q)}</a></b> <span class="tag">${esc(d.ruolo)}</span>
+      ${(d.insegnamenti || []).length ? `<div class="sotto">📚 ${d.insegnamenti.map(i => evidenzia(i, q)).join(' · ')}</div>` : ''}
+      ${sc.email ? `<div class="sotto">✉️ <a href="mailto:${esc(sc.email)}">${esc(sc.email)}</a>${sc.tel ? ' · ☎️ ' + esc(sc.tel) : ''}</div>` : ''}
+      ${sc.dove ? `<div class="sotto">📍 ${esc(sc.dove)}</div>` : ''}
+      ${sc.ricevimento ? `<div class="sotto">🕒 ${esc(sc.ricevimento)}</div>` : ''}
+      ${d.avviso ? `<div class="sotto">📌 Ultimo avviso: <a href="${esc(d.avviso.url)}" target="_blank" rel="noopener">${esc(d.avviso.titolo)}</a></div>` : ''}
+      ${!d.scheda ? '<div class="sotto nota">E-mail e ricevimento: in arrivo nei prossimi aggiornamenti (intanto vedi la pagina UniBo).</div>' : ''}</li>`; }).join('')
+    + (doc.length > 150 ? `<li class="nota">…e altri ${doc.length - 150}: affina la ricerca.</li>` : '') || '<li class="nota">Nessun docente trovato.</li>';
+}
+function mostraOspedale(){
+  if (!CONT) return;
+  const q = stuNormC(document.getElementById('osp-q').value.trim()), tipo = document.getElementById('osp-tipo').value;
+  const piantina = {};
+  CONT.reparti.forEach(r => ((r.scheda || {}).luoghi || []).forEach(l => { const m = l.nome.match(/padiglione\s*(\d+\w?)/i); if (m && l.piantina) piantina[m[1].toLowerCase()] = l.piantina; }));
+  const testoR = r => { const s = r.scheda || {}; return [r.nome, r.dipartimento, ...(s.luoghi || []).map(l => l.nome), ...(s.direttore || []).map(p => p.nome),
+    ...(s.coordinamento || []).map(p => p.nome), ...(s.equipe || []), s.contatti || ''].join(' '); };
+  const qPad = q.replace(/^pad(iglione|\.)?\s*/, 'padiglione ');
+  const osp = document.getElementById('osp-osp').value;
+  const rep = tipo === 'aule' ? [] : CONT.reparti.filter(r => (!osp || (r.ospedale || "Sant'Orsola") === osp) && (!q || stuNormC(testoR(r)).includes(q) || stuNormC(testoR(r)).includes(qPad)));
+  const aule = tipo === 'reparti' || (osp && osp !== "Sant'Orsola") ? [] : CONT.aule.filter(a => !q || stuNormC(a.aula + ' ' + a.dove).includes(q) || stuNormC(a.dove.replace(/pad\.\s*/i, 'padiglione ')).includes(qPad));
+  rep.sort((a, b) => a.nome.localeCompare(b.nome, 'it'));
+  const persone = (l, et) => l && l.length ? `<div class="sotto">${esc(l[0].ruolo || et)}: ${l.map(p => p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">${evidenzia(p.nome, q)}</a>` : evidenzia(p.nome, q)).join(', ')}</div>` : '';
+  const htmlRep = rep.map(r => { const s = r.scheda || {};
+    const eq = q && (s.equipe || []).filter(n => stuNormC(n).includes(q));
+    return `<li><span class="tag">${esc(r.ospedale || "Sant'Orsola")}</span> <b><a href="${esc(r.url)}" target="_blank" rel="noopener">${evidenzia(r.nome, q)}</a></b>
+      ${r.dipartimento ? `<div class="sotto">${evidenzia(r.dipartimento, q)}</div>` : ''}
+      ${(s.luoghi || []).map(l => `<div class="sotto">📍 ${evidenzia(l.nome, q)}${l.piantina ? ` · <a href="${esc(l.piantina)}" target="_blank" rel="noopener">piantina</a>` : ''}</div>`).join('')}
+      ${persone(s.direttore, 'Direttore')}${persone(s.coordinamento, 'Coordinamento')}
+      ${s.contatti ? `<div class="sotto">☎️ ${linkifica(s.contatti)}</div>` : ''}
+      ${eq && eq.length ? `<div class="sotto">👥 Nell'équipe: ${eq.map(n => evidenzia(n, q)).join(', ')}</div>` : ''}
+      ${!r.scheda ? '<div class="sotto nota">Padiglione e direttore: in arrivo nei prossimi aggiornamenti.</div>' : ''}</li>`; }).join('');
+  const htmlAule = aule.map(a => { const m = a.dove.match(/pad\.?\s*(\d+\w?)/i), pi = m && piantina[m[1].toLowerCase()];
+    return `<li><span class="tag">Aula</span> <b>${evidenzia(a.aula, q)}</b>
+      <div class="sotto">📍 <a href="${esc(a.maps)}" target="_blank" rel="noopener">${evidenzia(a.dove || 'Apri in Maps', q)}</a>${pi ? ` · <a href="${esc(pi)}" target="_blank" rel="noopener">piantina del padiglione</a>` : ''}</div>
+      <div class="sotto nota">Lezioni ${a.anni.length ? 'del ' + a.anni.map(x => x + '°').join(', ') + ' anno' : ''} (${a.lezioni})</div></li>`; }).join('');
+  document.getElementById('osp-conto').textContent = `${rep.length} reparti, ${aule.length} aule` + (q ? '' : ' · scrivi qualcosa per filtrare');
+  const lim = q ? 400 : 60;
+  document.getElementById('osp-lista').innerHTML = (q ? htmlAule + htmlRep : htmlRep + htmlAule).split('</li>').slice(0, lim).join('</li>') || '<li class="nota">Nessun risultato.</li>';
+}
+document.getElementById('con-q').oninput = mostraContatti; document.getElementById('con-miei').onchange = mostraContatti;
+document.getElementById('osp-q').oninput = mostraOspedale; document.getElementById('osp-tipo').onchange = mostraOspedale; document.getElementById('osp-osp').onchange = mostraOspedale;
+fetch('contatti.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => {
+  if (!d) return; CONT = d;
+  const agg = '· aggiornato il ' + new Date(d.aggiornato).toLocaleDateString('it-IT', { day: 'numeric', month: 'long' });
+  const fonti = 'Fonti: ' + Object.entries(d.fonti || {}).map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(' · ');
+  if (d.docenti.length || d.uffici.length) { document.getElementById('t-contatti').style.display = ''; document.getElementById('con-agg').textContent = agg;
+    document.getElementById('con-fonti').innerHTML = fonti + '. Ruoli, e-mail e ricevimento sono quelli pubblicati da ogni docente sul sito UniBo.'; mostraContatti(); }
+  if (d.reparti.length || d.aule.length) { document.getElementById('t-osp').style.display = ''; document.getElementById('osp-agg').textContent = agg;
+    document.getElementById('osp-fonti').innerHTML = fonti + '. Le aule sono quelle usate dalle lezioni negli orari ufficiali.'; mostraOspedale(); }
+}).catch(() => {});
+
 // ---- dove studiare: biblioteche e sale studio
 let STU = null, stuPos = null, stuMappa = null, stuStrato = null;
 const STU_F = { q: '', gruppo: '', ordina: 'policlinico', aperti: false, sera: false, sab: false, dom: false };
