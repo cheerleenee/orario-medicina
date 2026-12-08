@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Psichiatria e Psicologia Clinica (corso Integrato) (G
  randi Silvana)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 08/12/2026 12:3
- 7
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 08/12/2026 16:0
+ 1
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a847e8464fd47478b6b48aa7e1e3bc8c38a843e3@orario-unibo
-DTSTAMP:20261208T113747Z
+DTSTAMP:20261208T150118Z
 DTSTART;TZID=Europe/Rome:20261217T090000
 DTEND;TZID=Europe/Rome:20261217T110000
 SUMMARY:Esame: Psichiatria e Psicologia Clinica (orale)

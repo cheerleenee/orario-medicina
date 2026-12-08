@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Medicina Interna\, dell'Invecchiamento e di Comunita'
   (Domenicali Marco)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 08/12/2026 12:3
- 7
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 08/12/2026 16:0
+ 1
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:582489277553487956b220e38cec2261bb80f7a7@orario-unibo
-DTSTAMP:20261208T113747Z
+DTSTAMP:20261208T150118Z
 DTSTART;TZID=Europe/Rome:20261217T090000
 DTEND;TZID=Europe/Rome:20261217T110000
 SUMMARY:Esame: Medicina Interna\, dell'Invecchiamento e di Comunita' (orale
@@ -43,7 +43,7 @@ LOCATION:da definire
 END:VEVENT
 BEGIN:VEVENT
 UID:e5aed8c3ecbea7e16a6c1fd5bc24a2e7573c6e79@orario-unibo
-DTSTAMP:20261208T113747Z
+DTSTAMP:20261208T150118Z
 DTSTART;TZID=Europe/Rome:20270119T090000
 DTEND;TZID=Europe/Rome:20270119T110000
 SUMMARY:Esame: Medicina Interna\, dell'Invecchiamento e di Comunita' (orale
@@ -57,7 +57,7 @@ LOCATION:da definire
 END:VEVENT
 BEGIN:VEVENT
 UID:f32ab7e83cf85c8aae4ae100349fce354501997e@orario-unibo
-DTSTAMP:20261208T113747Z
+DTSTAMP:20261208T150118Z
 DTSTART;TZID=Europe/Rome:20270209T090000
 DTEND;TZID=Europe/Rome:20270209T110000
 SUMMARY:Esame: Medicina Interna\, dell'Invecchiamento e di Comunita' (orale

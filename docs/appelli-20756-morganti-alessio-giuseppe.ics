@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Diagnostica per Immagini e Radioterapia (Morganti Ale
  ssio Giuseppe)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 08/12/2026 12:3
- 7
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 08/12/2026 16:0
+ 1
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e0cad95e6296fe07f49ed88c01ba84c4f8074b40@orario-unibo
-DTSTAMP:20261208T113747Z
+DTSTAMP:20261208T150118Z
 DTSTART;TZID=Europe/Rome:20261218T133000
 DTEND;TZID=Europe/Rome:20261218T153000
 SUMMARY:Esame: Diagnostica per Immagini e Radioterapia (orale)
@@ -42,7 +42,7 @@ LOCATION:Aula Magna "M.T. Chiantore"\, pad. 8\, S.Orsola-Malpighi
 END:VEVENT
 BEGIN:VEVENT
 UID:5d07676ff48056b8cefe95c242a1d2d69436b24a@orario-unibo
-DTSTAMP:20261208T113747Z
+DTSTAMP:20261208T150118Z
 DTSTART;TZID=Europe/Rome:20270210T130000
 DTEND;TZID=Europe/Rome:20270210T150000
 SUMMARY:Esame: Diagnostica per Immagini e Radioterapia (orale)

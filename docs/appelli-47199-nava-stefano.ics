@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Attivita Integrativa di Cardiologia\, Nefrologia e Pn
  eumologia (Nava Stefano)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 08/12/2026 12:3
- 7
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 08/12/2026 16:0
+ 1
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:99f82c19f93bdfec0185e3811a22b74f818b701d@orario-unibo
-DTSTAMP:20261208T113747Z
+DTSTAMP:20261208T150118Z
 DTSTART;TZID=Europe/Rome:20261218T090000
 DTEND;TZID=Europe/Rome:20261218T110000
 SUMMARY:Esame: Attivita Integrativa di Cardiologia\, Nefrologia e Pneumolog
@@ -43,7 +43,7 @@ LOCATION:pad.15 piano terra aula universitaria
 END:VEVENT
 BEGIN:VEVENT
 UID:f0c8d82e1ae60ed1bdab9d73cb57072e95eab007@orario-unibo
-DTSTAMP:20261208T113747Z
+DTSTAMP:20261208T150118Z
 DTSTART;TZID=Europe/Rome:20270127T090000
 DTEND;TZID=Europe/Rome:20270127T110000
 SUMMARY:Esame: Attivita Integrativa di Cardiologia\, Nefrologia e Pneumolog
@@ -57,7 +57,7 @@ LOCATION:pad.15 piano terra aula universitaria
 END:VEVENT
 BEGIN:VEVENT
 UID:248e6c77f7a9dc7b3a6c482a4374ea62057d7f16@orario-unibo
-DTSTAMP:20261208T113747Z
+DTSTAMP:20261208T150118Z
 DTSTART;TZID=Europe/Rome:20270225T090000
 DTEND;TZID=Europe/Rome:20270225T110000
 SUMMARY:Esame: Attivita Integrativa di Cardiologia\, Nefrologia e Pneumolog
