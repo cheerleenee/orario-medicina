@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Metodologia Clinica e Sistematica Medico-chirurgica (
  Trere' Davide)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 08/12/2026 16:0
- 1
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 08/12/2026 19:3
+ 7
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:da945c63bc6a889ae124e7cce93cc80c374c8767@orario-unibo
-DTSTAMP:20261208T150118Z
+DTSTAMP:20261208T183745Z
 DTSTART;TZID=Europe/Rome:20261217T140000
 DTEND;TZID=Europe/Rome:20261217T160000
 SUMMARY:Esame: Metodologia Clinica e Sistematica Medico-chirurgica (orale)
@@ -43,7 +43,7 @@ LOCATION:aula Magna Clinica Medica "Viola"\, piano terra pad. 11\, S. Orsol
 END:VEVENT
 BEGIN:VEVENT
 UID:61c1814d0e69c8af88429fb7a32c489149c9b35e@orario-unibo
-DTSTAMP:20261208T150118Z
+DTSTAMP:20261208T183745Z
 DTSTART;TZID=Europe/Rome:20270120T140000
 DTEND;TZID=Europe/Rome:20270120T160000
 SUMMARY:Esame: Metodologia Clinica e Sistematica Medico-chirurgica (orale)
@@ -57,7 +57,7 @@ LOCATION:aula Magna Clinica Medica "Viola"\, piano terra pad. 11\, S. Orsol
 END:VEVENT
 BEGIN:VEVENT
 UID:63a95475d55f6e86296e2d4d6bf7962801371e54@orario-unibo
-DTSTAMP:20261208T150118Z
+DTSTAMP:20261208T183745Z
 DTSTART;TZID=Europe/Rome:20270217T140000
 DTEND;TZID=Europe/Rome:20270217T160000
 SUMMARY:Esame: Metodologia Clinica e Sistematica Medico-chirurgica (orale)
@@ -71,7 +71,7 @@ LOCATION:aula Magna Clinica Medica "Viola"\, piano terra pad. 11\, S. Orsol
 END:VEVENT
 BEGIN:VEVENT
 UID:ce1d651bbf56f5de561ccc4344fd1bc779354bb7@orario-unibo
-DTSTAMP:20261208T150118Z
+DTSTAMP:20261208T183745Z
 DTSTART;TZID=Europe/Rome:20270331T140000
 DTEND;TZID=Europe/Rome:20270331T160000
 SUMMARY:Esame: Metodologia Clinica e Sistematica Medico-chirurgica (orale)

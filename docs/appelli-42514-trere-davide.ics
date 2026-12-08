@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Metodologia\, Semeiotica e Fisiopatologia Clinica (Tr
  ere' Davide)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 08/12/2026 16:0
- 1
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 08/12/2026 19:3
+ 7
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:6fabe0dedc45d8cfdba5d0da0b75e1046306287c@orario-unibo
-DTSTAMP:20261208T150118Z
+DTSTAMP:20261208T183745Z
 DTSTART;TZID=Europe/Rome:20261209T100000
 DTEND;TZID=Europe/Rome:20261209T120000
 SUMMARY:Esame: Metodologia\, Semeiotica e Fisiopatologia Clinica (orale)
@@ -42,7 +42,7 @@ LOCATION:10-13 AULA ROSSA IGIENE via s. Giacomo 12
 END:VEVENT
 BEGIN:VEVENT
 UID:f92928d431e3e92f5b4e28aecc2bab43fe9f06dc@orario-unibo
-DTSTAMP:20261208T150118Z
+DTSTAMP:20261208T183745Z
 DTSTART;TZID=Europe/Rome:20261209T130000
 DTEND;TZID=Europe/Rome:20261209T150000
 SUMMARY:Esame: Metodologia\, Semeiotica e Fisiopatologia Clinica (orale)
@@ -55,7 +55,7 @@ LOCATION:13-18 aula i Maestri pad 26
 END:VEVENT
 BEGIN:VEVENT
 UID:413796b34331e16926d053480701b15edd495dcb@orario-unibo
-DTSTAMP:20261208T150118Z
+DTSTAMP:20261208T183745Z
 DTSTART;TZID=Europe/Rome:20261211T100000
 DTEND;TZID=Europe/Rome:20261211T120000
 SUMMARY:Esame: Metodologia\, Semeiotica e Fisiopatologia Clinica (orale)
@@ -68,7 +68,7 @@ LOCATION:aula bianca Igiene v s. Giacomo 12
 END:VEVENT
 BEGIN:VEVENT
 UID:aa3a897f8a6aac34c5e2652dac6f3c79a1337390@orario-unibo
-DTSTAMP:20261208T150118Z
+DTSTAMP:20261208T183745Z
 DTSTART;TZID=Europe/Rome:20261211T130000
 DTEND;TZID=Europe/Rome:20261211T150000
 SUMMARY:Esame: Metodologia\, Semeiotica e Fisiopatologia Clinica (orale)
@@ -81,7 +81,7 @@ LOCATION:aula i Maestri pad 26
 END:VEVENT
 BEGIN:VEVENT
 UID:b170fbf1d7c336f1f2b7387da29bc6fadffea552@orario-unibo
-DTSTAMP:20261208T150118Z
+DTSTAMP:20261208T183745Z
 DTSTART;TZID=Europe/Rome:20261215T100000
 DTEND;TZID=Europe/Rome:20261215T120000
 SUMMARY:Esame: Metodologia\, Semeiotica e Fisiopatologia Clinica (orale)
@@ -94,7 +94,7 @@ LOCATION:aula Viola pad 11
 END:VEVENT
 BEGIN:VEVENT
 UID:4c88de42634eac20897dab3cc7540f353d7c4003@orario-unibo
-DTSTAMP:20261208T150118Z
+DTSTAMP:20261208T183745Z
 DTSTART;TZID=Europe/Rome:20261215T130000
 DTEND;TZID=Europe/Rome:20261215T150000
 SUMMARY:Esame: Metodologia\, Semeiotica e Fisiopatologia Clinica (orale)
@@ -107,7 +107,7 @@ LOCATION:aula magna i Maestri pad 26
 END:VEVENT
 BEGIN:VEVENT
 UID:9a14a50f32e53f0719edb2e67f1becac85ac2ee2@orario-unibo
-DTSTAMP:20261208T150118Z
+DTSTAMP:20261208T183745Z
 DTSTART;TZID=Europe/Rome:20261216T100000
 DTEND;TZID=Europe/Rome:20261216T120000
 SUMMARY:Esame: Metodologia\, Semeiotica e Fisiopatologia Clinica (orale)
@@ -120,7 +120,7 @@ LOCATION:open space pad Murri
 END:VEVENT
 BEGIN:VEVENT
 UID:bd6e186765641ce5b73847c5eec9ff7e8c05df1d@orario-unibo
-DTSTAMP:20261208T150118Z
+DTSTAMP:20261208T183745Z
 DTSTART;TZID=Europe/Rome:20261217T140000
 DTEND;TZID=Europe/Rome:20261217T160000
 SUMMARY:Esame: Metodologia\, Semeiotica e Fisiopatologia Clinica (orale)
@@ -134,7 +134,7 @@ LOCATION:aula Magna Clinica Medica "Viola"\, piano terra pad. 11\, S. Orsol
 END:VEVENT
 BEGIN:VEVENT
 UID:d863ed528fd5f94eec1d3f877e4afa8dfc1f4c11@orario-unibo
-DTSTAMP:20261208T150118Z
+DTSTAMP:20261208T183745Z
 DTSTART;TZID=Europe/Rome:20270120T140000
 DTEND;TZID=Europe/Rome:20270120T160000
 SUMMARY:Esame: Metodologia\, Semeiotica e Fisiopatologia Clinica (orale)
@@ -148,7 +148,7 @@ LOCATION:aula Magna Clinica Medica "Viola"\, piano terra pad. 11\, S. Orsol
 END:VEVENT
 BEGIN:VEVENT
 UID:697921438e32be194162bc8eaa00d7739b9e60bc@orario-unibo
-DTSTAMP:20261208T150118Z
+DTSTAMP:20261208T183745Z
 DTSTART;TZID=Europe/Rome:20270217T140000
 DTEND;TZID=Europe/Rome:20270217T160000
 SUMMARY:Esame: Metodologia\, Semeiotica e Fisiopatologia Clinica (orale)
@@ -162,7 +162,7 @@ LOCATION:aula Magna Clinica Medica "Viola"\, piano terra pad. 11\, S. Orsol
 END:VEVENT
 BEGIN:VEVENT
 UID:c593b21a8e3ae7ea9578d0b6ecb211482b0f663b@orario-unibo
-DTSTAMP:20261208T150118Z
+DTSTAMP:20261208T183745Z
 DTSTART;TZID=Europe/Rome:20270331T140000
 DTEND;TZID=Europe/Rome:20270331T160000
 SUMMARY:Esame: Metodologia\, Semeiotica e Fisiopatologia Clinica (orale)
