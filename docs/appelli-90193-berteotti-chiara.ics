@@ -1,0 +1,101 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Fisiologia degli Apparati (Berteotti Chiara)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 09/12/2026 09:0
+ 9
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:200d239610cdcad0c3122f16c28f7622b75085c8@orario-unibo
+DTSTAMP:20261209T080953Z
+DTSTART;TZID=Europe/Rome:20270112T090000
+DTEND;TZID=Europe/Rome:20270112T110000
+SUMMARY:Esame: Fisiologia degli Apparati (orale)
+DESCRIPTION:90193 FISIOLOGIA DEGLI APPARATI (C.I.)\nDocente: Berteotti Chia
+ ra\nTipo prova: Orale\nLista iscrizioni: aperta dal 21 dicembre 2026 al 07
+  gennaio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula A Fisiologia\, Piazza di Porta San Donato\, 2
+END:VEVENT
+BEGIN:VEVENT
+UID:04964b063b8ed6703b5b2a382703120ebfa61b1a@orario-unibo
+DTSTAMP:20261209T080953Z
+DTSTART;TZID=Europe/Rome:20270113T090000
+DTEND;TZID=Europe/Rome:20270113T110000
+SUMMARY:Esame: Fisiologia degli Apparati (orale)
+DESCRIPTION:90193 FISIOLOGIA DEGLI APPARATI (C.I.)\nDocente: Berteotti Chia
+ ra\nTipo prova: Orale\nLista iscrizioni: aperta dal 21 dicembre 2026 al 07
+  gennaio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula A Fisiologia\, Piazza di Porta San Donato\, 2
+END:VEVENT
+BEGIN:VEVENT
+UID:5f19a93d0f81ea17d94b083754399b3fef00f9a7@orario-unibo
+DTSTAMP:20261209T080953Z
+DTSTART;TZID=Europe/Rome:20270216T090000
+DTEND;TZID=Europe/Rome:20270216T110000
+SUMMARY:Esame: Fisiologia degli Apparati (orale)
+DESCRIPTION:90193 FISIOLOGIA DEGLI APPARATI (C.I.)\nDocente: Berteotti Chia
+ ra\nTipo prova: Orale\nLista iscrizioni: aperta dal 25 gennaio 2027 al 11 
+ febbraio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula C Fisiologia\, Piazza di Porta San Donato\, 2
+END:VEVENT
+BEGIN:VEVENT
+UID:3096907da72e64e848df216ecb9e3185c88c96a3@orario-unibo
+DTSTAMP:20261209T080953Z
+DTSTART;TZID=Europe/Rome:20270217T090000
+DTEND;TZID=Europe/Rome:20270217T110000
+SUMMARY:Esame: Fisiologia degli Apparati (orale)
+DESCRIPTION:90193 FISIOLOGIA DEGLI APPARATI (C.I.)\nDocente: Berteotti Chia
+ ra\nTipo prova: Orale\nLista iscrizioni: aperta dal 25 gennaio 2027 al 11 
+ febbraio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula C Fisiologia\, Piazza di Porta San Donato\, 2
+END:VEVENT
+BEGIN:VEVENT
+UID:c8d49d91438f5203ecf03d5dc4a65195f9236bd2@orario-unibo
+DTSTAMP:20261209T080953Z
+DTSTART;TZID=Europe/Rome:20270331T140000
+DTEND;TZID=Europe/Rome:20270331T160000
+SUMMARY:Esame: Fisiologia degli Apparati (orale)
+DESCRIPTION:90193 FISIOLOGIA DEGLI APPARATI (C.I.)\nDocente: Berteotti Chia
+ ra\nTipo prova: Orale\nLista iscrizioni: aperta dal 01 marzo 2027 al 26 ma
+ rzo 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula A Fisiologia\, Piazza di Porta San Donato\, 2
+END:VEVENT
+BEGIN:VEVENT
+UID:925e4151937741af2a3649a392c644c1ea1b56ba@orario-unibo
+DTSTAMP:20261209T080953Z
+DTSTART;TZID=Europe/Rome:20270401T090000
+DTEND;TZID=Europe/Rome:20270401T110000
+SUMMARY:Esame: Fisiologia degli Apparati (orale)
+DESCRIPTION:90193 FISIOLOGIA DEGLI APPARATI (C.I.)\nDocente: Berteotti Chia
+ ra\nTipo prova: Orale\nLista iscrizioni: aperta dal 01 marzo 2027 al 26 ma
+ rzo 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula A Fisiologia\, Piazza di Porta San Donato\, 2
+END:VEVENT
+END:VCALENDAR

@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Malattie Infettive\, Dermatologia e Chirurgia Plastic
  a (Pileri Alessandro)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 08/12/2026 19:3
- 7
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 09/12/2026 09:0
+ 9
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2cb6595e1c0d30465927187f526ccc174c90e753@orario-unibo
-DTSTAMP:20261208T183745Z
+DTSTAMP:20261209T080953Z
 DTSTART;TZID=Europe/Rome:20261217T140000
 DTEND;TZID=Europe/Rome:20261217T160000
 SUMMARY:Esame: Malattie Infettive\, Dermatologia e Chirurgia Plastica (oral
@@ -54,7 +54,7 @@ LOCATION:Aula Magna Dermatologia - Pad. 29 Via Massarenti 1. Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:2842ffef3be9bf3d8ac1bc9f3a5dca59347187bd@orario-unibo
-DTSTAMP:20261208T183745Z
+DTSTAMP:20261209T080953Z
 DTSTART;TZID=Europe/Rome:20270113T090000
 DTEND;TZID=Europe/Rome:20270113T110000
 SUMMARY:Esame: Malattie Infettive\, Dermatologia e Chirurgia Plastica (oral
@@ -77,7 +77,7 @@ LOCATION:Aula Magna Dermatologia - pad. 29 - via Massarenti 1 - primo piano
 END:VEVENT
 BEGIN:VEVENT
 UID:2189d3b0e4adb5db20176b2c01f6a06cc02bc962@orario-unibo
-DTSTAMP:20261208T183745Z
+DTSTAMP:20261209T080953Z
 DTSTART;TZID=Europe/Rome:20270126T090000
 DTEND;TZID=Europe/Rome:20270126T110000
 SUMMARY:Esame: Malattie Infettive\, Dermatologia e Chirurgia Plastica (oral
@@ -100,7 +100,7 @@ LOCATION:aula magna dermatologia - pad. 29 - via Massarenti 1\, primo piano
 END:VEVENT
 BEGIN:VEVENT
 UID:36eaf6c35e0fa93e2c7585cf359fce470cbf9e4f@orario-unibo
-DTSTAMP:20261208T183745Z
+DTSTAMP:20261209T080953Z
 DTSTART;TZID=Europe/Rome:20270216T090000
 DTEND;TZID=Europe/Rome:20270216T110000
 SUMMARY:Esame: Malattie Infettive\, Dermatologia e Chirurgia Plastica (oral
@@ -123,7 +123,7 @@ LOCATION:Aula Magna dermatologia pad. 29 - Via Massarenti 1 - primo piano
 END:VEVENT
 BEGIN:VEVENT
 UID:548a55fe71319c49c34acb089b99f8994b12261e@orario-unibo
-DTSTAMP:20261208T183745Z
+DTSTAMP:20261209T080953Z
 DTSTART;TZID=Europe/Rome:20270331T090000
 DTEND;TZID=Europe/Rome:20270331T110000
 SUMMARY:Esame: Malattie Infettive\, Dermatologia e Chirurgia Plastica (oral

@@ -1,0 +1,101 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Fisiologia dei Sistemi (Berteotti Chiara)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 09/12/2026 09:0
+ 9
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a63486bcffd38bc2f009659d6978c207969c6685@orario-unibo
+DTSTAMP:20261209T080953Z
+DTSTART;TZID=Europe/Rome:20270112T090000
+DTEND;TZID=Europe/Rome:20270112T110000
+SUMMARY:Esame: Fisiologia dei Sistemi (orale)
+DESCRIPTION:90184 FISIOLOGIA DEI SISTEMI\nDocente: Berteotti Chiara\nTipo p
+ rova: Orale\nLista iscrizioni: aperta dal 21 dicembre 2026 al 07 gennaio 2
+ 027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula A Fisiologia\, Piazza di Porta San Donato\, 2
+END:VEVENT
+BEGIN:VEVENT
+UID:fde6831b4221a003ca23eb7b90e7b6abcb85ee01@orario-unibo
+DTSTAMP:20261209T080953Z
+DTSTART;TZID=Europe/Rome:20270113T090000
+DTEND;TZID=Europe/Rome:20270113T110000
+SUMMARY:Esame: Fisiologia dei Sistemi (orale)
+DESCRIPTION:90184 FISIOLOGIA DEI SISTEMI\nDocente: Berteotti Chiara\nTipo p
+ rova: Orale\nLista iscrizioni: aperta dal 21 dicembre 2026 al 07 gennaio 2
+ 027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula A Fisiologia\, Piazza di Porta San Donato\, 2
+END:VEVENT
+BEGIN:VEVENT
+UID:b1af8b4740de6ab61494a45d7eb5d337915a0478@orario-unibo
+DTSTAMP:20261209T080953Z
+DTSTART;TZID=Europe/Rome:20270216T090000
+DTEND;TZID=Europe/Rome:20270216T110000
+SUMMARY:Esame: Fisiologia dei Sistemi (orale)
+DESCRIPTION:90184 FISIOLOGIA DEI SISTEMI\nDocente: Berteotti Chiara\nTipo p
+ rova: Orale\nLista iscrizioni: aperta dal 25 gennaio 2027 al 11 febbraio 2
+ 027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula C Fisiologia\, Piazza di Porta San Donato\, 2
+END:VEVENT
+BEGIN:VEVENT
+UID:733b56aeecbe65f8bec456533138906acce2a51c@orario-unibo
+DTSTAMP:20261209T080953Z
+DTSTART;TZID=Europe/Rome:20270217T090000
+DTEND;TZID=Europe/Rome:20270217T110000
+SUMMARY:Esame: Fisiologia dei Sistemi (orale)
+DESCRIPTION:90184 FISIOLOGIA DEI SISTEMI\nDocente: Berteotti Chiara\nTipo p
+ rova: Orale\nLista iscrizioni: aperta dal 25 gennaio 2027 al 11 febbraio 2
+ 027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula C Fisiologia\, Piazza di Porta San Donato\, 2
+END:VEVENT
+BEGIN:VEVENT
+UID:efba335e16f65c2fb8d049319c9f22836c0a5d81@orario-unibo
+DTSTAMP:20261209T080953Z
+DTSTART;TZID=Europe/Rome:20270331T140000
+DTEND;TZID=Europe/Rome:20270331T160000
+SUMMARY:Esame: Fisiologia dei Sistemi (orale)
+DESCRIPTION:90184 FISIOLOGIA DEI SISTEMI\nDocente: Berteotti Chiara\nTipo p
+ rova: Orale\nLista iscrizioni: aperta dal 01 marzo 2027 al 26 marzo 2027\n
+ Iscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula A Fisiologia\, Piazza di Porta San Donato\, 2
+END:VEVENT
+BEGIN:VEVENT
+UID:14e7437d64df7f6d86266c389a06b4e905af86b9@orario-unibo
+DTSTAMP:20261209T080953Z
+DTSTART;TZID=Europe/Rome:20270401T090000
+DTEND;TZID=Europe/Rome:20270401T110000
+SUMMARY:Esame: Fisiologia dei Sistemi (orale)
+DESCRIPTION:90184 FISIOLOGIA DEI SISTEMI\nDocente: Berteotti Chiara\nTipo p
+ rova: Orale\nLista iscrizioni: aperta dal 01 marzo 2027 al 26 marzo 2027\n
+ Iscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula A Fisiologia\, Piazza di Porta San Donato\, 2
+END:VEVENT
+END:VCALENDAR
