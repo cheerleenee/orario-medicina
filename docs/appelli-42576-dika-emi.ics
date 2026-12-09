@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Malattie Infettive\, Dermatologia e Malattie Veneree 
  (Dika Emi)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 09/12/2026 12:3
- 8
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 09/12/2026 19:3
+ 7
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2bfff16530aaf50c41f606192e90f96d9d095388@orario-unibo
-DTSTAMP:20261209T113813Z
+DTSTAMP:20261209T183746Z
 DTSTART;TZID=Europe/Rome:20261217T140000
 DTEND;TZID=Europe/Rome:20261217T160000
 SUMMARY:Esame: Malattie Infettive\, Dermatologia e Malattie Veneree (orale)
@@ -48,7 +48,7 @@ LOCATION:Aula Magna Dermatologia - Pad. 29 Via Massarenti 1. Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:21ea8e8b45a6f923f84bd9a6edaaff612a6ed13f@orario-unibo
-DTSTAMP:20261209T113813Z
+DTSTAMP:20261209T183746Z
 DTSTART;TZID=Europe/Rome:20270113T090000
 DTEND;TZID=Europe/Rome:20270113T110000
 SUMMARY:Esame: Malattie Infettive\, Dermatologia e Malattie Veneree (orale)
@@ -71,7 +71,7 @@ LOCATION:Aula Magna dermatologia - pad. 29 - via Massarenti\, 1 - piano pri
 END:VEVENT
 BEGIN:VEVENT
 UID:0c25bed9e06a4882ba16558e7fdd7ad7c29c52f9@orario-unibo
-DTSTAMP:20261209T113813Z
+DTSTAMP:20261209T183746Z
 DTSTART;TZID=Europe/Rome:20270126T090000
 DTEND;TZID=Europe/Rome:20270126T110000
 SUMMARY:Esame: Malattie Infettive\, Dermatologia e Malattie Veneree (orale)
@@ -93,7 +93,7 @@ LOCATION:Aula magna dermatologia pad. 29 - via Massarenti\, 1 piano primo
 END:VEVENT
 BEGIN:VEVENT
 UID:bd2f909c29f68e3eeb949d69ca2fabb663e75c0b@orario-unibo
-DTSTAMP:20261209T113813Z
+DTSTAMP:20261209T183746Z
 DTSTART;TZID=Europe/Rome:20270216T090000
 DTEND;TZID=Europe/Rome:20270216T110000
 SUMMARY:Esame: Malattie Infettive\, Dermatologia e Malattie Veneree (orale)
@@ -115,7 +115,7 @@ LOCATION:Aula magna dermatologia pad. 29 - via Massarenti\, 1 piano primo
 END:VEVENT
 BEGIN:VEVENT
 UID:51baa73c235831ab36699e3779c72e63f3ec86e1@orario-unibo
-DTSTAMP:20261209T113813Z
+DTSTAMP:20261209T183746Z
 DTSTART;TZID=Europe/Rome:20270331T090000
 DTEND;TZID=Europe/Rome:20270331T110000
 SUMMARY:Esame: Malattie Infettive\, Dermatologia e Malattie Veneree (orale)
