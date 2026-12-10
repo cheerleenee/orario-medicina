@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Cardiologia\, Nefrologia e Pneumologia (Galie' Nazzar
  eno)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 09/12/2026 19:3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 10/12/2026 01:1
  7
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:221a2da84170aa812824b8a286a2b1fa691d65bd@orario-unibo
-DTSTAMP:20261209T183746Z
+DTSTAMP:20261210T001747Z
 DTSTART;TZID=Europe/Rome:20261218T090000
 DTEND;TZID=Europe/Rome:20261218T110000
 SUMMARY:Esame: Cardiologia\, Nefrologia e Pneumologia (orale)
@@ -42,7 +42,7 @@ LOCATION:Padiglione 15\, piano terra\, aula universitaria
 END:VEVENT
 BEGIN:VEVENT
 UID:257898fc07ce0662720963fbf07eef05f8436df4@orario-unibo
-DTSTAMP:20261209T183746Z
+DTSTAMP:20261210T001747Z
 DTSTART;TZID=Europe/Rome:20270127T090000
 DTEND;TZID=Europe/Rome:20270127T110000
 SUMMARY:Esame: Cardiologia\, Nefrologia e Pneumologia (orale)
@@ -55,7 +55,7 @@ LOCATION:TBD
 END:VEVENT
 BEGIN:VEVENT
 UID:fd258a5d7afc38ae81ff187f47a22ce4654e80ab@orario-unibo
-DTSTAMP:20261209T183746Z
+DTSTAMP:20261210T001747Z
 DTSTART;TZID=Europe/Rome:20270225T090000
 DTEND;TZID=Europe/Rome:20270225T110000
 SUMMARY:Esame: Cardiologia\, Nefrologia e Pneumologia (orale)

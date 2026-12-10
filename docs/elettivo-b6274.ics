@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Elettivo: Graphic-based Medicine: Formazione\, Narrazione e Co
  municazione Medica a Fumetti
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 09/12/2026 19:3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 10/12/2026 01:1
  7
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -28,8 +28,20 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:9cd6f7a5d22ddb8e21e95eb14f39af366127fe33@orario-unibo
+DTSTAMP:20261210T001747Z
+DTSTART;TZID=Europe/Rome:20270223T130000
+DTEND;TZID=Europe/Rome:20270223T180000
+SUMMARY:Storie di Malattia: il Ruolo dei Fumetti
+DESCRIPTION:🔄 Lezione aggiunta (rilevato il 10/12)\nGraphic-Based Medici
+ ne: Formazione\, Narrazione e Comunicazione medica a fumetti C.I. / Storie
+  di malattia: il ruolo dei fumetti\nDocente: Veronica Moretti\nCFU: 1
+LOCATION:AULA C (ANATOMIA)\, Edificio in Bo - via Irnerio 48\, Via Irnerio\
+ , 48 - Bologna
+END:VEVENT
+BEGIN:VEVENT
 UID:fc0c25b74ff9854bda6b3889f007861d66c0d9a4@orario-unibo
-DTSTAMP:20261209T183746Z
+DTSTAMP:20261210T001747Z
 DTSTART;TZID=Europe/Rome:20270224T090000
 DTEND;TZID=Europe/Rome:20270224T130000
 SUMMARY:Formazione Medica e Didattica Innovativa con I Fumetti
@@ -41,7 +53,7 @@ LOCATION:AULA C (ANATOMIA)\, Edificio in Bo - via Irnerio 48\, Via Irnerio\
 END:VEVENT
 BEGIN:VEVENT
 UID:46ce7d4bb5b7076f07c8e450f75021e408b303d3@orario-unibo
-DTSTAMP:20261209T183746Z
+DTSTAMP:20261210T001747Z
 DTSTART;TZID=Europe/Rome:20270224T140000
 DTEND;TZID=Europe/Rome:20270224T180000
 SUMMARY:Scienza\, Ricerca e Comunicazione a Fumetti
@@ -53,7 +65,7 @@ LOCATION:AULA C (ANATOMIA)\, Edificio in Bo - via Irnerio 48\, Via Irnerio\
 END:VEVENT
 BEGIN:VEVENT
 UID:f0d24d79c7765ff480f2a54261b3626e71f1f84f@orario-unibo
-DTSTAMP:20261209T183746Z
+DTSTAMP:20261210T001747Z
 DTSTART;TZID=Europe/Rome:20270225T090000
 DTEND;TZID=Europe/Rome:20270225T140000
 SUMMARY:Formazione Medica e Didattica Innovativa con I Fumetti
@@ -65,7 +77,7 @@ LOCATION:AULA C (ANATOMIA)\, Edificio in Bo - via Irnerio 48\, Via Irnerio\
 END:VEVENT
 BEGIN:VEVENT
 UID:fd5b591c44cce9ba722c33fd9dd2d042456309b0@orario-unibo
-DTSTAMP:20261209T183746Z
+DTSTAMP:20261210T001747Z
 DTSTART;TZID=Europe/Rome:20270225T150000
 DTEND;TZID=Europe/Rome:20270225T180000
 SUMMARY:Scienza\, Ricerca e Comunicazione a Fumetti
@@ -77,7 +89,7 @@ LOCATION:AULA C (ANATOMIA)\, Edificio in Bo - via Irnerio 48\, Via Irnerio\
 END:VEVENT
 BEGIN:VEVENT
 UID:b07a465ace55de7a6c0a3529df43a0afcc2c8e3b@orario-unibo
-DTSTAMP:20261209T183746Z
+DTSTAMP:20261210T001747Z
 DTSTART;TZID=Europe/Rome:20270226T150000
 DTEND;TZID=Europe/Rome:20270226T180000
 SUMMARY:Scienza\, Ricerca e Comunicazione a Fumetti
@@ -88,8 +100,21 @@ LOCATION:AULA C (ANATOMIA)\, Edificio in Bo - via Irnerio 48\, Via Irnerio\
  , 48 - Bologna
 END:VEVENT
 BEGIN:VEVENT
+UID:07742f9eedeed6302de585123f574ee9e2b0399c@orario-unibo
+DTSTAMP:20261210T001747Z
+DTSTART;TZID=Europe/Rome:20270301T090000
+DTEND;TZID=Europe/Rome:20270301T130000
+SUMMARY:Storie di Malattia: il Ruolo dei Fumetti
+DESCRIPTION:🔄 Spostata (rilevato il 10/12): prima era 17/03 alle 18:00\n
+ Graphic-Based Medicine: Formazione\, Narrazione e Comunicazione medica a f
+ umetti C.I. / Storie di malattia: il ruolo dei fumetti\nDocente: Veronica 
+ Moretti\nCFU: 1
+LOCATION:AULA C (ANATOMIA)\, Edificio in Bo - via Irnerio 48\, Via Irnerio\
+ , 48 - Bologna
+END:VEVENT
+BEGIN:VEVENT
 UID:050475aafcf25cb6ea90eef7bc2e0013f54a64da@orario-unibo
-DTSTAMP:20261209T183746Z
+DTSTAMP:20261210T001747Z
 DTSTART;TZID=Europe/Rome:20270301T130000
 DTEND;TZID=Europe/Rome:20270301T180000
 SUMMARY:Formazione Medica e Didattica Innovativa con I Fumetti
@@ -101,7 +126,7 @@ LOCATION:AULA C (ANATOMIA)\, Edificio in Bo - via Irnerio 48\, Via Irnerio\
 END:VEVENT
 BEGIN:VEVENT
 UID:c9814abcfb65e1241dcb618fa4d28278978afbdd@orario-unibo
-DTSTAMP:20261209T183746Z
+DTSTAMP:20261210T001747Z
 DTSTART;TZID=Europe/Rome:20270302T140000
 DTEND;TZID=Europe/Rome:20270302T180000
 SUMMARY:Scienza\, Ricerca e Comunicazione a Fumetti
@@ -112,8 +137,21 @@ LOCATION:AULA C (ANATOMIA)\, Edificio in Bo - via Irnerio 48\, Via Irnerio\
  , 48 - Bologna
 END:VEVENT
 BEGIN:VEVENT
+UID:b87994f8f87005bda8d563c48e8feca00e334eb0@orario-unibo
+DTSTAMP:20261210T001747Z
+DTSTART;TZID=Europe/Rome:20270303T090000
+DTEND;TZID=Europe/Rome:20270303T130000
+SUMMARY:Storie di Malattia: il Ruolo dei Fumetti
+DESCRIPTION:🔄 Spostata (rilevato il 10/12): prima era 16/03 alle 18:00\n
+ Graphic-Based Medicine: Formazione\, Narrazione e Comunicazione medica a f
+ umetti C.I. / Storie di malattia: il ruolo dei fumetti\nDocente: Veronica 
+ Moretti\nCFU: 1
+LOCATION:AULA C (ANATOMIA)\, Edificio in Bo - via Irnerio 48\, Via Irnerio\
+ , 48 - Bologna
+END:VEVENT
+BEGIN:VEVENT
 UID:0755bf40e61c978674b2fb426526d75670838211@orario-unibo
-DTSTAMP:20261209T183746Z
+DTSTAMP:20261210T001747Z
 DTSTART;TZID=Europe/Rome:20270303T140000
 DTEND;TZID=Europe/Rome:20270303T180000
 SUMMARY:Formazione Medica e Didattica Innovativa con I Fumetti
@@ -125,7 +163,7 @@ LOCATION:AULA C (ANATOMIA)\, Edificio in Bo - via Irnerio 48\, Via Irnerio\
 END:VEVENT
 BEGIN:VEVENT
 UID:3072c0a8a98cd41a554ef2ec622dfa5c960c85e9@orario-unibo
-DTSTAMP:20261209T183746Z
+DTSTAMP:20261210T001747Z
 DTSTART;TZID=Europe/Rome:20270304T140000
 DTEND;TZID=Europe/Rome:20270304T180000
 SUMMARY:Scienza\, Ricerca e Comunicazione a Fumetti
@@ -136,110 +174,15 @@ LOCATION:AULA C (ANATOMIA)\, Edificio in Bo - via Irnerio 48\, Via Irnerio\
  , 48 - Bologna
 END:VEVENT
 BEGIN:VEVENT
-UID:02294e9f17073f022846d782ad0b82a946579c87@orario-unibo
-DTSTAMP:20261209T183746Z
-DTSTART;TZID=Europe/Rome:20270315T180000
-DTEND;TZID=Europe/Rome:20270315T200000
+UID:a4186ad338e413b584911664d54970d00cdeace7@orario-unibo
+DTSTAMP:20261210T001747Z
+DTSTART;TZID=Europe/Rome:20270305T090000
+DTEND;TZID=Europe/Rome:20270305T140000
 SUMMARY:Storie di Malattia: il Ruolo dei Fumetti
-DESCRIPTION:Graphic-Based Medicine: Formazione\, Narrazione e Comunicazione
-  medica a fumetti C.I. / Storie di malattia: il ruolo dei fumetti\nDocente
- : Veronica Moretti\nCFU: 1
-LOCATION:AULA C (ANATOMIA)\, Edificio in Bo - via Irnerio 48\, Via Irnerio\
- , 48 - Bologna
-END:VEVENT
-BEGIN:VEVENT
-UID:2fe1eeebb809bdc188d740e1dbc2a7b085988562@orario-unibo
-DTSTAMP:20261209T183746Z
-DTSTART;TZID=Europe/Rome:20270316T180000
-DTEND;TZID=Europe/Rome:20270316T200000
-SUMMARY:Storie di Malattia: il Ruolo dei Fumetti
-DESCRIPTION:Graphic-Based Medicine: Formazione\, Narrazione e Comunicazione
-  medica a fumetti C.I. / Storie di malattia: il ruolo dei fumetti\nDocente
- : Veronica Moretti\nCFU: 1
-LOCATION:AULA C (ANATOMIA)\, Edificio in Bo - via Irnerio 48\, Via Irnerio\
- , 48 - Bologna
-END:VEVENT
-BEGIN:VEVENT
-UID:adab792d66b04cbb363ed2a375ef4f04b6e89d28@orario-unibo
-DTSTAMP:20261209T183746Z
-DTSTART;TZID=Europe/Rome:20270317T180000
-DTEND;TZID=Europe/Rome:20270317T200000
-SUMMARY:Storie di Malattia: il Ruolo dei Fumetti
-DESCRIPTION:Graphic-Based Medicine: Formazione\, Narrazione e Comunicazione
-  medica a fumetti C.I. / Storie di malattia: il ruolo dei fumetti\nDocente
- : Veronica Moretti\nCFU: 1
-LOCATION:AULA C (ANATOMIA)\, Edificio in Bo - via Irnerio 48\, Via Irnerio\
- , 48 - Bologna
-END:VEVENT
-BEGIN:VEVENT
-UID:4e54c543a0c99135745cebb275b4650c6be23642@orario-unibo
-DTSTAMP:20261209T183746Z
-DTSTART;TZID=Europe/Rome:20270318T180000
-DTEND;TZID=Europe/Rome:20270318T200000
-SUMMARY:Storie di Malattia: il Ruolo dei Fumetti
-DESCRIPTION:Graphic-Based Medicine: Formazione\, Narrazione e Comunicazione
-  medica a fumetti C.I. / Storie di malattia: il ruolo dei fumetti\nDocente
- : Veronica Moretti\nCFU: 1
-LOCATION:AULA C (ANATOMIA)\, Edificio in Bo - via Irnerio 48\, Via Irnerio\
- , 48 - Bologna
-END:VEVENT
-BEGIN:VEVENT
-UID:8ab8be34ea607d25772e431b30c1ff875d5b8383@orario-unibo
-DTSTAMP:20261209T183746Z
-DTSTART;TZID=Europe/Rome:20270319T180000
-DTEND;TZID=Europe/Rome:20270319T200000
-SUMMARY:Storie di Malattia: il Ruolo dei Fumetti
-DESCRIPTION:Graphic-Based Medicine: Formazione\, Narrazione e Comunicazione
-  medica a fumetti C.I. / Storie di malattia: il ruolo dei fumetti\nDocente
- : Veronica Moretti\nCFU: 1
-LOCATION:AULA C (ANATOMIA)\, Edificio in Bo - via Irnerio 48\, Via Irnerio\
- , 48 - Bologna
-END:VEVENT
-BEGIN:VEVENT
-UID:0ba54019d06020900c7b58f21bcc17bfaaf033c4@orario-unibo
-DTSTAMP:20261209T183746Z
-DTSTART;TZID=Europe/Rome:20270322T180000
-DTEND;TZID=Europe/Rome:20270322T200000
-SUMMARY:Storie di Malattia: il Ruolo dei Fumetti
-DESCRIPTION:Graphic-Based Medicine: Formazione\, Narrazione e Comunicazione
-  medica a fumetti C.I. / Storie di malattia: il ruolo dei fumetti\nDocente
- : Veronica Moretti\nCFU: 1
-LOCATION:AULA C (ANATOMIA)\, Edificio in Bo - via Irnerio 48\, Via Irnerio\
- , 48 - Bologna
-END:VEVENT
-BEGIN:VEVENT
-UID:783322fd941f2693c221c4d9a4a2f8e6265d1ad3@orario-unibo
-DTSTAMP:20261209T183746Z
-DTSTART;TZID=Europe/Rome:20270323T180000
-DTEND;TZID=Europe/Rome:20270323T200000
-SUMMARY:Storie di Malattia: il Ruolo dei Fumetti
-DESCRIPTION:Graphic-Based Medicine: Formazione\, Narrazione e Comunicazione
-  medica a fumetti C.I. / Storie di malattia: il ruolo dei fumetti\nDocente
- : Veronica Moretti\nCFU: 1
-LOCATION:AULA C (ANATOMIA)\, Edificio in Bo - via Irnerio 48\, Via Irnerio\
- , 48 - Bologna
-END:VEVENT
-BEGIN:VEVENT
-UID:cd25663dd2862345370991aa5ea312c3666f1cea@orario-unibo
-DTSTAMP:20261209T183746Z
-DTSTART;TZID=Europe/Rome:20270324T180000
-DTEND;TZID=Europe/Rome:20270324T200000
-SUMMARY:Storie di Malattia: il Ruolo dei Fumetti
-DESCRIPTION:Graphic-Based Medicine: Formazione\, Narrazione e Comunicazione
-  medica a fumetti C.I. / Storie di malattia: il ruolo dei fumetti\nDocente
- : Veronica Moretti\nCFU: 1
-LOCATION:AULA C (ANATOMIA)\, Edificio in Bo - via Irnerio 48\, Via Irnerio\
- , 48 - Bologna
-END:VEVENT
-BEGIN:VEVENT
-UID:178a43e68418092f57faf524081cf1ee9201aa39@orario-unibo
-DTSTAMP:20261209T183746Z
-DTSTART;TZID=Europe/Rome:20270325T180000
-DTEND;TZID=Europe/Rome:20270325T200000
-SUMMARY:Storie di Malattia: il Ruolo dei Fumetti
-DESCRIPTION:Graphic-Based Medicine: Formazione\, Narrazione e Comunicazione
-  medica a fumetti C.I. / Storie di malattia: il ruolo dei fumetti\nDocente
- : Veronica Moretti\nCFU: 1
+DESCRIPTION:🔄 Spostata (rilevato il 10/12): prima era 15/03 alle 18:00\n
+ Graphic-Based Medicine: Formazione\, Narrazione e Comunicazione medica a f
+ umetti C.I. / Storie di malattia: il ruolo dei fumetti\nDocente: Veronica 
+ Moretti\nCFU: 1
 LOCATION:AULA C (ANATOMIA)\, Edificio in Bo - via Irnerio 48\, Via Irnerio\
  , 48 - Bologna
 END:VEVENT
