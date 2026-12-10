@@ -90,7 +90,8 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 .fc .fc-list-event.scadenza td{background:#fff1dc}.fc .fc-list-event.scadenza .fc-list-event-dot{border-color:var(--sca)}
 .fc .fc-list-event.elettivo td{background:#e8f5e9}.fc .fc-list-event.elettivo .fc-list-event-dot{border-color:var(--ele)}
 .fc .fc-list-event:hover td{filter:brightness(.97)}
-.fc .fc-timegrid-event:has(.ev-tit) .fc-event-main{padding:.25em .4em}.fc .ev-doc{font-weight:normal;opacity:.85}.fc .ev-doc2{font-size:.9em;margin-top:.1em}.fc .ev-ora{font-size:.8em;opacity:.9}.fc .ev-tit{font-size:1.15em;font-weight:600;line-height:1.25}.fc .ev-aula{font-size:.82em;font-style:italic;opacity:.92;margin-top:.1em}
+.fc .fc-timegrid-event:has(.ev-tit) .fc-event-main{padding:.25em .4em}.fc .ev-doc{font-weight:normal;opacity:.85}.fc .ev-doc2{font-size:.9em;margin-top:.1em}.fc .ev-ora{font-size:.8em;opacity:.9}.fc .ev-tit{font-size:1.15em;font-weight:600;line-height:1.2}.fc .ev-aula{font-size:.82em;font-style:italic;opacity:.9;margin-top:.1em}
+.fc .fc-timeGridDay-view .ev-tit{font-size:1.25em;line-height:1.25}.fc .fc-timeGridWeek-view .ev-doc2{font-size:.9em}
 /* giornata in corso nell'elenco: intestazione e righe leggermente evidenziate, senza coprire i colori per tipo */
 .fc .fc-list-day.fc-day-today > th,.fc .fc-list-day.fc-day-today .fc-list-day-cushion{background:#fff3c4}
 .fc .fc-list-day.fc-day-today .fc-list-day-text::after{content:var(--oggi, " · oggi");font-weight:normal}
@@ -204,9 +205,9 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 @media (min-width:760px){.stato>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2em .9em}}
 </style></head><body>
 <h2>Orario lezioni – Medicina e Chirurgia (UniBo)</h2>
-<div id="stato" class="stato" role="status" data-agg="2026-12-10T12:30+01:00" data-prossimo="2026-12-10T19:30+01:00" data-errori="0">
+<div id="stato" class="stato" role="status" data-agg="2026-12-10T14:56+01:00" data-prossimo="2026-12-10T19:30+01:00" data-errori="0">
   <span class="icona" id="stato-icona" aria-hidden="true">✅</span>
-  <div><div>Orario aggiornato il <span class="quando">10/12/2026 alle 12:30</span></div>
+  <div><div>Orario aggiornato il <span class="quando">10/12/2026 alle 14:56</span></div>
   <div class="dettagli" id="stato-prossimo"></div></div>
 </div>
 <div class="barra">
@@ -486,7 +487,7 @@ Compare poi anche nell'app sul telefono (Google aggiorna questi calendari ogni q
 <div id="errori"></div>
 <p><small>Le aperture delle iscrizioni ai tirocini (con promemoria il giorno prima e 15 minuti prima) sono nei calendari dell'anno corrispondente. Le attività elettive ("a scelta dello studente" nel piano didattico della coorte che frequenta ciascun anno) sono in una sezione a parte. Le scadenze (tasse, ISEE…) valgono dal 2° anno in poi: controlla sempre su Studenti Online. Gli appelli sono abbinati ad anno e canale in base al nome dell'insegnamento e al docente; l'orario di fine è indicativo e l'iscrizione si fa su AlmaEsami. I frazionamenti di un insegnamento riportano "(fraz. X)" nel titolo, i laboratori "(gruppo X)"; le lezioni comuni a entrambi i canali compaiono in tutti e due.
 In caso di dubbio fa fede l'<a href="https://corsi.unibo.it/magistralecu/MedicinaChirurgia/orario-lezioni">orario ufficiale</a>.
-Ultimo aggiornamento: 10/12/2026 alle 12:30. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
+Ultimo aggiornamento: 10/12/2026 alle 14:56. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
 <p><small>Se devi recuperare un tirocinio di un altro anno, sceglilo in 🩺 Tirocini → 🔁 Tirocini da recuperare: la sua apertura delle iscrizioni compare nel calendario, nei promemoria e nelle scadenze. Gli appelli degli esami da recuperare sono in 📝 Debiti d'esame.</small></p>
 
 <script>
@@ -686,11 +687,9 @@ const cal = new FullCalendar.Calendar(document.getElementById('cal'), {
     if (p.scadenza) return true;
     const doc = nomeDocente(p.docente);
     const sd = doc ? `<span class="ev-doc"> · ${esc(doc)}</span>` : '';
-    if (t === 'timeGridDay')   // vista giorno: c'è spazio, la materia in grande, docente e aula sotto più piccoli
+    if (t.startsWith('timeGrid'))   // settimana e giorno: materia in evidenza, docente e aula sotto più piccoli
       return { html: `<div class="ev-ora">${esc(info.timeText)}</div><div class="ev-tit">${esc(info.event.title)}</div>` +
         (doc ? `<div class="ev-doc2">👤 ${esc(doc)}</div>` : '') + (p.aula ? `<div class="ev-aula">${esc(p.aula)}</div>` : '') };
-    if (t.startsWith('timeGrid'))
-      return { html: `<b>${esc(info.timeText)}</b> ${esc(info.event.title)}${sd}<br><i>${esc(p.aula)}</i>` };
     if (t.startsWith('list'))
       return { html: `<b>${esc(info.event.title)}</b>${sd}<br><small>${esc(p.aula)}</small>` };
     if (!info.event.allDay && info.event.display !== 'background' && doc)   // vista mese: come quella predefinita, con il docente
