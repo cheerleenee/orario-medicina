@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Emergenze e Linee Guida Cardiologiche nell'Adulto e n
  ell'Età Evolutiva (Manfrini Olivia)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 10/12/2026 01:3
- 9
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 10/12/2026 11:0
+ 3
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:988ba67f7e050d294da8e204bbfc8a54ff9cebb6@orario-unibo
-DTSTAMP:20261210T003953Z
+DTSTAMP:20261210T100357Z
 DTSTART;TZID=Europe/Rome:20270118T090000
 DTEND;TZID=Europe/Rome:20270118T110000
 SUMMARY:Esame: Emergenze e Linee Guida Cardiologiche nell'Adulto e nell'Et
