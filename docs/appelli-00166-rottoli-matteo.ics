@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Clinica Chirurgica (Rottoli Matteo)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 10/12/2026 14:5
- 6
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 10/12/2026 19:3
+ 7
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:81f0f5395c547797fc368b5a0e680c2de06be2a8@orario-unibo
-DTSTAMP:20261210T135621Z
+DTSTAMP:20261210T183747Z
 DTSTART;TZID=Europe/Rome:20261218T090000
 DTEND;TZID=Europe/Rome:20261218T110000
 SUMMARY:Esame: Clinica Chirurgica (orale)
@@ -39,20 +39,20 @@ CATEGORIES:Esame
 LOCATION:aula didattica\, padiglione 5\, 2 piano
 END:VEVENT
 BEGIN:VEVENT
-UID:edef354fb460e823ed3f2d8df2aa45e99dc96c7f@orario-unibo
-DTSTAMP:20261210T135621Z
-DTSTART;TZID=Europe/Rome:20270115T090000
-DTEND;TZID=Europe/Rome:20270115T110000
+UID:38ed490d928c5b387f8c671d1099c7a64b3e890f@orario-unibo
+DTSTAMP:20261210T183747Z
+DTSTART;TZID=Europe/Rome:20270122T090000
+DTEND;TZID=Europe/Rome:20270122T110000
 SUMMARY:Esame: Clinica Chirurgica (orale)
 DESCRIPTION:00166 CLINICA CHIRURGICA\nDocente: Rottoli Matteo\nTipo prova: 
- Orale\nLista iscrizioni: aperta dal 31 dicembre 2026 al 13 gennaio 2027\nI
- scrizione su AlmaEsami. Orario di fine indicativo.
+ Orale\nLista iscrizioni: aperta dal 07 gennaio 2027 al 20 gennaio 2027\nIs
+ crizione su AlmaEsami. Orario di fine indicativo.
 CATEGORIES:Esame
 LOCATION:Aula didattica\, padiglione 5\, 2 piano
 END:VEVENT
 BEGIN:VEVENT
 UID:767c7ee2a618817c340c679985f2a0bd22dcab87@orario-unibo
-DTSTAMP:20261210T135621Z
+DTSTAMP:20261210T183747Z
 DTSTART;TZID=Europe/Rome:20270219T090000
 DTEND;TZID=Europe/Rome:20270219T110000
 SUMMARY:Esame: Clinica Chirurgica (orale)
