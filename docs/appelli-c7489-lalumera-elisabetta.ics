@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Storia e Filosofia della Medicina e della Ricerca Cli
  nica (Lalumera Elisabetta)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 10/12/2026 20:2
- 2
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 10/12/2026 20:5
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:23ccd8cb0231c55159679f9781f4269df52b77bf@orario-unibo
-DTSTAMP:20261210T192229Z
+DTSTAMP:20261210T195530Z
 DTSTART;TZID=Europe/Rome:20270122T100000
 DTEND;TZID=Europe/Rome:20270122T120000
 SUMMARY:Esame: Storia e Filosofia della Medicina e della Ricerca Clinica (s
@@ -43,7 +43,7 @@ LOCATION:aula bianca igiene via san giacomo
 END:VEVENT
 BEGIN:VEVENT
 UID:ecc7185888f370fb79724024ba3cc4067d7b0200@orario-unibo
-DTSTAMP:20261210T192229Z
+DTSTAMP:20261210T195530Z
 DTSTART;TZID=Europe/Rome:20270219T100000
 DTEND;TZID=Europe/Rome:20270219T120000
 SUMMARY:Esame: Storia e Filosofia della Medicina e della Ricerca Clinica (s

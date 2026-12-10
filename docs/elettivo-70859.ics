@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Elettivo: Terapia Farmacologica in Geriatria
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 10/12/2026 20:2
- 2
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 10/12/2026 20:5
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
