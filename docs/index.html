@@ -78,7 +78,7 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 .fc .fc-list-event.scadenza td{background:#fff1dc}.fc .fc-list-event.scadenza .fc-list-event-dot{border-color:var(--sca)}
 .fc .fc-list-event.elettivo td{background:#e8f5e9}.fc .fc-list-event.elettivo .fc-list-event-dot{border-color:var(--ele)}
 .fc .fc-list-event:hover td{filter:brightness(.97)}
-.fc .fc-timegrid-event:has(.ev-tit) .fc-event-main{padding:.25em .4em}.fc .ev-ora{font-size:.8em;opacity:.9}.fc .ev-tit{font-size:1.15em;font-weight:600;line-height:1.25}.fc .ev-aula{font-size:.82em;font-style:italic;opacity:.92;margin-top:.1em}
+.fc .fc-timegrid-event:has(.ev-tit) .fc-event-main{padding:.25em .4em}.fc .ev-doc{font-weight:normal;opacity:.85}.fc .ev-doc2{font-size:.9em;margin-top:.1em}.fc .ev-ora{font-size:.8em;opacity:.9}.fc .ev-tit{font-size:1.15em;font-weight:600;line-height:1.25}.fc .ev-aula{font-size:.82em;font-style:italic;opacity:.92;margin-top:.1em}
 /* giornata in corso nell'elenco: intestazione e righe leggermente evidenziate, senza coprire i colori per tipo */
 .fc .fc-list-day.fc-day-today > th,.fc .fc-list-day.fc-day-today .fc-list-day-cushion{background:#fff3c4}
 .fc .fc-list-day.fc-day-today .fc-list-day-text::after{content:var(--oggi, " · oggi");font-weight:normal}
@@ -192,9 +192,9 @@ summary{cursor:pointer;font-weight:600;font-size:1.1em}
 @media (min-width:760px){.stato>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2em .9em}}
 </style></head><body>
 <h2>Orario lezioni – Medicina e Chirurgia (UniBo)</h2>
-<div id="stato" class="stato" role="status" data-agg="2026-12-10T01:26+01:00" data-prossimo="2026-12-10T12:30+01:00" data-errori="0">
+<div id="stato" class="stato" role="status" data-agg="2026-12-10T01:39+01:00" data-prossimo="2026-12-10T12:30+01:00" data-errori="0">
   <span class="icona" id="stato-icona" aria-hidden="true">✅</span>
-  <div><div>Orario aggiornato il <span class="quando">10/12/2026 alle 01:26</span></div>
+  <div><div>Orario aggiornato il <span class="quando">10/12/2026 alle 01:39</span></div>
   <div class="dettagli" id="stato-prossimo"></div></div>
 </div>
 <div class="barra">
@@ -469,7 +469,7 @@ Compare poi anche nell'app sul telefono (Google aggiorna questi calendari ogni q
 <div id="errori"></div>
 <p><small>Le aperture delle iscrizioni ai tirocini (con promemoria il giorno prima e 15 minuti prima) sono nei calendari dell'anno corrispondente. Le attività elettive ("a scelta dello studente" nel piano didattico della coorte che frequenta ciascun anno) sono in una sezione a parte. Le scadenze (tasse, ISEE…) valgono dal 2° anno in poi: controlla sempre su Studenti Online. Gli appelli sono abbinati ad anno e canale in base al nome dell'insegnamento e al docente; l'orario di fine è indicativo e l'iscrizione si fa su AlmaEsami. I frazionamenti di un insegnamento riportano "(fraz. X)" nel titolo, i laboratori "(gruppo X)"; le lezioni comuni a entrambi i canali compaiono in tutti e due.
 In caso di dubbio fa fede l'<a href="https://corsi.unibo.it/magistralecu/MedicinaChirurgia/orario-lezioni">orario ufficiale</a>.
-Ultimo aggiornamento: 10/12/2026 alle 01:26. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
+Ultimo aggiornamento: 10/12/2026 alle 01:39. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
 <p><small>Se devi recuperare un tirocinio di un altro anno, sceglilo in 🩺 Tirocini → 🔁 Tirocini da recuperare: la sua apertura delle iscrizioni compare nel calendario, nei promemoria e nelle scadenze. Gli appelli degli esami da recuperare sono in 📝 Debiti d'esame.</small></p>
 
 <script>
@@ -667,15 +667,23 @@ const cal = new FullCalendar.Calendar(document.getElementById('cal'), {
   eventContent: info => {
     const p = info.event.extendedProps, t = info.view.type;
     if (p.scadenza) return true;
-    if (t === 'timeGridDay')   // vista giorno: c'è spazio, la materia in grande e l'aula sotto più piccola
-      return { html: `<div class="ev-ora">${esc(info.timeText)}</div><div class="ev-tit">${esc(info.event.title)}</div>${p.aula ? `<div class="ev-aula">${esc(p.aula)}</div>` : ''}` };
+    const doc = nomeDocente(p.docente);
+    const sd = doc ? `<span class="ev-doc"> · ${esc(doc)}</span>` : '';
+    if (t === 'timeGridDay')   // vista giorno: c'è spazio, la materia in grande, docente e aula sotto più piccoli
+      return { html: `<div class="ev-ora">${esc(info.timeText)}</div><div class="ev-tit">${esc(info.event.title)}</div>` +
+        (doc ? `<div class="ev-doc2">👤 ${esc(doc)}</div>` : '') + (p.aula ? `<div class="ev-aula">${esc(p.aula)}</div>` : '') };
     if (t.startsWith('timeGrid'))
-      return { html: `<b>${esc(info.timeText)}</b> ${esc(info.event.title)}<br><i>${esc(p.aula)}</i>` };
+      return { html: `<b>${esc(info.timeText)}</b> ${esc(info.event.title)}${sd}<br><i>${esc(p.aula)}</i>` };
     if (t.startsWith('list'))
-      return { html: `<b>${esc(info.event.title)}</b><br><small>${esc(p.aula)}</small>` };
-    return true;  // vista mese: aspetto predefinito
+      return { html: `<b>${esc(info.event.title)}</b>${sd}<br><small>${esc(p.aula)}</small>` };
+    if (!info.event.allDay && info.event.display !== 'background' && doc)   // vista mese: come quella predefinita, con il docente
+      return { html: `<div class="fc-daygrid-event-dot"></div><div class="fc-event-time">${esc(info.timeText)}</div><div class="fc-event-title">${esc(info.event.title)}${sd}</div>` };
+    return true;
   },
   eventClick: info => apri(info.event),
+  // nella vista mese il testo è spesso tagliato: passando sopra con il mouse si vede tutto
+  eventDidMount: info => { if (info.view.type === 'dayGridMonth' && !info.event.allDay) { const p = info.event.extendedProps;
+    info.el.title = [info.event.title, nomeDocente(p.docente), p.aula].filter(Boolean).join(' · '); } },
   eventClassNames: arg => arg.event.extendedProps.conflitto ? ['conflitto'] : [],
   eventsSet: () => { clearTimeout(window._ricalcolo); window._ricalcolo = setTimeout(() => { sovrapposizioni(); prossimaLezione(); fineSettimana(); }, 50); },
   datesSet: () => setTimeout(fineSettimana, 0),
@@ -1278,6 +1286,8 @@ function docenteDa(nome){
   CONT._idx.set(n, trovato || null);
   return trovato || null;
 }
+// nome del docente come appare nell'elenco del corso (nel calendario a volte è "Cognome Nome")
+function nomeDocente(n){ if (!n) return ''; const d = CONT ? docenteDa(n) : null; return d ? d.nome : n; }
 // nomi dei docenti come link alla loro pagina UniBo (se il docente è nell'elenco del corso)
 function linkDocenti(testo){
   return String(testo || '').split(/\s*,\s*/).map(nome => { const d = docenteDa(nome);
@@ -1420,7 +1430,7 @@ function mostraOspedale(){
 document.getElementById('con-q').oninput = mostraContatti; document.getElementById('con-miei').onchange = mostraContatti;
 document.getElementById('osp-q').oninput = mostraOspedale; document.getElementById('osp-tipo').onchange = mostraOspedale; document.getElementById('osp-osp').onchange = mostraOspedale;
 fetch('contatti.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => {
-  if (!d) return; CONT = d;
+  if (!d) return; CONT = d; try { cal.render(); } catch (e) {}   // nel calendario i nomi dei docenti nella forma dell'elenco
   try { aggiornaArretrati(); disegnaArretrati(); } catch (e) {}
   const agg = '· aggiornato il ' + new Date(d.aggiornato).toLocaleDateString(LOC, { day: 'numeric', month: 'long' });
   const fonti = 'Fonti: ' + Object.entries(d.fonti || {}).map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(' · ');
