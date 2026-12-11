@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Istologia ed Embriologia Umana (Scapoli Luca)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 11/12/2026 13:1
- 1
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 11/12/2026 19:3
+ 8
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -28,19 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ae24d3f7ffb5000572e7ca68aca131955f9489f9@orario-unibo
-DTSTAMP:20261211T121109Z
-DTSTART;TZID=Europe/Rome:20261218T091500
-DTEND;TZID=Europe/Rome:20261218T111500
-SUMMARY:Esame: Istologia ed Embriologia Umana (orale)
-DESCRIPTION:B9735 ISTOLOGIA ED EMBRIOLOGIA UMANA (C.I.)\nDocente: Scapoli L
- uca\nTipo prova: Orale\nLista iscrizioni: aperta dal 16 febbraio 2026 al 1
- 6 dicembre 2026\nIscrizione su AlmaEsami. Orario di fine indicativo.
-CATEGORIES:Esame
-LOCATION:Auletta multimediale\, via belmeloro 8b
-END:VEVENT
-BEGIN:VEVENT
-UID:ae24d3f7ffb5000572e7ca68aca131955f9489f9@orario-unibo
-DTSTAMP:20261211T121109Z
+DTSTAMP:20261211T183819Z
 DTSTART;TZID=Europe/Rome:20261218T091500
 DTEND;TZID=Europe/Rome:20261218T111500
 SUMMARY:Esame: Istologia ed Embriologia Umana (pratico)
@@ -50,5 +38,17 @@ DESCRIPTION:B9735 ISTOLOGIA ED EMBRIOLOGIA UMANA (C.I.)\nDocente: Scapoli L
  OGIA UMANA\nIscrizione su AlmaEsami. Orario di fine indicativo.
 CATEGORIES:Esame
 LOCATION:Aula Golgi\, via belmeloro 8
+END:VEVENT
+BEGIN:VEVENT
+UID:ae24d3f7ffb5000572e7ca68aca131955f9489f9@orario-unibo
+DTSTAMP:20261211T183819Z
+DTSTART;TZID=Europe/Rome:20261218T091500
+DTEND;TZID=Europe/Rome:20261218T111500
+SUMMARY:Esame: Istologia ed Embriologia Umana (orale)
+DESCRIPTION:B9735 ISTOLOGIA ED EMBRIOLOGIA UMANA (C.I.)\nDocente: Scapoli L
+ uca\nTipo prova: Orale\nLista iscrizioni: aperta dal 16 febbraio 2026 al 1
+ 6 dicembre 2026\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Auletta multimediale\, via belmeloro 8b
 END:VEVENT
 END:VCALENDAR

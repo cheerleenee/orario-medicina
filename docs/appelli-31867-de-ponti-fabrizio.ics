@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Farmacologia (De Ponti Fabrizio)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 11/12/2026 13:1
- 1
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 11/12/2026 19:3
+ 8
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a7a96ae595fc325350628bdf082a27535fe5f96f@orario-unibo
-DTSTAMP:20261211T121109Z
+DTSTAMP:20261211T183819Z
 DTSTART;TZID=Europe/Rome:20261221T093000
 DTEND;TZID=Europe/Rome:20261221T113000
 SUMMARY:Esame: Farmacologia (orale)
@@ -41,7 +41,7 @@ LOCATION:Aula B Farmacologia\, via Irnerio 48
 END:VEVENT
 BEGIN:VEVENT
 UID:ba4aeb26da8fdae6626c6be8935df3fa8ebb2e94@orario-unibo
-DTSTAMP:20261211T121109Z
+DTSTAMP:20261211T183819Z
 DTSTART;TZID=Europe/Rome:20270118T093000
 DTEND;TZID=Europe/Rome:20270118T113000
 SUMMARY:Esame: Farmacologia (orale)
@@ -50,11 +50,11 @@ DESCRIPTION:31867 FARMACOLOGIA (C.I.)\nDocente: De Ponti Fabrizio\nTipo pro
  \nNote: Riservato a studenti del Canale A (cognome lettere A-K)\nIscrizion
  e su AlmaEsami. Orario di fine indicativo.
 CATEGORIES:Esame
-LOCATION:Aula da confermare
+LOCATION:Aula B Farmacologia\, via Irnerio 48
 END:VEVENT
 BEGIN:VEVENT
 UID:3db54e5360c541fcc2d8f18ac7965b88937fe8b5@orario-unibo
-DTSTAMP:20261211T121109Z
+DTSTAMP:20261211T183819Z
 DTSTART;TZID=Europe/Rome:20270222T093000
 DTEND;TZID=Europe/Rome:20270222T113000
 SUMMARY:Esame: Farmacologia (orale)
@@ -63,11 +63,11 @@ DESCRIPTION:31867 FARMACOLOGIA (C.I.)\nDocente: De Ponti Fabrizio\nTipo pro
  27\nNote: Riservato a studenti del Canale A (cognome lettere A-K)\nIscrizi
  one su AlmaEsami. Orario di fine indicativo.
 CATEGORIES:Esame
-LOCATION:Aula da confermare
+LOCATION:Aula Magna I Maestri pad. 23 S. Orsola
 END:VEVENT
 BEGIN:VEVENT
 UID:fa7b39bdb21105ec463fb921af7400091e5ea3ca@orario-unibo
-DTSTAMP:20261211T121109Z
+DTSTAMP:20261211T183819Z
 DTSTART;TZID=Europe/Rome:20270331T093000
 DTEND;TZID=Europe/Rome:20270331T113000
 SUMMARY:Esame: Farmacologia (orale)
