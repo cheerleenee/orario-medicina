@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Elettivo: Dermatologia Integrata e Chirurgia Plastica
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 10/12/2026 20:5
- 5
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 11/12/2026 09:0
+ 9
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:29af792797ea6284cda85a4111b2497d7d3b1513@orario-unibo
-DTSTAMP:20261210T195530Z
+DTSTAMP:20261211T080949Z
 DTSTART;TZID=Europe/Rome:20270126T090000
 DTEND;TZID=Europe/Rome:20270126T110000
 SUMMARY:Esame: Dermatologia Integrata e Chirurgia Plastica (orale)
@@ -50,7 +50,7 @@ LOCATION:aula magna dermatologia - pad. 29 - via Massarenti 1\, primo piano
 END:VEVENT
 BEGIN:VEVENT
 UID:0dc66473115de25b77a01eca05c605d21f827570@orario-unibo
-DTSTAMP:20261210T195530Z
+DTSTAMP:20261211T080949Z
 DTSTART;TZID=Europe/Rome:20270216T090000
 DTEND;TZID=Europe/Rome:20270216T110000
 SUMMARY:Esame: Dermatologia Integrata e Chirurgia Plastica (orale)
@@ -72,7 +72,7 @@ LOCATION:Aula Magna dermatologia pad. 29 - Via Massarenti 1 - primo piano
 END:VEVENT
 BEGIN:VEVENT
 UID:90d981954d0b0b8823ba725b3cdf68ccaae62c31@orario-unibo
-DTSTAMP:20261210T195530Z
+DTSTAMP:20261211T080949Z
 DTSTART;TZID=Europe/Rome:20270331T090000
 DTEND;TZID=Europe/Rome:20270331T110000
 SUMMARY:Esame: Dermatologia Integrata e Chirurgia Plastica (orale)
