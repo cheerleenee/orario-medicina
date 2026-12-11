@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Elettivo: Impiego Razionale della Terapia Farmacologica in Med
  icina Interna
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 11/12/2026 12:3
- 8
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 11/12/2026 12:4
+ 9
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
