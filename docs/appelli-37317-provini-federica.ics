@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Malattie del Sistema Nervoso (Provini Federica)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 12/12/2026 23:2
- 9
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 13/12/2026 00:1
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:6b30e17787c06853ccebadd3fd8af3259dc6c4e2@orario-unibo
-DTSTAMP:20261212T222942Z
+DTSTAMP:20261212T231538Z
 DTSTART;TZID=Europe/Rome:20270121T080000
 DTEND;TZID=Europe/Rome:20270121T100000
 SUMMARY:Esame: Malattie del Sistema Nervoso (orale)
@@ -40,7 +40,7 @@ LOCATION:Aule Padiglione G 1° Piano Ospedale Bellaria
 END:VEVENT
 BEGIN:VEVENT
 UID:f860640e088187f97041f1de5cdf943367ee768b@orario-unibo
-DTSTAMP:20261212T222942Z
+DTSTAMP:20261212T231538Z
 DTSTART;TZID=Europe/Rome:20270324T080000
 DTEND;TZID=Europe/Rome:20270324T100000
 SUMMARY:Esame: Malattie del Sistema Nervoso (orale)
@@ -51,8 +51,20 @@ CATEGORIES:Esame
 LOCATION:Aule Padiglione G 1° Piano Ospedale Bellaria
 END:VEVENT
 BEGIN:VEVENT
+UID:cdf37c4ddc730f56b6333587498ea2334b187742@orario-unibo
+DTSTAMP:20261212T231538Z
+DTSTART;TZID=Europe/Rome:20270610T080000
+DTEND;TZID=Europe/Rome:20270610T100000
+SUMMARY:Esame: Malattie del Sistema Nervoso (orale)
+DESCRIPTION:37317 MALATTIE DEL SISTEMA NERVOSO (C.I.)\nDocente: Provini Fed
+ erica\nTipo prova: Orale\nLista iscrizioni: aperta dal 26 maggio 2027 al 0
+ 3 giugno 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aule Padiglione G 1° Piano Ospedale Bellaria
+END:VEVENT
+BEGIN:VEVENT
 UID:2595c63d6fddec2725304ddcb6421e2dc58645ad@orario-unibo
-DTSTAMP:20261212T222942Z
+DTSTAMP:20261212T231538Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270115
 SUMMARY:✍️ Iscrizioni aperte: Malattie del Sistema Nervoso (orale) (esa
@@ -70,13 +82,31 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5e547b876ea40bd19360e423276396fba2825c40@orario-unibo
-DTSTAMP:20261212T222942Z
+DTSTAMP:20261212T231538Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270323
 SUMMARY:✍️ Iscrizioni aperte: Malattie del Sistema Nervoso (orale) (esa
  me 24/03)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 09/03 al 22/03 per l'esame del 24/0
  3/2027 ore 08:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Malattie del Sistema Nervoso (ora
+ le)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4f17afd56d3ad21a06a7d28962098560f09583e1@orario-unibo
+DTSTAMP:20261212T231538Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270604
+SUMMARY:✍️ Iscrizioni aperte: Malattie del Sistema Nervoso (orale) (esa
+ me 10/06)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 26/05 al 03/06 per l'esame del 10/0
+ 6/2027 ore 08:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
