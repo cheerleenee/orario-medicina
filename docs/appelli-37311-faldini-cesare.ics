@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Clinica Medico-chirurgica dell'Apparato Locomotore (F
  aldini Cesare)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 12/12/2026 19:3
- 8
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 12/12/2026 23:2
+ 9
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c179a554e910425072909eb3603aa993048870bd@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20261215T140000
 DTEND;TZID=Europe/Rome:20261215T160000
 SUMMARY:Esame: Clinica Medico-chirurgica dell'Apparato Locomotore (scritto)
@@ -44,7 +44,7 @@ LOCATION:aula D anatomia
 END:VEVENT
 BEGIN:VEVENT
 UID:b2be79f189edace94c2dff7dc3893b490f281bdd@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20261217T080000
 DTEND;TZID=Europe/Rome:20261217T100000
 SUMMARY:Esame: Clinica Medico-chirurgica dell'Apparato Locomotore (orale)
@@ -57,7 +57,7 @@ LOCATION:Segreteria universitaria\, IOR\, Via Pupilli\, 1
 END:VEVENT
 BEGIN:VEVENT
 UID:57f53e621ec4a6e26ffdfabed924627717d0cd7f@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270115T140000
 DTEND;TZID=Europe/Rome:20270115T160000
 SUMMARY:Esame: Clinica Medico-chirurgica dell'Apparato Locomotore (scritto)
@@ -72,7 +72,7 @@ LOCATION:aula magna anatomia olivo via irnerio 48
 END:VEVENT
 BEGIN:VEVENT
 UID:57f53e621ec4a6e26ffdfabed924627717d0cd7f@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270115T140000
 DTEND;TZID=Europe/Rome:20270115T160000
 SUMMARY:Esame: Clinica Medico-chirurgica dell'Apparato Locomotore (scritto)
@@ -85,7 +85,7 @@ LOCATION:aula magna anatomia Olivo
 END:VEVENT
 BEGIN:VEVENT
 UID:57f53e621ec4a6e26ffdfabed924627717d0cd7f@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270115T140000
 DTEND;TZID=Europe/Rome:20270115T160000
 SUMMARY:Esame: Clinica Medico-chirurgica dell'Apparato Locomotore (scritto)
@@ -99,7 +99,7 @@ LOCATION:aula magna anatomia Olivo
 END:VEVENT
 BEGIN:VEVENT
 UID:faaab6b358683d405ff536cf4dc662c623f21c7f@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270118T080000
 DTEND;TZID=Europe/Rome:20270118T100000
 SUMMARY:Esame: Clinica Medico-chirurgica dell'Apparato Locomotore (orale)
@@ -112,7 +112,7 @@ LOCATION:Segreteria universitaria\, IOR\, Via Pupilli\, 1
 END:VEVENT
 BEGIN:VEVENT
 UID:a45a0c149df91b5acf50d366ff6cf9e2da74c0f4@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270129T140000
 DTEND;TZID=Europe/Rome:20270129T160000
 SUMMARY:Esame: Clinica Medico-chirurgica dell'Apparato Locomotore (scritto)
@@ -125,7 +125,7 @@ LOCATION:aula magna anatomia olivo via irnerio 48
 END:VEVENT
 BEGIN:VEVENT
 UID:a45a0c149df91b5acf50d366ff6cf9e2da74c0f4@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270129T140000
 DTEND;TZID=Europe/Rome:20270129T160000
 SUMMARY:Esame: Clinica Medico-chirurgica dell'Apparato Locomotore (scritto)
@@ -139,7 +139,7 @@ LOCATION:aula magna anatomia olivo via irnerio 48
 END:VEVENT
 BEGIN:VEVENT
 UID:07fff736de1521d7f9d41ac2daa8dc2cbf1a2d29@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270201T080000
 DTEND;TZID=Europe/Rome:20270201T100000
 SUMMARY:Esame: Clinica Medico-chirurgica dell'Apparato Locomotore (orale)
@@ -152,7 +152,7 @@ LOCATION:Segreteria universitaria\, IOR\, Via Pupilli\, 1
 END:VEVENT
 BEGIN:VEVENT
 UID:47848c944cf57a4ec0c123714a32dffa2d7f439d@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270216T140000
 DTEND;TZID=Europe/Rome:20270216T160000
 SUMMARY:Esame: Clinica Medico-chirurgica dell'Apparato Locomotore (scritto)
@@ -166,7 +166,7 @@ LOCATION:aula magna anatomia olivo via irnerio 48
 END:VEVENT
 BEGIN:VEVENT
 UID:47848c944cf57a4ec0c123714a32dffa2d7f439d@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270216T140000
 DTEND;TZID=Europe/Rome:20270216T160000
 SUMMARY:Esame: Clinica Medico-chirurgica dell'Apparato Locomotore (scritto)
@@ -179,7 +179,7 @@ LOCATION:aula magna anatomia olivo via irnerio 48
 END:VEVENT
 BEGIN:VEVENT
 UID:5815c22032c6da2b5e68595a47c0fb3f73f7a06e@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270223T080000
 DTEND;TZID=Europe/Rome:20270223T100000
 SUMMARY:Esame: Clinica Medico-chirurgica dell'Apparato Locomotore (orale)
@@ -189,5 +189,167 @@ DESCRIPTION:37311 CLINICA MEDICO-CHIRURGICA DELL'APPARATO LOCOMOTORE (C.I.)
  fine indicativo.
 CATEGORIES:Esame
 LOCATION:Segreteria universitaria\, IOR\, Via Pupilli\, 1
+END:VEVENT
+BEGIN:VEVENT
+UID:68be981ecd5eaa4d96a156816592ee91bc2f995a@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261214
+SUMMARY:✍️ Iscrizioni aperte: Clinica Medico-chirurgica dell'Apparato L
+ ocomotore (scritto) (esame 15/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 13/10 al 13/12 per l'esame del 15/1
+ 2/2026 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Clinica Medico-chirurgica dell'Ap
+ parato Locomotore (scritto)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7f7fd29ce4b16e5044077c8416b4560376f7e1f6@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261214
+SUMMARY:✍️ Iscrizioni aperte: Clinica Medico-chirurgica dell'Apparato L
+ ocomotore (orale) (esame 17/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 02/11 al 13/12 per l'esame del 17/1
+ 2/2026 ore 08:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Clinica Medico-chirurgica dell'Ap
+ parato Locomotore (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ced9e7e021f0bf416ee99394b755d57d2745b3@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20270114
+SUMMARY:✍️ Iscrizioni aperte: Clinica Medico-chirurgica dell'Apparato L
+ ocomotore (scritto) (esame 15/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 03/11 al 13/01 per l'esame del 15/0
+ 1/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Clinica Medico-chirurgica dell'Ap
+ parato Locomotore (scritto)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c89af1304640456d7e0b7559eb54653be6ab4a0f@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20270114
+SUMMARY:✍️ Iscrizioni aperte: Clinica Medico-chirurgica dell'Apparato L
+ ocomotore (scritto) (esame 15/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/12 al 13/01 per l'esame del 15/0
+ 1/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Clinica Medico-chirurgica dell'Ap
+ parato Locomotore (scritto)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:39238a905fbc0563fc3f71b0beb3935633405e6a@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270117
+SUMMARY:✍️ Iscrizioni aperte: Clinica Medico-chirurgica dell'Apparato L
+ ocomotore (orale) (esame 18/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 03/01 al 16/01 per l'esame del 18/0
+ 1/2027 ore 08:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Clinica Medico-chirurgica dell'Ap
+ parato Locomotore (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9ed29699a3bbbdce583cee9358a1fa480b48060c@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20270128
+SUMMARY:✍️ Iscrizioni aperte: Clinica Medico-chirurgica dell'Apparato L
+ ocomotore (scritto) (esame 29/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 02/12 al 27/01 per l'esame del 29/0
+ 1/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Clinica Medico-chirurgica dell'Ap
+ parato Locomotore (scritto)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:afcdd3d6d804fa546ce22e313cbb4adc369d0bef@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270128
+SUMMARY:✍️ Iscrizioni aperte: Clinica Medico-chirurgica dell'Apparato L
+ ocomotore (orale) (esame 01/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 31/12 al 27/01 per l'esame del 01/0
+ 2/2027 ore 08:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Clinica Medico-chirurgica dell'Ap
+ parato Locomotore (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fe0f5ac385fc53ef96b92a8f30fe02c6bac87bc8@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270215
+SUMMARY:✍️ Iscrizioni aperte: Clinica Medico-chirurgica dell'Apparato L
+ ocomotore (scritto) (esame 16/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/02 al 14/02 per l'esame del 16/0
+ 2/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Clinica Medico-chirurgica dell'Ap
+ parato Locomotore (scritto)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0aa167a7fc1b46051582f02fcc48371d55c4913b@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270222
+SUMMARY:✍️ Iscrizioni aperte: Clinica Medico-chirurgica dell'Apparato L
+ ocomotore (orale) (esame 23/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 08/02 al 21/02 per l'esame del 23/0
+ 2/2027 ore 08:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Clinica Medico-chirurgica dell'Ap
+ parato Locomotore (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
 END:VEVENT
 END:VCALENDAR

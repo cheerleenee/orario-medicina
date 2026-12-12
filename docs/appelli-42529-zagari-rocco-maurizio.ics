@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Gastroenterologia\, Endocrinologia e Malattie del Met
  abolismo (Zagari Rocco Maurizio)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 12/12/2026 19:3
- 8
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 12/12/2026 23:2
+ 9
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:25ea4c65eaa69efb67508d4ef750ef2fe7f25e26@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20261217T140000
 DTEND;TZID=Europe/Rome:20261217T160000
 SUMMARY:Esame: Gastroenterologia\, Endocrinologia e Malattie del Metabolism
@@ -43,7 +43,7 @@ LOCATION:Aula Magna Nuove Patologie
 END:VEVENT
 BEGIN:VEVENT
 UID:7ecf4f80759ddb0ae7a9bf3e1080ecce1edb1488@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270114T140000
 DTEND;TZID=Europe/Rome:20270114T160000
 SUMMARY:Esame: Gastroenterologia\, Endocrinologia e Malattie del Metabolism
@@ -57,7 +57,7 @@ LOCATION:Aula Magna Anatomia Patologica
 END:VEVENT
 BEGIN:VEVENT
 UID:7c4fcf1e37669892dad22eb6cb1ec650d99db91b@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270204T140000
 DTEND;TZID=Europe/Rome:20270204T160000
 SUMMARY:Esame: Gastroenterologia\, Endocrinologia e Malattie del Metabolism
@@ -71,7 +71,7 @@ LOCATION:Aula Magna CLINICA MEDICA "vIOLA" PAD 11
 END:VEVENT
 BEGIN:VEVENT
 UID:44b67f7fd26eaebfb87583aa5805affc7316dccf@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270225T140000
 DTEND;TZID=Europe/Rome:20270225T160000
 SUMMARY:Esame: Gastroenterologia\, Endocrinologia e Malattie del Metabolism
@@ -85,7 +85,7 @@ LOCATION:Aula Magna Anatomia Patologica
 END:VEVENT
 BEGIN:VEVENT
 UID:489fe01a2886aa4c9a33c70855d16478cc84e523@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270401T140000
 DTEND;TZID=Europe/Rome:20270401T160000
 SUMMARY:Esame: Gastroenterologia\, Endocrinologia e Malattie del Metabolism
@@ -96,5 +96,95 @@ DESCRIPTION:42529 GASTROENTEROLOGIA\, ENDOCRINOLOGIA E MALATTIE DEL METABOL
  Orario di fine indicativo.
 CATEGORIES:Esame
 LOCATION:AULA MAGNA PEDIATRIA
+END:VEVENT
+BEGIN:VEVENT
+UID:85da7ed295752f798e331f30631bb9d725b6c3fe@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261216
+SUMMARY:✍️ Iscrizioni aperte: Gastroenterologia\, Endocrinologia e Mala
+ ttie del Metabolismo (orale) (esame 17/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 02/12 al 15/12 per l'esame del 17/1
+ 2/2026 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Gastroenterologia\, Endocrinologi
+ a e Malattie del Metabolismo (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d1138ffea510298cfa08deab6a5e4b1eff2b3180@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20270113
+SUMMARY:✍️ Iscrizioni aperte: Gastroenterologia\, Endocrinologia e Mala
+ ttie del Metabolismo (orale) (esame 14/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 30/12 al 12/01 per l'esame del 14/0
+ 1/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Gastroenterologia\, Endocrinologi
+ a e Malattie del Metabolismo (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6bbb4a4f4ee3c8229b873a7586509e2474631852@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270203
+SUMMARY:✍️ Iscrizioni aperte: Gastroenterologia\, Endocrinologia e Mala
+ ttie del Metabolismo (orale) (esame 04/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 20/01 al 02/02 per l'esame del 04/0
+ 2/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Gastroenterologia\, Endocrinologi
+ a e Malattie del Metabolismo (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9addc1f01f7f88441d6fd660c101eb7484e9da6f@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270224
+SUMMARY:✍️ Iscrizioni aperte: Gastroenterologia\, Endocrinologia e Mala
+ ttie del Metabolismo (orale) (esame 25/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 10/02 al 23/02 per l'esame del 25/0
+ 2/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Gastroenterologia\, Endocrinologi
+ a e Malattie del Metabolismo (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bcae55771038d317fbaa33f95e24b9e032630a07@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270331
+SUMMARY:✍️ Iscrizioni aperte: Gastroenterologia\, Endocrinologia e Mala
+ ttie del Metabolismo (orale) (esame 01/04)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 17/03 al 30/03 per l'esame del 01/0
+ 4/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Gastroenterologia\, Endocrinologi
+ a e Malattie del Metabolismo (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
 END:VEVENT
 END:VCALENDAR

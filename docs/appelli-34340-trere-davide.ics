@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Medicina di Laboratorio (Trere' Davide)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 12/12/2026 19:3
- 8
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 12/12/2026 23:2
+ 9
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:693829f914faeda45e86a6bd37a4f08cf7db6bac@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20261217T140000
 DTEND;TZID=Europe/Rome:20261217T160000
 SUMMARY:Esame: Medicina di Laboratorio (orale)
@@ -41,7 +41,7 @@ LOCATION:aula Magna Clinica Medica "Viola"\, piano terra pad. 11\, S. Orsol
 END:VEVENT
 BEGIN:VEVENT
 UID:ec9e123aa702c0abfb26d7fea3bc994a5be3f728@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270217T140000
 DTEND;TZID=Europe/Rome:20270217T160000
 SUMMARY:Esame: Medicina di Laboratorio (orale)
@@ -53,7 +53,7 @@ LOCATION:aula Pisi\, piano terra pad. 11\, S. Orsola
 END:VEVENT
 BEGIN:VEVENT
 UID:5839fa8d0230bea188374032cfca092f8dfe2160@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270331T140000
 DTEND;TZID=Europe/Rome:20270331T160000
 SUMMARY:Esame: Medicina di Laboratorio (orale)
@@ -62,5 +62,56 @@ DESCRIPTION:34340 MEDICINA DI LABORATORIO (C.I.)\nDocente: Trere' Davide\nT
  027\nIscrizione su AlmaEsami. Orario di fine indicativo.
 CATEGORIES:Esame
 LOCATION:aula Barbara pad. 5 Nuove Patologie\, Policlinico S. Orsola
+END:VEVENT
+BEGIN:VEVENT
+UID:8e2d2563550ec4b6ba5f22ccb3626918c2639a74@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261216
+SUMMARY:✍️ Iscrizioni aperte: Medicina di Laboratorio (orale) (esame 17
+ /12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/12 al 15/12 per l'esame del 17/1
+ 2/2026 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Medicina di Laboratorio (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f2913ccecec36df0bceab397d5b809a9ae57c5c0@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270215
+SUMMARY:✍️ Iscrizioni aperte: Medicina di Laboratorio (orale) (esame 17
+ /02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/02 al 14/02 per l'esame del 17/0
+ 2/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Medicina di Laboratorio (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7140f5f40060df81557b2c4a92088dec3feb12ec@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270330
+SUMMARY:✍️ Iscrizioni aperte: Medicina di Laboratorio (orale) (esame 31
+ /03)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 15/03 al 29/03 per l'esame del 31/0
+ 3/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Medicina di Laboratorio (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
 END:VEVENT
 END:VCALENDAR

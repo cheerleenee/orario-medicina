@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Pediatria Generale e Specialistica (Corvaglia Luigi T
  ommaso)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 12/12/2026 19:3
- 8
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 12/12/2026 23:2
+ 9
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:eaf09114306b69cd58082460d3bcc235e7a926a0@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20261217T140000
 DTEND;TZID=Europe/Rome:20261217T160000
 SUMMARY:Esame: Pediatria Generale e Specialistica (orale)
@@ -42,7 +42,7 @@ LOCATION:AULA BARBARA - PAD. 5
 END:VEVENT
 BEGIN:VEVENT
 UID:efa162d2cdb279bee39e09396c2e0c27c15b001c@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270127T140000
 DTEND;TZID=Europe/Rome:20270127T160000
 SUMMARY:Esame: Pediatria Generale e Specialistica (orale)
@@ -54,7 +54,7 @@ LOCATION:AULA BARBARA - PAD. 5
 END:VEVENT
 BEGIN:VEVENT
 UID:b84dc5c2863c72b36bd8cfc0d0e94e128bada7d5@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270224T140000
 DTEND;TZID=Europe/Rome:20270224T160000
 SUMMARY:Esame: Pediatria Generale e Specialistica (orale)
@@ -67,7 +67,7 @@ LOCATION:AULA MAGNA EMATOLOGIA "CHIANTORE" - PAD. 8
 END:VEVENT
 BEGIN:VEVENT
 UID:12f2d9eb3c4738181d050b55d14df990ce4a29f2@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270331T140000
 DTEND;TZID=Europe/Rome:20270331T160000
 SUMMARY:Esame: Pediatria Generale e Specialistica (orale)
@@ -76,5 +76,77 @@ DESCRIPTION:57179 PEDIATRIA GENERALE E SPECIALISTICA\nDocente: Corvaglia Lu
   al 29 marzo 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
 CATEGORIES:Esame
 LOCATION:AULA MAGNA PEDIATRIA - PAD. 10
+END:VEVENT
+BEGIN:VEVENT
+UID:575c4135b460a5b0a9982f4bb3256cf6ac8730d0@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261216
+SUMMARY:✍️ Iscrizioni aperte: Pediatria Generale e Specialistica (orale
+ ) (esame 17/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 02/12 al 15/12 per l'esame del 17/1
+ 2/2026 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Pediatria Generale e Specialistic
+ a (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3bc646ba329252ade9ccc01e751593f0d68ccb99@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270126
+SUMMARY:✍️ Iscrizioni aperte: Pediatria Generale e Specialistica (orale
+ ) (esame 27/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 12/01 al 25/01 per l'esame del 27/0
+ 1/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Pediatria Generale e Specialistic
+ a (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ee7807da4fca2cd93668098835b119cac3f09606@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270223
+SUMMARY:✍️ Iscrizioni aperte: Pediatria Generale e Specialistica (orale
+ ) (esame 24/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 09/02 al 22/02 per l'esame del 24/0
+ 2/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Pediatria Generale e Specialistic
+ a (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:756756f3639918268973681f623f453b43d59b44@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270330
+SUMMARY:✍️ Iscrizioni aperte: Pediatria Generale e Specialistica (orale
+ ) (esame 31/03)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 16/03 al 29/03 per l'esame del 31/0
+ 3/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Pediatria Generale e Specialistic
+ a (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Anatomia-storia della Medicina (Manzoli Lucia)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 12/12/2026 19:3
- 8
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 12/12/2026 23:2
+ 9
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f00329a5049ed46506f88555461645f9eaa2c90a@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20261221T090000
 DTEND;TZID=Europe/Rome:20261221T110000
 SUMMARY:Esame: Anatomia-storia della Medicina (orale)
@@ -40,7 +40,7 @@ LOCATION:Aula C o D Istituto di Anatomia
 END:VEVENT
 BEGIN:VEVENT
 UID:f31347420cf27e0721a6c29c8f61001d5db8bede@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20261222T120000
 DTEND;TZID=Europe/Rome:20261222T140000
 SUMMARY:Esame: Anatomia-storia della Medicina (scritto)
@@ -53,7 +53,7 @@ LOCATION:AULA BARBARA Padiglione 5 - Sant'Orsola
 END:VEVENT
 BEGIN:VEVENT
 UID:f31347420cf27e0721a6c29c8f61001d5db8bede@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20261222T120000
 DTEND;TZID=Europe/Rome:20261222T140000
 SUMMARY:Esame: Anatomia-storia della Medicina (scritto)
@@ -62,5 +62,41 @@ DESCRIPTION:37197 ANATOMIA-STORIA DELLA MEDICINA (C.I.)\nDocente: Manzoli L
  l 20 dicembre 2026\nIscrizione su AlmaEsami. Orario di fine indicativo.
 CATEGORIES:Esame
 LOCATION:AULA BARBARA Padiglione 5 - Sant'Orsola
+END:VEVENT
+BEGIN:VEVENT
+UID:a98c9a72ac361c8e5dac95fc967a42aa587406ab@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261220
+SUMMARY:✍️ Iscrizioni aperte: Anatomia-storia della Medicina (orale) (e
+ same 21/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 06/12 al 19/12 per l'esame del 21/1
+ 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Anatomia-storia della Medicina (o
+ rale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:89f8115d67f3dc364db3e9a2968a2f6e223ad729@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261221
+SUMMARY:✍️ Iscrizioni aperte: Anatomia-storia della Medicina (scritto) 
+ (esame 22/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 04/12 al 20/12 per l'esame del 22/1
+ 2/2026 ore 12:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Anatomia-storia della Medicina (s
+ critto)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
 END:VEVENT
 END:VCALENDAR

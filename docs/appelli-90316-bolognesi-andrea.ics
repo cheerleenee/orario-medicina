@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Laboratorio di Patologia Generale (Bolognesi Andrea)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 12/12/2026 19:3
- 8
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 12/12/2026 23:2
+ 9
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c88c64a769bd5dfba922f3410ec67882ca66e56b@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20261218T090000
 DTEND;TZID=Europe/Rome:20261218T110000
 SUMMARY:Esame: Laboratorio di Patologia Generale (orale)
@@ -43,7 +43,7 @@ LOCATION:AULA L BELMELORO - Via Beniamino Andreatta\, 8 - Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:0343bfa8101473d8f2b7be843653e2da91439257@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270119T090000
 DTEND;TZID=Europe/Rome:20270119T110000
 SUMMARY:Esame: Laboratorio di Patologia Generale (orale)
@@ -58,7 +58,7 @@ LOCATION:AULA MAGNA PATOLOGIA GENERALE (Aula 1) - Via San Giacomo 14
 END:VEVENT
 BEGIN:VEVENT
 UID:76087705f51b7f03c75c31c5a089e34a428516ed@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270120T090000
 DTEND;TZID=Europe/Rome:20270120T110000
 SUMMARY:Esame: Laboratorio di Patologia Generale (orale)
@@ -73,7 +73,7 @@ LOCATION:AULA A. RUFFINI - Accesso da Via Belmeloro 8/2
 END:VEVENT
 BEGIN:VEVENT
 UID:c5369432fd10da63a88b9bd754827ce3c36427d7@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270209T090000
 DTEND;TZID=Europe/Rome:20270209T110000
 SUMMARY:Esame: Laboratorio di Patologia Generale (orale)
@@ -88,7 +88,7 @@ LOCATION:AULA MAGNA PATOLOGIA GENERALE (Aula 1) - Via San Giacomo 14
 END:VEVENT
 BEGIN:VEVENT
 UID:5c6b7da04e6fd7722432aa0a3a13f8a0c7f5c353@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270210T090000
 DTEND;TZID=Europe/Rome:20270210T110000
 SUMMARY:Esame: Laboratorio di Patologia Generale (orale)
@@ -103,7 +103,7 @@ LOCATION:AULA MAGNA PATOLOGIA GENERALE (Aula 1) - Via San Giacomo 14
 END:VEVENT
 BEGIN:VEVENT
 UID:f10288ea593b32b2b65f42ca4cc45a4bd77cfefb@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270223T090000
 DTEND;TZID=Europe/Rome:20270223T110000
 SUMMARY:Esame: Laboratorio di Patologia Generale (orale)
@@ -118,7 +118,7 @@ LOCATION:AULA C FISIOLOGIA (accesso da Piazza di Porta S. Donato\, 2)
 END:VEVENT
 BEGIN:VEVENT
 UID:abe80fc4087ff618ababad4eeac36d3134e772ec@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270224T090000
 DTEND;TZID=Europe/Rome:20270224T110000
 SUMMARY:Esame: Laboratorio di Patologia Generale (orale)
@@ -133,7 +133,7 @@ LOCATION:AULA C FISIOLOGIA (accesso da Piazza di Porta S. Donato\, 2)
 END:VEVENT
 BEGIN:VEVENT
 UID:ee914764952a8146088b272cbeae4c78cb429449@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270401T090000
 DTEND;TZID=Europe/Rome:20270401T110000
 SUMMARY:Esame: Laboratorio di Patologia Generale (orale)
@@ -144,5 +144,95 @@ DESCRIPTION:90316 LABORATORIO DI PATOLOGIA GENERALE\nDocente: Bolognesi And
  eparato microscopico.\nIscrizione su AlmaEsami. Orario di fine indicativo.
 CATEGORIES:Esame
 LOCATION:AULA A. RUFFINI - Accesso da Via Belmeloro 8/2
+END:VEVENT
+BEGIN:VEVENT
+UID:92b372da40147a533d11c54c5304c92c65a07acb@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261217
+SUMMARY:✍️ Iscrizioni aperte: Laboratorio di Patologia Generale (orale)
+  (esame 18/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 03/12 al 16/12 per l'esame del 18/1
+ 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Laboratorio di Patologia Generale
+  (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0f88493d1165816f3a93baaba5c779aa7ec7432e@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270118
+SUMMARY:✍️ Iscrizioni aperte: Laboratorio di Patologia Generale (orale)
+  (esame 19/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 07/01 al 17/01 per l'esame del 19/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Laboratorio di Patologia Generale
+  (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f5cbf7db23205d038fbdb81bf43d738d3eff1e55@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270208
+SUMMARY:✍️ Iscrizioni aperte: Laboratorio di Patologia Generale (orale)
+  (esame 09/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 21/01 al 07/02 per l'esame del 09/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Laboratorio di Patologia Generale
+  (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:89306b1d230014b1f107e8bd5f6046dc207efe62@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270222
+SUMMARY:✍️ Iscrizioni aperte: Laboratorio di Patologia Generale (orale)
+  (esame 23/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 11/02 al 21/02 per l'esame del 23/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Laboratorio di Patologia Generale
+  (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bc5fb112bf07b701b1294570f3350e3037f27ccf@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270331
+SUMMARY:✍️ Iscrizioni aperte: Laboratorio di Patologia Generale (orale)
+  (esame 01/04)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 26/02 al 30/03 per l'esame del 01/0
+ 4/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Laboratorio di Patologia Generale
+  (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
 END:VEVENT
 END:VCALENDAR

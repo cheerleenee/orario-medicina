@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Diagnostica per Immagini e Radioterapia (Fanti Stefan
  o)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 12/12/2026 19:3
- 8
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 12/12/2026 23:2
+ 9
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:de4b1ac3627fbd5a4718ff61984ebbec133b3045@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20261218T133000
 DTEND;TZID=Europe/Rome:20261218T153000
 SUMMARY:Esame: Diagnostica per Immagini e Radioterapia (orale)
@@ -42,7 +42,7 @@ LOCATION:Aula Magna "M.T. Chiantore"\, pad. 8\, S.Orsola-Malpighi
 END:VEVENT
 BEGIN:VEVENT
 UID:ac76790b662383a2eec966d80dbc88ec3c192ef6@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270208T110000
 DTEND;TZID=Europe/Rome:20270208T130000
 SUMMARY:Esame: Diagnostica per Immagini e Radioterapia (scritto)
@@ -55,7 +55,7 @@ LOCATION:LAB INF SAN GIACOMO via san giacomo 9/2
 END:VEVENT
 BEGIN:VEVENT
 UID:6b68975fd5f8591289076cd817b563af6d2bce4f@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270208T120000
 DTEND;TZID=Europe/Rome:20270208T140000
 SUMMARY:Esame: Diagnostica per Immagini e Radioterapia (scritto)
@@ -68,7 +68,7 @@ LOCATION:LAB INF SAN GIACOMO via san giacomo 9/2
 END:VEVENT
 BEGIN:VEVENT
 UID:d9f4c0f6f39427770975a4f8f71250cb0079289c@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270210T130000
 DTEND;TZID=Europe/Rome:20270210T150000
 SUMMARY:Esame: Diagnostica per Immagini e Radioterapia (orale)
@@ -78,5 +78,59 @@ DESCRIPTION:20565 DIAGNOSTICA PER IMMAGINI E RADIOTERAPIA C.I.\nDocente: Fa
  o.
 CATEGORIES:Esame
 LOCATION:Aula Magna "M.T. Chiantore"\, pad. 8\, S.Orsola-Malpighi
+END:VEVENT
+BEGIN:VEVENT
+UID:15ed706b7ded2b1c5641fca0c67010b6951ae2c5@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261217
+SUMMARY:✍️ Iscrizioni aperte: Diagnostica per Immagini e Radioterapia (
+ orale) (esame 18/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 10/12 al 16/12 per l'esame del 18/1
+ 2/2026 ore 13:30.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Diagnostica per Immagini e Radiot
+ erapia (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fc569516bbc65f22d96fce82e01e41ec17bf93cd@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20270207
+SUMMARY:✍️ Iscrizioni aperte: Diagnostica per Immagini e Radioterapia (
+ scritto) (esame 08/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 24/11 al 06/02 per l'esame del 08/0
+ 2/2027 ore 11:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Diagnostica per Immagini e Radiot
+ erapia (scritto)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b25b83d929fe9f8dc57102de388b0151a197dc29@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270209
+SUMMARY:✍️ Iscrizioni aperte: Diagnostica per Immagini e Radioterapia (
+ orale) (esame 10/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/02 al 08/02 per l'esame del 10/0
+ 2/2027 ore 13:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Diagnostica per Immagini e Radiot
+ erapia (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
 END:VEVENT
 END:VCALENDAR

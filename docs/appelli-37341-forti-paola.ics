@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Medicina Interna\, dell'Invecchiamento e di Comunita'
   (Forti Paola)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 12/12/2026 19:3
- 8
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 12/12/2026 23:2
+ 9
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3d03a828cc1f1506d9be1b4d8db8dae9609b1e5c@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20261221T143000
 DTEND;TZID=Europe/Rome:20261221T163000
 SUMMARY:Esame: Medicina Interna\, dell'Invecchiamento e di Comunita' (orale
@@ -43,7 +43,7 @@ LOCATION:Aula D'Addato Pad. 5
 END:VEVENT
 BEGIN:VEVENT
 UID:c93c4305c09818d4a4d6c1833658d8250ccdd1b7@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270215T143000
 DTEND;TZID=Europe/Rome:20270215T163000
 SUMMARY:Esame: Medicina Interna\, dell'Invecchiamento e di Comunita' (orale
@@ -57,7 +57,7 @@ LOCATION:Aula D'Addato Pad. 5
 END:VEVENT
 BEGIN:VEVENT
 UID:f989a0350a4de4b74cef8ffb2dba8e378c916dc7@orario-unibo
-DTSTAMP:20261212T183823Z
+DTSTAMP:20261212T222942Z
 DTSTART;TZID=Europe/Rome:20270325T143000
 DTEND;TZID=Europe/Rome:20270325T163000
 SUMMARY:Esame: Medicina Interna\, dell'Invecchiamento e di Comunita' (orale
@@ -68,5 +68,59 @@ DESCRIPTION:37341 MEDICINA INTERNA\, DELL'INVECCHIAMENTO E DI COMUNITA' (C.
  ndicativo.
 CATEGORIES:Esame
 LOCATION:Aula D'Addato Pad. 5
+END:VEVENT
+BEGIN:VEVENT
+UID:abe5a4b2c007a2e84f56f61cc955f4b7e6007726@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261220
+SUMMARY:✍️ Iscrizioni aperte: Medicina Interna\, dell'Invecchiamento e 
+ di Comunita' (orale) (esame 21/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 06/12 al 19/12 per l'esame del 21/1
+ 2/2026 ore 14:30.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Medicina Interna\, dell'Invecchia
+ mento e di Comunita' (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:de8e5f981b21de0ad35aed12f73e34dbc9b4f13b@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270214
+SUMMARY:✍️ Iscrizioni aperte: Medicina Interna\, dell'Invecchiamento e 
+ di Comunita' (orale) (esame 15/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 31/01 al 13/02 per l'esame del 15/0
+ 2/2027 ore 14:30.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Medicina Interna\, dell'Invecchia
+ mento e di Comunita' (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0840e6b40c443bc74ab34d0a4d2ba8321a1224bd@orario-unibo
+DTSTAMP:20261212T222942Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270324
+SUMMARY:✍️ Iscrizioni aperte: Medicina Interna\, dell'Invecchiamento e 
+ di Comunita' (orale) (esame 25/03)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 10/03 al 23/03 per l'esame del 25/0
+ 3/2027 ore 14:30.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ultimo giorno per iscriversi: Medicina Interna\, dell'Invecchia
+ mento e di Comunita' (orale)
+TRIGGER;RELATED=END:-PT12H
+END:VALARM
 END:VEVENT
 END:VCALENDAR
