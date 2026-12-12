@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Clinica Medico-chirurgica dell'Apparato Locomotore (Z
  affagnini Stefano)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 12/12/2026 12:3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 12/12/2026 19:3
  8
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7efb22b6c1de53ab8c6a3f658b7705c0e2293d95@orario-unibo
-DTSTAMP:20261212T113818Z
+DTSTAMP:20261212T183823Z
 DTSTART;TZID=Europe/Rome:20261216T140000
 DTEND;TZID=Europe/Rome:20261216T160000
 SUMMARY:Esame: Clinica Medico-chirurgica dell'Apparato Locomotore (scritto)
@@ -43,7 +43,7 @@ LOCATION:aula D anatomia
 END:VEVENT
 BEGIN:VEVENT
 UID:01565aa5176746f2e2a189286c4e7f207a3ce364@orario-unibo
-DTSTAMP:20261212T113818Z
+DTSTAMP:20261212T183823Z
 DTSTART;TZID=Europe/Rome:20261218T080000
 DTEND;TZID=Europe/Rome:20261218T100000
 SUMMARY:Esame: Clinica Medico-chirurgica dell'Apparato Locomotore (orale)
@@ -56,7 +56,7 @@ LOCATION:Segreteria universitaria\, IOR\, Via Pupilli\, 1
 END:VEVENT
 BEGIN:VEVENT
 UID:a5d1c916991854c86929edeabd407d78c1f27ed1@orario-unibo
-DTSTAMP:20261212T113818Z
+DTSTAMP:20261212T183823Z
 DTSTART;TZID=Europe/Rome:20270122T140000
 DTEND;TZID=Europe/Rome:20270122T160000
 SUMMARY:Esame: Clinica Medico-chirurgica dell'Apparato Locomotore (scritto)
@@ -70,7 +70,7 @@ LOCATION:aula magna anatomia olivo via irnerio 48
 END:VEVENT
 BEGIN:VEVENT
 UID:a5d1c916991854c86929edeabd407d78c1f27ed1@orario-unibo
-DTSTAMP:20261212T113818Z
+DTSTAMP:20261212T183823Z
 DTSTART;TZID=Europe/Rome:20270122T140000
 DTEND;TZID=Europe/Rome:20270122T160000
 SUMMARY:Esame: Clinica Medico-chirurgica dell'Apparato Locomotore (scritto)
@@ -83,7 +83,7 @@ LOCATION:aula magna anatomia olivo via irnerio 48
 END:VEVENT
 BEGIN:VEVENT
 UID:40a466a1d2f4f2d36e2dbacff0cf1532775a49c9@orario-unibo
-DTSTAMP:20261212T113818Z
+DTSTAMP:20261212T183823Z
 DTSTART;TZID=Europe/Rome:20270125T080000
 DTEND;TZID=Europe/Rome:20270125T100000
 SUMMARY:Esame: Clinica Medico-chirurgica dell'Apparato Locomotore (orale)
@@ -96,7 +96,7 @@ LOCATION:Segreteria universitaria\, IOR\, Via Pupilli\, 1
 END:VEVENT
 BEGIN:VEVENT
 UID:d501b043583f054737520a3f7a9a3466a46e7539@orario-unibo
-DTSTAMP:20261212T113818Z
+DTSTAMP:20261212T183823Z
 DTSTART;TZID=Europe/Rome:20270217T090000
 DTEND;TZID=Europe/Rome:20270217T110000
 SUMMARY:Esame: Clinica Medico-chirurgica dell'Apparato Locomotore (scritto)
@@ -109,7 +109,7 @@ LOCATION:aula magna anatomia olivo via irnerio 48
 END:VEVENT
 BEGIN:VEVENT
 UID:d501b043583f054737520a3f7a9a3466a46e7539@orario-unibo
-DTSTAMP:20261212T113818Z
+DTSTAMP:20261212T183823Z
 DTSTART;TZID=Europe/Rome:20270217T090000
 DTEND;TZID=Europe/Rome:20270217T110000
 SUMMARY:Esame: Clinica Medico-chirurgica dell'Apparato Locomotore (scritto)
@@ -122,7 +122,7 @@ LOCATION:aula magna anatomia olivo via irnerio 48
 END:VEVENT
 BEGIN:VEVENT
 UID:c0cd8c6c766068085f574464f47f4b52fa05bb4e@orario-unibo
-DTSTAMP:20261212T113818Z
+DTSTAMP:20261212T183823Z
 DTSTART;TZID=Europe/Rome:20270217T140000
 DTEND;TZID=Europe/Rome:20270217T160000
 SUMMARY:Esame: Clinica Medico-chirurgica dell'Apparato Locomotore (scritto)
@@ -136,7 +136,7 @@ LOCATION:aula magna anatomia olivo via irnerio 48
 END:VEVENT
 BEGIN:VEVENT
 UID:e1493b2eee62f5f7b0dae31bce0b95260b970271@orario-unibo
-DTSTAMP:20261212T113818Z
+DTSTAMP:20261212T183823Z
 DTSTART;TZID=Europe/Rome:20270219T080000
 DTEND;TZID=Europe/Rome:20270219T100000
 SUMMARY:Esame: Clinica Medico-chirurgica dell'Apparato Locomotore (orale)
@@ -149,7 +149,7 @@ LOCATION:Segreteria universitaria\, IOR\, Via Pupilli\, 1
 END:VEVENT
 BEGIN:VEVENT
 UID:f831120ab89f7ef518a478cf48437e458999d092@orario-unibo
-DTSTAMP:20261212T113818Z
+DTSTAMP:20261212T183823Z
 DTSTART;TZID=Europe/Rome:20270224T140000
 DTEND;TZID=Europe/Rome:20270224T160000
 SUMMARY:Esame: Clinica Medico-chirurgica dell'Apparato Locomotore (scritto)
@@ -162,7 +162,7 @@ LOCATION:aula magna anatomia olivo via irnerio 48
 END:VEVENT
 BEGIN:VEVENT
 UID:f831120ab89f7ef518a478cf48437e458999d092@orario-unibo
-DTSTAMP:20261212T113818Z
+DTSTAMP:20261212T183823Z
 DTSTART;TZID=Europe/Rome:20270224T140000
 DTEND;TZID=Europe/Rome:20270224T160000
 SUMMARY:Esame: Clinica Medico-chirurgica dell'Apparato Locomotore (scritto)
@@ -176,7 +176,7 @@ LOCATION:aula magna anatomia olivo via irnerio 48
 END:VEVENT
 BEGIN:VEVENT
 UID:28d9242140b9ef2fb26e6392b5abf78c70e24c85@orario-unibo
-DTSTAMP:20261212T113818Z
+DTSTAMP:20261212T183823Z
 DTSTART;TZID=Europe/Rome:20270226T080000
 DTEND;TZID=Europe/Rome:20270226T100000
 SUMMARY:Esame: Clinica Medico-chirurgica dell'Apparato Locomotore (orale)
