@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Dermatologia Integrata e Chirurgia Plastica (Pileri A
  lessandro)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 13/12/2026 12:3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 13/12/2026 19:3
  8
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:29af792797ea6284cda85a4111b2497d7d3b1513@orario-unibo
-DTSTAMP:20261213T113819Z
+DTSTAMP:20261213T183825Z
 DTSTART;TZID=Europe/Rome:20270126T090000
 DTEND;TZID=Europe/Rome:20270126T110000
 SUMMARY:Esame: Dermatologia Integrata e Chirurgia Plastica (orale)
@@ -51,7 +51,7 @@ LOCATION:aula magna dermatologia - pad. 29 - via Massarenti 1\, primo piano
 END:VEVENT
 BEGIN:VEVENT
 UID:0dc66473115de25b77a01eca05c605d21f827570@orario-unibo
-DTSTAMP:20261213T113819Z
+DTSTAMP:20261213T183825Z
 DTSTART;TZID=Europe/Rome:20270216T090000
 DTEND;TZID=Europe/Rome:20270216T110000
 SUMMARY:Esame: Dermatologia Integrata e Chirurgia Plastica (orale)
@@ -73,7 +73,7 @@ LOCATION:Aula Magna dermatologia pad. 29 - Via Massarenti 1 - primo piano
 END:VEVENT
 BEGIN:VEVENT
 UID:90d981954d0b0b8823ba725b3cdf68ccaae62c31@orario-unibo
-DTSTAMP:20261213T113819Z
+DTSTAMP:20261213T183825Z
 DTSTART;TZID=Europe/Rome:20270331T090000
 DTEND;TZID=Europe/Rome:20270331T110000
 SUMMARY:Esame: Dermatologia Integrata e Chirurgia Plastica (orale)
@@ -95,7 +95,7 @@ LOCATION:Aula magna dermatologia - pad. 29 via Massarenti 1 - piano primo
 END:VEVENT
 BEGIN:VEVENT
 UID:76839c7a2c7f2186ddabc74f454cdabc3fdce137@orario-unibo
-DTSTAMP:20261213T113819Z
+DTSTAMP:20261213T183825Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270125
 SUMMARY:✍️ Iscrizioni aperte: Dermatologia Integrata e Chirurgia Plasti
@@ -113,7 +113,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:73690c7b504a6ffe3a3fe435c07c092bbd235d09@orario-unibo
-DTSTAMP:20261213T113819Z
+DTSTAMP:20261213T183825Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270215
 SUMMARY:✍️ Iscrizioni aperte: Dermatologia Integrata e Chirurgia Plasti
@@ -131,7 +131,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:08f6f1f97f751d97ec94f5f17ed4243892777fb2@orario-unibo
-DTSTAMP:20261213T113819Z
+DTSTAMP:20261213T183825Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270330
 SUMMARY:✍️ Iscrizioni aperte: Dermatologia Integrata e Chirurgia Plasti
