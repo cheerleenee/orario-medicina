@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Principi e Metodi in Anatomia Patologica (Tallini Gio
  vanni)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 09:0
- 9
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 12:0
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:86e94eeaf272deef3b8bb5a596f4b6496f605ca5@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270120T083000
 DTEND;TZID=Europe/Rome:20270120T103000
 SUMMARY:Esame: Principi e Metodi in Anatomia Patologica (orale)
@@ -41,7 +41,7 @@ LOCATION:Aula magna anatomia patologica\, Pad.18
 END:VEVENT
 BEGIN:VEVENT
 UID:dd23e6e7841014f9182a528ae517dc25093385bf@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270224T083000
 DTEND;TZID=Europe/Rome:20270224T103000
 SUMMARY:Esame: Principi e Metodi in Anatomia Patologica (orale)
@@ -53,7 +53,7 @@ LOCATION:Aula magna anatomia patologica\, Pad.18
 END:VEVENT
 BEGIN:VEVENT
 UID:be0febe765c9a8a8976b2cf9721ef159c3ec5258@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270331T083000
 DTEND;TZID=Europe/Rome:20270331T103000
 SUMMARY:Esame: Principi e Metodi in Anatomia Patologica (orale)
@@ -64,57 +64,93 @@ CATEGORIES:Esame
 LOCATION:Aula magna anatomia patologica\, Pad.18
 END:VEVENT
 BEGIN:VEVENT
-UID:8a778ccfe0c153852a6c8a8147cd27ba13c315c3@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:edf92407a4f2c7bd18a8b682d14f04f3ef04c9da@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:✍️ Aprono le iscrizioni: Principi e Metodi in Anatomia Patologi
+ ca (orale) (esame 20/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 20/12 al 15/01 per l'esame del 20/0
+ 1/2027 ore 08:30.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:d470043ad91e41d341404e8b51d6915d6f3d52b6@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:✍️ Iscrizioni aperte: Principi e Metodi in Anatomia Patologica 
- (orale) (esame 20/01)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Principi e Metodi in Anatomia Pat
+ ologica (orale) (esame 20/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 20/12 al 15/01 per l'esame del 20/0
  1/2027 ore 08:30.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Principi e Metodi in Anatomia Pat
- ologica (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Principi e Metodi in Anatomia
+  Patologica (orale) (esame 20/01)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0d5d204548d7577b95b647ecb704c21dc8d86426@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:393a46a1d617a92f58fe5ab6a148c0317af00694@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:✍️ Aprono le iscrizioni: Principi e Metodi in Anatomia Patologi
+ ca (orale) (esame 24/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 24/01 al 19/02 per l'esame del 24/0
+ 2/2027 ore 08:30.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:e6b4d02ee9a8bfe5e6e08349ed1fd9f3537428db@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
-SUMMARY:✍️ Iscrizioni aperte: Principi e Metodi in Anatomia Patologica 
- (orale) (esame 24/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Principi e Metodi in Anatomia Pat
+ ologica (orale) (esame 24/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 24/01 al 19/02 per l'esame del 24/0
  2/2027 ore 08:30.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Principi e Metodi in Anatomia Pat
- ologica (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Principi e Metodi in Anatomia
+  Patologica (orale) (esame 24/02)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:de32be29e1719cf52477d9f7ec3cf7258a1cfe24@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:97b2e243c5838fe610e6e06b53b738c1a185255f@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:✍️ Aprono le iscrizioni: Principi e Metodi in Anatomia Patologi
+ ca (orale) (esame 31/03)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 28/02 al 26/03 per l'esame del 31/0
+ 3/2027 ore 08:30.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:04ac5a68c075596a154b8d9bfd2a137dc2838d76@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
-SUMMARY:✍️ Iscrizioni aperte: Principi e Metodi in Anatomia Patologica 
- (orale) (esame 31/03)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Principi e Metodi in Anatomia Pat
+ ologica (orale) (esame 31/03)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 28/02 al 26/03 per l'esame del 31/0
  3/2027 ore 08:30.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Principi e Metodi in Anatomia Pat
- ologica (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Principi e Metodi in Anatomia
+  Patologica (orale) (esame 31/03)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

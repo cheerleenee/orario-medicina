@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Oncologia Clinica (corso Integrato) (Ardizzoni Andrea
  )
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 09:0
- 9
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 12:0
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:68a3ae157935083cc75507a208b2d2a60bf5f65e@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20261216T110000
 DTEND;TZID=Europe/Rome:20261216T130000
 SUMMARY:Esame: Oncologia Clinica (scritto)
@@ -45,7 +45,7 @@ LOCATION:Aula magna via Irnerio 46
 END:VEVENT
 BEGIN:VEVENT
 UID:d415b26463310d2dabbb0e2ffa58f0b6f28ff612@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270128T110000
 DTEND;TZID=Europe/Rome:20270128T130000
 SUMMARY:Esame: Oncologia Clinica (scritto)
@@ -61,7 +61,7 @@ LOCATION:Aula Magna Anatomia Patologica
 END:VEVENT
 BEGIN:VEVENT
 UID:7a1428caadd4e3b8468ee11f20a6860a698915c7@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270225T110000
 DTEND;TZID=Europe/Rome:20270225T130000
 SUMMARY:Esame: Oncologia Clinica (scritto)
@@ -76,51 +76,93 @@ CATEGORIES:Esame
 LOCATION:Aula Magna Anatomia Patologica
 END:VEVENT
 BEGIN:VEVENT
-UID:0b4d53e2579ef77ffb1cd22b9531633cd0103651@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:e784fa4b389d109c0a09290b9286e8d7fd7ac0d5@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:✍️ Aprono le iscrizioni: Oncologia Clinica (scritto) (esame 16/
+ 12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 05/12 al 11/12 per l'esame del 16/1
+ 2/2026 ore 11:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:fa22a4983551198836b70410e806b7930a6e1107@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:✍️ Iscrizioni aperte: Oncologia Clinica (scritto) (esame 16/12)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Oncologia Clinica (scritto) (esam
+ e 16/12)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 05/12 al 11/12 per l'esame del 16/1
  2/2026 ore 11:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Oncologia Clinica (scritto)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Oncologia Clinica (scritto) (
+ esame 16/12)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:b3e9cae5c516a25e975648c42d2566363b99982f@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:a52567c2d90ab471a6dc9374db220ac907ca885b@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:✍️ Aprono le iscrizioni: Oncologia Clinica (scritto) (esame 28/
+ 01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 08/01 al 22/01 per l'esame del 28/0
+ 1/2027 ore 11:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:7e29b32718d8fedf7c2f9ca13db105f970ec61a8@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-SUMMARY:✍️ Iscrizioni aperte: Oncologia Clinica (scritto) (esame 28/01)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Oncologia Clinica (scritto) (esam
+ e 28/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 08/01 al 22/01 per l'esame del 28/0
  1/2027 ore 11:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Oncologia Clinica (scritto)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Oncologia Clinica (scritto) (
+ esame 28/01)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:112d83286aa0ad010d62ca31b05a99496a39efac@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:09fb51f4a9f55da6e500ec8207f6c85674b4d491@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:✍️ Aprono le iscrizioni: Oncologia Clinica (scritto) (esame 25/
+ 02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 05/02 al 19/02 per l'esame del 25/0
+ 2/2027 ore 11:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:f0c1f37ae588435624264e2f5e6a5fe4f28014e0@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
-SUMMARY:✍️ Iscrizioni aperte: Oncologia Clinica (scritto) (esame 25/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Oncologia Clinica (scritto) (esam
+ e 25/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 05/02 al 19/02 per l'esame del 25/0
  2/2027 ore 11:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Oncologia Clinica (scritto)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Oncologia Clinica (scritto) (
+ esame 25/02)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Dermatologia Integrata e Chirurgia Plastica (Pileri A
  lessandro)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 09:0
- 9
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 12:0
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:29af792797ea6284cda85a4111b2497d7d3b1513@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20270126T090000
 DTEND;TZID=Europe/Rome:20270126T110000
 SUMMARY:Esame: Dermatologia Integrata e Chirurgia Plastica (orale)
@@ -51,7 +51,7 @@ LOCATION:aula magna dermatologia - pad. 29 - via Massarenti 1\, primo piano
 END:VEVENT
 BEGIN:VEVENT
 UID:0dc66473115de25b77a01eca05c605d21f827570@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20270216T090000
 DTEND;TZID=Europe/Rome:20270216T110000
 SUMMARY:Esame: Dermatologia Integrata e Chirurgia Plastica (orale)
@@ -73,7 +73,7 @@ LOCATION:Aula Magna dermatologia pad. 29 - Via Massarenti 1 - primo piano
 END:VEVENT
 BEGIN:VEVENT
 UID:90d981954d0b0b8823ba725b3cdf68ccaae62c31@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20270331T090000
 DTEND;TZID=Europe/Rome:20270331T110000
 SUMMARY:Esame: Dermatologia Integrata e Chirurgia Plastica (orale)
@@ -94,57 +94,93 @@ CATEGORIES:Esame
 LOCATION:Aula magna dermatologia - pad. 29 via Massarenti 1 - piano primo
 END:VEVENT
 BEGIN:VEVENT
-UID:76839c7a2c7f2186ddabc74f454cdabc3fdce137@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:40ab7a92dfe3966ddc805f308588860c1b7648d6@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:✍️ Aprono le iscrizioni: Dermatologia Integrata e Chirurgia Pla
+ stica (orale) (esame 26/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 14/01 al 24/01 per l'esame del 26/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:6003cd0f5c9a09fe64d658c2ce926c19723a0129@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:✍️ Iscrizioni aperte: Dermatologia Integrata e Chirurgia Plasti
- ca (orale) (esame 26/01)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Dermatologia Integrata e Chirurgi
+ a Plastica (orale) (esame 26/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 14/01 al 24/01 per l'esame del 26/0
  1/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Dermatologia Integrata e Chirurgi
- a Plastica (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Dermatologia Integrata e Chir
+ urgia Plastica (orale) (esame 26/01)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:73690c7b504a6ffe3a3fe435c07c092bbd235d09@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:9581be3d642b43b3b07b78a3f4b882dc0f04b2d8@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:✍️ Aprono le iscrizioni: Dermatologia Integrata e Chirurgia Pla
+ stica (orale) (esame 16/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/02 al 14/02 per l'esame del 16/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:29ab09faed5b0ebd93f896732a9dcb968528f8b0@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:✍️ Iscrizioni aperte: Dermatologia Integrata e Chirurgia Plasti
- ca (orale) (esame 16/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Dermatologia Integrata e Chirurgi
+ a Plastica (orale) (esame 16/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 01/02 al 14/02 per l'esame del 16/0
  2/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Dermatologia Integrata e Chirurgi
- a Plastica (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Dermatologia Integrata e Chir
+ urgia Plastica (orale) (esame 16/02)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:08f6f1f97f751d97ec94f5f17ed4243892777fb2@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:3fee8e093d9f1510d005299b35e697ec6e11ad46@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:✍️ Aprono le iscrizioni: Dermatologia Integrata e Chirurgia Pla
+ stica (orale) (esame 31/03)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 02/03 al 29/03 per l'esame del 31/0
+ 3/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:51bc1ece9d4ea961995cce25033b135bbf4a9b0c@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
-SUMMARY:✍️ Iscrizioni aperte: Dermatologia Integrata e Chirurgia Plasti
- ca (orale) (esame 31/03)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Dermatologia Integrata e Chirurgi
+ a Plastica (orale) (esame 31/03)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 02/03 al 29/03 per l'esame del 31/0
  3/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Dermatologia Integrata e Chirurgi
- a Plastica (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Dermatologia Integrata e Chir
+ urgia Plastica (orale) (esame 31/03)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

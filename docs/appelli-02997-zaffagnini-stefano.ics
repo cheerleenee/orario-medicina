@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Ortopedia (Zaffagnini Stefano)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 09:0
- 9
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 12:0
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d7cf51fc67ecd20ad63d1941382747ffbd5bbb52@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20261218T080000
 DTEND;TZID=Europe/Rome:20261218T100000
 SUMMARY:Esame: Ortopedia (orale)
@@ -40,7 +40,7 @@ LOCATION:Segreteria universitaria\, IOR\, Via Pupilli\, 1
 END:VEVENT
 BEGIN:VEVENT
 UID:9a5226103925ae69c863113e8315bc46def32aaf@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270122T140000
 DTEND;TZID=Europe/Rome:20270122T160000
 SUMMARY:Esame: Ortopedia (scritto)
@@ -52,7 +52,7 @@ LOCATION:aula magna anatomia olivo via irnerio 48
 END:VEVENT
 BEGIN:VEVENT
 UID:92f2fc8866213b981ba69a5ddb9e62386de9319b@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270125T080000
 DTEND;TZID=Europe/Rome:20270125T100000
 SUMMARY:Esame: Ortopedia (orale)
@@ -64,7 +64,7 @@ LOCATION:Segreteria universitaria\, IOR\, Via Pupilli\, 1
 END:VEVENT
 BEGIN:VEVENT
 UID:2b80dfd4bbe596c5c71acf4eea75dff4288736c3@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270217T090000
 DTEND;TZID=Europe/Rome:20270217T110000
 SUMMARY:Esame: Ortopedia (scritto)
@@ -76,7 +76,7 @@ LOCATION:aula magna anatomia olivo via irnerio 48
 END:VEVENT
 BEGIN:VEVENT
 UID:d05825b34c00c764970d11fbdf280b179560d0fb@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270219T080000
 DTEND;TZID=Europe/Rome:20270219T100000
 SUMMARY:Esame: Ortopedia (orale)
@@ -88,7 +88,7 @@ LOCATION:Segreteria universitaria\, IOR\, Via Pupilli\, 1
 END:VEVENT
 BEGIN:VEVENT
 UID:8c22aa965ccb9199be8cd25afe6a433c4e617121@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270224T140000
 DTEND;TZID=Europe/Rome:20270224T160000
 SUMMARY:Esame: Ortopedia (scritto)
@@ -100,7 +100,7 @@ LOCATION:aula magna anatomia olivo via irnerio 48
 END:VEVENT
 BEGIN:VEVENT
 UID:36d14f6e609f3ed5949d815e7989e82fc78e8194@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270226T080000
 DTEND;TZID=Europe/Rome:20270226T100000
 SUMMARY:Esame: Ortopedia (orale)
@@ -111,115 +111,199 @@ CATEGORIES:Esame
 LOCATION:Segreteria universitaria\, IOR\, Via Pupilli\, 1
 END:VEVENT
 BEGIN:VEVENT
-UID:010ba2886482dca5d08e0c5a9fc578d8eadb848a@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:101f1e9846c4807fee5a7c8132334baa9375184c@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:✍️ Aprono le iscrizioni: Ortopedia (orale) (esame 18/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 04/11 al 16/12 per l'esame del 18/1
+ 2/2026 ore 08:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:61a442539f75f4acbae5570b8a2ce327bdf18c88@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:✍️ Iscrizioni aperte: Ortopedia (orale) (esame 18/12)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Ortopedia (orale) (esame 18/12)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 04/11 al 16/12 per l'esame del 18/1
  2/2026 ore 08:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Ortopedia (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Ortopedia (orale) (esame 18/1
+ 2)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:db612381bd65138149e650546080d2911ec50d3e@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:9e80df38bf8c24491000ccf223168370ed31baf6@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:✍️ Aprono le iscrizioni: Ortopedia (scritto) (esame 22/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 02/12 al 20/01 per l'esame del 22/0
+ 1/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:69553ad60e17ab637b6a16e30387aa20dc1dfd38@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-SUMMARY:✍️ Iscrizioni aperte: Ortopedia (scritto) (esame 22/01)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Ortopedia (scritto) (esame 22/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 02/12 al 20/01 per l'esame del 22/0
  1/2027 ore 14:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Ortopedia (scritto)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Ortopedia (scritto) (esame 22
+ /01)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:09fdbccf5210359b0a675c8bcc1db6f3288b10c0@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:94470feb5e8f23ff5d35e57ea627680d8512d379@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:✍️ Aprono le iscrizioni: Ortopedia (orale) (esame 25/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 18/12 al 20/01 per l'esame del 25/0
+ 1/2027 ore 08:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:4ce5944cc90f7cef3f358cd922a0364c1396dd47@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-SUMMARY:✍️ Iscrizioni aperte: Ortopedia (orale) (esame 25/01)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Ortopedia (orale) (esame 25/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 18/12 al 20/01 per l'esame del 25/0
  1/2027 ore 08:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Ortopedia (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Ortopedia (orale) (esame 25/0
+ 1)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:f51cdecd840659970496cdc8f1a0260f82be9882@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:51e680b9f03f1d34e69e252ba8eb951b54546e62@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:✍️ Aprono le iscrizioni: Ortopedia (scritto) (esame 17/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 02/12 al 15/02 per l'esame del 17/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:fa0d34d2bf135bf9842b44526eee052440cabec0@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-SUMMARY:✍️ Iscrizioni aperte: Ortopedia (scritto) (esame 17/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Ortopedia (scritto) (esame 17/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 02/12 al 15/02 per l'esame del 17/0
  2/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Ortopedia (scritto)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Ortopedia (scritto) (esame 17
+ /02)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:438767f21890bc811895c560480dc2e3e3ebd4b4@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:4f55ea1d3192ef03d7f83f41712930f7bdef9951@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:✍️ Aprono le iscrizioni: Ortopedia (orale) (esame 19/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 18/01 al 15/02 per l'esame del 19/0
+ 2/2027 ore 08:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:b1ac9933e1940771cf92e7f4ea518d8022eb9336@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-SUMMARY:✍️ Iscrizioni aperte: Ortopedia (orale) (esame 19/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Ortopedia (orale) (esame 19/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 18/01 al 15/02 per l'esame del 19/0
  2/2027 ore 08:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Ortopedia (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Ortopedia (orale) (esame 19/0
+ 2)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:f00cb4124be1ca7f09bb14cd60ec561501e870c1@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:14baf4db118c969a9a1af4f1c6a8313e4c7f19bd@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:✍️ Aprono le iscrizioni: Ortopedia (scritto) (esame 24/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 02/12 al 22/02 per l'esame del 24/0
+ 2/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:610a9e188f2c40bf02a5c38bcc921379c4fe7bd6@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
-SUMMARY:✍️ Iscrizioni aperte: Ortopedia (scritto) (esame 24/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Ortopedia (scritto) (esame 24/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 02/12 al 22/02 per l'esame del 24/0
  2/2027 ore 14:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Ortopedia (scritto)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Ortopedia (scritto) (esame 24
+ /02)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:b62f399fad5d1dcd3ad79b947e35c393176182a9@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:d5e6a7c860fbe85436b61e48da4cd739243a94dd@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:✍️ Aprono le iscrizioni: Ortopedia (orale) (esame 26/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 22/01 al 22/02 per l'esame del 26/0
+ 2/2027 ore 08:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:434f0c68d9581ae36fc07fe9b9e1e5f37ccbcf48@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
-SUMMARY:✍️ Iscrizioni aperte: Ortopedia (orale) (esame 26/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Ortopedia (orale) (esame 26/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 22/01 al 22/02 per l'esame del 26/0
  2/2027 ore 08:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Ortopedia (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Ortopedia (orale) (esame 26/0
+ 2)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

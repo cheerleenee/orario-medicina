@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Patologia Molecolare (Ferracin Manuela)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 09:0
- 9
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 12:0
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d5892ca5629ddcafd65fa154c012b17dc5fb3198@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20261218T090000
 DTEND;TZID=Europe/Rome:20261218T110000
 SUMMARY:Esame: Patologia Molecolare (orale)
@@ -40,7 +40,7 @@ LOCATION:AULA MAGNA PATOLOGIA GENERALE - AULA 1\, via San Giacomo 14
 END:VEVENT
 BEGIN:VEVENT
 UID:bcbf67cf12a1051f84abc823be99f97e101839c5@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270128T091500
 DTEND;TZID=Europe/Rome:20270128T111500
 SUMMARY:Esame: Patologia Molecolare (orale)
@@ -54,7 +54,7 @@ LOCATION:AULA MAGNA PATOLOGIA GENERALE - AULA 1\, via San Giacomo 14
 END:VEVENT
 BEGIN:VEVENT
 UID:5078782e63ba56d6df477123174961857d6b6623@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270218T091500
 DTEND;TZID=Europe/Rome:20270218T111500
 SUMMARY:Esame: Patologia Molecolare (orale)
@@ -68,7 +68,7 @@ LOCATION:AULA MAGNA PATOLOGIA GENERALE - AULA 1\, via San Giacomo 14
 END:VEVENT
 BEGIN:VEVENT
 UID:bf6d343b94f2abbe41acc4ee434d9567f6a730a4@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270331T091500
 DTEND;TZID=Europe/Rome:20270331T111500
 SUMMARY:Esame: Patologia Molecolare (orale)
@@ -81,71 +81,123 @@ CATEGORIES:Esame
 LOCATION:LAB DID SPERIMENTALE - via San Giacomo 14\, Bologna
 END:VEVENT
 BEGIN:VEVENT
-UID:69bbe3c6f911bf6e5801149785603a7014d1d893@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:01ad752e2eda0bf7d96ef3cf25f12be818481ed1@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:✍️ Aprono le iscrizioni: Patologia Molecolare (orale) (esame 18
+ /12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/09 al 15/12 per l'esame del 18/1
+ 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:a8209e4d14bee35a8cba197893160056a3da5e9e@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:✍️ Iscrizioni aperte: Patologia Molecolare (orale) (esame 18/12
- )
+SUMMARY:⏳ Ultimo giorno per iscriversi: Patologia Molecolare (orale) (esa
+ me 18/12)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 01/09 al 15/12 per l'esame del 18/1
  2/2026 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Patologia Molecolare (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Patologia Molecolare (orale) 
+ (esame 18/12)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:72ce0b0900db802550991f601d8e14004826927d@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:7346690ddd283bb5e7489512159a2cab696dc401@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:✍️ Aprono le iscrizioni: Patologia Molecolare (orale) (esame 28
+ /01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 21/12 al 25/01 per l'esame del 28/0
+ 1/2027 ore 09:15.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:7382165c503fecfe3dff26d30d1e3bcf624f8d0e@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
-SUMMARY:✍️ Iscrizioni aperte: Patologia Molecolare (orale) (esame 28/01
- )
+SUMMARY:⏳ Ultimo giorno per iscriversi: Patologia Molecolare (orale) (esa
+ me 28/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 21/12 al 25/01 per l'esame del 28/0
  1/2027 ore 09:15.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Patologia Molecolare (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Patologia Molecolare (orale) 
+ (esame 28/01)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:4ef75c701c29e032bcf1ba36c1d30d72fa3e6249@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:b4fa7f17c58106e9bd9ec7815197d74deeb11a46@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:✍️ Aprono le iscrizioni: Patologia Molecolare (orale) (esame 18
+ /02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 21/12 al 15/02 per l'esame del 18/0
+ 2/2027 ore 09:15.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:eb737beaee3233f4b337fe7211612b80afe6d148@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-SUMMARY:✍️ Iscrizioni aperte: Patologia Molecolare (orale) (esame 18/02
- )
+SUMMARY:⏳ Ultimo giorno per iscriversi: Patologia Molecolare (orale) (esa
+ me 18/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 21/12 al 15/02 per l'esame del 18/0
  2/2027 ore 09:15.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Patologia Molecolare (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Patologia Molecolare (orale) 
+ (esame 18/02)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7290401c1d89fd5d1a3e60be39b14f3f0a43bec0@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:ecfb41c296cb40ad5efcfb0e5f6121d46c2219b9@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:✍️ Aprono le iscrizioni: Patologia Molecolare (orale) (esame 31
+ /03)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/02 al 29/03 per l'esame del 31/0
+ 3/2027 ore 09:15.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:0af594dfa62355f36a86956d0979b73d019a4009@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
-SUMMARY:✍️ Iscrizioni aperte: Patologia Molecolare (orale) (esame 31/03
- )
+SUMMARY:⏳ Ultimo giorno per iscriversi: Patologia Molecolare (orale) (esa
+ me 31/03)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 01/02 al 29/03 per l'esame del 31/0
  3/2027 ore 09:15.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Patologia Molecolare (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Patologia Molecolare (orale) 
+ (esame 31/03)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

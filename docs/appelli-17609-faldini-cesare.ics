@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Malattie dell'Apparato Locomotore (Faldini Cesare)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 09:0
- 9
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 12:0
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0a723575b4e55ee1fd744d39fb401ff5b59bce2c@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20261217T080000
 DTEND;TZID=Europe/Rome:20261217T100000
 SUMMARY:Esame: Malattie dell'Apparato Locomotore (orale)
@@ -40,7 +40,7 @@ LOCATION:Segreteria universitaria\, IOR\, Via Pupilli\, 1
 END:VEVENT
 BEGIN:VEVENT
 UID:1d70b85dd16de975d062e231591e36a743d62382@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270115T140000
 DTEND;TZID=Europe/Rome:20270115T160000
 SUMMARY:Esame: Malattie dell'Apparato Locomotore (scritto)
@@ -54,7 +54,7 @@ LOCATION:aula magna anatomia olivo via irnerio 48
 END:VEVENT
 BEGIN:VEVENT
 UID:1d70b85dd16de975d062e231591e36a743d62382@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270115T140000
 DTEND;TZID=Europe/Rome:20270115T160000
 SUMMARY:Esame: Malattie dell'Apparato Locomotore (scritto)
@@ -67,7 +67,7 @@ LOCATION:aula magna anatomia Olivo
 END:VEVENT
 BEGIN:VEVENT
 UID:b21321437d30726babb1addf6ee87ddd367614e9@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270118T080000
 DTEND;TZID=Europe/Rome:20270118T100000
 SUMMARY:Esame: Malattie dell'Apparato Locomotore (orale)
@@ -79,7 +79,7 @@ LOCATION:Segreteria universitaria\, IOR\, Via Pupilli\, 1
 END:VEVENT
 BEGIN:VEVENT
 UID:b0cd2b75843db280ef0efd850d5aac4b37c33e4c@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270129T140000
 DTEND;TZID=Europe/Rome:20270129T160000
 SUMMARY:Esame: Malattie dell'Apparato Locomotore (scritto)
@@ -92,7 +92,7 @@ LOCATION:aula magna anatomia olivo via irnerio 48
 END:VEVENT
 BEGIN:VEVENT
 UID:5709131a8ca42edb8f76fdd20bec5f61ce2e2152@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270201T080000
 DTEND;TZID=Europe/Rome:20270201T100000
 SUMMARY:Esame: Malattie dell'Apparato Locomotore (orale)
@@ -104,7 +104,7 @@ LOCATION:Segreteria universitaria\, IOR\, Via Pupilli\, 1
 END:VEVENT
 BEGIN:VEVENT
 UID:e9e819c25a64445c1aa103bd6cf551584e0a94a1@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270216T140000
 DTEND;TZID=Europe/Rome:20270216T160000
 SUMMARY:Esame: Malattie dell'Apparato Locomotore (scritto)
@@ -117,7 +117,7 @@ LOCATION:aula magna anatomia olivo via irnerio 48
 END:VEVENT
 BEGIN:VEVENT
 UID:67758042371ee8e9c9374f0ad641196efaf4fc02@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270223T080000
 DTEND;TZID=Europe/Rome:20270223T100000
 SUMMARY:Esame: Malattie dell'Apparato Locomotore (orale)
@@ -128,147 +128,243 @@ CATEGORIES:Esame
 LOCATION:Segreteria universitaria\, IOR\, Via Pupilli\, 1
 END:VEVENT
 BEGIN:VEVENT
-UID:b47e4327902ffb05ae3d225f84c14cac4f2fb8a7@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:67a897b7b62ea3d0788e142db95a13a4601ad739@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:✍️ Aprono le iscrizioni: Malattie dell'Apparato Locomotore (ora
+ le) (esame 17/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 02/11 al 13/12 per l'esame del 17/1
+ 2/2026 ore 08:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:58f32688c4ee3687890dc24f9431cb6e58633b04@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:✍️ Iscrizioni aperte: Malattie dell'Apparato Locomotore (orale)
-  (esame 17/12)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie dell'Apparato Locomotore
+  (orale) (esame 17/12)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 02/11 al 13/12 per l'esame del 17/1
  2/2026 ore 08:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Malattie dell'Apparato Locomotore
-  (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie dell'Apparato Locomo
+ tore (orale) (esame 17/12)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:33a9cb55a849e0570a06042793cc3e5dfd2b7c13@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:7f21c5e5e38f9692ef0186c7dc68b1b6fb9b701c@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:✍️ Aprono le iscrizioni: Malattie dell'Apparato Locomotore (scr
+ itto) (esame 15/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 03/11 al 13/01 per l'esame del 15/0
+ 1/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:0c00fe7ef65a4fb4978c0917e0a6add0ab86680d@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:✍️ Iscrizioni aperte: Malattie dell'Apparato Locomotore (scritt
- o) (esame 15/01)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie dell'Apparato Locomotore
+  (scritto) (esame 15/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 03/11 al 13/01 per l'esame del 15/0
  1/2027 ore 14:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Malattie dell'Apparato Locomotore
-  (scritto)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie dell'Apparato Locomo
+ tore (scritto) (esame 15/01)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fc6c7afb08849fc897403d0fd3ec462cbdff4585@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:16a83e71954f877ed335bca939f479412f0ab460@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:✍️ Aprono le iscrizioni: Malattie dell'Apparato Locomotore (scr
+ itto) (esame 15/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/12 al 13/01 per l'esame del 15/0
+ 1/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:d0c911a083122b657de468bc3c2157feb2e5d1fc@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:✍️ Iscrizioni aperte: Malattie dell'Apparato Locomotore (scritt
- o) (esame 15/01)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie dell'Apparato Locomotore
+  (scritto) (esame 15/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 01/12 al 13/01 per l'esame del 15/0
  1/2027 ore 14:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Malattie dell'Apparato Locomotore
-  (scritto)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie dell'Apparato Locomo
+ tore (scritto) (esame 15/01)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:bc535d18e1d44a2f1c4315b8add6e86090953127@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:48057d443d158c6299f1f8cdc3894fa4275398e9@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:✍️ Aprono le iscrizioni: Malattie dell'Apparato Locomotore (ora
+ le) (esame 18/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 03/01 al 16/01 per l'esame del 18/0
+ 1/2027 ore 08:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:d8a1bf464820992e3669e2dcd53274a390d9a9b8@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:✍️ Iscrizioni aperte: Malattie dell'Apparato Locomotore (orale)
-  (esame 18/01)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie dell'Apparato Locomotore
+  (orale) (esame 18/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 03/01 al 16/01 per l'esame del 18/0
  1/2027 ore 08:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Malattie dell'Apparato Locomotore
-  (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie dell'Apparato Locomo
+ tore (orale) (esame 18/01)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:24229688893a737af0ebc5a4744758f0b2b6c1b9@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:11204e8cdf367db88a97b978eb81806eeb4b292e@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:✍️ Aprono le iscrizioni: Malattie dell'Apparato Locomotore (scr
+ itto) (esame 29/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 02/12 al 27/01 per l'esame del 29/0
+ 1/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:4ded6ba16e0c828a2a37039c246706a53132b892@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-SUMMARY:✍️ Iscrizioni aperte: Malattie dell'Apparato Locomotore (scritt
- o) (esame 29/01)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie dell'Apparato Locomotore
+  (scritto) (esame 29/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 02/12 al 27/01 per l'esame del 29/0
  1/2027 ore 14:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Malattie dell'Apparato Locomotore
-  (scritto)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie dell'Apparato Locomo
+ tore (scritto) (esame 29/01)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:646476327fa95f7375e2be54dba6b966d22e4f60@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:a0957122c20751a61bd5018bfd563a7e7bb22634@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:✍️ Aprono le iscrizioni: Malattie dell'Apparato Locomotore (ora
+ le) (esame 01/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 31/12 al 27/01 per l'esame del 01/0
+ 2/2027 ore 08:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:95f071dfa476ff804e4294403e78830d6a7a5aa0@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
-SUMMARY:✍️ Iscrizioni aperte: Malattie dell'Apparato Locomotore (orale)
-  (esame 01/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie dell'Apparato Locomotore
+  (orale) (esame 01/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 31/12 al 27/01 per l'esame del 01/0
  2/2027 ore 08:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Malattie dell'Apparato Locomotore
-  (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie dell'Apparato Locomo
+ tore (orale) (esame 01/02)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:8f80e3301cd0ed9810ee7f4b96859958e66cf736@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:14bfd5ed01eccd83328f11f5e11c93643402d0c7@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:✍️ Aprono le iscrizioni: Malattie dell'Apparato Locomotore (scr
+ itto) (esame 16/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/02 al 14/02 per l'esame del 16/0
+ 2/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:63f9e1252d40a5d1b9cb57c08fea3f97e461fcb1@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:✍️ Iscrizioni aperte: Malattie dell'Apparato Locomotore (scritt
- o) (esame 16/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie dell'Apparato Locomotore
+  (scritto) (esame 16/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 01/02 al 14/02 per l'esame del 16/0
  2/2027 ore 14:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Malattie dell'Apparato Locomotore
-  (scritto)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie dell'Apparato Locomo
+ tore (scritto) (esame 16/02)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:2a0f7149f8e649e280b8776c7fc148a39b45a200@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:5a4f08a4f606b5f13a9be22c9706c0d3bc04a97a@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:✍️ Aprono le iscrizioni: Malattie dell'Apparato Locomotore (ora
+ le) (esame 23/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 08/02 al 21/02 per l'esame del 23/0
+ 2/2027 ore 08:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:ec553ed28c0f6979b766d6509b8f124ca6a3e84e@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-SUMMARY:✍️ Iscrizioni aperte: Malattie dell'Apparato Locomotore (orale)
-  (esame 23/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie dell'Apparato Locomotore
+  (orale) (esame 23/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 08/02 al 21/02 per l'esame del 23/0
  2/2027 ore 08:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Malattie dell'Apparato Locomotore
-  (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie dell'Apparato Locomo
+ tore (orale) (esame 23/02)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

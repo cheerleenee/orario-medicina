@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Anatomia Patologica (Agostinelli Claudio)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 09:0
- 9
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 12:0
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8168c058de71a4557a2dbd749fe8f2b20e0ab135@orario-unibo
-DTSTAMP:20261214T080949Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20270120T083000
 DTEND;TZID=Europe/Rome:20270120T103000
 SUMMARY:Esame: Anatomia Patologica (orale)
@@ -40,7 +40,7 @@ LOCATION:Aula magna anatomia patologica\, Pad.18
 END:VEVENT
 BEGIN:VEVENT
 UID:5b373a4cf39f9eef83f72a4e33ef28fda9213c44@orario-unibo
-DTSTAMP:20261214T080949Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20270224T083000
 DTEND;TZID=Europe/Rome:20270224T103000
 SUMMARY:Esame: Anatomia Patologica (orale)
@@ -52,7 +52,7 @@ LOCATION:Aula magna anatomia patologica\, Pad.18
 END:VEVENT
 BEGIN:VEVENT
 UID:b40d3dee1485755d7a1a3fc3854995a53241e8d6@orario-unibo
-DTSTAMP:20261214T080949Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20270331T083000
 DTEND;TZID=Europe/Rome:20270331T103000
 SUMMARY:Esame: Anatomia Patologica (orale)
@@ -63,51 +63,93 @@ CATEGORIES:Esame
 LOCATION:Aula magna anatomia patologica\, Pad.18
 END:VEVENT
 BEGIN:VEVENT
-UID:61a2c17766b98e4bfe132f4ab51f67baba808f7d@orario-unibo
-DTSTAMP:20261214T080949Z
+UID:b8895786ed759ddf98eae215b2649fdff8d628e5@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:✍️ Aprono le iscrizioni: Anatomia Patologica (orale) (esame 20/
+ 01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 20/12 al 15/01 per l'esame del 20/0
+ 1/2027 ore 08:30.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:d9216dd5d228aba8f4efb135b0f11c2011b6cd01@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:✍️ Iscrizioni aperte: Anatomia Patologica (orale) (esame 20/01)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Anatomia Patologica (orale) (esam
+ e 20/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 20/12 al 15/01 per l'esame del 20/0
  1/2027 ore 08:30.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Anatomia Patologica (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Anatomia Patologica (orale) (
+ esame 20/01)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:5f52c31032e63463a70515113d6a18e6dcf101a0@orario-unibo
-DTSTAMP:20261214T080949Z
+UID:b93acc517e45a87015056df4cbacd8a82e161401@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:✍️ Aprono le iscrizioni: Anatomia Patologica (orale) (esame 24/
+ 02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 24/01 al 19/02 per l'esame del 24/0
+ 2/2027 ore 08:30.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:6e8d755a5912facc371abd154d28a49107295bba@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
-SUMMARY:✍️ Iscrizioni aperte: Anatomia Patologica (orale) (esame 24/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Anatomia Patologica (orale) (esam
+ e 24/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 24/01 al 19/02 per l'esame del 24/0
  2/2027 ore 08:30.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Anatomia Patologica (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Anatomia Patologica (orale) (
+ esame 24/02)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d8ca40c5fa2a55f809ffffe55e6bd7ffcac8413b@orario-unibo
-DTSTAMP:20261214T080949Z
+UID:d0c6a977d51ba62e713f439d33832a7bcb7f0f4e@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:✍️ Aprono le iscrizioni: Anatomia Patologica (orale) (esame 31/
+ 03)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 28/02 al 26/03 per l'esame del 31/0
+ 3/2027 ore 08:30.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:1db6431c0ffca40a10099225212a19d772517b8a@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
-SUMMARY:✍️ Iscrizioni aperte: Anatomia Patologica (orale) (esame 31/03)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Anatomia Patologica (orale) (esam
+ e 31/03)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 28/02 al 26/03 per l'esame del 31/0
  3/2027 ore 08:30.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Anatomia Patologica (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Anatomia Patologica (orale) (
+ esame 31/03)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

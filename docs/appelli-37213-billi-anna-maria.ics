@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Anatomia (Billi Anna Maria)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 09:0
- 9
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 12:0
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:124633360ee3c17293655b1b87cc2d93a8bd179f@orario-unibo
-DTSTAMP:20261214T080949Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20261216T130000
 DTEND;TZID=Europe/Rome:20261216T150000
 SUMMARY:Esame: Anatomia (scritto)
@@ -40,7 +40,7 @@ LOCATION:aula Anatomia
 END:VEVENT
 BEGIN:VEVENT
 UID:3e22745f9e0489a8fe035f450b5662e3fd4fd94f@orario-unibo
-DTSTAMP:20261214T080949Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20261217T090000
 DTEND;TZID=Europe/Rome:20261217T110000
 SUMMARY:Esame: Anatomia (orale)
@@ -52,7 +52,7 @@ LOCATION:Aula Anatomia
 END:VEVENT
 BEGIN:VEVENT
 UID:cdc673304321aa6c2b3832cfc3f09b7f3c838c0a@orario-unibo
-DTSTAMP:20261214T080949Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20270120T090000
 DTEND;TZID=Europe/Rome:20270120T110000
 SUMMARY:Esame: Anatomia (scritto)
@@ -64,7 +64,7 @@ LOCATION:aula C
 END:VEVENT
 BEGIN:VEVENT
 UID:d28d7699423505ea47dacd8134c8e95fc5d4b174@orario-unibo
-DTSTAMP:20261214T080949Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20270126T090000
 DTEND;TZID=Europe/Rome:20270126T110000
 SUMMARY:Esame: Anatomia (orale)
@@ -76,7 +76,7 @@ LOCATION:aula C
 END:VEVENT
 BEGIN:VEVENT
 UID:bb61ce2d2d6f2eccaddf61818f80f8916182c162@orario-unibo
-DTSTAMP:20261214T080949Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20270218T090000
 DTEND;TZID=Europe/Rome:20270218T110000
 SUMMARY:Esame: Anatomia (scritto)
@@ -88,7 +88,7 @@ LOCATION:aula C
 END:VEVENT
 BEGIN:VEVENT
 UID:95ec48154ee6399ac6683ec3488fb5961ab7beb4@orario-unibo
-DTSTAMP:20261214T080949Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20270222T090000
 DTEND;TZID=Europe/Rome:20270222T110000
 SUMMARY:Esame: Anatomia (orale)
@@ -100,7 +100,7 @@ LOCATION:aula C
 END:VEVENT
 BEGIN:VEVENT
 UID:f2f243e3519479f2edf8faea315c350471f1a1be@orario-unibo
-DTSTAMP:20261214T080949Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20270324T090000
 DTEND;TZID=Europe/Rome:20270324T110000
 SUMMARY:Esame: Anatomia (scritto)
@@ -112,7 +112,7 @@ LOCATION:aula C
 END:VEVENT
 BEGIN:VEVENT
 UID:5cc226387ac594aae87ff169094ffc294039a8f1@orario-unibo
-DTSTAMP:20261214T080949Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20270402T090000
 DTEND;TZID=Europe/Rome:20270402T110000
 SUMMARY:Esame: Anatomia (orale)
@@ -123,131 +123,227 @@ CATEGORIES:Esame
 LOCATION:aula C
 END:VEVENT
 BEGIN:VEVENT
-UID:3daf1cd82296a06ab6ad2dcdd532c7293352f3aa@orario-unibo
-DTSTAMP:20261214T080949Z
+UID:7bf13c1c9f96373140f2832a26f3284f8eb0ed20@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:✍️ Aprono le iscrizioni: Anatomia (scritto) (esame 16/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/11 al 14/12 per l'esame del 16/1
+ 2/2026 ore 13:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:e773c9aa563f0a512f9b9babd52767e06c6ecd07@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-SUMMARY:✍️ Iscrizioni aperte: Anatomia (scritto) (esame 16/12)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Anatomia (scritto) (esame 16/12)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 01/11 al 14/12 per l'esame del 16/1
  2/2026 ore 13:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Anatomia (scritto)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Anatomia (scritto) (esame 16/
+ 12)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0c734a4863758301981bd2f72905e455a5370118@orario-unibo
-DTSTAMP:20261214T080949Z
+UID:a0a29c2aca3210866b676899f44a2d907f32f927@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:✍️ Aprono le iscrizioni: Anatomia (orale) (esame 17/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 02/12 al 15/12 per l'esame del 17/1
+ 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:14d6ac98badc7f6e0311c8357018176d42a96190@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:✍️ Iscrizioni aperte: Anatomia (orale) (esame 17/12)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Anatomia (orale) (esame 17/12)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 02/12 al 15/12 per l'esame del 17/1
  2/2026 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Anatomia (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Anatomia (orale) (esame 17/12
+ )
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:82df91c20d32f841d314d20ddc0eb8d042d2df87@orario-unibo
-DTSTAMP:20261214T080949Z
+UID:50c55e86c80d1686903ad196a0b8022775934ee2@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:✍️ Aprono le iscrizioni: Anatomia (scritto) (esame 20/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/01 al 18/01 per l'esame del 20/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:1418dcecbada38f8ba6a24d84aedd585d4ec21a1@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-SUMMARY:✍️ Iscrizioni aperte: Anatomia (scritto) (esame 20/01)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Anatomia (scritto) (esame 20/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 01/01 al 18/01 per l'esame del 20/0
  1/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Anatomia (scritto)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Anatomia (scritto) (esame 20/
+ 01)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:51808dfe5b5cf642fc6232b3d4ba2b91729613d8@orario-unibo
-DTSTAMP:20261214T080949Z
+UID:9123d9f42cbc0e76d975f9601042947a3969fd2c@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:✍️ Aprono le iscrizioni: Anatomia (orale) (esame 26/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/01 al 24/01 per l'esame del 26/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:c1e5bcd019339aabcb8e8d841221c4df817fca44@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:✍️ Iscrizioni aperte: Anatomia (orale) (esame 26/01)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Anatomia (orale) (esame 26/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 01/01 al 24/01 per l'esame del 26/0
  1/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Anatomia (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Anatomia (orale) (esame 26/01
+ )
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:df434d9943d719f1c36ae852e30a2dce12779d7f@orario-unibo
-DTSTAMP:20261214T080949Z
+UID:7d1299273bc136b426ac328791707ed0dcb762c6@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:✍️ Aprono le iscrizioni: Anatomia (scritto) (esame 18/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/01 al 16/02 per l'esame del 18/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:7d2f104a285ea3ec78d1396dfa5c9a950e862514@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
-SUMMARY:✍️ Iscrizioni aperte: Anatomia (scritto) (esame 18/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Anatomia (scritto) (esame 18/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 01/01 al 16/02 per l'esame del 18/0
  2/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Anatomia (scritto)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Anatomia (scritto) (esame 18/
+ 02)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fc1baf3032f9a7daf11cec644ba3873b9db5efb4@orario-unibo
-DTSTAMP:20261214T080949Z
+UID:824906a7ad6cd263842360f3eb1c8824b28cdb19@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:✍️ Aprono le iscrizioni: Anatomia (orale) (esame 22/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/01 al 20/02 per l'esame del 22/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:fc68a1057ea9aac646eb5ec4ea7be87d24b57141@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
-SUMMARY:✍️ Iscrizioni aperte: Anatomia (orale) (esame 22/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Anatomia (orale) (esame 22/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 01/01 al 20/02 per l'esame del 22/0
  2/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Anatomia (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Anatomia (orale) (esame 22/02
+ )
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:df40463a54fb8a7d2b2c88f3960baaffae299c03@orario-unibo
-DTSTAMP:20261214T080949Z
+UID:4e6c8c1516ebdc40598fd42c5419cbf5affecf55@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:✍️ Aprono le iscrizioni: Anatomia (scritto) (esame 24/03)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/01 al 22/03 per l'esame del 24/0
+ 3/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:2d8410144b16fc452f26658e8a2b38bee991eaa4@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
-SUMMARY:✍️ Iscrizioni aperte: Anatomia (scritto) (esame 24/03)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Anatomia (scritto) (esame 24/03)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 01/01 al 22/03 per l'esame del 24/0
  3/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Anatomia (scritto)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Anatomia (scritto) (esame 24/
+ 03)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:5c78b7836cc4e7c925e27bc1473aa79fdcc86ebe@orario-unibo
-DTSTAMP:20261214T080949Z
+UID:efb2b4072d188437958d841f0b52c5fe6dcc7d8a@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:✍️ Aprono le iscrizioni: Anatomia (orale) (esame 02/04)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/01 al 31/03 per l'esame del 02/0
+ 4/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:741cf8db8ac6b241a88ace064013041cb0f20717@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
-SUMMARY:✍️ Iscrizioni aperte: Anatomia (orale) (esame 02/04)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Anatomia (orale) (esame 02/04)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 01/01 al 31/03 per l'esame del 02/0
  4/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Anatomia (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Anatomia (orale) (esame 02/04
+ )
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

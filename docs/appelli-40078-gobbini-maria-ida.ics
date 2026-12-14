@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Psicologia Generale e Antropologia Medica (Gobbini Ma
  ria Ida)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 09:0
- 9
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 12:0
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:6a395c62e65c3ebc59f1012cb16c499542b1884f@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20261218T100000
 DTEND;TZID=Europe/Rome:20261218T120000
 SUMMARY:Esame: Psicologia Generale e Antropologia Medica (scritto e orale)
@@ -42,7 +42,7 @@ LOCATION:Aula Bianca Igiene -Via San Giacomo 12
 END:VEVENT
 BEGIN:VEVENT
 UID:6a395c62e65c3ebc59f1012cb16c499542b1884f@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20261218T100000
 DTEND;TZID=Europe/Rome:20261218T120000
 SUMMARY:Esame: Psicologia Generale e Antropologia Medica (scritto e orale)
@@ -55,7 +55,7 @@ LOCATION:Aula Bianca Igiene -Via San Giacomo 12
 END:VEVENT
 BEGIN:VEVENT
 UID:8e8d8eb306183863ec9a2be2e8e86a74d7e0d3fd@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20261218T103000
 DTEND;TZID=Europe/Rome:20261218T123000
 SUMMARY:Esame: Psicologia Generale e Antropologia Medica (scritto e orale)
@@ -68,7 +68,7 @@ LOCATION:Aula Bianca Igiene -Via San Giacomo 12
 END:VEVENT
 BEGIN:VEVENT
 UID:8e8d8eb306183863ec9a2be2e8e86a74d7e0d3fd@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20261218T103000
 DTEND;TZID=Europe/Rome:20261218T123000
 SUMMARY:Esame: Psicologia Generale e Antropologia Medica (scritto e orale)
@@ -81,7 +81,7 @@ LOCATION:Aula Bianca Igiene -Via San Giacomo 12
 END:VEVENT
 BEGIN:VEVENT
 UID:a536f741dc3d2bdc0cb10f4adae90436d8ee7691@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270119T100000
 DTEND;TZID=Europe/Rome:20270119T120000
 SUMMARY:Esame: Psicologia Generale e Antropologia Medica (scritto)
@@ -94,7 +94,7 @@ LOCATION:716_WP03_113-114 - LAB INF O BELMELORO
 END:VEVENT
 BEGIN:VEVENT
 UID:d4c38e2b200d704586c16b73b1a95122f6f5c052@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270119T103000
 DTEND;TZID=Europe/Rome:20270119T123000
 SUMMARY:Esame: Psicologia Generale e Antropologia Medica (scritto)
@@ -107,7 +107,7 @@ LOCATION:716_WP03_113-114 - LAB INF O BELMELORO
 END:VEVENT
 BEGIN:VEVENT
 UID:0be4fcf80c68120704a3f19f6dbb2b953412abe4@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270203T113000
 DTEND;TZID=Europe/Rome:20270203T133000
 SUMMARY:Esame: Psicologia Generale e Antropologia Medica (scritto)
@@ -120,7 +120,7 @@ LOCATION:716_WP03_113-114 - LAB INF O BELMELORO
 END:VEVENT
 BEGIN:VEVENT
 UID:0be4fcf80c68120704a3f19f6dbb2b953412abe4@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270203T113000
 DTEND;TZID=Europe/Rome:20270203T133000
 SUMMARY:Esame: Psicologia Generale e Antropologia Medica (scritto)
@@ -133,7 +133,7 @@ LOCATION:716_WP03_113-114 - LAB INF O BELMELORO
 END:VEVENT
 BEGIN:VEVENT
 UID:f3262b958925718b2bc9205de35d704023591f80@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270203T120000
 DTEND;TZID=Europe/Rome:20270203T140000
 SUMMARY:Esame: Psicologia Generale e Antropologia Medica (scritto)
@@ -146,7 +146,7 @@ LOCATION:716_WP03_113-114 - LAB INF O BELMELORO
 END:VEVENT
 BEGIN:VEVENT
 UID:f3262b958925718b2bc9205de35d704023591f80@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270203T120000
 DTEND;TZID=Europe/Rome:20270203T140000
 SUMMARY:Esame: Psicologia Generale e Antropologia Medica (scritto)
@@ -158,57 +158,93 @@ CATEGORIES:Esame
 LOCATION:716_WP03_113-114 - LAB INF O BELMELORO
 END:VEVENT
 BEGIN:VEVENT
-UID:fba08912abae1f0a94215a5b5aef56967ed80ed8@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:d9406473a204846d35fbf85670f58c52b22321c3@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:✍️ Aprono le iscrizioni: Psicologia Generale e Antropologia Med
+ ica (scritto e orale) (esame 18/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 03/12 al 14/12 per l'esame del 18/1
+ 2/2026 ore 10:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:35239e027e7976e3634c2efbdf971aaadc1764d0@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-SUMMARY:✍️ Iscrizioni aperte: Psicologia Generale e Antropologia Medica
-  (scritto e orale) (esame 18/12)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Psicologia Generale e Antropologi
+ a Medica (scritto e orale) (esame 18/12)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 03/12 al 14/12 per l'esame del 18/1
  2/2026 ore 10:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Psicologia Generale e Antropologi
- a Medica (scritto e orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Psicologia Generale e Antropo
+ logia Medica (scritto e orale) (esame 18/12)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c6e9077643bf5ac39e4513df6fe51ead81b64739@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:cde9ef7e5aae917ea4c9b552d57ee70702505953@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:✍️ Aprono le iscrizioni: Psicologia Generale e Antropologia Med
+ ica (scritto) (esame 19/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 04/01 al 15/01 per l'esame del 19/0
+ 1/2027 ore 10:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:2315959fe3728312229eaf99a3bcb25feed7d83a@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:✍️ Iscrizioni aperte: Psicologia Generale e Antropologia Medica
-  (scritto) (esame 19/01)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Psicologia Generale e Antropologi
+ a Medica (scritto) (esame 19/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 04/01 al 15/01 per l'esame del 19/0
  1/2027 ore 10:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Psicologia Generale e Antropologi
- a Medica (scritto)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Psicologia Generale e Antropo
+ logia Medica (scritto) (esame 19/01)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9e5ceb6ade366cddc1469efe0976392f81804cb0@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:fe3a474958a1fe92ca6e5391a537491627577490@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:✍️ Aprono le iscrizioni: Psicologia Generale e Antropologia Med
+ ica (scritto) (esame 03/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 19/01 al 29/01 per l'esame del 03/0
+ 2/2027 ore 11:30.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:6c7c018165c0fdd9ffc6b48597529dd9ddbde2a1@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
-SUMMARY:✍️ Iscrizioni aperte: Psicologia Generale e Antropologia Medica
-  (scritto) (esame 03/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Psicologia Generale e Antropologi
+ a Medica (scritto) (esame 03/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 19/01 al 29/01 per l'esame del 03/0
  2/2027 ore 11:30.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Psicologia Generale e Antropologi
- a Medica (scritto)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Psicologia Generale e Antropo
+ logia Medica (scritto) (esame 03/02)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

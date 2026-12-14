@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Medicina Interna e dell'Invecchiamento (Domenicali Ma
  rco)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 09:0
- 9
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 12:0
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7712ddd9734b0f242f0db16ca884c55d351d8428@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20261217T090000
 DTEND;TZID=Europe/Rome:20261217T110000
 SUMMARY:Esame: Medicina Interna e dell'Invecchiamento (orale)
@@ -42,7 +42,7 @@ LOCATION:da definire
 END:VEVENT
 BEGIN:VEVENT
 UID:fb5d28cd18657fe491130f3e07c58c13e5d012e1@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270119T090000
 DTEND;TZID=Europe/Rome:20270119T110000
 SUMMARY:Esame: Medicina Interna e dell'Invecchiamento (orale)
@@ -55,7 +55,7 @@ LOCATION:da definire
 END:VEVENT
 BEGIN:VEVENT
 UID:b11c892e8db2a59824c48436aa7d0057dcb842e1@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270209T090000
 DTEND;TZID=Europe/Rome:20270209T110000
 SUMMARY:Esame: Medicina Interna e dell'Invecchiamento (orale)
@@ -67,57 +67,93 @@ CATEGORIES:Esame
 LOCATION:da definire
 END:VEVENT
 BEGIN:VEVENT
-UID:404340450ccaed890488b0d1c8781f79824c199d@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:be0a26efaa3c6ad45ee468243702b7f18c42efbf@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:✍️ Aprono le iscrizioni: Medicina Interna e dell'Invecchiamento
+  (orale) (esame 17/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 02/12 al 15/12 per l'esame del 17/1
+ 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:a404c7307e6e69748ff349325c01c75412cd32a5@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:✍️ Iscrizioni aperte: Medicina Interna e dell'Invecchiamento (o
- rale) (esame 17/12)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Medicina Interna e dell'Invecchia
+ mento (orale) (esame 17/12)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 02/12 al 15/12 per l'esame del 17/1
  2/2026 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Medicina Interna e dell'Invecchia
- mento (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Medicina Interna e dell'Invec
+ chiamento (orale) (esame 17/12)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:4d565a9f607e6e0bd3ccbcbe3e8cf56da285a6c6@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:8420c90c204e23f1b76118a9bdb3eb49d86163f2@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:✍️ Aprono le iscrizioni: Medicina Interna e dell'Invecchiamento
+  (orale) (esame 19/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 04/01 al 17/01 per l'esame del 19/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:8c9f654cfe1dfd4681d22292b09443aa880a4667@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:✍️ Iscrizioni aperte: Medicina Interna e dell'Invecchiamento (o
- rale) (esame 19/01)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Medicina Interna e dell'Invecchia
+ mento (orale) (esame 19/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 04/01 al 17/01 per l'esame del 19/0
  1/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Medicina Interna e dell'Invecchia
- mento (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Medicina Interna e dell'Invec
+ chiamento (orale) (esame 19/01)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:57c3c3bea6abe81e78a6459f7f0982d1a6420583@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:e32188b9645d44f67e2da5deecae56caed96ada1@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:✍️ Aprono le iscrizioni: Medicina Interna e dell'Invecchiamento
+  (orale) (esame 09/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 25/01 al 07/02 per l'esame del 09/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:01576b448aa85eca403b3464cfda7fc5319da129@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-SUMMARY:✍️ Iscrizioni aperte: Medicina Interna e dell'Invecchiamento (o
- rale) (esame 09/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Medicina Interna e dell'Invecchia
+ mento (orale) (esame 09/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 25/01 al 07/02 per l'esame del 09/0
  2/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Medicina Interna e dell'Invecchia
- mento (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Medicina Interna e dell'Invec
+ chiamento (orale) (esame 09/02)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

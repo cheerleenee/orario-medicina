@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Malattie dell'Apparato Urinario (La Manna Gaetano)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 09:0
- 9
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 12:0
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d96e697e1353fcd219cb57fb1fd454de2f81399e@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20261214T140000
 DTEND;TZID=Europe/Rome:20261214T160000
 SUMMARY:Esame: Malattie dell'Apparato Urinario (orale)
@@ -40,7 +40,7 @@ LOCATION:Aula Corrado\, PAD 1\, via Pelagio Pelagi 9
 END:VEVENT
 BEGIN:VEVENT
 UID:75b43b5b2f274fc797a274138ec7be544188f648@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270118T140000
 DTEND;TZID=Europe/Rome:20270118T160000
 SUMMARY:Esame: Malattie dell'Apparato Urinario (orale)
@@ -52,7 +52,7 @@ LOCATION:aula nefrologia pad 15 piano terra
 END:VEVENT
 BEGIN:VEVENT
 UID:bc130558b1046428c782ffdab6a1ca08cd94026d@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270215T140000
 DTEND;TZID=Europe/Rome:20270215T160000
 SUMMARY:Esame: Malattie dell'Apparato Urinario (orale)
@@ -63,57 +63,93 @@ CATEGORIES:Esame
 LOCATION:aula nefrologia pad 15 piano terra
 END:VEVENT
 BEGIN:VEVENT
-UID:16ccb04289826233b0a6c69b5fd1eb9eea4c15e2@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:98f49216088326787d8ed369e07ff5f72f6c6bb7@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:✍️ Aprono le iscrizioni: Malattie dell'Apparato Urinario (orale
+ ) (esame 14/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/12 al 10/12 per l'esame del 14/1
+ 2/2026 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:8295e3be8b740aba07540c15c8db7d5d114d5464@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:✍️ Iscrizioni aperte: Malattie dell'Apparato Urinario (orale) (
- esame 14/12)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie dell'Apparato Urinario (
+ orale) (esame 14/12)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 01/12 al 10/12 per l'esame del 14/1
  2/2026 ore 14:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Malattie dell'Apparato Urinario (
- orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie dell'Apparato Urinar
+ io (orale) (esame 14/12)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:faa8827f7c798b54ca4067d678a9b6ecbb49ea93@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:d5ed7b4aab0975f2a2c619da87cf7fec5c48a352@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:✍️ Aprono le iscrizioni: Malattie dell'Apparato Urinario (orale
+ ) (esame 18/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 03/01 al 14/01 per l'esame del 18/0
+ 1/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:05da8677d01fee16b6729db2f70bbda8a256b6cf@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:✍️ Iscrizioni aperte: Malattie dell'Apparato Urinario (orale) (
- esame 18/01)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie dell'Apparato Urinario (
+ orale) (esame 18/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 03/01 al 14/01 per l'esame del 18/0
  1/2027 ore 14:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Malattie dell'Apparato Urinario (
- orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie dell'Apparato Urinar
+ io (orale) (esame 18/01)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0057b61ad0c03d8f86db6161eb21c0e85ba09a51@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:95c4d039ee02e777b2f99d475cf2ac48ebb7b7d6@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:✍️ Aprono le iscrizioni: Malattie dell'Apparato Urinario (orale
+ ) (esame 15/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 31/01 al 11/02 per l'esame del 15/0
+ 2/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:77464165a9143687f490806c19f89c492f79eda1@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-SUMMARY:✍️ Iscrizioni aperte: Malattie dell'Apparato Urinario (orale) (
- esame 15/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie dell'Apparato Urinario (
+ orale) (esame 15/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 31/01 al 11/02 per l'esame del 15/0
  2/2027 ore 14:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Malattie dell'Apparato Urinario (
- orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie dell'Apparato Urinar
+ io (orale) (esame 15/02)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

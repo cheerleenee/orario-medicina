@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Pediatria (Corvaglia Luigi Tommaso)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 09:0
- 9
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 12:0
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e04d9161c1ebdf09a20a1cf48b150d72bdee1e79@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20261217T140000
 DTEND;TZID=Europe/Rome:20261217T160000
 SUMMARY:Esame: Pediatria (orale)
@@ -40,7 +40,7 @@ LOCATION:AULA BARBARA - PAD. 5
 END:VEVENT
 BEGIN:VEVENT
 UID:d3744e02acacba55f02cf6b3d0a076ec55ddcb91@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270127T140000
 DTEND;TZID=Europe/Rome:20270127T160000
 SUMMARY:Esame: Pediatria (orale)
@@ -52,7 +52,7 @@ LOCATION:AULA BARBARA - PAD. 5
 END:VEVENT
 BEGIN:VEVENT
 UID:295fd23543dba462bb55ce41d7c96ca870334c3f@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270224T140000
 DTEND;TZID=Europe/Rome:20270224T160000
 SUMMARY:Esame: Pediatria (orale)
@@ -64,7 +64,7 @@ LOCATION:AULA MAGNA EMATOLOGIA "CHIANTORE" - PAD. 8
 END:VEVENT
 BEGIN:VEVENT
 UID:2bb7bc542590692249d432a6bc51de3dc2f8f0cb@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270331T140000
 DTEND;TZID=Europe/Rome:20270331T160000
 SUMMARY:Esame: Pediatria (orale)
@@ -75,67 +75,115 @@ CATEGORIES:Esame
 LOCATION:AULA MAGNA PEDIATRIA - PAD. 10
 END:VEVENT
 BEGIN:VEVENT
-UID:6d74d20344c674939ce4860f84d9bddb74b73bdc@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:08dac959f1e8ab2698f656d2a130af5866757d99@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:✍️ Aprono le iscrizioni: Pediatria (orale) (esame 17/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 02/12 al 15/12 per l'esame del 17/1
+ 2/2026 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:ebdcc5a8fe54db30116e5ab23599bacf85714485@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:✍️ Iscrizioni aperte: Pediatria (orale) (esame 17/12)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Pediatria (orale) (esame 17/12)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 02/12 al 15/12 per l'esame del 17/1
  2/2026 ore 14:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Pediatria (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Pediatria (orale) (esame 17/1
+ 2)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:cb703d36ee64ee936add00058ad5190b2e0b3c03@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:25113e40cd611891b8be18ae906d40ed6dcd25a1@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:✍️ Aprono le iscrizioni: Pediatria (orale) (esame 27/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 12/01 al 25/01 per l'esame del 27/0
+ 1/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:2e20217ef74dcfc7d724708b9e857f5a310f4a75@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
-SUMMARY:✍️ Iscrizioni aperte: Pediatria (orale) (esame 27/01)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Pediatria (orale) (esame 27/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 12/01 al 25/01 per l'esame del 27/0
  1/2027 ore 14:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Pediatria (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Pediatria (orale) (esame 27/0
+ 1)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:73b6ac74d5c18e3c278c20f16734814315d4bdc3@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:30951bd0179b378d92d593b09a3a9cbeb27c49b1@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:✍️ Aprono le iscrizioni: Pediatria (orale) (esame 24/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 09/02 al 22/02 per l'esame del 24/0
+ 2/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:b51b090f079326dc79afe82b4cf7c46537e2b100@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
-SUMMARY:✍️ Iscrizioni aperte: Pediatria (orale) (esame 24/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Pediatria (orale) (esame 24/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 09/02 al 22/02 per l'esame del 24/0
  2/2027 ore 14:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Pediatria (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Pediatria (orale) (esame 24/0
+ 2)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7a5b331130c43ceda7ba71eb67083e1dd49969d9@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:22bcdcc2a0e56a6f4077e7473be0abc1dec287f2@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:✍️ Aprono le iscrizioni: Pediatria (orale) (esame 31/03)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 16/03 al 29/03 per l'esame del 31/0
+ 3/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:89b9c82b12e607fc4e9c0fda2ea2b5606e51db5e@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
-SUMMARY:✍️ Iscrizioni aperte: Pediatria (orale) (esame 31/03)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Pediatria (orale) (esame 31/03)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 16/03 al 29/03 per l'esame del 31/0
  3/2027 ore 14:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Pediatria (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Pediatria (orale) (esame 31/0
+ 3)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Patologia Generale (Bolognesi Andrea)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 09:0
- 9
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 12:0
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2f23806e0a7c86ec16d9bdbbee4eff2ac6fd8cd1@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20261218T090000
 DTEND;TZID=Europe/Rome:20261218T110000
 SUMMARY:Esame: Patologia Generale (orale)
@@ -42,7 +42,7 @@ LOCATION:AULA L BELMELORO - Via Beniamino Andreatta\, 8 - Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:6dc74e7e2989cdf362fb19f30def227a19a4c897@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270119T090000
 DTEND;TZID=Europe/Rome:20270119T110000
 SUMMARY:Esame: Patologia Generale (orale)
@@ -56,7 +56,7 @@ LOCATION:AULA MAGNA PATOLOGIA GENERALE (Aula 1) - Via San Giacomo 14
 END:VEVENT
 BEGIN:VEVENT
 UID:b4feee33be626fa5784b532cad44fa7755ec8f82@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270120T090000
 DTEND;TZID=Europe/Rome:20270120T110000
 SUMMARY:Esame: Patologia Generale (orale)
@@ -70,7 +70,7 @@ LOCATION:AULA A. RUFFINI - Accesso da Via Belmeloro 8/2
 END:VEVENT
 BEGIN:VEVENT
 UID:233a91ccb3a2c6d2da373aa938a9b37485503360@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270209T090000
 DTEND;TZID=Europe/Rome:20270209T110000
 SUMMARY:Esame: Patologia Generale (orale)
@@ -84,7 +84,7 @@ LOCATION:AULA MAGNA PATOLOGIA GENERALE (Aula 1) - Via San Giacomo 14
 END:VEVENT
 BEGIN:VEVENT
 UID:872b85ffdd0f56f409f81836bc7230fa94df2c8f@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270210T090000
 DTEND;TZID=Europe/Rome:20270210T110000
 SUMMARY:Esame: Patologia Generale (orale)
@@ -98,7 +98,7 @@ LOCATION:AULA MAGNA PATOLOGIA GENERALE (Aula 1) - Via San Giacomo 14
 END:VEVENT
 BEGIN:VEVENT
 UID:c0078caa725279f061656e1812178de57f1c976a@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270223T090000
 DTEND;TZID=Europe/Rome:20270223T110000
 SUMMARY:Esame: Patologia Generale (orale)
@@ -112,7 +112,7 @@ LOCATION:AULA C FISIOLOGIA (accesso da Piazza di Porta S. Donato\, 2)
 END:VEVENT
 BEGIN:VEVENT
 UID:93725344800bd341f6d8a358b29790ded178fcbc@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270224T090000
 DTEND;TZID=Europe/Rome:20270224T110000
 SUMMARY:Esame: Patologia Generale (orale)
@@ -126,7 +126,7 @@ LOCATION:AULA C FISIOLOGIA (accesso da Piazza di Porta S. Donato\, 2)
 END:VEVENT
 BEGIN:VEVENT
 UID:35ef5f2d8d4ae41b3f3a1d7bd83512d1a4418974@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270401T090000
 DTEND;TZID=Europe/Rome:20270401T110000
 SUMMARY:Esame: Patologia Generale (orale)
@@ -139,83 +139,153 @@ CATEGORIES:Esame
 LOCATION:AULA A. RUFFINI - Accesso da Via Belmeloro 8/2
 END:VEVENT
 BEGIN:VEVENT
-UID:f84e9ff31bc5ac786337c94532c779b33d760737@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:f8ea65816457740d3a03295e2ab3531bcdc34648@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:✍️ Aprono le iscrizioni: Patologia Generale (orale) (esame 18/1
+ 2)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 03/12 al 16/12 per l'esame del 18/1
+ 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:303e96378d924a008e03d1127826dcd22a2d0604@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:✍️ Iscrizioni aperte: Patologia Generale (orale) (esame 18/12)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Patologia Generale (orale) (esame
+  18/12)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 03/12 al 16/12 per l'esame del 18/1
  2/2026 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Patologia Generale (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Patologia Generale (orale) (e
+ same 18/12)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:49ed8ca1c9e6c22ac4a816b10bf29d5dc9bb0c16@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:18f1a4b14183975d54e592e25b4876b2e4fe00b9@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:✍️ Aprono le iscrizioni: Patologia Generale (orale) (esame 19/0
+ 1)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 07/01 al 17/01 per l'esame del 19/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:e3a3433dbe0e3361481a68bc79d002b386235af0@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:✍️ Iscrizioni aperte: Patologia Generale (orale) (esame 19/01)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Patologia Generale (orale) (esame
+  19/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 07/01 al 17/01 per l'esame del 19/0
  1/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Patologia Generale (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Patologia Generale (orale) (e
+ same 19/01)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:40ba3d6171e1e201a6b09d68275467d6eca6c220@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:58e0ded5132a872dea51c59dfa09f6b760cafa12@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:✍️ Aprono le iscrizioni: Patologia Generale (orale) (esame 09/0
+ 2)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 21/01 al 07/02 per l'esame del 09/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:08db235dbcac7404ec083a296cb281d8eb14734d@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-SUMMARY:✍️ Iscrizioni aperte: Patologia Generale (orale) (esame 09/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Patologia Generale (orale) (esame
+  09/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 21/01 al 07/02 per l'esame del 09/0
  2/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Patologia Generale (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Patologia Generale (orale) (e
+ same 09/02)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:ca3b9cd49d8ad160daf65d415b3f263d03313288@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:72bd7ff29441884fa6de1237afb4d204298b30bd@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:✍️ Aprono le iscrizioni: Patologia Generale (orale) (esame 23/0
+ 2)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 11/02 al 21/02 per l'esame del 23/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:90775bbdca1dfda8cf4c9b388f1cd307ae0a710f@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-SUMMARY:✍️ Iscrizioni aperte: Patologia Generale (orale) (esame 23/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Patologia Generale (orale) (esame
+  23/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 11/02 al 21/02 per l'esame del 23/0
  2/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Patologia Generale (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Patologia Generale (orale) (e
+ same 23/02)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:63d031b77aedf1db5aacfe68c75d291fe3875cdd@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:bf82a916f3da5885c77b60edaaa9910d51e2665e@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:✍️ Aprono le iscrizioni: Patologia Generale (orale) (esame 01/0
+ 4)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 26/02 al 30/03 per l'esame del 01/0
+ 4/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:2f7e403390ede977201d7031e1d6c35860ba2b78@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
-SUMMARY:✍️ Iscrizioni aperte: Patologia Generale (orale) (esame 01/04)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Patologia Generale (orale) (esame
+  01/04)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 26/02 al 30/03 per l'esame del 01/0
  4/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Patologia Generale (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Patologia Generale (orale) (e
+ same 01/04)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Immunologia e Patologia Molecolare (Ferracin Manuela)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 09:0
- 9
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 12:0
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:81ca1340a3ab84e2167520a92e8d01cf53f90cda@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20261218T090000
 DTEND;TZID=Europe/Rome:20261218T110000
 SUMMARY:Esame: Immunologia e Patologia Molecolare (orale)
@@ -40,7 +40,7 @@ LOCATION:AULA MAGNA PATOLOGIA GENERALE - AULA 1\, via San Giacomo 14
 END:VEVENT
 BEGIN:VEVENT
 UID:d5ea05e7181ff8d7d30bc9f8ccea0a599150c6a2@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270128T091500
 DTEND;TZID=Europe/Rome:20270128T111500
 SUMMARY:Esame: Immunologia e Patologia Molecolare (orale)
@@ -54,7 +54,7 @@ LOCATION:AULA MAGNA PATOLOGIA GENERALE - AULA 1\, via San Giacomo 14
 END:VEVENT
 BEGIN:VEVENT
 UID:730f5bb5c59804da8e61fd0af33b11a70ae28a8d@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270218T091500
 DTEND;TZID=Europe/Rome:20270218T111500
 SUMMARY:Esame: Immunologia e Patologia Molecolare (orale)
@@ -68,7 +68,7 @@ LOCATION:AULA MAGNA PATOLOGIA GENERALE - AULA 1\, via San Giacomo 14
 END:VEVENT
 BEGIN:VEVENT
 UID:8207cb6031e65c39faffec9cd557995bab1bdb3b@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270331T091500
 DTEND;TZID=Europe/Rome:20270331T111500
 SUMMARY:Esame: Immunologia e Patologia Molecolare (orale)
@@ -81,75 +81,123 @@ CATEGORIES:Esame
 LOCATION:LAB DID SPERIMENTALE - via San Giacomo 14\, Bologna
 END:VEVENT
 BEGIN:VEVENT
-UID:f2e24b9719672b82e6725c06f5106bdde0527da1@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:3d230acc49ba8b02ccd4df74d4b76df97b87a4bd@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:✍️ Aprono le iscrizioni: Immunologia e Patologia Molecolare (or
+ ale) (esame 18/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/09 al 15/12 per l'esame del 18/1
+ 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:a287567d3985f040c837e555ca2007aabdec24f3@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:✍️ Iscrizioni aperte: Immunologia e Patologia Molecolare (orale
- ) (esame 18/12)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Immunologia e Patologia Molecolar
+ e (orale) (esame 18/12)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 01/09 al 15/12 per l'esame del 18/1
  2/2026 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Immunologia e Patologia Molecolar
- e (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Immunologia e Patologia Molec
+ olare (orale) (esame 18/12)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:a8816c45c9cfa4a44fed19149c5bd100da005c72@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:ce785d53c322d47ff5ae699205c09bae72633190@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:✍️ Aprono le iscrizioni: Immunologia e Patologia Molecolare (or
+ ale) (esame 28/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 21/12 al 25/01 per l'esame del 28/0
+ 1/2027 ore 09:15.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:b2c5690adf51845bd45f5ee3d076a65e126c74fc@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
-SUMMARY:✍️ Iscrizioni aperte: Immunologia e Patologia Molecolare (orale
- ) (esame 28/01)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Immunologia e Patologia Molecolar
+ e (orale) (esame 28/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 21/12 al 25/01 per l'esame del 28/0
  1/2027 ore 09:15.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Immunologia e Patologia Molecolar
- e (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Immunologia e Patologia Molec
+ olare (orale) (esame 28/01)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:0c7310120d633c06d23fc85ae247c5a0027a5b23@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:06a4045035cb939fcee290249593a82c152a9502@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:✍️ Aprono le iscrizioni: Immunologia e Patologia Molecolare (or
+ ale) (esame 18/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 21/12 al 15/02 per l'esame del 18/0
+ 2/2027 ore 09:15.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:39bcab0bb0b7bc80a611e0233188593e27a9e520@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-SUMMARY:✍️ Iscrizioni aperte: Immunologia e Patologia Molecolare (orale
- ) (esame 18/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Immunologia e Patologia Molecolar
+ e (orale) (esame 18/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 21/12 al 15/02 per l'esame del 18/0
  2/2027 ore 09:15.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Immunologia e Patologia Molecolar
- e (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Immunologia e Patologia Molec
+ olare (orale) (esame 18/02)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:1f32c32f1aaad6a9280dfe80562006e1c9f71bf9@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:beb6df9433150764f5042e3b11fa60c97a30e56d@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:✍️ Aprono le iscrizioni: Immunologia e Patologia Molecolare (or
+ ale) (esame 31/03)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/02 al 29/03 per l'esame del 31/0
+ 3/2027 ore 09:15.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:908ee85f6537c5aad70944980f02fa6df5488611@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
-SUMMARY:✍️ Iscrizioni aperte: Immunologia e Patologia Molecolare (orale
- ) (esame 31/03)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Immunologia e Patologia Molecolar
+ e (orale) (esame 31/03)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 01/02 al 29/03 per l'esame del 31/0
  3/2027 ore 09:15.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Immunologia e Patologia Molecolar
- e (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Immunologia e Patologia Molec
+ olare (orale) (esame 31/03)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

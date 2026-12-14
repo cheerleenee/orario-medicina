@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Clinica Ostetrica e Ginecologica (Seracchioli Renato)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 09:0
- 9
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 12:0
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:c64e1b6848542799162bbe6f28e5edf651db238a@orario-unibo
-DTSTAMP:20261214T080949Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20261217T090000
 DTEND;TZID=Europe/Rome:20261217T110000
 SUMMARY:Esame: Clinica Ostetrica e Ginecologica (orale)
@@ -40,7 +40,7 @@ LOCATION:aula sfameni ginecologia
 END:VEVENT
 BEGIN:VEVENT
 UID:e2199a60a4a8b84a39be04c10dd5f13a70e85f04@orario-unibo
-DTSTAMP:20261214T080949Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20270216T090000
 DTEND;TZID=Europe/Rome:20270216T110000
 SUMMARY:Esame: Clinica Ostetrica e Ginecologica (orale)
@@ -51,39 +51,63 @@ CATEGORIES:Esame
 LOCATION:aula magna ginecologia
 END:VEVENT
 BEGIN:VEVENT
-UID:d1eb064584c9c1aaa35878a80022197da6147be0@orario-unibo
-DTSTAMP:20261214T080949Z
+UID:4f57b212915505cd4346a955cc343395a79bb3b8@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:✍️ Aprono le iscrizioni: Clinica Ostetrica e Ginecologica (oral
+ e) (esame 17/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 02/12 al 15/12 per l'esame del 17/1
+ 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:245ef8320e55c834be6e304f305df2076cfb2256@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:✍️ Iscrizioni aperte: Clinica Ostetrica e Ginecologica (orale) 
- (esame 17/12)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Clinica Ostetrica e Ginecologica 
+ (orale) (esame 17/12)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 02/12 al 15/12 per l'esame del 17/1
  2/2026 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Clinica Ostetrica e Ginecologica 
- (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Clinica Ostetrica e Ginecolog
+ ica (orale) (esame 17/12)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:2c81df97c4bc42d40c5c696a7f21c4d31c7e641e@orario-unibo
-DTSTAMP:20261214T080949Z
+UID:a5511027d21142990b7ef9f599e86d7ab2dcb9b1@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:✍️ Aprono le iscrizioni: Clinica Ostetrica e Ginecologica (oral
+ e) (esame 16/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/02 al 14/02 per l'esame del 16/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:b07a0cdb42de6b0bc998a4c03354489b26aacfb7@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:✍️ Iscrizioni aperte: Clinica Ostetrica e Ginecologica (orale) 
- (esame 16/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Clinica Ostetrica e Ginecologica 
+ (orale) (esame 16/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 01/02 al 14/02 per l'esame del 16/0
  2/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Clinica Ostetrica e Ginecologica 
- (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Clinica Ostetrica e Ginecolog
+ ica (orale) (esame 16/02)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

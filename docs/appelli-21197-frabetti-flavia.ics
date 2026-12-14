@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Biologia e Genetica (Frabetti Flavia)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 09:0
- 9
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 12:0
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b491d6a14bd90f6ae7b6886828a87a87f54eb5f5@orario-unibo
-DTSTAMP:20261214T080949Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20261214T090000
 DTEND;TZID=Europe/Rome:20261214T110000
 SUMMARY:Esame: Biologia e Genetica (scritto)
@@ -41,7 +41,7 @@ LOCATION:Aula Rossa Igiene - Via San Giacomo 12
 END:VEVENT
 BEGIN:VEVENT
 UID:45d01ebdd744363cd42b2195eabf8ced02586557@orario-unibo
-DTSTAMP:20261214T080949Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20261215T090000
 DTEND;TZID=Europe/Rome:20261215T110000
 SUMMARY:Esame: Biologia e Genetica (orale)
@@ -53,7 +53,7 @@ LOCATION:Aula B di Via Filippo Re 6
 END:VEVENT
 BEGIN:VEVENT
 UID:38ae035ac819160622d3977fb549574963b23d0b@orario-unibo
-DTSTAMP:20261214T080949Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20270120T090000
 DTEND;TZID=Europe/Rome:20270120T110000
 SUMMARY:Esame: Biologia e Genetica (scritto)
@@ -66,7 +66,7 @@ LOCATION:Aula Rossa Igiene - Via San Giacomo 12
 END:VEVENT
 BEGIN:VEVENT
 UID:0a539bcca56b73943b1a6cf407c8d0c371b26a61@orario-unibo
-DTSTAMP:20261214T080949Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20270121T090000
 DTEND;TZID=Europe/Rome:20270121T110000
 SUMMARY:Esame: Biologia e Genetica (orale)
@@ -78,7 +78,7 @@ LOCATION:Aula Carinci c/o DIMEC Via Belmeloro 8
 END:VEVENT
 BEGIN:VEVENT
 UID:59d08995b701bbdbc2655679f6bcf8766e86920b@orario-unibo
-DTSTAMP:20261214T080949Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20270210T090000
 DTEND;TZID=Europe/Rome:20270210T110000
 SUMMARY:Esame: Biologia e Genetica (scritto)
@@ -91,7 +91,7 @@ LOCATION:Aula Bianca Igiene - Via San Giacomo 12
 END:VEVENT
 BEGIN:VEVENT
 UID:f4e0eab47ab3d25e1f46df60ebe4dc4e51df62ac@orario-unibo
-DTSTAMP:20261214T080949Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20270211T090000
 DTEND;TZID=Europe/Rome:20270211T110000
 SUMMARY:Esame: Biologia e Genetica (orale)
@@ -102,102 +102,183 @@ CATEGORIES:Esame
 LOCATION:Aula Carinci c/o DIMEC Via Belmeloro 8
 END:VEVENT
 BEGIN:VEVENT
-UID:90bada9870a16e99c6cdc739516874dd83242457@orario-unibo
-DTSTAMP:20261214T080949Z
+UID:a84db9e73dfb7fed194eda480d1b904f3e7015c5@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:✍️ Aprono le iscrizioni: Biologia e Genetica (scritto) (esame 1
+ 4/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 29/11 al 12/12 per l'esame del 14/1
+ 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:d0e762bc03743e7613ce0c369879b063493955cb@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
-SUMMARY:✍️ Iscrizioni aperte: Biologia e Genetica (scritto) (esame 14/1
- 2)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Biologia e Genetica (scritto) (es
+ ame 14/12)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 29/11 al 12/12 per l'esame del 14/1
  2/2026 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Biologia e Genetica (scritto)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Biologia e Genetica (scritto)
+  (esame 14/12)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:72b4ea34efb68c8f691b66d645a8301bb09e7330@orario-unibo
-DTSTAMP:20261214T080949Z
+UID:88bd4a1a3e412daac835b98eeaf9d6b61b4b3bad@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:✍️ Aprono le iscrizioni: Biologia e Genetica (orale) (esame 15/
+ 12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 30/11 al 13/12 per l'esame del 15/1
+ 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:0d9c1b34d6a3129eece975ac5a76d57da77420d4@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:✍️ Iscrizioni aperte: Biologia e Genetica (orale) (esame 15/12)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Biologia e Genetica (orale) (esam
+ e 15/12)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 30/11 al 13/12 per l'esame del 15/1
  2/2026 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Biologia e Genetica (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Biologia e Genetica (orale) (
+ esame 15/12)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d30f12599990ed7594c8d3628c7978dab7a7af25@orario-unibo
-DTSTAMP:20261214T080949Z
+UID:4c86a2ea27711797a25cac37011273b45dc1cc87@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:✍️ Aprono le iscrizioni: Biologia e Genetica (scritto) (esame 2
+ 0/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 05/01 al 18/01 per l'esame del 20/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:58cc2336a68bdec5a4c03400c0e12f4afaaf447d@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-SUMMARY:✍️ Iscrizioni aperte: Biologia e Genetica (scritto) (esame 20/0
- 1)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Biologia e Genetica (scritto) (es
+ ame 20/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 05/01 al 18/01 per l'esame del 20/0
  1/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Biologia e Genetica (scritto)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Biologia e Genetica (scritto)
+  (esame 20/01)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:43d7ac9d86696f0b2bf2dfbf510f118e75551f63@orario-unibo
-DTSTAMP:20261214T080949Z
+UID:1fdef53effa77b4311e6a7c038076c0a1fb6e011@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:✍️ Aprono le iscrizioni: Biologia e Genetica (orale) (esame 21/
+ 01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 06/01 al 19/01 per l'esame del 21/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:028d32328ea23d490ab9374081bb913435f30bd9@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-SUMMARY:✍️ Iscrizioni aperte: Biologia e Genetica (orale) (esame 21/01)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Biologia e Genetica (orale) (esam
+ e 21/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 06/01 al 19/01 per l'esame del 21/0
  1/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Biologia e Genetica (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Biologia e Genetica (orale) (
+ esame 21/01)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9192e44af656433fb0e388542f0f9911df5b6cb9@orario-unibo
-DTSTAMP:20261214T080949Z
+UID:c9a79cbdb42e1a8f8e6b72858b74dcea5923e05b@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:✍️ Aprono le iscrizioni: Biologia e Genetica (scritto) (esame 1
+ 0/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 26/01 al 08/02 per l'esame del 10/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:e090d16ed64d197b166bd4da67d61e495a047094@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
-SUMMARY:✍️ Iscrizioni aperte: Biologia e Genetica (scritto) (esame 10/0
- 2)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Biologia e Genetica (scritto) (es
+ ame 10/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 26/01 al 08/02 per l'esame del 10/0
  2/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Biologia e Genetica (scritto)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Biologia e Genetica (scritto)
+  (esame 10/02)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:6613b656fdc4844dc10707aa0025cbe50f2ef92b@orario-unibo
-DTSTAMP:20261214T080949Z
+UID:2e803586dd991747ce2c4809610936447cf0f6b3@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:✍️ Aprono le iscrizioni: Biologia e Genetica (orale) (esame 11/
+ 02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 27/01 al 09/02 per l'esame del 11/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:857ba9e5e105345160e7eede40e30319bbf59160@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
-SUMMARY:✍️ Iscrizioni aperte: Biologia e Genetica (orale) (esame 11/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Biologia e Genetica (orale) (esam
+ e 11/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 27/01 al 09/02 per l'esame del 11/0
  2/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Biologia e Genetica (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Biologia e Genetica (orale) (
+ esame 11/02)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

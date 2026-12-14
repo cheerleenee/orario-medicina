@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Farmacologia (De Ponti Fabrizio)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 09:0
- 9
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 12:0
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a7a96ae595fc325350628bdf082a27535fe5f96f@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20261221T093000
 DTEND;TZID=Europe/Rome:20261221T113000
 SUMMARY:Esame: Farmacologia (orale)
@@ -41,7 +41,7 @@ LOCATION:Aula B Farmacologia\, via Irnerio 48
 END:VEVENT
 BEGIN:VEVENT
 UID:ba4aeb26da8fdae6626c6be8935df3fa8ebb2e94@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20270118T093000
 DTEND;TZID=Europe/Rome:20270118T113000
 SUMMARY:Esame: Farmacologia (orale)
@@ -54,7 +54,7 @@ LOCATION:Aula B Farmacologia\, via Irnerio 48
 END:VEVENT
 BEGIN:VEVENT
 UID:3db54e5360c541fcc2d8f18ac7965b88937fe8b5@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20270222T093000
 DTEND;TZID=Europe/Rome:20270222T113000
 SUMMARY:Esame: Farmacologia (orale)
@@ -67,7 +67,7 @@ LOCATION:Aula Magna I Maestri pad. 23 S. Orsola
 END:VEVENT
 BEGIN:VEVENT
 UID:fa7b39bdb21105ec463fb921af7400091e5ea3ca@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20270331T093000
 DTEND;TZID=Europe/Rome:20270331T113000
 SUMMARY:Esame: Farmacologia (orale)
@@ -79,67 +79,119 @@ CATEGORIES:Esame
 LOCATION:Aula da confermare
 END:VEVENT
 BEGIN:VEVENT
-UID:1557bc716ec37c995735210d94d5ce43fbeb5f8c@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:470bd0f8a8567e270a204f138cc3e0ed49662816@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:✍️ Aprono le iscrizioni: Farmacologia (orale) (esame 21/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/12 al 14/12 per l'esame del 21/1
+ 2/2026 ore 09:30.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:d44ea946edd02849522d6a06e88f23de25561695@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-SUMMARY:✍️ Iscrizioni aperte: Farmacologia (orale) (esame 21/12)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Farmacologia (orale) (esame 21/12
+ )
 DESCRIPTION:Iscrizioni su AlmaEsami dal 01/12 al 14/12 per l'esame del 21/1
  2/2026 ore 09:30.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Farmacologia (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Farmacologia (orale) (esame 2
+ 1/12)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:72ab16ba34ddea6feb3e46c5de1d2ce59bdf9898@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:5d5595f8dce5c96481cc20be4bde5522227cda0f@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:✍️ Aprono le iscrizioni: Farmacologia (orale) (esame 18/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 03/01 al 13/01 per l'esame del 18/0
+ 1/2027 ore 09:30.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:78a9de033ff8d7fb553e628b9671d9c86ca9a585@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-SUMMARY:✍️ Iscrizioni aperte: Farmacologia (orale) (esame 18/01)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Farmacologia (orale) (esame 18/01
+ )
 DESCRIPTION:Iscrizioni su AlmaEsami dal 03/01 al 13/01 per l'esame del 18/0
  1/2027 ore 09:30.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Farmacologia (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Farmacologia (orale) (esame 1
+ 8/01)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:2fbf518a2749a7395074ff99de9ce2a0dfd6ec0f@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:99686cf5a33176065feba93be3a7373966d72e9d@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:✍️ Aprono le iscrizioni: Farmacologia (orale) (esame 22/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 07/02 al 17/02 per l'esame del 22/0
+ 2/2027 ore 09:30.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:e87ff987b27b431d751d7c3633bec8c0a824c3c2@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-SUMMARY:✍️ Iscrizioni aperte: Farmacologia (orale) (esame 22/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Farmacologia (orale) (esame 22/02
+ )
 DESCRIPTION:Iscrizioni su AlmaEsami dal 07/02 al 17/02 per l'esame del 22/0
  2/2027 ore 09:30.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Farmacologia (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Farmacologia (orale) (esame 2
+ 2/02)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7045b6fd792dad5940aa42e9c21b8a5c9e9946c0@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:ba3316d75614addff4b02f403cae07e87169e230@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:✍️ Aprono le iscrizioni: Farmacologia (orale) (esame 31/03)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 09/03 al 24/03 per l'esame del 31/0
+ 3/2027 ore 09:30.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:111907bf88564876beca82d66d8f17565a70835a@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
-SUMMARY:✍️ Iscrizioni aperte: Farmacologia (orale) (esame 31/03)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Farmacologia (orale) (esame 31/03
+ )
 DESCRIPTION:Iscrizioni su AlmaEsami dal 09/03 al 24/03 per l'esame del 31/0
  3/2027 ore 09:30.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Farmacologia (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Farmacologia (orale) (esame 3
+ 1/03)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

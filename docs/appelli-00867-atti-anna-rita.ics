@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Psichiatria (Atti Anna-Rita)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 09:0
- 9
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 12:0
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:af3a0281fac0e6cbe53cb29dee62fa375bcac90f@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20261217T090000
 DTEND;TZID=Europe/Rome:20261217T110000
 SUMMARY:Esame: Psichiatria (orale)
@@ -40,7 +40,7 @@ LOCATION:AULA MAGNA ANATOMIA PATOLOGICA Piano Terra Sant'Orsola - Pad. 18
 END:VEVENT
 BEGIN:VEVENT
 UID:a5de8488a49fb0520ae89dc3d2b0a832df4164e7@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270121T090000
 DTEND;TZID=Europe/Rome:20270121T110000
 SUMMARY:Esame: Psichiatria (orale)
@@ -52,7 +52,7 @@ LOCATION:921_WPTE_018 - AULA EX ESERCIZI via San Giacomo 12 Piano Terra
 END:VEVENT
 BEGIN:VEVENT
 UID:be34808dedbbe04994473118add2941277a59ca3@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270225T090000
 DTEND;TZID=Europe/Rome:20270225T110000
 SUMMARY:Esame: Psichiatria (orale)
@@ -64,7 +64,7 @@ LOCATION:921_WPTE_018 - AULA EX ESERCIZI via San Giacomo 12 Piano Terra -
 END:VEVENT
 BEGIN:VEVENT
 UID:cad6134bdcec0ca9dfc8d6659e37e5a4e841a7a2@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270401T090000
 DTEND;TZID=Europe/Rome:20270401T110000
 SUMMARY:Esame: Psichiatria (orale)
@@ -75,67 +75,115 @@ CATEGORIES:Esame
 LOCATION:921_WPTE_018 - AULA EX ESERCIZI via San Giacomo 12 Piano Terra -
 END:VEVENT
 BEGIN:VEVENT
-UID:8173aff83ac75e4b72f147653aa16f813ea49f59@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:10b1608aedccc43a640ce95f6b33e27c61555321@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:✍️ Aprono le iscrizioni: Psichiatria (orale) (esame 17/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 07/10 al 14/12 per l'esame del 17/1
+ 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:32aef675acccc8018a2f00d066604d76302551ff@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-SUMMARY:✍️ Iscrizioni aperte: Psichiatria (orale) (esame 17/12)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Psichiatria (orale) (esame 17/12)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 07/10 al 14/12 per l'esame del 17/1
  2/2026 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Psichiatria (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Psichiatria (orale) (esame 17
+ /12)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:67fde191412e58ae1ea63ed0f3619fcc9810a4a2@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:78d5105cc465db52685885f79fe1e009fcc41925@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:✍️ Aprono le iscrizioni: Psichiatria (orale) (esame 21/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 05/11 al 18/01 per l'esame del 21/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:323170bf9d0f4ddb3dfd562d62253c16c6217396@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-SUMMARY:✍️ Iscrizioni aperte: Psichiatria (orale) (esame 21/01)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Psichiatria (orale) (esame 21/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 05/11 al 18/01 per l'esame del 21/0
  1/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Psichiatria (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Psichiatria (orale) (esame 21
+ /01)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:2f1722e4f717673e148e6c8c7313e3668950dc63@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:a602101a27907b5dcd4d359425f512eac9892df8@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:✍️ Aprono le iscrizioni: Psichiatria (orale) (esame 25/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 05/11 al 22/02 per l'esame del 25/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:5fcac145edafc2786511dc867e254f8b24aec2b7@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
-SUMMARY:✍️ Iscrizioni aperte: Psichiatria (orale) (esame 25/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Psichiatria (orale) (esame 25/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 05/11 al 22/02 per l'esame del 25/0
  2/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Psichiatria (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Psichiatria (orale) (esame 25
+ /02)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:500eaaac6f5d1fe96c45b40ec7080480d6b28fdf@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:cf21b8ffdddf156f0522e260a43e205728dacd42@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:✍️ Aprono le iscrizioni: Psichiatria (orale) (esame 01/04)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 05/11 al 29/03 per l'esame del 01/0
+ 4/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:e30200e13d620c8ac50ac41620d60f0846ffbd20@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
-SUMMARY:✍️ Iscrizioni aperte: Psichiatria (orale) (esame 01/04)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Psichiatria (orale) (esame 01/04)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 05/11 al 29/03 per l'esame del 01/0
  4/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Psichiatria (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Psichiatria (orale) (esame 01
+ /04)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Malattie Cardiovascolari e dell'Apparato Respiratorio
   (Galie' Nazzareno)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 09:0
- 9
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 12:0
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0cb854e76fb96422666f0ed2195a7634a0cd5f57@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20261218T090000
 DTEND;TZID=Europe/Rome:20261218T110000
 SUMMARY:Esame: Malattie Cardiovascolari e dell'Apparato Respiratorio (orale
@@ -43,7 +43,7 @@ LOCATION:Padiglione 15\, piano terra\, aula universitaria
 END:VEVENT
 BEGIN:VEVENT
 UID:1b419fdfe56b995cbf6efa0048c977fc3483a71f@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270127T090000
 DTEND;TZID=Europe/Rome:20270127T110000
 SUMMARY:Esame: Malattie Cardiovascolari e dell'Apparato Respiratorio (orale
@@ -57,7 +57,7 @@ LOCATION:TBD
 END:VEVENT
 BEGIN:VEVENT
 UID:b0d6c4951cc0426489eaccd287185d5cbcfe98b2@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270225T090000
 DTEND;TZID=Europe/Rome:20270225T110000
 SUMMARY:Esame: Malattie Cardiovascolari e dell'Apparato Respiratorio (orale
@@ -70,57 +70,93 @@ CATEGORIES:Esame
 LOCATION:TBD
 END:VEVENT
 BEGIN:VEVENT
-UID:7356a2ad348ec69b1d07f36cdde099fba2be6b18@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:4ad74e3bf6e464171d5a55521f9b1fee1815266d@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:✍️ Aprono le iscrizioni: Malattie Cardiovascolari e dell'Appara
+ to Respiratorio (orale) (esame 18/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 30/11 al 13/12 per l'esame del 18/1
+ 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:8a362b7a6e9ef00060013fdee2c9a752cb68e21c@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:✍️ Iscrizioni aperte: Malattie Cardiovascolari e dell'Apparato 
- Respiratorio (orale) (esame 18/12)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie Cardiovascolari e dell'A
+ pparato Respiratorio (orale) (esame 18/12)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 30/11 al 13/12 per l'esame del 18/1
  2/2026 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Malattie Cardiovascolari e dell'A
- pparato Respiratorio (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie Cardiovascolari e de
+ ll'Apparato Respiratorio (orale) (esame 18/12)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:bf24b163c87851031fe8f23d8d9e794db47581e9@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:8287863fdd4c41de969cb588412c42674bfa980d@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:✍️ Aprono le iscrizioni: Malattie Cardiovascolari e dell'Appara
+ to Respiratorio (orale) (esame 27/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 12/01 al 25/01 per l'esame del 27/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:493aeda2f90e947bd34cbda98eb2b1ac81edbc2d@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
-SUMMARY:✍️ Iscrizioni aperte: Malattie Cardiovascolari e dell'Apparato 
- Respiratorio (orale) (esame 27/01)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie Cardiovascolari e dell'A
+ pparato Respiratorio (orale) (esame 27/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 12/01 al 25/01 per l'esame del 27/0
  1/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Malattie Cardiovascolari e dell'A
- pparato Respiratorio (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie Cardiovascolari e de
+ ll'Apparato Respiratorio (orale) (esame 27/01)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:f8e5d7f1ee99f4826cefb20baaa75833706783c3@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:fd9aee836bb158f730294e9e6893a758fe4499cc@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:✍️ Aprono le iscrizioni: Malattie Cardiovascolari e dell'Appara
+ to Respiratorio (orale) (esame 25/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 10/02 al 21/02 per l'esame del 25/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:bbfe089dcbc32ebd8fede0798b6c3356283333d8@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-SUMMARY:✍️ Iscrizioni aperte: Malattie Cardiovascolari e dell'Apparato 
- Respiratorio (orale) (esame 25/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie Cardiovascolari e dell'A
+ pparato Respiratorio (orale) (esame 25/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 10/02 al 21/02 per l'esame del 25/0
  2/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Malattie Cardiovascolari e dell'A
- pparato Respiratorio (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie Cardiovascolari e de
+ ll'Apparato Respiratorio (orale) (esame 25/02)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

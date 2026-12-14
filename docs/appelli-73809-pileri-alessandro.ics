@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Malattie Infettive\, Dermatologia e Chirurgia Plastic
  a (Pileri Alessandro)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 09:0
- 9
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 12:0
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2cb6595e1c0d30465927187f526ccc174c90e753@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20261217T140000
 DTEND;TZID=Europe/Rome:20261217T160000
 SUMMARY:Esame: Malattie Infettive\, Dermatologia e Chirurgia Plastica (oral
@@ -54,7 +54,7 @@ LOCATION:Aula Magna Dermatologia - Pad. 29 Via Massarenti 1. Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:2842ffef3be9bf3d8ac1bc9f3a5dca59347187bd@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270113T090000
 DTEND;TZID=Europe/Rome:20270113T110000
 SUMMARY:Esame: Malattie Infettive\, Dermatologia e Chirurgia Plastica (oral
@@ -77,7 +77,7 @@ LOCATION:Aula Magna Dermatologia - pad. 29 - via Massarenti 1 - primo piano
 END:VEVENT
 BEGIN:VEVENT
 UID:2189d3b0e4adb5db20176b2c01f6a06cc02bc962@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270126T090000
 DTEND;TZID=Europe/Rome:20270126T110000
 SUMMARY:Esame: Malattie Infettive\, Dermatologia e Chirurgia Plastica (oral
@@ -100,7 +100,7 @@ LOCATION:aula magna dermatologia - pad. 29 - via Massarenti 1\, primo piano
 END:VEVENT
 BEGIN:VEVENT
 UID:36eaf6c35e0fa93e2c7585cf359fce470cbf9e4f@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270216T090000
 DTEND;TZID=Europe/Rome:20270216T110000
 SUMMARY:Esame: Malattie Infettive\, Dermatologia e Chirurgia Plastica (oral
@@ -123,7 +123,7 @@ LOCATION:Aula Magna dermatologia pad. 29 - Via Massarenti 1 - primo piano
 END:VEVENT
 BEGIN:VEVENT
 UID:548a55fe71319c49c34acb089b99f8994b12261e@orario-unibo
-DTSTAMP:20261214T080950Z
+DTSTAMP:20261214T110554Z
 DTSTART;TZID=Europe/Rome:20270331T090000
 DTEND;TZID=Europe/Rome:20270331T110000
 SUMMARY:Esame: Malattie Infettive\, Dermatologia e Chirurgia Plastica (oral
@@ -145,93 +145,153 @@ CATEGORIES:Esame
 LOCATION:Aula magna dermatologia - pad. 29 via Massarenti 1 - piano primo
 END:VEVENT
 BEGIN:VEVENT
-UID:147cbe34b337da8feded29e31e320b5e55e9f419@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:b5db63fc3d0074a1777c6aa3dcca67ba41e70e5d@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:✍️ Aprono le iscrizioni: Malattie Infettive\, Dermatologia e Ch
+ irurgia Plastica (orale) (esame 17/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 23/11 al 15/12 per l'esame del 17/1
+ 2/2026 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:5eb5dfbab48923ce4307f2aa02aa1f6e2dce03b7@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:✍️ Iscrizioni aperte: Malattie Infettive\, Dermatologia e Chiru
- rgia Plastica (orale) (esame 17/12)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie Infettive\, Dermatologia
+  e Chirurgia Plastica (orale) (esame 17/12)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 23/11 al 15/12 per l'esame del 17/1
  2/2026 ore 14:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Malattie Infettive\, Dermatologia
-  e Chirurgia Plastica (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie Infettive\, Dermatol
+ ogia e Chirurgia Plastica (orale) (esame 17/12)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:36f8532fc2bc97e2b6cccadc1674912fe198efac@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:8f113f581c122cdf0683db01ed6037fdeed5e3dd@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:✍️ Aprono le iscrizioni: Malattie Infettive\, Dermatologia e Ch
+ irurgia Plastica (orale) (esame 13/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 21/12 al 11/01 per l'esame del 13/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:404521066b8e43076baf0c7500aee4f41c828e2c@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:✍️ Iscrizioni aperte: Malattie Infettive\, Dermatologia e Chiru
- rgia Plastica (orale) (esame 13/01)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie Infettive\, Dermatologia
+  e Chirurgia Plastica (orale) (esame 13/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 21/12 al 11/01 per l'esame del 13/0
  1/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Malattie Infettive\, Dermatologia
-  e Chirurgia Plastica (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie Infettive\, Dermatol
+ ogia e Chirurgia Plastica (orale) (esame 13/01)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d711ad15b340250d121f29827da641ee1590492a@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:826110df499b53aa41569e20279b2c14f1d2e970@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:✍️ Aprono le iscrizioni: Malattie Infettive\, Dermatologia e Ch
+ irurgia Plastica (orale) (esame 26/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 14/01 al 24/01 per l'esame del 26/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:36b529d79efe82bdbe4ab566d824feddc89dc25c@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
-SUMMARY:✍️ Iscrizioni aperte: Malattie Infettive\, Dermatologia e Chiru
- rgia Plastica (orale) (esame 26/01)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie Infettive\, Dermatologia
+  e Chirurgia Plastica (orale) (esame 26/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 14/01 al 24/01 per l'esame del 26/0
  1/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Malattie Infettive\, Dermatologia
-  e Chirurgia Plastica (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie Infettive\, Dermatol
+ ogia e Chirurgia Plastica (orale) (esame 26/01)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:042f112766923d27695f7ec06785cad1b7e30f30@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:d1c95c266766e58330c39b35bf8c2c8eae7c756e@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:✍️ Aprono le iscrizioni: Malattie Infettive\, Dermatologia e Ch
+ irurgia Plastica (orale) (esame 16/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/02 al 14/02 per l'esame del 16/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:1b5edc75ce0cfe62402cd7d0aadb99885b5e8860@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-SUMMARY:✍️ Iscrizioni aperte: Malattie Infettive\, Dermatologia e Chiru
- rgia Plastica (orale) (esame 16/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie Infettive\, Dermatologia
+  e Chirurgia Plastica (orale) (esame 16/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 01/02 al 14/02 per l'esame del 16/0
  2/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Malattie Infettive\, Dermatologia
-  e Chirurgia Plastica (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie Infettive\, Dermatol
+ ogia e Chirurgia Plastica (orale) (esame 16/02)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:89d6dd1320becd9f62a470f151805e5a4f969d3d@orario-unibo
-DTSTAMP:20261214T080950Z
+UID:e0000430cce2451005b9785bcd134c0beb6ee664@orario-unibo
+DTSTAMP:20261214T110554Z
 DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:✍️ Aprono le iscrizioni: Malattie Infettive\, Dermatologia e Ch
+ irurgia Plastica (orale) (esame 31/03)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 02/03 al 29/03 per l'esame del 31/0
+ 3/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:27de87073ea34818a46f35f25696b3b853e1a32c@orario-unibo
+DTSTAMP:20261214T110554Z
+DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
-SUMMARY:✍️ Iscrizioni aperte: Malattie Infettive\, Dermatologia e Chiru
- rgia Plastica (orale) (esame 31/03)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie Infettive\, Dermatologia
+  e Chirurgia Plastica (orale) (esame 31/03)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 02/03 al 29/03 per l'esame del 31/0
  3/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Malattie Infettive\, Dermatologia
-  e Chirurgia Plastica (orale)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie Infettive\, Dermatol
+ ogia e Chirurgia Plastica (orale) (esame 31/03)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

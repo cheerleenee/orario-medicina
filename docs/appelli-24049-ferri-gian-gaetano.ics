@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Organi di Senso (otorinolaringoiatria\, Oculistica e 
  Odontostomatologia) (Ferri Gian Gaetano)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 09:0
- 9
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 12:0
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:aa45e2e321223f948ffde80d608fa1206d07e3ef@orario-unibo
-DTSTAMP:20261214T080949Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20261218T090000
 DTEND;TZID=Europe/Rome:20261218T110000
 SUMMARY:Esame: Organi di Senso (otorinolaringoiatria\, Oculistica e Odontos
@@ -43,7 +43,7 @@ LOCATION:Aula B Belmeloro
 END:VEVENT
 BEGIN:VEVENT
 UID:3b3a192829c9c1abb65636ccaa83616b90deb95c@orario-unibo
-DTSTAMP:20261214T080949Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20270120T090000
 DTEND;TZID=Europe/Rome:20270120T110000
 SUMMARY:Esame: Organi di Senso (otorinolaringoiatria\, Oculistica e Odontos
@@ -57,7 +57,7 @@ LOCATION:Aula Magna di Ostetricia\, Padiglione 4
 END:VEVENT
 BEGIN:VEVENT
 UID:4d5f0a25ad3ab831f3a2d663b28ec82126cfebfc@orario-unibo
-DTSTAMP:20261214T080949Z
+DTSTAMP:20261214T110553Z
 DTSTART;TZID=Europe/Rome:20270217T090000
 DTEND;TZID=Europe/Rome:20270217T110000
 SUMMARY:Esame: Organi di Senso (otorinolaringoiatria\, Oculistica e Odontos
@@ -70,57 +70,93 @@ CATEGORIES:Esame
 LOCATION:Aula Magna di Ostetricia\, Padiglione 4
 END:VEVENT
 BEGIN:VEVENT
-UID:fb4586c6f70cb83b405efb042fea9f9775805ee0@orario-unibo
-DTSTAMP:20261214T080949Z
+UID:cb0519479dfbfdc088192a2acc88297ea60ec1a3@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:✍️ Aprono le iscrizioni: Organi di Senso (otorinolaringoiatria\
+ , Oculistica e Odontostomatologia) (scritto) (esame 18/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 03/12 al 14/12 per l'esame del 18/1
+ 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:0cba33821f21ad502dcb752137994af73e4842e9@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
-SUMMARY:✍️ Iscrizioni aperte: Organi di Senso (otorinolaringoiatria\, O
- culistica e Odontostomatologia) (scritto) (esame 18/12)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Organi di Senso (otorinolaringoia
+ tria\, Oculistica e Odontostomatologia) (scritto) (esame 18/12)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 03/12 al 14/12 per l'esame del 18/1
  2/2026 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Organi di Senso (otorinolaringoia
- tria\, Oculistica e Odontostomatologia) (scritto)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Organi di Senso (otorinolarin
+ goiatria\, Oculistica e Odontostomatologia) (scritto) (esame 18/12)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:f244c1cd34dd33386abce8b14b4d93995c0fd1c8@orario-unibo
-DTSTAMP:20261214T080949Z
+UID:b2e8d43ebaa57e69fa1ff9b1b7da6e8475bdcf8a@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:✍️ Aprono le iscrizioni: Organi di Senso (otorinolaringoiatria\
+ , Oculistica e Odontostomatologia) (scritto) (esame 20/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 05/01 al 18/01 per l'esame del 20/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:d30e819e7e23cc46b6b53d9cd294f69685ab45f4@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-SUMMARY:✍️ Iscrizioni aperte: Organi di Senso (otorinolaringoiatria\, O
- culistica e Odontostomatologia) (scritto) (esame 20/01)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Organi di Senso (otorinolaringoia
+ tria\, Oculistica e Odontostomatologia) (scritto) (esame 20/01)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 05/01 al 18/01 per l'esame del 20/0
  1/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Organi di Senso (otorinolaringoia
- tria\, Oculistica e Odontostomatologia) (scritto)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Organi di Senso (otorinolarin
+ goiatria\, Oculistica e Odontostomatologia) (scritto) (esame 20/01)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fb658e5ff49b029f63bfc54f3ba0a9ab6fb41be4@orario-unibo
-DTSTAMP:20261214T080949Z
+UID:7cf2aea73913b02f1d9596fce99b66bca43a5531@orario-unibo
+DTSTAMP:20261214T110553Z
 DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:✍️ Aprono le iscrizioni: Organi di Senso (otorinolaringoiatria\
+ , Oculistica e Odontostomatologia) (scritto) (esame 17/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 02/02 al 15/02 per l'esame del 17/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:322221065815adc1757f68d9214112d3da23209d@orario-unibo
+DTSTAMP:20261214T110553Z
+DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
-SUMMARY:✍️ Iscrizioni aperte: Organi di Senso (otorinolaringoiatria\, O
- culistica e Odontostomatologia) (scritto) (esame 17/02)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Organi di Senso (otorinolaringoia
+ tria\, Oculistica e Odontostomatologia) (scritto) (esame 17/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 02/02 al 15/02 per l'esame del 17/0
  2/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Ultimo giorno per iscriversi: Organi di Senso (otorinolaringoia
- tria\, Oculistica e Odontostomatologia) (scritto)
-TRIGGER;RELATED=END:-PT12H
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Organi di Senso (otorinolarin
+ goiatria\, Oculistica e Odontostomatologia) (scritto) (esame 17/02)
+TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 END:VCALENDAR
