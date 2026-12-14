@@ -239,9 +239,9 @@ body.no-iscr .fc-event.iscrizione,body.no-iscr .fc-list-event.iscrizione{display
 .legenda-sotto{font-size:.85em;color:#444;margin:.5em 0 0}
 </style></head><body>
 <h2>Orario lezioni – Medicina e Chirurgia (UniBo)</h2>
-<div id="stato" class="stato" role="status" data-agg="2026-12-14T13:51+01:00" data-prossimo="2026-12-14T19:30+01:00" data-errori="0">
+<div id="stato" class="stato" role="status" data-agg="2026-12-14T14:06+01:00" data-prossimo="2026-12-14T19:30+01:00" data-errori="0">
   <span class="icona" id="stato-icona" aria-hidden="true">✅</span>
-  <div><div>Orario aggiornato il <span class="quando">14/12/2026 alle 13:51</span></div>
+  <div><div>Orario aggiornato il <span class="quando">14/12/2026 alle 14:06</span></div>
   <div class="dettagli" id="stato-prossimo"></div></div>
 </div>
 <div class="strumenti" id="strumenti">
@@ -572,7 +572,7 @@ Strumento non ufficiale: in caso di dubbio fa fede l'orario ufficiale del corso.
 <div id="errori"></div>
 <p><small>Le aperture delle iscrizioni ai tirocini (con promemoria il giorno prima e 15 minuti prima) sono nei calendari dell'anno corrispondente. Le attività elettive ("a scelta dello studente" nel piano didattico della coorte che frequenta ciascun anno) sono in una sezione a parte. Le scadenze (tasse, ISEE…) valgono dal 2° anno in poi: controlla sempre su Studenti Online. Gli appelli sono abbinati ad anno e canale in base al nome dell'insegnamento e al docente; l'orario di fine è indicativo e l'iscrizione si fa su AlmaEsami. I frazionamenti di un insegnamento riportano "(fraz. X)" nel titolo, i laboratori "(gruppo X)"; le lezioni comuni a entrambi i canali compaiono in tutti e due.
 In caso di dubbio fa fede l'<a href="https://corsi.unibo.it/magistralecu/MedicinaChirurgia/orario-lezioni">orario ufficiale</a>.
-Ultimo aggiornamento: 14/12/2026 alle 13:51. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
+Ultimo aggiornamento: 14/12/2026 alle 14:06. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
 <p><small>Le iscrizioni agli esami (su AlmaEsami) compaiono come piccoli segnali tratteggiati rossi nella riga in alto delle giornate, solo nel giorno in cui si aprono e nell'ultimo giorno utile ("✍️ Iscrizioni: 2 chiudono · 1 apre" se sono più di una); toccandoli si vede l'elenco con date ed esami. Valgono per gli esami del tuo anno, per gli elettivi scelti e per gli esami da recuperare scelti, e si possono nascondere con l'interruttore sotto il calendario. Nel calendario del telefono sono eventi "tutto il giorno" che non occupano l'agenda, con un promemoria la mattina dell'ultimo giorno.</small></p>
 <p><small>Chi è fuori corso, ripetente o trasferito può indicare il proprio anno di immatricolazione in 📝 Debiti d'esame → 🎓 Il tuo piano didattico: CFU, corsi integrati, propedeuticità (quando il piano le riporta) ed elenco degli esami seguono quel piano. Le ore previste dal regolamento sono indicate solo per l'ordinamento in vigore, l'unico per cui sono pubblicate.</small></p>
 <p><small>Nella scheda di ogni lezione 📊 indica a che punto è la materia: il numero della lezione e le ore fatte sul totale delle lezioni pubblicate nel calendario (i frazionamenti si contano insieme). Il conteggio si aggiorna da solo se una lezione viene cancellata, spostata o aggiunta. 🎓 indica i CFU del modulo e del corso integrato, presi dal piano didattico.</small></p>
@@ -1696,7 +1696,7 @@ function mostraContatti(){
 let ospMappa = null, ospStrato = null;
 const numeriPad = t => { const out = []; String(t || '').replace(/pad(?:iglion[ei]|d?\.)?\s*((?:\d+\w?)(?:\s*[-–,e]\s*\d+\w?)*)/gi, (m, g) => { g.split(/\s*[-–,e]\s*/).forEach(x => x && out.push(x.toUpperCase())); }); return out; };
 function padiglioniDi(r){ return [].concat(...((r.scheda || {}).luoghi || []).map(l => numeriPad(l.nome))); }
-function mostraMappaOsp(evid){
+function mostraMappaOsp(evid, centra){
   if (!window.L || !ospMappa || !CONT) return;
   ospStrato.clearLayers();
   const pads = CONT.padiglioni || {}, inPad = {};
@@ -1706,7 +1706,8 @@ function mostraMappaOsp(evid){
   const auleIn = {};
   CONT.aule.forEach(a => numeriPad(a.dove).forEach(n => (auleIn[n] = auleIn[n] || []).push(a.aula)));
   window._ospMarker = {};
-  Object.entries(pads).forEach(([n, p]) => {
+  // prima i padiglioni non evidenziati, poi gli altri (così stanno sopra)
+  Object.entries(pads).sort(([a], [b]) => (!evid || evid.has(a)) - (!evid || evid.has(b))).forEach(([n, p]) => {
     const forte = !evid || evid.has(n);
     const rep = inPad[n] || [], au = auleIn[n] || [];
     const mk = L.circleMarker(p.coord, { radius: forte ? 9 : 5, color: '#fff', weight: 2, fillColor: forte ? '#1f5fa8' : '#9aa7b8', fillOpacity: .95 })
@@ -1716,6 +1717,10 @@ function mostraMappaOsp(evid){
         `<br>${piantina[n] ? `<a href="${esc(piantina[n])}" target="_blank" rel="noopener">${esc(tr('piantina'))}</a> · ` : ''}<a href="https://www.google.com/maps/search/?api=1&query=${p.coord.join(',')}" target="_blank" rel="noopener">${esc(tr('Apri in Maps'))}</a>`);
     mk.addTo(ospStrato); window._ospMarker[n] = mk;
   });
+  // la mappa si sposta sui padiglioni trovati
+  const trovati = evid ? [...evid].map(n => pads[n]).filter(Boolean).map(p => p.coord) : [];
+  if (centra && trovati.length === 1) ospMappa.setView(trovati[0], 18);
+  else if (centra && trovati.length > 1) ospMappa.fitBounds(trovati, { padding: [30, 30], maxZoom: 18 });
   (CONT.ospedali || []).forEach(o => L.circleMarker(o.coord, { radius: 9, color: '#fff', weight: 2, fillColor: '#b3261e', fillOpacity: .95 })
     .bindPopup(`<b>${esc(o.nome)}</b><br>${esc(o.indirizzo)}<br><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(o.indirizzo)}" target="_blank" rel="noopener">${esc(tr('Apri in Maps'))}</a>`).addTo(ospStrato));
 }
@@ -1766,7 +1771,12 @@ function mostraOspedale(){
   document.getElementById('osp-conto').textContent = `${rep.length} reparti, ${aule.length} aule` + (q ? '' : ' · scrivi qualcosa per filtrare');
   const lim = q ? 400 : 60;
   document.getElementById('osp-lista').innerHTML = (q ? htmlAule + htmlRep : htmlRep + htmlAule).split('</li>').slice(0, lim).join('</li>') || '<li class="nota">Nessun risultato.</li>';
-  if (ospMappa) { const ev = q || osp ? new Set([].concat(...rep.map(padiglioniDi), ...aule.map(a => numeriPad(a.dove)))) : null; mostraMappaOsp(ev); }
+  if (ospMappa) {
+    // cercando un padiglione si evidenzia solo quello (i reparti trovati possono avere anche altre sedi)
+    const pq = qPad.match(/^padiglione (\d+[a-z]?)$/);
+    const ev = pq ? new Set([pq[1].toUpperCase()]) : q || osp ? new Set([].concat(...rep.map(padiglioniDi), ...aule.map(a => numeriPad(a.dove)))) : null;
+    mostraMappaOsp(ev, !!(q || osp));
+  }
 }
 document.getElementById('con-q').oninput = mostraContatti; document.getElementById('con-miei').onchange = mostraContatti;
 document.getElementById('osp-q').oninput = mostraOspedale; document.getElementById('osp-tipo').onchange = mostraOspedale; document.getElementById('osp-osp').onchange = mostraOspedale;
