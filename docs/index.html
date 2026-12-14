@@ -194,7 +194,7 @@ body.no-iscr .fc-event.iscrizione,body.no-iscr .fc-list-event.iscrizione{display
 .stu-filtri select,.stu-filtri button{padding:.35em .5em;border:1px solid #bbb;border-radius:6px;background:#fff}
 .stu-chip{display:flex;flex-wrap:wrap;gap:.3em .8em}.stu-chip label{white-space:nowrap}
 #stu-mappa,.mappa-box{height:360px;border-radius:8px;margin:.4em 0;border:1px solid #ccc}
-@media (max-width:600px){#osp-mappa{height:250px}}
+@media (max-width:600px){#osp-mappa,#stu-mappa{height:250px}}
 #stu-lista,.lista-card{list-style:none;padding:0;margin:.3em 0}
 .b-mappa{display:inline-block;margin:3px 0 3px 8px;padding:2px 10px;border-radius:999px;background:#1f5fa8;color:#fff!important;text-decoration:none!important;font-weight:600;font-size:.88em;white-space:nowrap;vertical-align:baseline}
 .b-mappa:hover{background:#174a85}.b-mappa+.b-mappa{margin-left:4px}
@@ -248,9 +248,9 @@ body.no-iscr .fc-event.iscrizione,body.no-iscr .fc-list-event.iscrizione{display
 .legenda-sotto{font-size:.85em;color:#444;margin:.5em 0 0}
 </style></head><body>
 <h2>Orario lezioni – Medicina e Chirurgia (UniBo)</h2>
-<div id="stato" class="stato" role="status" data-agg="2026-12-14T17:22+01:00" data-prossimo="2026-12-14T19:30+01:00" data-errori="0">
+<div id="stato" class="stato" role="status" data-agg="2026-12-14T17:36+01:00" data-prossimo="2026-12-14T19:30+01:00" data-errori="0">
   <span class="icona" id="stato-icona" aria-hidden="true">✅</span>
-  <div><div>Orario aggiornato il <span class="quando">14/12/2026 alle 17:22</span></div>
+  <div><div>Orario aggiornato il <span class="quando">14/12/2026 alle 17:36</span></div>
   <div class="dettagli" id="stato-prossimo"></div></div>
 </div>
 <div class="strumenti" id="strumenti">
@@ -428,7 +428,7 @@ I <b>posti liberi in tempo reale</b> si vedono con <a id="stu-affl" href="https:
   <label><input type="checkbox" id="stu-sera"> Aperti dopo le 20</label>
   <label><input type="checkbox" id="stu-sab"> Sabato</label>
   <label><input type="checkbox" id="stu-dom"> Domenica</label></span>
-  <button id="stu-b-mappa" type="button">🗺️ Mappa</button>
+  <button id="stu-b-mappa" type="button">🗺️ Mostra mappa</button>
 </div>
 <div id="stu-mappa" hidden></div>
 <p id="stu-conto" class="nota"></p>
@@ -581,7 +581,7 @@ Strumento non ufficiale: in caso di dubbio fa fede l'orario ufficiale del corso.
 <div id="errori"></div>
 <p><small>Le aperture delle iscrizioni ai tirocini (con promemoria il giorno prima e 15 minuti prima) sono nei calendari dell'anno corrispondente. Le attività elettive ("a scelta dello studente" nel piano didattico della coorte che frequenta ciascun anno) sono in una sezione a parte. Le scadenze (tasse, ISEE…) valgono dal 2° anno in poi: controlla sempre su Studenti Online. Gli appelli sono abbinati ad anno e canale in base al nome dell'insegnamento e al docente; l'orario di fine è indicativo e l'iscrizione si fa su AlmaEsami. I frazionamenti di un insegnamento riportano "(fraz. X)" nel titolo, i laboratori "(gruppo X)"; le lezioni comuni a entrambi i canali compaiono in tutti e due.
 In caso di dubbio fa fede l'<a href="https://corsi.unibo.it/magistralecu/MedicinaChirurgia/orario-lezioni">orario ufficiale</a>.
-Ultimo aggiornamento: 14/12/2026 alle 17:22. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
+Ultimo aggiornamento: 14/12/2026 alle 17:36. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
 <p><small>Le iscrizioni agli esami (su AlmaEsami) compaiono come piccoli segnali tratteggiati rossi nella riga in alto delle giornate, solo nel giorno in cui si aprono e nell'ultimo giorno utile ("✍️ Iscrizioni: 2 chiudono · 1 apre" se sono più di una); toccandoli si vede l'elenco con date ed esami. Valgono per gli esami del tuo anno, per gli elettivi scelti e per gli esami da recuperare scelti, e si possono nascondere con l'interruttore sotto il calendario. Nel calendario del telefono sono eventi "tutto il giorno" che non occupano l'agenda, con un promemoria la mattina dell'ultimo giorno.</small></p>
 <p><small>Chi è fuori corso, ripetente o trasferito può indicare il proprio anno di immatricolazione in 📝 Debiti d'esame → 🎓 Il tuo piano didattico: CFU, corsi integrati, propedeuticità (quando il piano le riporta) ed elenco degli esami seguono quel piano. Le ore previste dal regolamento sono indicate solo per l'ordinamento in vigore, l'unico per cui sono pubblicate.</small></p>
 <p><small>Nella scheda di ogni lezione 📊 indica a che punto è la materia: il numero della lezione e le ore fatte sul totale delle lezioni pubblicate nel calendario (i frazionamenti si contano insieme). Il conteggio si aggiorna da solo se una lezione viene cancellata, spostata o aggiunta. 🎓 indica i CFU del modulo e del corso integrato, presi dal piano didattico.</small></p>
@@ -1401,6 +1401,7 @@ function apriPannello(id){
   document.querySelectorAll('#schede button, #strumenti button[data-p]').forEach(b => {
     const on = b.dataset.p === id; b.setAttribute('aria-expanded', on ? 'true' : 'false');
     document.getElementById(b.dataset.p).hidden = !on; });
+  if (id === 'pan-studio') apriMappaStu();   // anche qui la mappa si apre sempre
   if (id === 'pan-osp') { try { localStorage.removeItem('mappa_osp'); } catch (e) {} apriMappaOsp(); }   // la mappa si apre sempre (chiuderla vale solo per questa volta)
 }
 document.querySelectorAll('#schede button, #strumenti button[data-p]').forEach(b => {
@@ -1765,13 +1766,17 @@ function indicaPad(n){
   ospFreccia = L.marker(p.coord, { interactive: false, keyboard: false, zIndexOffset: 1000,
     icon: L.divIcon({ className: 'pad-freccia', html: '<span class="anello"></span><span class="punta">▼</span>', iconSize: [40, 40], iconAnchor: [20, 20] }) }).addTo(ospMappa);
 }
+function frecciaSu(mappa, c, nome, centro = true){
+  return L.marker(c, { interactive: false, keyboard: false, zIndexOffset: 1000, title: nome || '',
+    icon: L.divIcon({ className: 'pad-freccia', html: '<span class="anello"></span>' + (centro ? '<span class="centro"></span>' : '') + '<span class="punta">▼</span>', iconSize: [40, 40], iconAnchor: [20, 20] }) }).addTo(mappa);
+}
 function indicaPunto(c, nome){
   togliFreccia();
   ospFreccia = L.marker(c, { interactive: false, keyboard: false, zIndexOffset: 1000, title: nome || '',
     icon: L.divIcon({ className: 'pad-freccia', html: '<span class="anello"></span><span class="centro"></span><span class="punta">▼</span>', iconSize: [40, 40], iconAnchor: [20, 20] }) }).addTo(ospMappa);
 }
 // zoom quando si va su un punto: abbastanza da riconoscere l'edificio, ma con le vie intorno (meno sul telefono)
-function zoomVicino(){ return document.getElementById('osp-mappa').clientWidth < 600 ? 16 : 17; }
+function zoomVicino(box){ return (box || document.getElementById('osp-mappa')).clientWidth < 600 ? 16 : 17; }
 function mostraMappaOsp(evid, centra){
   if (!window.L || !ospMappa || !CONT) return;
   togliFreccia();
@@ -1985,35 +1990,52 @@ function mostraStudio(){
     return `<li class="stu"><div class="stu-t"><b>${esc(l.nome)}</b> <span class="stu-badge ${esc(l.gruppo)}">${esc(l.tipo || STU_GRUPPI[l.gruppo] || '')}</span></div>
       <div class="stu-s ${s.cls}">${esc(s.txt)}</div>
       ${ch.length ? `<div class="avv">Chiusure nei prossimi giorni: ${esc(ch.join(', '))}</div>` : ''}
-      <div class="stu-i">📍 <a href="${esc(l.maps)}" target="_blank" rel="noopener">${esc(l.indirizzo || 'Apri in Maps')}</a>${esc(dist)}${l.posti ? ` · ${l.posti} posti` : ''}</div>
+      <div class="stu-i">📍 <a href="${esc(l.maps)}" target="_blank" rel="noopener">${esc(l.indirizzo || 'Apri in Maps')}</a>${esc(dist)}${l.posti ? ` · ${l.posti} posti` : ''}${l.coord ? `<a href="#" class="b-mappa" data-ll="${l.coord.join(',')}" data-nome="${esc(l.nome)}">🗺️ Vedi sulla mappa</a>` : ''}</div>
       <details><summary>Orari e avvisi</summary>
         ${l.orari ? `<table>${righe}</table>` : ''}${l.settimana ? '<p class="nota">Orari di questa settimana, comprese le chiusure per festività.</p>' : ''}
         ${!l.orari && l.orari_testo ? `<p>${esc(l.orari_testo)}</p>` : ''}
         ${(l.note || []).map(n => `<p class="nota">${esc(n)}</p>`).join('')}
         <p class="nota">${l.affluences ? `<a href="${esc(STU.affluences)}" target="_blank" rel="noopener">Posti liberi su Affluences</a> · ` : ''}<a href="${esc(l.fonte)}" target="_blank" rel="noopener">Pagina ufficiale</a></p>
       </details></li>`; }).join('') || '<li class="nota">Nessun luogo con questi filtri.</li>';
-  if (stuMappa) disegnaMappa(ls);
+  if (stuMappa) disegnaMappa(ls, !!(q || STU_F.gruppo || STU_F.aperti || STU_F.sera || STU_F.sab || STU_F.dom));
 }
 function caricaCss(href){ if (document.querySelector(`link[href="${href}"]`)) return; const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = href; document.head.append(l); }
-function disegnaMappa(ls){
+let stuFreccia = null;
+function disegnaMappa(ls, centra){
   if (!window.L || !stuMappa) return;
-  stuStrato.clearLayers();
+  stuStrato.clearLayers(); if (stuFreccia) { stuFreccia.remove(); stuFreccia = null; }
   const col = { si: '#1b5e20', no: '#b3261e', forse: '#b7791f', boh: '#666' };
   ls.filter(x => x.l.coord).forEach(({ l, s }) => L.circleMarker(l.coord, { radius: 7, color: '#fff', weight: 2, fillColor: col[s.cls], fillOpacity: .95 })
     .bindPopup(`<b>${esc(l.nome)}</b><br>${esc(s.txt)}<br><a href="${esc(l.maps)}" target="_blank" rel="noopener">Apri in Maps</a>`).addTo(stuStrato));
   if (STU.policlinico) L.circleMarker(STU.policlinico, { radius: 5, color: '#163f73', fillColor: '#163f73', fillOpacity: 1 }).bindPopup('Policlinico Sant\'Orsola').addTo(stuStrato);
   if (stuPos) L.circleMarker(stuPos, { radius: 6, color: '#1f5fa8', fillColor: '#4f8fe0', fillOpacity: 1 }).bindPopup('Tu sei qui').addTo(stuStrato);
+  // con una ricerca o dei filtri la mappa inquadra i luoghi trovati
+  const pt = ls.filter(x => x.l.coord).map(x => x.l.coord), box = document.getElementById('stu-mappa');
+  if (centra && pt.length === 1) stuMappa.setView(pt[0], zoomVicino(box));
+  else if (centra && pt.length > 1) stuMappa.fitBounds(pt, { padding: [30, 30], maxZoom: zoomVicino(box) });
 }
-document.getElementById('stu-b-mappa').onclick = () => {
-  const box = document.getElementById('stu-mappa'); box.hidden = !box.hidden;
-  if (box.hidden || stuMappa) { if (stuMappa) stuMappa.invalidateSize(); return; }
+function bottoneMappaStu(){ document.getElementById('stu-b-mappa').textContent = document.getElementById('stu-mappa').hidden ? '🗺️ Mostra mappa' : '🗺️ Nascondi mappa'; }
+function apriMappaStu(){
+  const box = document.getElementById('stu-mappa'); box.hidden = false; bottoneMappaStu();
+  if (stuMappa) { stuMappa.invalidateSize(); return Promise.resolve(); }
   caricaCss('https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css');
-  caricaScript('https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js').then(() => {
-    stuMappa = L.map(box).setView(STU.policlinico || [44.4949, 11.3426], 13);
+  return caricaScript('https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js').then(() => {
+    stuMappa = L.map(box).setView(STU && STU.policlinico || [44.4949, 11.3426], 13);
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© OpenStreetMap' }).addTo(stuMappa);
     stuStrato = L.layerGroup().addTo(stuMappa); mostraStudio();
-  }).catch(() => { box.textContent = 'Mappa non disponibile senza rete.'; });
-};
+  }).catch(() => { box.textContent = tr('Mappa non disponibile senza rete.'); });
+}
+document.getElementById('stu-lista').addEventListener('click', ev => {
+  const a = ev.target.closest('a[data-ll]'); if (!a) return; ev.preventDefault();
+  apriMappaStu().then(() => { if (!stuMappa) return;
+    const box = document.getElementById('stu-mappa'), c = a.dataset.ll.split(',').map(Number);
+    box.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    stuMappa.closePopup(); stuMappa.setView(c, zoomVicino(box));
+    if (stuFreccia) stuFreccia.remove(); stuFreccia = frecciaSu(stuMappa, c, a.dataset.nome, false); });
+});
+document.getElementById('stu-b-mappa').onclick = () => { const box = document.getElementById('stu-mappa');
+  if (!box.hidden) { box.hidden = true; bottoneMappaStu(); return; }
+  apriMappaStu(); };
 function salvaFiltriStudio(){ try { localStorage.setItem('studio-filtri', JSON.stringify({ ...STU_F, q: '' })); } catch (e) {} mostraStudio(); }
 ['aperti', 'sera', 'sab', 'dom'].forEach(k => { const c = document.getElementById('stu-' + k); c.checked = !!STU_F[k]; c.onchange = () => { STU_F[k] = c.checked; salvaFiltriStudio(); }; });
 ['gruppo', 'ordina'].forEach(k => { const c = document.getElementById('stu-' + k); c.value = STU_F[k]; c.onchange = () => { STU_F[k] = c.value;
