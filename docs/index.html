@@ -196,6 +196,11 @@ body.no-iscr .fc-event.iscrizione,body.no-iscr .fc-list-event.iscrizione{display
 #stu-mappa,.mappa-box{height:360px;border-radius:8px;margin:.4em 0;border:1px solid #ccc}
 @media (max-width:600px){#osp-mappa{height:250px}}
 #stu-lista,.lista-card{list-style:none;padding:0;margin:.3em 0}
+.pad-freccia{pointer-events:none}.pad-freccia .punta{position:absolute;left:50%;top:-22px;transform:translateX(-50%);color:#d93025;font-size:26px;line-height:1;text-shadow:0 0 3px #fff,0 0 3px #fff;animation:freccia-salta 1s ease-in-out infinite}
+.pad-freccia .anello{position:absolute;left:50%;top:50%;width:22px;height:22px;margin:-11px 0 0 -11px;border:3px solid #d93025;border-radius:50%;animation:freccia-anello 1.6s ease-out infinite}
+@keyframes freccia-salta{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,-8px)}}
+@keyframes freccia-anello{0%{transform:scale(.8);opacity:1}100%{transform:scale(2.2);opacity:0}}
+@media (prefers-reduced-motion:reduce){.pad-freccia .punta,.pad-freccia .anello{animation:none}}
 .leaflet-tooltip.pad-etichetta{background:none;border:0;box-shadow:none;color:#fff;font-weight:700;font-size:11px;padding:0}.leaflet-tooltip.pad-etichetta::before{display:none}
 .lista-card>li{border:1px solid #e2e2e2;border-radius:8px;padding:.55em .75em;margin:.45em 0;background:#fff}
 .lista-card .sotto{font-size:.92em;color:#444;margin:.15em 0}.lista-card .tag{font-size:.78em;padding:.05em .45em;border-radius:8px;background:#eef1f5;color:#333;white-space:nowrap}
@@ -240,9 +245,9 @@ body.no-iscr .fc-event.iscrizione,body.no-iscr .fc-list-event.iscrizione{display
 .legenda-sotto{font-size:.85em;color:#444;margin:.5em 0 0}
 </style></head><body>
 <h2>Orario lezioni – Medicina e Chirurgia (UniBo)</h2>
-<div id="stato" class="stato" role="status" data-agg="2026-12-14T16:38+01:00" data-prossimo="2026-12-14T19:30+01:00" data-errori="0">
+<div id="stato" class="stato" role="status" data-agg="2026-12-14T17:00+01:00" data-prossimo="2026-12-14T19:30+01:00" data-errori="0">
   <span class="icona" id="stato-icona" aria-hidden="true">✅</span>
-  <div><div>Orario aggiornato il <span class="quando">14/12/2026 alle 16:38</span></div>
+  <div><div>Orario aggiornato il <span class="quando">14/12/2026 alle 17:00</span></div>
   <div class="dettagli" id="stato-prossimo"></div></div>
 </div>
 <div class="strumenti" id="strumenti">
@@ -573,7 +578,7 @@ Strumento non ufficiale: in caso di dubbio fa fede l'orario ufficiale del corso.
 <div id="errori"></div>
 <p><small>Le aperture delle iscrizioni ai tirocini (con promemoria il giorno prima e 15 minuti prima) sono nei calendari dell'anno corrispondente. Le attività elettive ("a scelta dello studente" nel piano didattico della coorte che frequenta ciascun anno) sono in una sezione a parte. Le scadenze (tasse, ISEE…) valgono dal 2° anno in poi: controlla sempre su Studenti Online. Gli appelli sono abbinati ad anno e canale in base al nome dell'insegnamento e al docente; l'orario di fine è indicativo e l'iscrizione si fa su AlmaEsami. I frazionamenti di un insegnamento riportano "(fraz. X)" nel titolo, i laboratori "(gruppo X)"; le lezioni comuni a entrambi i canali compaiono in tutti e due.
 In caso di dubbio fa fede l'<a href="https://corsi.unibo.it/magistralecu/MedicinaChirurgia/orario-lezioni">orario ufficiale</a>.
-Ultimo aggiornamento: 14/12/2026 alle 16:38. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
+Ultimo aggiornamento: 14/12/2026 alle 17:00. Strumento non ufficiale, non collegato all'Università di Bologna.</small></p>
 <p><small>Le iscrizioni agli esami (su AlmaEsami) compaiono come piccoli segnali tratteggiati rossi nella riga in alto delle giornate, solo nel giorno in cui si aprono e nell'ultimo giorno utile ("✍️ Iscrizioni: 2 chiudono · 1 apre" se sono più di una); toccandoli si vede l'elenco con date ed esami. Valgono per gli esami del tuo anno, per gli elettivi scelti e per gli esami da recuperare scelti, e si possono nascondere con l'interruttore sotto il calendario. Nel calendario del telefono sono eventi "tutto il giorno" che non occupano l'agenda, con un promemoria la mattina dell'ultimo giorno.</small></p>
 <p><small>Chi è fuori corso, ripetente o trasferito può indicare il proprio anno di immatricolazione in 📝 Debiti d'esame → 🎓 Il tuo piano didattico: CFU, corsi integrati, propedeuticità (quando il piano le riporta) ed elenco degli esami seguono quel piano. Le ore previste dal regolamento sono indicate solo per l'ordinamento in vigore, l'unico per cui sono pubblicate.</small></p>
 <p><small>Nella scheda di ogni lezione 📊 indica a che punto è la materia: il numero della lezione e le ore fatte sul totale delle lezioni pubblicate nel calendario (i frazionamenti si contano insieme). Il conteggio si aggiorna da solo se una lezione viene cancellata, spostata o aggiunta. 🎓 indica i CFU del modulo e del corso integrato, presi dal piano didattico.</small></p>
@@ -1741,8 +1746,20 @@ function mostraContatti(){
 let ospMappa = null, ospStrato = null;
 const numeriPad = t => { const out = []; String(t || '').replace(/pad(?:iglion[ei]|d?\.)?\s*((?:\d+\w?)(?:\s*[-–,e]\s*\d+\w?)*)/gi, (m, g) => { g.split(/\s*[-–,e]\s*/).forEach(x => x && out.push(x.toUpperCase())); }); return out; };
 function padiglioniDi(r){ return [].concat(...((r.scheda || {}).luoghi || []).map(l => numeriPad(l.nome))); }
+// "sulla mappa": una freccia che rimbalza sopra il padiglione (la scheda si apre solo toccando il punto)
+let ospFreccia = null;
+function togliFreccia(){ if (ospFreccia) { ospFreccia.remove(); ospFreccia = null; } }
+function indicaPad(n){
+  togliFreccia();
+  const p = (CONT.padiglioni || {})[n], mk = window._ospMarker && window._ospMarker[n]; if (!p) return;
+  if (mk) { mk.setStyle({ radius: 9, fillColor: '#1f5fa8' }); mk.bringToFront();
+    if (!mk.isTooltipOpen()) { mk.unbindTooltip().bindTooltip(String(n), { permanent: true, direction: 'center', className: 'pad-etichetta' }).openTooltip(); } }
+  ospFreccia = L.marker(p.coord, { interactive: false, keyboard: false, zIndexOffset: 1000,
+    icon: L.divIcon({ className: 'pad-freccia', html: '<span class="anello"></span><span class="punta">▼</span>', iconSize: [40, 40], iconAnchor: [20, 20] }) }).addTo(ospMappa);
+}
 function mostraMappaOsp(evid, centra){
   if (!window.L || !ospMappa || !CONT) return;
+  togliFreccia();
   ospStrato.clearLayers();
   const pads = CONT.padiglioni || {}, inPad = {};
   CONT.reparti.forEach(r => padiglioniDi(r).forEach(n => (inPad[n] = inPad[n] || []).push(r)));
@@ -1787,7 +1804,7 @@ document.getElementById('osp-lista').addEventListener('click', ev => {
   const a = ev.target.closest('a[data-pad]'); if (!a) return; ev.preventDefault();
   apriMappaOsp().then(() => { const n = a.dataset.pad, p = (CONT.padiglioni || {})[n]; if (!p) return;
     document.getElementById('osp-mappa').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-    ospMappa.setView(p.coord, 18); const mk = window._ospMarker && window._ospMarker[n]; if (mk) mk.openPopup(); });
+    ospMappa.closePopup(); ospMappa.setView(p.coord, 18); indicaPad(n); });
 });
 function mostraOspedale(){
   if (!CONT) return;
