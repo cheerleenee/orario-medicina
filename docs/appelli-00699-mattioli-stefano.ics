@@ -1,0 +1,104 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Medicina del Lavoro (Mattioli Stefano)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 14/12/2026 17:2
+ 2
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f4470d8c7d7031db393c0de50ef883442c82d6c0@orario-unibo
+DTSTAMP:20261214T162202Z
+DTSTART;TZID=Europe/Rome:20261218T150000
+DTEND;TZID=Europe/Rome:20261218T170000
+SUMMARY:Esame: Medicina del Lavoro (scritto)
+DESCRIPTION:00699 MEDICINA DEL LAVORO\nDocente: Mattioli Stefano\nTipo prov
+ a: Scritto\nLista iscrizioni: aperta dal 03 dicembre 2026 al 16 dicembre 2
+ 026\nNote: Esame per studenti Erasmus\, in presenza. Lo studente dovrà po
+ rtare il proprio pc per sostenere la prova con EOL. Se impossibilitati avv
+ ertire via mail per richiedere la prova cartacea\nIscrizione su AlmaEsami.
+  Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula D viale Berti Pichat 6-6/2
+END:VEVENT
+BEGIN:VEVENT
+UID:91d660638bcf1b827bfb2d7019ae711d0b9472be@orario-unibo
+DTSTAMP:20261214T162202Z
+DTSTART;TZID=Europe/Rome:20261218T161500
+DTEND;TZID=Europe/Rome:20261218T181500
+SUMMARY:Esame: Medicina del Lavoro (scritto)
+DESCRIPTION:00699 MEDICINA DEL LAVORO\nDocente: Mattioli Stefano\nTipo prov
+ a: Scritto\nLista iscrizioni: aperta dal 03 dicembre 2026 al 16 dicembre 2
+ 026\nNote: Esame per studenti Erasmus\, in presenza. Lo studente dovrà po
+ rtare il proprio pc per sostenere la prova con EOL. Se impossibilitati avv
+ ertire via mail per richiedere la prova cartacea\nIscrizione su AlmaEsami.
+  Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula D viale Berti Pichat 6-6/2
+END:VEVENT
+BEGIN:VEVENT
+UID:658ae26cfef823fc7564f1950ff24514de60e004@orario-unibo
+DTSTAMP:20261214T162202Z
+DTSTART;TZID=Europe/Rome:20261218T173000
+DTEND;TZID=Europe/Rome:20261218T193000
+SUMMARY:Esame: Medicina del Lavoro (scritto)
+DESCRIPTION:00699 MEDICINA DEL LAVORO\nDocente: Mattioli Stefano\nTipo prov
+ a: Scritto\nLista iscrizioni: aperta dal 03 dicembre 2026 al 16 dicembre 2
+ 026\nNote: Esame per studenti Erasmus\, in presenza. Lo studente dovrà po
+ rtare il proprio pc per sostenere la prova con EOL. Se impossibilitati avv
+ ertire via mail per richiedere la prova cartacea\nIscrizione su AlmaEsami.
+  Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula D viale Berti Pichat 6-6/2
+END:VEVENT
+BEGIN:VEVENT
+UID:550bc51eee827ab1f81b81f8aaf11cab7be9bf47@orario-unibo
+DTSTAMP:20261214T162202Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:✍️ Aprono le iscrizioni: Medicina del Lavoro (scritto) (esame 1
+ 8/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 03/12 al 16/12 per l'esame del 18/1
+ 2/2026 ore 15:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:43067d72134f62947a45eaf2557cfae21cc96b76@orario-unibo
+DTSTAMP:20261214T162202Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:⏳ Ultimo giorno per iscriversi: Medicina del Lavoro (scritto) (es
+ ame 18/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 03/12 al 16/12 per l'esame del 18/1
+ 2/2026 ore 15:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Medicina del Lavoro (scritto)
+  (esame 18/12)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
