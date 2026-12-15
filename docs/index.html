@@ -259,12 +259,12 @@ body.no-iscr .fc-event.iscrizione,body.no-iscr .fc-list-event.iscrizione{display
 </style></head><body>
 <h2>Orario lezioni – Medicina e Chirurgia (UniBo)</h2>
 <div class="strumenti" id="strumenti">
-  <button class="prim" data-p="pan-tel" id="t-tel">📲 Sul telefono <small>(calendario e app)</small></button>
+  <button id="stato" class="stato" type="button" aria-expanded="false" aria-controls="stato-dett"
+    data-agg="2026-12-15T21:15+01:00" data-prossimo="2026-12-16T12:30+01:00" data-errori="0" data-generata="2026-12-15T21:27+01:00" data-orari="12:30,19:30">
+    <span class="pallino" aria-hidden="true"></span><span id="stato-agg">Aggiornato</span> <span class="quando">il 15/12/2026 alle 21:15</span> <span class="frecc" aria-hidden="true">▾</span></button>
   <button data-p="pan-guida" id="t-guida">ℹ️ Guida</button>
   <button onclick="condividi()" title="Manda la pagina ai compagni di corso">🔗 Condividi</button>
-  <button id="stato" class="stato" type="button" aria-expanded="false" aria-controls="stato-dett"
-    data-agg="2026-12-15T21:15+01:00" data-prossimo="2026-12-16T12:30+01:00" data-errori="0" data-generata="2026-12-15T21:20+01:00" data-orari="12:30,19:30">
-    <span class="pallino" aria-hidden="true"></span><span id="stato-agg">Aggiornato</span> <span class="quando">il 15/12/2026 alle 21:15</span> <span class="frecc" aria-hidden="true">▾</span></button>
+  <button data-p="pan-tel" id="t-tel">📲 Sul telefono <small>(calendario e app)</small></button>
   <span class="lingua"><select id="lingua" aria-label="Lingua · Language · Idioma" data-no-tr>
     <option value="it">🇮🇹 Italiano</option><option value="en">🇬🇧 English</option><option value="es">🇪🇸 Español</option></select></span>
 </div>
@@ -1473,6 +1473,7 @@ function apriPannello(id){
     document.getElementById(b.dataset.p).hidden = !on; });
   if (id === 'pan-studio') apriMappaStu();
   if (id === 'pan-novita') segnaNovitaViste();
+  if (id === 'pan-bandi') segnaBandiVisti();
   if (id === 'pan-contatti') apriMappaCon();   // anche qui la mappa si apre sempre
   if (id === 'pan-osp') { try { localStorage.removeItem('mappa_osp'); } catch (e) {} apriMappaOsp(); }   // la mappa si apre sempre (chiuderla vale solo per questa volta)
 }
@@ -2068,7 +2069,7 @@ function mostraBandi(){
   const scheda = b => { const g = b.scadenza ? Math.round((new Date(b.scadenza.slice(0, 10) + 'T00:00') - oggi) / 864e5) : null;
     const tra = g === null ? '' : g === 0 ? 'oggi' : g === 1 ? 'domani' : `tra ${g} giorni`;
     
-    return `<li><b>${b.link ? `<a href="${esc(b.link)}" target="_blank" rel="noopener">${evidenzia(b.titolo, q)}</a>` : evidenzia(b.titolo, q)}</b>
+    return `<li${b.nuovo && BAN_PRIMA && !BAN_PRIMA.has(b.id) ? ' class="nuova-mod"' : ''}><b>${b.link ? `<a href="${esc(b.link)}" target="_blank" rel="noopener">${evidenzia(b.titolo, q)}</a>` : evidenzia(b.titolo, q)}</b>
       ${b.nuovo ? '<span class="ban-nuovo">🆕 nuovo</span>' : ''} ${b.tipologia ? `<span class="tag">${esc(b.tipologia)}</span>` : b.pubblicato !== undefined ? '<span class="tag">dalla bacheca del corso</span>' : ''}
       ${b.quando ? `<div class="sotto">📅 ${esc(b.quando)}${tra ? ` <span class="${g <= 7 ? 'urgente' : ''}">(${tra})</span>` : ''}</div>` : ''}
       ${b.posti || b.importo ? `<div class="sotto">${b.posti ? '👥 ' + esc(b.posti) : ''}${b.posti && b.importo ? ' · ' : ''}${b.importo ? '💶 ' + esc(b.importo) : ''}</div>` : ''}
@@ -2086,12 +2087,28 @@ function mostraBandi(){
   document.getElementById('ban-n-prossimi').textContent = `(${pro.length})`;
   if (q) { if (eso.length) document.getElementById('ban-esoneri-box').open = true; if (pro.length) document.getElementById('ban-prossimi-box').open = true; }
 }
+// numero sul riquadro: bandi nuovi (ultimi 7 giorni) non ancora visti; aprendo la sezione si azzera e i nuovi
+// hanno un pallino finché la sezione resta aperta (quelli già visti sono ricordati nel browser)
+let BAN_PRIMA = null;
+function bandiVisti(){ try { const v = JSON.parse(leggi('bandi_visti') || 'null'); return Array.isArray(v) ? new Set(v) : null; } catch (e) { return null; } }
+function contaBandi(){
+  if (!BAN) return;
+  const visti = bandiVisti() || new Set(), nuovi = BAN.aperti.concat(BAN.bacheca || []).filter(b => b.nuovo && !visti.has(b.id)).length;
+  const cb = document.getElementById('c-bandi'); cb.textContent = nuovi || ''; cb.title = nuovi ? `Bandi nuovi da vedere: ${nuovi}` : '';
+}
+function segnaBandiVisti(){
+  if (!BAN) return;
+  BAN_PRIMA = bandiVisti() || new Set();
+  const nuovi = BAN.aperti.concat(BAN.bacheca || []).filter(b => b.nuovo).map(b => b.id);
+  salva('bandi_visti', JSON.stringify([...new Set([...nuovi, ...[...BAN_PRIMA].filter(i => nuovi.includes(i))])]));
+  contaBandi(); mostraBandi();
+}
 ['ban-q', 'ban-tipo', 'ban-per'].forEach(id => document.getElementById(id)[id === 'ban-q' ? 'oninput' : 'onchange'] = mostraBandi);
 fetch('bandi.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => {
   if (!d || !(d.aperti.length + d.esoneri.length + d.prossimi.length + (d.bacheca || []).length)) return;
   BAN = d; document.getElementById('t-bandi').style.display = '';
-  const nuovi = d.aperti.concat(d.bacheca || []).filter(b => b.nuovo).length;
-  const cb = document.getElementById('c-bandi'); cb.textContent = nuovi || ''; cb.title = nuovi ? `Bandi nuovi questa settimana: ${nuovi}` : '';
+  if (!document.getElementById('pan-bandi').hidden) setTimeout(segnaBandiVisti, 0);
+  contaBandi();
   document.getElementById('ban-agg').textContent = '· aggiornato il ' + new Date(d.aggiornato).toLocaleDateString(LOC, { day: 'numeric', month: 'long' });
   document.getElementById('ban-fonti').innerHTML = 'Fonti: ' + Object.entries(d.fonti || {}).map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(' · ') + '.';
   mostraBandi(); promemoria();
