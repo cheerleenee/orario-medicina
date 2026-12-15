@@ -1,0 +1,418 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Malattie Infettive e Microbiologia – 4° anno\, canale L-Z
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 15/12/2026 19:3
+ 8
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bb075cf4807c4f301bfa9069e9221b46b820ec81@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;TZID=Europe/Rome:20270412T140000
+DTEND;TZID=Europe/Rome:20270412T160000
+SUMMARY:Microbiologia Clinica
+DESCRIPTION:MALATTIE INFETTIVE E MICROBIOLOGIA (C.I.) / MICROBIOLOGIA CLINI
+ CA / (LZ)\nDocente: Claudio Foschi\nCFU: 2
+LOCATION:AULA MAGNA DERMATOLOGIA (accesso da Via Massarenti\, 1)\, Sant'Ors
+ ola - Pad. 21-24-25-27-28-29\, Via Giuseppe Massarenti\, 1 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:bfa7728e6da92ea047ca6a0b363ceba67b438def@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;TZID=Europe/Rome:20270412T160000
+DTEND;TZID=Europe/Rome:20270412T180000
+SUMMARY:Malattie Infettive (fraz. A)
+DESCRIPTION:MALATTIE INFETTIVE E MICROBIOLOGIA (C.I.) / MALATTIE INFETTIVE 
+ / (LZ) / (A) Frazionamento A\nDocente: Leonardo Calza\nCFU: 3
+LOCATION:AULA MAGNA DERMATOLOGIA (accesso da Via Massarenti\, 1)\, Sant'Ors
+ ola - Pad. 21-24-25-27-28-29\, Via Giuseppe Massarenti\, 1 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:0d74b009c3147597b7b11ad5fdad9f154dbd74f1@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;TZID=Europe/Rome:20270413T160000
+DTEND;TZID=Europe/Rome:20270413T180000
+SUMMARY:Microbiologia Clinica
+DESCRIPTION:MALATTIE INFETTIVE E MICROBIOLOGIA (C.I.) / MICROBIOLOGIA CLINI
+ CA / (LZ)\nDocente: Claudio Foschi\nCFU: 2
+LOCATION:AULA MAGNA DERMATOLOGIA (accesso da Via Massarenti\, 1)\, Sant'Ors
+ ola - Pad. 21-24-25-27-28-29\, Via Giuseppe Massarenti\, 1 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:65823b82b7102db249d487e40a162105584e3035@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;TZID=Europe/Rome:20270415T160000
+DTEND;TZID=Europe/Rome:20270415T180000
+SUMMARY:Malattie Infettive (fraz. A)
+DESCRIPTION:MALATTIE INFETTIVE E MICROBIOLOGIA (C.I.) / MALATTIE INFETTIVE 
+ / (LZ) / (A) Frazionamento A\nDocente: Leonardo Calza\nCFU: 3
+LOCATION:AULA MAGNA DERMATOLOGIA (accesso da Via Massarenti\, 1)\, Sant'Ors
+ ola - Pad. 21-24-25-27-28-29\, Via Giuseppe Massarenti\, 1 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:17c0ecdd41ffd33b33f71997a28945f9ffb68a51@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;TZID=Europe/Rome:20270420T160000
+DTEND;TZID=Europe/Rome:20270420T180000
+SUMMARY:Malattie Infettive (fraz. A)
+DESCRIPTION:MALATTIE INFETTIVE E MICROBIOLOGIA (C.I.) / MALATTIE INFETTIVE 
+ / (LZ) / (A) Frazionamento A\nDocente: Leonardo Calza\nCFU: 3
+LOCATION:AULA MAGNA DERMATOLOGIA (accesso da Via Massarenti\, 1)\, Sant'Ors
+ ola - Pad. 21-24-25-27-28-29\, Via Giuseppe Massarenti\, 1 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:a4900956aedad6dcde13f1a2b94e2baf132c8179@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;TZID=Europe/Rome:20270422T160000
+DTEND;TZID=Europe/Rome:20270422T180000
+SUMMARY:Malattie Infettive (fraz. A)
+DESCRIPTION:MALATTIE INFETTIVE E MICROBIOLOGIA (C.I.) / MALATTIE INFETTIVE 
+ / (LZ) / (A) Frazionamento A\nDocente: Leonardo Calza\nCFU: 3
+LOCATION:AULA MAGNA DERMATOLOGIA (accesso da Via Massarenti\, 1)\, Sant'Ors
+ ola - Pad. 21-24-25-27-28-29\, Via Giuseppe Massarenti\, 1 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:df98131db79addcb2bc48ac53ad16408ea7a2858@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;TZID=Europe/Rome:20270427T140000
+DTEND;TZID=Europe/Rome:20270427T160000
+SUMMARY:Microbiologia Clinica
+DESCRIPTION:MALATTIE INFETTIVE E MICROBIOLOGIA (C.I.) / MICROBIOLOGIA CLINI
+ CA / (LZ)\nDocente: Claudio Foschi\nCFU: 2
+LOCATION:AULA MAGNA DERMATOLOGIA (accesso da Via Massarenti\, 1)\, Sant'Ors
+ ola - Pad. 21-24-25-27-28-29\, Via Giuseppe Massarenti\, 1 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:9719a6c5065ed1b24d93f85c35d04dbf2c71577f@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;TZID=Europe/Rome:20270427T160000
+DTEND;TZID=Europe/Rome:20270427T180000
+SUMMARY:Malattie Infettive (fraz. A)
+DESCRIPTION:MALATTIE INFETTIVE E MICROBIOLOGIA (C.I.) / MALATTIE INFETTIVE 
+ / (LZ) / (A) Frazionamento A\nDocente: Leonardo Calza\nCFU: 3
+LOCATION:AULA MAGNA DERMATOLOGIA (accesso da Via Massarenti\, 1)\, Sant'Ors
+ ola - Pad. 21-24-25-27-28-29\, Via Giuseppe Massarenti\, 1 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:0f4a7fc1b8238417b78dcae934747b98fefe398e@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;TZID=Europe/Rome:20270429T140000
+DTEND;TZID=Europe/Rome:20270429T160000
+SUMMARY:Microbiologia Clinica
+DESCRIPTION:MALATTIE INFETTIVE E MICROBIOLOGIA (C.I.) / MICROBIOLOGIA CLINI
+ CA / (LZ)\nDocente: Claudio Foschi\nCFU: 2
+LOCATION:AULA MAGNA DERMATOLOGIA (accesso da Via Massarenti\, 1)\, Sant'Ors
+ ola - Pad. 21-24-25-27-28-29\, Via Giuseppe Massarenti\, 1 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:9ac2d214e1e9fc69b16f411ac653a37b09e816dd@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;TZID=Europe/Rome:20270503T140000
+DTEND;TZID=Europe/Rome:20270503T160000
+SUMMARY:Malattie Infettive (fraz. A)
+DESCRIPTION:MALATTIE INFETTIVE E MICROBIOLOGIA (C.I.) / MALATTIE INFETTIVE 
+ / (LZ) / (A) Frazionamento A\nDocente: Leonardo Calza\nCFU: 3
+LOCATION:AULA MAGNA DERMATOLOGIA (accesso da Via Massarenti\, 1)\, Sant'Ors
+ ola - Pad. 21-24-25-27-28-29\, Via Giuseppe Massarenti\, 1 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:dcf257a1e2bdee001a253fffe83d4c2526002093@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;TZID=Europe/Rome:20270504T140000
+DTEND;TZID=Europe/Rome:20270504T160000
+SUMMARY:Malattie Infettive (fraz. A)
+DESCRIPTION:MALATTIE INFETTIVE E MICROBIOLOGIA (C.I.) / MALATTIE INFETTIVE 
+ / (LZ) / (A) Frazionamento A\nDocente: Leonardo Calza\nCFU: 3
+LOCATION:AULA MAGNA DERMATOLOGIA (accesso da Via Massarenti\, 1)\, Sant'Ors
+ ola - Pad. 21-24-25-27-28-29\, Via Giuseppe Massarenti\, 1 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:40e0563403bad4467a0c7277f4d048c795edb766@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;TZID=Europe/Rome:20270506T140000
+DTEND;TZID=Europe/Rome:20270506T160000
+SUMMARY:Malattie Infettive (fraz. A)
+DESCRIPTION:MALATTIE INFETTIVE E MICROBIOLOGIA (C.I.) / MALATTIE INFETTIVE 
+ / (LZ) / (A) Frazionamento A\nDocente: Leonardo Calza\nCFU: 3
+LOCATION:AULA MAGNA DERMATOLOGIA (accesso da Via Massarenti\, 1)\, Sant'Ors
+ ola - Pad. 21-24-25-27-28-29\, Via Giuseppe Massarenti\, 1 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:007df97b33ba616d08102aa620dd205f35538a6e@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;TZID=Europe/Rome:20270510T140000
+DTEND;TZID=Europe/Rome:20270510T160000
+SUMMARY:Malattie Infettive (fraz. B)
+DESCRIPTION:MALATTIE INFETTIVE E MICROBIOLOGIA (C.I.) / MALATTIE INFETTIVE 
+ / (LZ) / (B) Frazionamento B\nDocente: Marina Tadolini\nCFU: 3
+LOCATION:AULA MAGNA DERMATOLOGIA (accesso da Via Massarenti\, 1)\, Sant'Ors
+ ola - Pad. 21-24-25-27-28-29\, Via Giuseppe Massarenti\, 1 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:1cbc8ba5192e8802bb1a2ea2ebd9ca5ac622088e@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;TZID=Europe/Rome:20270511T140000
+DTEND;TZID=Europe/Rome:20270511T160000
+SUMMARY:Malattie Infettive (fraz. B)
+DESCRIPTION:MALATTIE INFETTIVE E MICROBIOLOGIA (C.I.) / MALATTIE INFETTIVE 
+ / (LZ) / (B) Frazionamento B\nDocente: Marina Tadolini\nCFU: 3
+LOCATION:AULA MAGNA DERMATOLOGIA (accesso da Via Massarenti\, 1)\, Sant'Ors
+ ola - Pad. 21-24-25-27-28-29\, Via Giuseppe Massarenti\, 1 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:2bb7cec4b6dca4f7eb9f8d5ca984650921c0f6ca@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;TZID=Europe/Rome:20270512T160000
+DTEND;TZID=Europe/Rome:20270512T180000
+SUMMARY:Microbiologia Clinica
+DESCRIPTION:MALATTIE INFETTIVE E MICROBIOLOGIA (C.I.) / MICROBIOLOGIA CLINI
+ CA / (LZ)\nDocente: Claudio Foschi\nCFU: 2
+LOCATION:AULA MAGNA DERMATOLOGIA (accesso da Via Massarenti\, 1)\, Sant'Ors
+ ola - Pad. 21-24-25-27-28-29\, Via Giuseppe Massarenti\, 1 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:da0c73603196e1fa3d924bccb9b35342c4603274@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;TZID=Europe/Rome:20270517T160000
+DTEND;TZID=Europe/Rome:20270517T180000
+SUMMARY:Malattie Infettive (fraz. B)
+DESCRIPTION:MALATTIE INFETTIVE E MICROBIOLOGIA (C.I.) / MALATTIE INFETTIVE 
+ / (LZ) / (B) Frazionamento B\nDocente: Marina Tadolini\nCFU: 3
+LOCATION:AULA MAGNA DERMATOLOGIA (accesso da Via Massarenti\, 1)\, Sant'Ors
+ ola - Pad. 21-24-25-27-28-29\, Via Giuseppe Massarenti\, 1 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:9864963d223cd9e4374eb64ca68ee96996d3a2bd@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;TZID=Europe/Rome:20270519T140000
+DTEND;TZID=Europe/Rome:20270519T160000
+SUMMARY:Microbiologia Clinica
+DESCRIPTION:MALATTIE INFETTIVE E MICROBIOLOGIA (C.I.) / MICROBIOLOGIA CLINI
+ CA / (LZ)\nDocente: Claudio Foschi\nCFU: 2
+LOCATION:AULA MAGNA DERMATOLOGIA (accesso da Via Massarenti\, 1)\, Sant'Ors
+ ola - Pad. 21-24-25-27-28-29\, Via Giuseppe Massarenti\, 1 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:4726a7220f2f8a3a015437fe46320a183b0e367b@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;TZID=Europe/Rome:20270520T140000
+DTEND;TZID=Europe/Rome:20270520T160000
+SUMMARY:Microbiologia Clinica
+DESCRIPTION:MALATTIE INFETTIVE E MICROBIOLOGIA (C.I.) / MICROBIOLOGIA CLINI
+ CA / (LZ)\nDocente: Claudio Foschi\nCFU: 2
+LOCATION:AULA MAGNA DERMATOLOGIA (accesso da Via Massarenti\, 1)\, Sant'Ors
+ ola - Pad. 21-24-25-27-28-29\, Via Giuseppe Massarenti\, 1 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:4c5076f32c295494747a6e461710b21c902b468f@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;TZID=Europe/Rome:20270524T140000
+DTEND;TZID=Europe/Rome:20270524T160000
+SUMMARY:Microbiologia Clinica
+DESCRIPTION:MALATTIE INFETTIVE E MICROBIOLOGIA (C.I.) / MICROBIOLOGIA CLINI
+ CA / (LZ)\nDocente: Claudio Foschi\nCFU: 2
+LOCATION:AULA MAGNA DERMATOLOGIA (accesso da Via Massarenti\, 1)\, Sant'Ors
+ ola - Pad. 21-24-25-27-28-29\, Via Giuseppe Massarenti\, 1 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:379309f49c5aed861429b93ded1b2d733830016b@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;TZID=Europe/Rome:20270525T140000
+DTEND;TZID=Europe/Rome:20270525T160000
+SUMMARY:Malattie Infettive (fraz. B)
+DESCRIPTION:MALATTIE INFETTIVE E MICROBIOLOGIA (C.I.) / MALATTIE INFETTIVE 
+ / (LZ) / (B) Frazionamento B\nDocente: Marina Tadolini\nCFU: 3
+LOCATION:AULA MAGNA DERMATOLOGIA (accesso da Via Massarenti\, 1)\, Sant'Ors
+ ola - Pad. 21-24-25-27-28-29\, Via Giuseppe Massarenti\, 1 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:4708bc0ef2679502b294fa37174115913d28f0fc@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;TZID=Europe/Rome:20270128T090000
+DTEND;TZID=Europe/Rome:20270128T110000
+SUMMARY:Esame: Malattie Infettive e Microbiologia (orale)
+DESCRIPTION:99190 MALATTIE INFETTIVE E MICROBIOLOGIA (C.I.)\nDocente: Calza
+  Leonardo\nTipo prova: Orale\nLista iscrizioni: aperta dal 13 gennaio 2027
+  al 26 gennaio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Viola Padiglione 11
+END:VEVENT
+BEGIN:VEVENT
+UID:e5040ff314c83070b07aecb4fce5fe0c1a8a35cf@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;TZID=Europe/Rome:20270128T090000
+DTEND;TZID=Europe/Rome:20270128T110000
+SUMMARY:Esame: Malattie Infettive e Microbiologia (orale)
+DESCRIPTION:99190 MALATTIE INFETTIVE E MICROBIOLOGIA (C.I.)\nDocente: Viale
+  Pierluigi\nTipo prova: Orale\nLista iscrizioni: aperta dal 13 gennaio 202
+ 7 al 26 gennaio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Viola
+END:VEVENT
+BEGIN:VEVENT
+UID:6af0f43c73fb0e7ba22c341852c2fd5fa9ddfa8e@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;TZID=Europe/Rome:20270218T090000
+DTEND;TZID=Europe/Rome:20270218T110000
+SUMMARY:Esame: Malattie Infettive e Microbiologia (orale)
+DESCRIPTION:99190 MALATTIE INFETTIVE E MICROBIOLOGIA (C.I.)\nDocente: Calza
+  Leonardo\nTipo prova: Orale\nLista iscrizioni: aperta dal 03 febbraio 202
+ 7 al 16 febbraio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Viola Padiglione 11
+END:VEVENT
+BEGIN:VEVENT
+UID:4e390554abb60b9456a5ca0d48e42597e4a00589@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;TZID=Europe/Rome:20270218T090000
+DTEND;TZID=Europe/Rome:20270218T110000
+SUMMARY:Esame: Malattie Infettive e Microbiologia (orale)
+DESCRIPTION:99190 MALATTIE INFETTIVE E MICROBIOLOGIA (C.I.)\nDocente: Viale
+  Pierluigi\nTipo prova: Orale\nLista iscrizioni: aperta dal 03 febbraio 20
+ 27 al 16 febbraio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo
+ .
+CATEGORIES:Esame
+LOCATION:Aula Viola
+END:VEVENT
+BEGIN:VEVENT
+UID:f68eeda994e5b78c0c4625834e3ab9bd9375525c@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:✍️ Aprono le iscrizioni: Malattie Infettive e Microbiologia (or
+ ale) (esame 28/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 13/01 al 26/01 per l'esame del 28/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:73cc7943c12b7716dd70b2a9dda104333fdc979d@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie Infettive e Microbiologi
+ a (orale) (esame 28/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 13/01 al 26/01 per l'esame del 28/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie Infettive e Microbio
+ logia (orale) (esame 28/01)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c3ee0d3df13c6ede3c9c16d4281dd0420746406c@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:✍️ Aprono le iscrizioni: Malattie Infettive e Microbiologia (or
+ ale) (esame 28/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 13/01 al 26/01 per l'esame del 28/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:8413b17bfb7a15315adfce5c24dbfa1f8558fbd7@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie Infettive e Microbiologi
+ a (orale) (esame 28/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 13/01 al 26/01 per l'esame del 28/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie Infettive e Microbio
+ logia (orale) (esame 28/01)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d86198c0b98bfa4541912d588d4a1772e299079a@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:✍️ Aprono le iscrizioni: Malattie Infettive e Microbiologia (or
+ ale) (esame 18/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 03/02 al 16/02 per l'esame del 18/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:910c64560a72896857744ba2b2bd3dc635969f2f@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie Infettive e Microbiologi
+ a (orale) (esame 18/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 03/02 al 16/02 per l'esame del 18/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie Infettive e Microbio
+ logia (orale) (esame 18/02)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:64e11566d317e49982d1ad1820945c3abfb0665d@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:✍️ Aprono le iscrizioni: Malattie Infettive e Microbiologia (or
+ ale) (esame 18/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 03/02 al 16/02 per l'esame del 18/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:7140552823b7e8aabdeca7d84051ec8a3b7b8ba4@orario-unibo
+DTSTAMP:20261215T183825Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie Infettive e Microbiologi
+ a (orale) (esame 18/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 03/02 al 16/02 per l'esame del 18/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie Infettive e Microbio
+ logia (orale) (esame 18/02)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
