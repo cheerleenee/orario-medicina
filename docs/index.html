@@ -205,6 +205,7 @@ body.no-iscr .fc-event.iscrizione,body.no-iscr .fc-list-event.iscrizione{display
 .acc-nota{font-style:italic;font-size:.92em}
 .segnala-l{font-size:.82em;color:#666!important;margin-left:8px;white-space:nowrap}
 .leaflet-control-attribution a{color:#0b4f8a!important;text-decoration:underline!important}
+.nuova-mod{position:relative}.nuova-mod::before{content:'';position:absolute;left:-1em;top:.55em;width:.5em;height:.5em;border-radius:50%;background:#d93025}
 .b-mappa{display:inline-block;margin:3px 0 3px 8px;padding:2px 10px;border-radius:999px;background:#1f5fa8;color:#fff!important;text-decoration:none!important;font-weight:600;font-size:.88em;white-space:nowrap;vertical-align:baseline}
 .b-mappa:hover{background:#174a85}.b-mappa+.b-mappa{margin-left:4px}
 .pad-freccia .centro{position:absolute;left:50%;top:50%;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:#d93025;border:2px solid #fff;box-shadow:0 0 2px rgba(0,0,0,.5)}
@@ -262,7 +263,7 @@ body.no-iscr .fc-event.iscrizione,body.no-iscr .fc-list-event.iscrizione{display
   <button data-p="pan-guida" id="t-guida">ℹ️ Guida</button>
   <button onclick="condividi()" title="Manda la pagina ai compagni di corso">🔗 Condividi</button>
   <button id="stato" class="stato" type="button" aria-expanded="false" aria-controls="stato-dett"
-    data-agg="2026-12-15T21:15+01:00" data-prossimo="2026-12-16T12:30+01:00" data-errori="0" data-generata="2026-12-15T21:15+01:00" data-orari="12:30,19:30">
+    data-agg="2026-12-15T21:15+01:00" data-prossimo="2026-12-16T12:30+01:00" data-errori="0" data-generata="2026-12-15T21:20+01:00" data-orari="12:30,19:30">
     <span class="pallino" aria-hidden="true"></span><span id="stato-agg">Aggiornato</span> <span class="quando">il 15/12/2026 alle 21:15</span> <span class="frecc" aria-hidden="true">▾</span></button>
   <span class="lingua"><select id="lingua" aria-label="Lingua · Language · Idioma" data-no-tr>
     <option value="it">🇮🇹 Italiano</option><option value="en">🇬🇧 English</option><option value="es">🇪🇸 Español</option></select></span>
@@ -997,6 +998,16 @@ function mostraLab(){
 
 // ---- novità: modifiche all'orario
 let MOD = null;
+let NOV_ULTIMA = '', NOV_PRIMA = {};
+// quando si apre Novità: le voci arrivate dopo l'apertura precedente restano segnate come nuove finché la sezione è aperta,
+// e il numero si azzera (riaprendola, i pallini spariscono: sono già state viste)
+function novitaPrima(cal_){ return cal_ in NOV_PRIMA ? NOV_PRIMA[cal_] : null; }
+function segnaNovitaViste(){
+  const cal_ = `${selAnno.value}-${selCanale.value}`;
+  NOV_PRIMA[cal_] = leggi('novita_viste_' + cal_) || new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 16);   // prima volta: l'ultima settimana
+  if (NOV_ULTIMA) salva('novita_viste_' + cal_, NOV_ULTIMA);
+  mostraNovita();
+}
 function mostraNovita(){
   const box = document.getElementById('novita-lista');
   if (!MOD) { box.innerHTML = ''; return; }
@@ -1017,14 +1028,19 @@ function mostraNovita(){
   else {
     const gruppi = {};
     mie.forEach(v => (gruppi[v.quando.slice(0, 10)] = gruppi[v.quando.slice(0, 10)] || []).push(v));
-    box.innerHTML = Object.entries(gruppi).map(([g, vs]) => `<h4>Rilevate ${esc(fd(g))}</h4><ul>${vs.map(v => `<li>${voce(v)}</li>`).join('')}</ul>`).join('');
+    const prima = novitaPrima(cal_);
+    box.innerHTML = Object.entries(gruppi).map(([g, vs]) => `<h4>Rilevate ${esc(fd(g))}</h4><ul>${vs.map(v =>
+      `<li${prima !== null && v.quando > prima ? ' class="nuova-mod"' : ''}>${voce(v)}</li>`).join('')}</ul>`).join('');
   }
-  const settimana = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 16);
-  const recenti = mie.filter(v => v.quando >= settimana).length;
+  // il numero conta solo le modifiche non ancora viste (arrivate dopo l'ultima apertura di Novità, al massimo 7 giorni);
+  // chi non ha mai aperto Novità vede quelle dell'ultima settimana
+  const settimana = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 16), viste = leggi('novita_viste_' + cal_) || '';
+  const recenti = mie.filter(v => v.quando >= settimana && v.quando > viste).length;
   document.getElementById('c-novita').textContent = recenti || '';
+  NOV_ULTIMA = mie.length ? mie[0].quando : '';
   promemoria();
 }
-fetch('modifiche.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => { MOD = d; mostraNovita(); }).catch(() => {});
+fetch('modifiche.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => { MOD = d; mostraNovita(); if (!document.getElementById('pan-novita').hidden) segnaNovitaViste(); }).catch(() => {});
 
 // ---- tutti gli appelli (esami arretrati)
 let AR = null;
@@ -1456,6 +1472,7 @@ function apriPannello(id){
     const on = b.dataset.p === id; b.setAttribute('aria-expanded', on ? 'true' : 'false');
     document.getElementById(b.dataset.p).hidden = !on; });
   if (id === 'pan-studio') apriMappaStu();
+  if (id === 'pan-novita') segnaNovitaViste();
   if (id === 'pan-contatti') apriMappaCon();   // anche qui la mappa si apre sempre
   if (id === 'pan-osp') { try { localStorage.removeItem('mappa_osp'); } catch (e) {} apriMappaOsp(); }   // la mappa si apre sempre (chiuderla vale solo per questa volta)
 }
@@ -2242,7 +2259,7 @@ function mostraSemestre(){
 }
 fetch('semestre.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(d => { SA = d; mostraSemestre(); }).catch(() => {});
 
-selAnno.onchange = selCanale.onchange = () => { carica(); mostraTirocini(); mostraSemestre(); mostraNovita(); mostraLab(); promemoria(); };
+selAnno.onchange = selCanale.onchange = () => { carica(); mostraTirocini(); mostraSemestre(); if (!document.getElementById('pan-novita').hidden) segnaNovitaViste(); else mostraNovita(); mostraLab(); promemoria(); };
 impostaModo(); contatori(); aggiornaSchede(); mostraLab();
 </script>
 </body></html>
