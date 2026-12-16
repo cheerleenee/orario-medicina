@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Metodologia\, Semeiotica e Fisiopatologia Clinica (Tr
  ere' Davide)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 16/12/2026 12:3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 16/12/2026 19:3
  8
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -28,34 +28,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:acdfc33d8a820664fd8661eab791c0a33186bd64@orario-unibo
-DTSTAMP:20261216T113854Z
-DTSTART;TZID=Europe/Rome:20261215T100000
-DTEND;TZID=Europe/Rome:20261215T120000
-SUMMARY:Esame: Metodologia\, Semeiotica e Fisiopatologia Clinica (orale)
-DESCRIPTION:90321 METODOLOGIA\, SEMEIOTICA E FISIOPATOLOGIA CLINICA (C.I.)\
- nDocente: Trere' Davide\nTipo prova: Orale\nLista iscrizioni: aperta dal 2
- 0 novembre 2026 al 14 dicembre 2026\nIscrizione su AlmaEsami. Orario di fi
- ne indicativo.
-CATEGORIES:Esame
-LOCATION:aula Viola pad 11
-END:VEVENT
-BEGIN:VEVENT
-UID:935d0ffdaceab7f35ff6d4543e53994190aedcc9@orario-unibo
-DTSTAMP:20261216T113854Z
-DTSTART;TZID=Europe/Rome:20261215T130000
-DTEND;TZID=Europe/Rome:20261215T150000
-SUMMARY:Esame: Metodologia\, Semeiotica e Fisiopatologia Clinica (orale)
-DESCRIPTION:90321 METODOLOGIA\, SEMEIOTICA E FISIOPATOLOGIA CLINICA (C.I.)\
- nDocente: Trere' Davide\nTipo prova: Orale\nLista iscrizioni: aperta dal 2
- 0 novembre 2026 al 14 dicembre 2026\nIscrizione su AlmaEsami. Orario di fi
- ne indicativo.
-CATEGORIES:Esame
-LOCATION:aula magna i Maestri pad 26
-END:VEVENT
-BEGIN:VEVENT
 UID:196b659b025b20126e7057780a787b4c17dfaa32@orario-unibo
-DTSTAMP:20261216T113854Z
+DTSTAMP:20261216T183855Z
 DTSTART;TZID=Europe/Rome:20261216T100000
 DTEND;TZID=Europe/Rome:20261216T120000
 SUMMARY:Esame: Metodologia\, Semeiotica e Fisiopatologia Clinica (orale)
@@ -68,7 +42,7 @@ LOCATION:open space pad Murri
 END:VEVENT
 BEGIN:VEVENT
 UID:bb1905ca637f2f5f6e938aedfa5f825ba3c81c0b@orario-unibo
-DTSTAMP:20261216T113854Z
+DTSTAMP:20261216T183855Z
 DTSTART;TZID=Europe/Rome:20261217T140000
 DTEND;TZID=Europe/Rome:20261217T160000
 SUMMARY:Esame: Metodologia\, Semeiotica e Fisiopatologia Clinica (orale)
@@ -82,7 +56,7 @@ LOCATION:aula Magna Clinica Medica "Viola"\, piano terra pad. 11\, S. Orsol
 END:VEVENT
 BEGIN:VEVENT
 UID:71c987a6a1644bc18cf2eaa83f93303b821d94ce@orario-unibo
-DTSTAMP:20261216T113854Z
+DTSTAMP:20261216T183855Z
 DTSTART;TZID=Europe/Rome:20270120T140000
 DTEND;TZID=Europe/Rome:20270120T160000
 SUMMARY:Esame: Metodologia\, Semeiotica e Fisiopatologia Clinica (orale)
@@ -96,7 +70,7 @@ LOCATION:aula Magna Clinica Medica "Viola"\, piano terra pad. 11\, S. Orsol
 END:VEVENT
 BEGIN:VEVENT
 UID:1af44e2d30587b6673fbae24f25dab5fd98f4950@orario-unibo
-DTSTAMP:20261216T113854Z
+DTSTAMP:20261216T183855Z
 DTSTART;TZID=Europe/Rome:20270217T140000
 DTEND;TZID=Europe/Rome:20270217T160000
 SUMMARY:Esame: Metodologia\, Semeiotica e Fisiopatologia Clinica (orale)
@@ -110,7 +84,7 @@ LOCATION:aula Magna Clinica Medica "Viola"\, piano terra pad. 11\, S. Orsol
 END:VEVENT
 BEGIN:VEVENT
 UID:d46bee6bb6184d0f7676e7c83c64e7a1b4e17a29@orario-unibo
-DTSTAMP:20261216T113854Z
+DTSTAMP:20261216T183855Z
 DTSTART;TZID=Europe/Rome:20270331T140000
 DTEND;TZID=Europe/Rome:20270331T160000
 SUMMARY:Esame: Metodologia\, Semeiotica e Fisiopatologia Clinica (orale)
@@ -122,38 +96,8 @@ CATEGORIES:Esame
 LOCATION:aula Massimo D'Addato\, piano terra pad. 5\, S. Orsola
 END:VEVENT
 BEGIN:VEVENT
-UID:325ed2031dc6c62d0a296147128a74dc02190782@orario-unibo
-DTSTAMP:20261216T113854Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:✍️ Aprono le iscrizioni: Metodologia\, Semeiotica e Fisiopatolo
- gia Clinica (orale) (esame 15/12)
-DESCRIPTION:Iscrizioni su AlmaEsami dal 20/11 al 14/12 per l'esame del 15/1
- 2/2026 ore 10:00.\nhttps://almaesami.unibo.it
-TRANSP:TRANSPARENT
-CATEGORIES:Iscrizione esame
-END:VEVENT
-BEGIN:VEVENT
-UID:c6f8a4029d9208bd39dc45f9de8afb6c9a2915ca@orario-unibo
-DTSTAMP:20261216T113854Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:⏳ Ultimo giorno per iscriversi: Metodologia\, Semeiotica e Fisiop
- atologia Clinica (orale) (esame 15/12)
-DESCRIPTION:Iscrizioni su AlmaEsami dal 20/11 al 14/12 per l'esame del 15/1
- 2/2026 ore 10:00.\nhttps://almaesami.unibo.it
-TRANSP:TRANSPARENT
-CATEGORIES:Iscrizione esame
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⏳ Ultimo giorno per iscriversi: Metodologia\, Semeiotica e Fi
- siopatologia Clinica (orale) (esame 15/12)
-TRIGGER:PT9H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:a9d090d3b7f79019d1b22b2c7419bd8a41c7ec42@orario-unibo
-DTSTAMP:20261216T113854Z
+DTSTAMP:20261216T183855Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:✍️ Aprono le iscrizioni: Metodologia\, Semeiotica e Fisiopatolo
@@ -165,7 +109,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:d18ab107d8f49d4f7b825827971561c3af80d58f@orario-unibo
-DTSTAMP:20261216T113854Z
+DTSTAMP:20261216T183855Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:⏳ Ultimo giorno per iscriversi: Metodologia\, Semeiotica e Fisiop
@@ -183,7 +127,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:66755f1e7e75f482cc743280b9b0041c5c4be33b@orario-unibo
-DTSTAMP:20261216T113854Z
+DTSTAMP:20261216T183855Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:✍️ Aprono le iscrizioni: Metodologia\, Semeiotica e Fisiopatolo
@@ -195,7 +139,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:a47ee266b12b032ffab674af6d573be491dc52f5@orario-unibo
-DTSTAMP:20261216T113854Z
+DTSTAMP:20261216T183855Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:⏳ Ultimo giorno per iscriversi: Metodologia\, Semeiotica e Fisiop
@@ -213,7 +157,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:993e98dee7889235492956c22ef0cff956a0369f@orario-unibo
-DTSTAMP:20261216T113854Z
+DTSTAMP:20261216T183855Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:✍️ Aprono le iscrizioni: Metodologia\, Semeiotica e Fisiopatolo
@@ -225,7 +169,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:8708e03ba7c7d5b9a33f80ff00fffaea42477fea@orario-unibo
-DTSTAMP:20261216T113854Z
+DTSTAMP:20261216T183855Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:⏳ Ultimo giorno per iscriversi: Metodologia\, Semeiotica e Fisiop
@@ -243,7 +187,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eb60c4163cf3d1887f28ae1897c7f235569bb8c2@orario-unibo
-DTSTAMP:20261216T113854Z
+DTSTAMP:20261216T183855Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:✍️ Aprono le iscrizioni: Metodologia\, Semeiotica e Fisiopatolo
@@ -255,7 +199,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:8ea7caafa1c386b3019c5ea51a194a416efad90a@orario-unibo
-DTSTAMP:20261216T113854Z
+DTSTAMP:20261216T183855Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:⏳ Ultimo giorno per iscriversi: Metodologia\, Semeiotica e Fisiop
@@ -273,7 +217,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e933004935381ac21a27341f4b9f28e3822a729d@orario-unibo
-DTSTAMP:20261216T113854Z
+DTSTAMP:20261216T183855Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:✍️ Aprono le iscrizioni: Metodologia\, Semeiotica e Fisiopatolo
@@ -285,7 +229,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:c7dc9971756d9ca566046d1544d726c98f900338@orario-unibo
-DTSTAMP:20261216T113854Z
+DTSTAMP:20261216T183855Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:⏳ Ultimo giorno per iscriversi: Metodologia\, Semeiotica e Fisiop
