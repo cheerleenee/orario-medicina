@@ -260,7 +260,7 @@ body.no-iscr .fc-event.iscrizione,body.no-iscr .fc-list-event.iscrizione{display
 <h2>Orario lezioni – Medicina e Chirurgia (UniBo)</h2>
 <div class="strumenti" id="strumenti">
   <button id="stato" class="stato" type="button" aria-expanded="false" aria-controls="stato-dett"
-    data-agg="2026-12-17T17:17+01:00" data-prossimo="2026-12-17T19:30+01:00" data-errori="0" data-generata="2026-12-17T18:21+01:00" data-orari="12:30,19:30">
+    data-agg="2026-12-17T17:17+01:00" data-prossimo="2026-12-17T19:30+01:00" data-errori="0" data-generata="2026-12-17T18:28+01:00" data-orari="12:30,19:30">
     <span class="pallino" aria-hidden="true"></span><span id="stato-agg">Aggiornato</span> <span class="quando">il 17/12/2026 alle 17:17</span> <span class="frecc" aria-hidden="true">▾</span></button>
   <button data-p="pan-guida" id="t-guida">ℹ️ Guida</button>
   <button onclick="condividi()" title="Manda la pagina ai compagni di corso">🔗 Condividi</button>
@@ -1892,6 +1892,7 @@ function segnalaLuogo(sezione, nome, dett){
 const PAROLE_VUOTE_AULA = /^(magna|padiglione|massarenti|accesso|piano|didattica|della|delle|degli)$/;
 function padAula(a){
   const P = CONT.padiglioni || {}, tutti = numeriPad(a.dove).filter(n => P[n]), nelNome = numeriPad(a.aula).filter(n => P[n]);
+  if (a.pad && P[a.pad]) return { pads: [a.pad], sicuro: true };          // padiglione messo a mano (AULE_PADIGLIONE in contatti.py)
   if (nelNome.length) return { pads: nelNome.slice(0, 1), sicuro: true };
   if (tutti.length <= 1) return { pads: tutti, sicuro: true };
   const parole = stuNormC(a.aula).split(/[^a-z0-9]+/).filter(w => w.length >= 5 && !PAROLE_VUOTE_AULA.test(w));
@@ -2015,7 +2016,7 @@ function mostraOspedale(){
   const osp = document.getElementById('osp-osp').value;
   const soloPad = /^padiglione \d+[a-z]?$/.test(qPad), cerca = (t, x) => soloPad ? reCerca(x).test(stuNormC(t)) : trova(t, x);
   const rep = tipo === 'aule' ? [] : filtraQ(q, () => CONT.reparti.filter(r => r.nome).filter(r => (!osp || (r.ospedale || "Sant'Orsola") === osp) && (!q || cerca(testoR(r), q) || cerca(testoR(r).replace(/\bpad\.?\s*(?=\d)/gi, 'padiglione '), qPad))));
-  const aule = tipo === 'reparti' || (osp && osp !== "Sant'Orsola") ? [] : filtraQ(q, () => CONT.aule.filter(a => (!osp || /sant.?orsola|pad\./i.test(a.dove)) && (!q || cerca(a.aula + ' ' + a.dove, q) || cerca(a.dove.replace(/pad\.\s*/i, 'padiglione '), qPad))));
+  const aule = tipo === 'reparti' || (osp && osp !== "Sant'Orsola") ? [] : filtraQ(q, () => CONT.aule.filter(a => (!osp || /sant.?orsola|pad\./i.test(a.dove)) && (!q || cerca(a.aula + ' ' + a.dove + (a.piano ? ' ' + a.piano : ''), q) || cerca(a.dove.replace(/pad\.\s*/i, 'padiglione ') + (a.pad ? ' padiglione ' + a.pad : ''), qPad))));
   rep.sort((a, b) => a.nome.localeCompare(b.nome, 'it'));
   const persone = (l, et) => l && l.length ? `<div class="sotto">${esc(l[0].ruolo || et)}: ${l.map(p => p.url ? `<a href="${esc(p.url)}" target="_blank" rel="noopener">${evidenzia(p.nome, q)}</a>` : evidenzia(p.nome, q)).join(', ')}</div>` : '';
   const htmlRep = rep.map(r => { const s = r.scheda || {};
@@ -2031,6 +2032,7 @@ function mostraOspedale(){
   const htmlAule = aule.map(a => { const pa = padAula(a), pi = pa.sicuro && pa.pads[0] && piantina[pa.pads[0].toLowerCase()];
     return `<li><span class="tag">Aula</span> <b>${evidenzia(a.aula, q)}</b>
       <div class="sotto">📍 <a href="${esc(a.maps)}" target="_blank" rel="noopener">${evidenzia(a.dove || 'Apri in Maps', q)}</a>${pi ? ` · <a href="${esc(pi)}" target="_blank" rel="noopener">piantina del padiglione</a>` : ''}${bMappaAula(a)}</div>
+      ${a.pad ? `<div class="sotto">🏢 Pad. ${esc(a.pad)}${a.piano ? ' – ' + evidenzia(a.piano, q) : ''}</div>` : ''}
       ${accHtml(accPad(padAula(a).pads) || a.acc)}
       <div class="sotto nota">Lezioni ${a.anni.length ? 'del ' + a.anni.map(x => x + '°').join(', ') + ' anno' : ''} (${a.lezioni})${segnalaLuogo('Aule e ospedali', a.aula, a.dove)}</div></li>`; }).join('');
   document.getElementById('osp-conto').textContent = `${rep.length} reparti, ${aule.length} aule` + (q ? '' : ' · scrivi qualcosa per filtrare');
