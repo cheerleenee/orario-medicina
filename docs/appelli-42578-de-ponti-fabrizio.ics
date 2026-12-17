@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Prescrizione dei Farmaci (De Ponti Fabrizio)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 17/12/2026 12:4
+ 0
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:257447a41371802155ed0345b8f2755b2339390f@orario-unibo
+DTSTAMP:20261217T114026Z
+DTSTART;TZID=Europe/Rome:20270614T093000
+DTEND;TZID=Europe/Rome:20270614T113000
+SUMMARY:Esame: Prescrizione dei Farmaci (orale)
+DESCRIPTION:42578 PRESCRIZIONE DEI FARMACI\nDocente: De Ponti Fabrizio\nTip
+ o prova: Orale\nLista iscrizioni: aperta dal 24 maggio 2027 al 08 giugno 2
+ 027\nNote: Riservato a studenti del Canale A (cognome lettere A-K)\nIscriz
+ ione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula da confermare
+END:VEVENT
+BEGIN:VEVENT
+UID:134f267de8fc2584c6650ab627eb6c2b1c7acee3@orario-unibo
+DTSTAMP:20261217T114026Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:✍️ Aprono le iscrizioni: Prescrizione dei Farmaci (orale) (esam
+ e 14/06)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 24/05 al 08/06 per l'esame del 14/0
+ 6/2027 ore 09:30.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:0813b2103a2c24dc33c5921818b0ed106166e5ac@orario-unibo
+DTSTAMP:20261217T114026Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:⏳ Ultimo giorno per iscriversi: Prescrizione dei Farmaci (orale) 
+ (esame 14/06)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 24/05 al 08/06 per l'esame del 14/0
+ 6/2027 ore 09:30.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Prescrizione dei Farmaci (ora
+ le) (esame 14/06)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
