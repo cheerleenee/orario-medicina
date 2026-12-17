@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Oncologia Medica (Pantaleo Maria Abbondanza)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 16/12/2026 19:3
- 8
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 17/12/2026 16:5
+ 5
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -27,24 +27,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:517bf27dfcd40a869b2dfb00d26f57d5e6877efc@orario-unibo
-DTSTAMP:20261216T183855Z
-DTSTART;TZID=Europe/Rome:20261216T090000
-DTEND;TZID=Europe/Rome:20261216T110000
-SUMMARY:Esame: Oncologia Medica (scritto)
-DESCRIPTION:37368 ONCOLOGIA MEDICA (C.I.)\nDocente: Pantaleo Maria Abbondan
- za\nTipo prova: Scritto\nLista iscrizioni: aperta dal 02 dicembre 2026 al 
- 10 dicembre 2026\nNote: Data di appello valido anche per gli studenti Eras
- mus e per gli studenti dei corsi precedenti. In caso di prove su singole d
- iscipline o di corsi precedenti si prega di scrivere una mail a maria.pant
- aleo@unibo.it con oggetto: "richiesta per appello in data 16/12/2026"\nIsc
- rizione su AlmaEsami. Orario di fine indicativo.
-CATEGORIES:Esame
-LOCATION:Aula Magna\, in Via Irnerio 46
-END:VEVENT
-BEGIN:VEVENT
 UID:f9a5855fb7a7c51d73a5783812bec47f5f5246d5@orario-unibo
-DTSTAMP:20261216T183855Z
+DTSTAMP:20261217T155514Z
 DTSTART;TZID=Europe/Rome:20270128T090000
 DTEND;TZID=Europe/Rome:20270128T110000
 SUMMARY:Esame: Oncologia Medica (scritto)
@@ -61,7 +45,7 @@ LOCATION:AULA MAGNA ANATOMIA PATOLOGICA (100 posti\, 951 - Sant'Orsola - Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:444d461f546fdb7aab54ac2e1524c3b1a1c4dd3a@orario-unibo
-DTSTAMP:20261216T183855Z
+DTSTAMP:20261217T155514Z
 DTSTART;TZID=Europe/Rome:20270225T090000
 DTEND;TZID=Europe/Rome:20270225T110000
 SUMMARY:Esame: Oncologia Medica (scritto)
@@ -77,38 +61,8 @@ LOCATION:AULA MAGNA ANATOMIA PATOLOGICA (100 posti\, 951 - Sant'Orsola - Pa
  d. 18
 END:VEVENT
 BEGIN:VEVENT
-UID:d111f3d1bb7d3ee2075b85d244650955c9935698@orario-unibo
-DTSTAMP:20261216T183855Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:✍️ Aprono le iscrizioni: Oncologia Medica (scritto) (esame 16/1
- 2)
-DESCRIPTION:Iscrizioni su AlmaEsami dal 02/12 al 10/12 per l'esame del 16/1
- 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
-TRANSP:TRANSPARENT
-CATEGORIES:Iscrizione esame
-END:VEVENT
-BEGIN:VEVENT
-UID:e5c37d23c8d12d27db7051be21aebf817c2360de@orario-unibo
-DTSTAMP:20261216T183855Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:⏳ Ultimo giorno per iscriversi: Oncologia Medica (scritto) (esame
-  16/12)
-DESCRIPTION:Iscrizioni su AlmaEsami dal 02/12 al 10/12 per l'esame del 16/1
- 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
-TRANSP:TRANSPARENT
-CATEGORIES:Iscrizione esame
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⏳ Ultimo giorno per iscriversi: Oncologia Medica (scritto) (e
- same 16/12)
-TRIGGER:PT9H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:15069639529379227cf6ee1d0c201507ada3186d@orario-unibo
-DTSTAMP:20261216T183855Z
+DTSTAMP:20261217T155514Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:✍️ Aprono le iscrizioni: Oncologia Medica (scritto) (esame 28/0
@@ -120,7 +74,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:ff93556dca80b31bd7a360dcb4e827c737b2df34@orario-unibo
-DTSTAMP:20261216T183855Z
+DTSTAMP:20261217T155514Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:⏳ Ultimo giorno per iscriversi: Oncologia Medica (scritto) (esame
@@ -138,7 +92,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f818b5ac374a54e4c99332a84fb1194ede10e74a@orario-unibo
-DTSTAMP:20261216T183855Z
+DTSTAMP:20261217T155514Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:✍️ Aprono le iscrizioni: Oncologia Medica (scritto) (esame 25/0
@@ -150,7 +104,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:b663ff1b8d9efa175b0711a70ef80760a4bd1b81@orario-unibo
-DTSTAMP:20261216T183855Z
+DTSTAMP:20261217T155514Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:⏳ Ultimo giorno per iscriversi: Oncologia Medica (scritto) (esame
