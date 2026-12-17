@@ -1,0 +1,333 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ginecologia e Ostetricia – 5° anno\, canale A-K
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 17/12/2026 19:3
+ 8
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bbde3196719e356aff1cc81324c7c12d24451a10@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;TZID=Europe/Rome:20270301T160000
+DTEND;TZID=Europe/Rome:20270301T180000
+SUMMARY:Ginecologia e Ostetricia (fraz. A)
+DESCRIPTION:GINECOLOGIA E OSTETRICIA / (AK) / (A) Frazionamento A\nDocente:
+  Renato Seracchioli\nCFU: 5
+LOCATION:AULA MAGNA OSTETRICIA E GINECOLOGIA\, 965 - Sant'Orsola - Pad. 4\,
+  Via Giuseppe Massarenti\, 13 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:72c70d0ae89cc9170f8818335685e60465bb268b@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;TZID=Europe/Rome:20270302T160000
+DTEND;TZID=Europe/Rome:20270302T180000
+SUMMARY:Ginecologia e Ostetricia (fraz. A)
+DESCRIPTION:GINECOLOGIA E OSTETRICIA / (AK) / (A) Frazionamento A\nDocente:
+  Renato Seracchioli\nCFU: 5
+LOCATION:AULA MAGNA OSTETRICIA E GINECOLOGIA\, 965 - Sant'Orsola - Pad. 4\,
+  Via Giuseppe Massarenti\, 13 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:d745f242b0d7bb88a9dc1f77a3cadd1e3e37e0f1@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;TZID=Europe/Rome:20270308T160000
+DTEND;TZID=Europe/Rome:20270308T180000
+SUMMARY:Ginecologia e Ostetricia (fraz. A)
+DESCRIPTION:GINECOLOGIA E OSTETRICIA / (AK) / (A) Frazionamento A\nDocente:
+  Renato Seracchioli\nCFU: 5
+LOCATION:AULA MAGNA OSTETRICIA E GINECOLOGIA\, 965 - Sant'Orsola - Pad. 4\,
+  Via Giuseppe Massarenti\, 13 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:79cf5f623a1b357799cf3caac130e123096464d8@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;TZID=Europe/Rome:20270317T140000
+DTEND;TZID=Europe/Rome:20270317T160000
+SUMMARY:Ginecologia e Ostetricia (fraz. A)
+DESCRIPTION:GINECOLOGIA E OSTETRICIA / (AK) / (A) Frazionamento A\nDocente:
+  Renato Seracchioli\nCFU: 5
+LOCATION:AULA MAGNA OSTETRICIA E GINECOLOGIA\, 965 - Sant'Orsola - Pad. 4\,
+  Via Giuseppe Massarenti\, 13 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:9827e2863e245051da2a01e2a0cb03ff01597b95@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;TZID=Europe/Rome:20270322T160000
+DTEND;TZID=Europe/Rome:20270322T180000
+SUMMARY:Ginecologia e Ostetricia (fraz. A)
+DESCRIPTION:GINECOLOGIA E OSTETRICIA / (AK) / (A) Frazionamento A\nDocente:
+  Renato Seracchioli\nCFU: 5
+LOCATION:AULA MAGNA OSTETRICIA E GINECOLOGIA\, 965 - Sant'Orsola - Pad. 4\,
+  Via Giuseppe Massarenti\, 13 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:2928947af8f66489d80e8b37b24a7dd1395dbba2@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;TZID=Europe/Rome:20270405T160000
+DTEND;TZID=Europe/Rome:20270405T180000
+SUMMARY:Ginecologia e Ostetricia (fraz. A)
+DESCRIPTION:GINECOLOGIA E OSTETRICIA / (AK) / (A) Frazionamento A\nDocente:
+  Renato Seracchioli\nCFU: 5
+LOCATION:AULA MAGNA OSTETRICIA E GINECOLOGIA\, 965 - Sant'Orsola - Pad. 4\,
+  Via Giuseppe Massarenti\, 13 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:77cdbe4e56930c49d9b44524654cd2330bf2e15b@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;TZID=Europe/Rome:20270412T160000
+DTEND;TZID=Europe/Rome:20270412T180000
+SUMMARY:Ginecologia e Ostetricia (fraz. A)
+DESCRIPTION:GINECOLOGIA E OSTETRICIA / (AK) / (A) Frazionamento A\nDocente:
+  Renato Seracchioli\nCFU: 5
+LOCATION:AULA MAGNA OSTETRICIA E GINECOLOGIA\, 965 - Sant'Orsola - Pad. 4\,
+  Via Giuseppe Massarenti\, 13 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:add3c1625c80fb3d1b3a6b32981784de64bb8cbf@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;TZID=Europe/Rome:20270419T140000
+DTEND;TZID=Europe/Rome:20270419T160000
+SUMMARY:Ginecologia e Ostetricia (fraz. A)
+DESCRIPTION:GINECOLOGIA E OSTETRICIA / (AK) / (A) Frazionamento A\nDocente:
+  Renato Seracchioli\nCFU: 5
+LOCATION:AULA MAGNA OSTETRICIA E GINECOLOGIA\, 965 - Sant'Orsola - Pad. 4\,
+  Via Giuseppe Massarenti\, 13 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:b1ea2969624e8aea6ef9745310ccac41566d3026@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;TZID=Europe/Rome:20270426T140000
+DTEND;TZID=Europe/Rome:20270426T160000
+SUMMARY:Ginecologia e Ostetricia (fraz. B)
+DESCRIPTION:GINECOLOGIA E OSTETRICIA / (AK) / (B) Frazionamento B\nDocente:
+  Maria Cristina Meriggiola\nCFU: 5
+LOCATION:AULA MAGNA OSTETRICIA E GINECOLOGIA\, 965 - Sant'Orsola - Pad. 4\,
+  Via Giuseppe Massarenti\, 13 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:5cc4694d1869e868f13e9e16c82465326e19b891@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;TZID=Europe/Rome:20270428T140000
+DTEND;TZID=Europe/Rome:20270428T160000
+SUMMARY:Ginecologia e Ostetricia (fraz. B)
+DESCRIPTION:GINECOLOGIA E OSTETRICIA / (AK) / (B) Frazionamento B\nDocente:
+  Maria Cristina Meriggiola\nCFU: 5
+LOCATION:AULA MAGNA OSTETRICIA E GINECOLOGIA\, 965 - Sant'Orsola - Pad. 4\,
+  Via Giuseppe Massarenti\, 13 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:6f69fe3b4fe9583277f00f792c4b7a8aac8fa9d7@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;TZID=Europe/Rome:20270430T160000
+DTEND;TZID=Europe/Rome:20270430T180000
+SUMMARY:Ginecologia e Ostetricia (fraz. B)
+DESCRIPTION:GINECOLOGIA E OSTETRICIA / (AK) / (B) Frazionamento B\nDocente:
+  Maria Cristina Meriggiola\nCFU: 5
+LOCATION:AULA MAGNA OSTETRICIA E GINECOLOGIA\, 965 - Sant'Orsola - Pad. 4\,
+  Via Giuseppe Massarenti\, 13 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:0b479c9f3796ab70ec077b37a557162e22ca649e@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;TZID=Europe/Rome:20270503T160000
+DTEND;TZID=Europe/Rome:20270503T180000
+SUMMARY:Ginecologia e Ostetricia (fraz. B)
+DESCRIPTION:GINECOLOGIA E OSTETRICIA / (AK) / (B) Frazionamento B\nDocente:
+  Maria Cristina Meriggiola\nCFU: 5
+LOCATION:AULA MAGNA OSTETRICIA E GINECOLOGIA\, 965 - Sant'Orsola - Pad. 4\,
+  Via Giuseppe Massarenti\, 13 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:c1f9c396c5a5b6faa81a1f8831f481d052f711d7@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;TZID=Europe/Rome:20270504T160000
+DTEND;TZID=Europe/Rome:20270504T180000
+SUMMARY:Ginecologia e Ostetricia (fraz. C)
+DESCRIPTION:GINECOLOGIA E OSTETRICIA / (AK) / (C) Frazionamento C\nDocente:
+  Paolo Casadio\nCFU: 5
+LOCATION:AULA MAGNA OSTETRICIA E GINECOLOGIA\, 965 - Sant'Orsola - Pad. 4\,
+  Via Giuseppe Massarenti\, 13 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:a615a574a17f53669cda10021486f9f18e719ac6@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;TZID=Europe/Rome:20270506T140000
+DTEND;TZID=Europe/Rome:20270506T160000
+SUMMARY:Ginecologia e Ostetricia (fraz. C)
+DESCRIPTION:GINECOLOGIA E OSTETRICIA / (AK) / (C) Frazionamento C\nDocente:
+  Paolo Casadio\nCFU: 5
+LOCATION:AULA MAGNA OSTETRICIA E GINECOLOGIA\, 965 - Sant'Orsola - Pad. 4\,
+  Via Giuseppe Massarenti\, 13 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:de37d351ed7020fdc527eac76d97c47aaee7d912@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;TZID=Europe/Rome:20270511T140000
+DTEND;TZID=Europe/Rome:20270511T160000
+SUMMARY:Ginecologia e Ostetricia (fraz. C)
+DESCRIPTION:GINECOLOGIA E OSTETRICIA / (AK) / (C) Frazionamento C\nDocente:
+  Paolo Casadio\nCFU: 5
+LOCATION:AULA MAGNA OSTETRICIA E GINECOLOGIA\, 965 - Sant'Orsola - Pad. 4\,
+  Via Giuseppe Massarenti\, 13 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:e16238d7bb3ad07aebc43af8131368447242cd70@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;TZID=Europe/Rome:20270513T160000
+DTEND;TZID=Europe/Rome:20270513T180000
+SUMMARY:Ginecologia e Ostetricia (fraz. C)
+DESCRIPTION:GINECOLOGIA E OSTETRICIA / (AK) / (C) Frazionamento C\nDocente:
+  Paolo Casadio\nCFU: 5
+LOCATION:AULA MAGNA OSTETRICIA E GINECOLOGIA\, 965 - Sant'Orsola - Pad. 4\,
+  Via Giuseppe Massarenti\, 13 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:872a35cbc5ed0d051790209cceeaf28ff8b5a8d3@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;TZID=Europe/Rome:20270514T140000
+DTEND;TZID=Europe/Rome:20270514T160000
+SUMMARY:Ginecologia e Ostetricia (fraz. C)
+DESCRIPTION:GINECOLOGIA E OSTETRICIA / (AK) / (C) Frazionamento C\nDocente:
+  Paolo Casadio\nCFU: 5
+LOCATION:AULA MAGNA OSTETRICIA E GINECOLOGIA\, 965 - Sant'Orsola - Pad. 4\,
+  Via Giuseppe Massarenti\, 13 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:d8be155db162fbe1b1c81950d490e02c57612cef@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;TZID=Europe/Rome:20270517T160000
+DTEND;TZID=Europe/Rome:20270517T180000
+SUMMARY:Ginecologia e Ostetricia (fraz. C)
+DESCRIPTION:GINECOLOGIA E OSTETRICIA / (AK) / (C) Frazionamento C\nDocente:
+  Paolo Casadio\nCFU: 5
+LOCATION:AULA MAGNA OSTETRICIA E GINECOLOGIA\, 965 - Sant'Orsola - Pad. 4\,
+  Via Giuseppe Massarenti\, 13 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:058c2f5c7fcfe67980e7f8f0fb1119ed6b661121@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;TZID=Europe/Rome:20270520T160000
+DTEND;TZID=Europe/Rome:20270520T180000
+SUMMARY:Ginecologia e Ostetricia (fraz. C)
+DESCRIPTION:GINECOLOGIA E OSTETRICIA / (AK) / (C) Frazionamento C\nDocente:
+  Paolo Casadio\nCFU: 5
+LOCATION:AULA MAGNA OSTETRICIA E GINECOLOGIA\, 965 - Sant'Orsola - Pad. 4\,
+  Via Giuseppe Massarenti\, 13 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:0ad2d9fc2e4f12dfddeb59e2c81729c4401326b7@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;TZID=Europe/Rome:20270525T160000
+DTEND;TZID=Europe/Rome:20270525T180000
+SUMMARY:Ginecologia e Ostetricia (fraz. C)
+DESCRIPTION:GINECOLOGIA E OSTETRICIA / (AK) / (C) Frazionamento C\nDocente:
+  Paolo Casadio\nCFU: 5
+LOCATION:AULA MAGNA OSTETRICIA E GINECOLOGIA\, 965 - Sant'Orsola - Pad. 4\,
+  Via Giuseppe Massarenti\, 13 - Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:3bb7bd51121f5dda30273d7f44ec42d3f2d94f17@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;TZID=Europe/Rome:20261217T090000
+DTEND;TZID=Europe/Rome:20261217T110000
+SUMMARY:Esame: Ginecologia e Ostetricia (orale)
+DESCRIPTION:17067 GINECOLOGIA E OSTETRICIA\nDocente: Seracchioli Renato\nTi
+ po prova: Orale\nLista iscrizioni: aperta dal 02 dicembre 2026 al 15 dicem
+ bre 2026\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula sfameni ginecologia
+END:VEVENT
+BEGIN:VEVENT
+UID:c54f0d8e761ebb3335dd033a6cf59e378e32b3cf@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;TZID=Europe/Rome:20270216T090000
+DTEND;TZID=Europe/Rome:20270216T110000
+SUMMARY:Esame: Ginecologia e Ostetricia (orale)
+DESCRIPTION:17067 GINECOLOGIA E OSTETRICIA\nDocente: Seracchioli Renato\nTi
+ po prova: Orale\nLista iscrizioni: aperta dal 01 febbraio 2027 al 14 febbr
+ aio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula magna ginecologia
+END:VEVENT
+BEGIN:VEVENT
+UID:1e501c7716f7356723bf69c012f6aff45a7470c5@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:✍️ Aprono le iscrizioni: Ginecologia e Ostetricia (orale) (esam
+ e 17/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 02/12 al 15/12 per l'esame del 17/1
+ 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:877518eb6c6bf1b5d9dad307d37595563cbd98c1@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:⏳ Ultimo giorno per iscriversi: Ginecologia e Ostetricia (orale) 
+ (esame 17/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 02/12 al 15/12 per l'esame del 17/1
+ 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Ginecologia e Ostetricia (ora
+ le) (esame 17/12)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:408692db3fb7d375779d66ad669fa645444efc4f@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:✍️ Aprono le iscrizioni: Ginecologia e Ostetricia (orale) (esam
+ e 16/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/02 al 14/02 per l'esame del 16/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:ece2c7e5a8f8f36f5c2c0ae6683db4299f656e7b@orario-unibo
+DTSTAMP:20261217T183825Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:⏳ Ultimo giorno per iscriversi: Ginecologia e Ostetricia (orale) 
+ (esame 16/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/02 al 14/02 per l'esame del 16/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Ginecologia e Ostetricia (ora
+ le) (esame 16/02)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
