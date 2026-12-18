@@ -1,0 +1,197 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Laboratorio di Anatomia 1 (Manzoli Lucia)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 18/12/2026 19:3
+ 8
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:87132da7096c5eabd0d217fb27fc9dcfb6708b81@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;TZID=Europe/Rome:20270121T090000
+DTEND;TZID=Europe/Rome:20270121T110000
+SUMMARY:Esame: Laboratorio di Anatomia 1 (orale)
+DESCRIPTION:37199 LABORATORIO DI ANATOMIA 1\nDocente: Manzoli Lucia\nTipo p
+ rova: Orale\nLista iscrizioni: aperta dal 06 gennaio 2027 al 17 gennaio 20
+ 27\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Istituto di Anatomia
+END:VEVENT
+BEGIN:VEVENT
+UID:6bf13ee99072dc598f5516c9d04038ee3e7cffb3@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;TZID=Europe/Rome:20270204T090000
+DTEND;TZID=Europe/Rome:20270204T110000
+SUMMARY:Esame: Laboratorio di Anatomia 1 (orale)
+DESCRIPTION:37199 LABORATORIO DI ANATOMIA 1\nDocente: Manzoli Lucia\nTipo p
+ rova: Orale\nLista iscrizioni: aperta dal 20 gennaio 2027 al 02 febbraio 2
+ 027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Istituto di Anatomia
+END:VEVENT
+BEGIN:VEVENT
+UID:34749e493b59a80c59afbbb3c5816844c0698bbc@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;TZID=Europe/Rome:20270225T090000
+DTEND;TZID=Europe/Rome:20270225T110000
+SUMMARY:Esame: Laboratorio di Anatomia 1 (orale)
+DESCRIPTION:37199 LABORATORIO DI ANATOMIA 1\nDocente: Manzoli Lucia\nTipo p
+ rova: Orale\nLista iscrizioni: aperta dal 10 febbraio 2027 al 23 febbraio 
+ 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Istituto di Anatomia
+END:VEVENT
+BEGIN:VEVENT
+UID:f0ae4bde6d61f8d77fd7b7cfe446357300479522@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;TZID=Europe/Rome:20270401T090000
+DTEND;TZID=Europe/Rome:20270401T110000
+SUMMARY:Esame: Laboratorio di Anatomia 1 (orale)
+DESCRIPTION:37199 LABORATORIO DI ANATOMIA 1\nDocente: Manzoli Lucia\nTipo p
+ rova: Orale\nLista iscrizioni: aperta dal 17 marzo 2027 al 30 marzo 2027\n
+ Iscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Istituto di Anatomia
+END:VEVENT
+BEGIN:VEVENT
+UID:2ec9173ff68bcede63b9f8be22f8727f09959d23@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:✍️ Aprono le iscrizioni: Laboratorio di Anatomia 1 (orale) (esa
+ me 21/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 06/01 al 17/01 per l'esame del 21/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:953dceb897c5830f4ad265eec1553b316a5eb0a5@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:⏳ Ultimo giorno per iscriversi: Laboratorio di Anatomia 1 (orale)
+  (esame 21/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 06/01 al 17/01 per l'esame del 21/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Laboratorio di Anatomia 1 (or
+ ale) (esame 21/01)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:62c45b71c0df36e7a309aa474d9da13a35d20453@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:✍️ Aprono le iscrizioni: Laboratorio di Anatomia 1 (orale) (esa
+ me 04/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 20/01 al 02/02 per l'esame del 04/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:4655cfcfaa2ca12097e544ca47c5b82c86492569@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:⏳ Ultimo giorno per iscriversi: Laboratorio di Anatomia 1 (orale)
+  (esame 04/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 20/01 al 02/02 per l'esame del 04/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Laboratorio di Anatomia 1 (or
+ ale) (esame 04/02)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f185c034574bbac61c198a03d81dfd81a7d456f1@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:✍️ Aprono le iscrizioni: Laboratorio di Anatomia 1 (orale) (esa
+ me 25/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 10/02 al 23/02 per l'esame del 25/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:3104c7272ef69f5b40c0fb7d689b7e75866353dc@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:⏳ Ultimo giorno per iscriversi: Laboratorio di Anatomia 1 (orale)
+  (esame 25/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 10/02 al 23/02 per l'esame del 25/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Laboratorio di Anatomia 1 (or
+ ale) (esame 25/02)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1c5ca7f3eca3f8029ee79d88da155a96f2ce03f5@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:✍️ Aprono le iscrizioni: Laboratorio di Anatomia 1 (orale) (esa
+ me 01/04)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 17/03 al 30/03 per l'esame del 01/0
+ 4/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:ced04d53c22ad73f30b0a33aa7b5c3a759912337@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:⏳ Ultimo giorno per iscriversi: Laboratorio di Anatomia 1 (orale)
+  (esame 01/04)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 17/03 al 30/03 per l'esame del 01/0
+ 4/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Laboratorio di Anatomia 1 (or
+ ale) (esame 01/04)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

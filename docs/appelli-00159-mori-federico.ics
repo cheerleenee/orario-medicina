@@ -1,0 +1,155 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Chirurgia Plastica (Mori Federico)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 18/12/2026 19:3
+ 8
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f84e59bff874274920089b991b9e38cc4aa073c8@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;TZID=Europe/Rome:20270113T090000
+DTEND;TZID=Europe/Rome:20270113T110000
+SUMMARY:Esame: Chirurgia Plastica (orale)
+DESCRIPTION:00159 CHIRURGIA PLASTICA\nDocente: Mori Federico\nTipo prova: O
+ rale\nLista iscrizioni: aperta dal 29 dicembre 2026 al 11 gennaio 2027\nIs
+ crizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA DERMATOLOGIA (accesso da Via Massarenti\, 1)
+END:VEVENT
+BEGIN:VEVENT
+UID:daedc5b72ec8fdaa46c3bbb0398b59660639cdf0@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;TZID=Europe/Rome:20270126T090000
+DTEND;TZID=Europe/Rome:20270126T110000
+SUMMARY:Esame: Chirurgia Plastica (orale)
+DESCRIPTION:00159 CHIRURGIA PLASTICA\nDocente: Mori Federico\nTipo prova: O
+ rale\nLista iscrizioni: aperta dal 11 gennaio 2027 al 24 gennaio 2027\nIsc
+ rizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA DERMATOLOGIA (accesso da Via Massarenti\, 1)
+END:VEVENT
+BEGIN:VEVENT
+UID:b1071b86ffc19b0291d186438134eb97faa04d31@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;TZID=Europe/Rome:20270216T090000
+DTEND;TZID=Europe/Rome:20270216T110000
+SUMMARY:Esame: Chirurgia Plastica (orale)
+DESCRIPTION:00159 CHIRURGIA PLASTICA\nDocente: Mori Federico\nTipo prova: O
+ rale\nLista iscrizioni: aperta dal 01 febbraio 2027 al 14 febbraio 2027\nI
+ scrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA DERMATOLOGIA (accesso da Via Massarenti\, 1)
+END:VEVENT
+BEGIN:VEVENT
+UID:616404edb36cf44c3d1ce0ecf5d4ec3e99990428@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:✍️ Aprono le iscrizioni: Chirurgia Plastica (orale) (esame 13/0
+ 1)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 29/12 al 11/01 per l'esame del 13/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:3b1267ed56e1a61478615a52b3e8be9ec9019a34@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:⏳ Ultimo giorno per iscriversi: Chirurgia Plastica (orale) (esame
+  13/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 29/12 al 11/01 per l'esame del 13/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Chirurgia Plastica (orale) (e
+ same 13/01)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7216f3bf3f9f98312642ed67c7b5637a3ab0b2e8@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:✍️ Aprono le iscrizioni: Chirurgia Plastica (orale) (esame 26/0
+ 1)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 11/01 al 24/01 per l'esame del 26/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:43e5715454a981d49b8517be81a3d03e38f81de2@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:⏳ Ultimo giorno per iscriversi: Chirurgia Plastica (orale) (esame
+  26/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 11/01 al 24/01 per l'esame del 26/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Chirurgia Plastica (orale) (e
+ same 26/01)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7b12ab12edc9f5508cff97bab67e1e612950df6e@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:✍️ Aprono le iscrizioni: Chirurgia Plastica (orale) (esame 16/0
+ 2)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/02 al 14/02 per l'esame del 16/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:5395863419057a425867998e9cdd558a9002c909@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:⏳ Ultimo giorno per iscriversi: Chirurgia Plastica (orale) (esame
+  16/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/02 al 14/02 per l'esame del 16/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Chirurgia Plastica (orale) (e
+ same 16/02)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

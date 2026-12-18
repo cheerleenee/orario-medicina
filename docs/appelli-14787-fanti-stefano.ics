@@ -1,0 +1,172 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Diagnostica per Immagini e Radioterapia (Fanti Stefan
+ o)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 18/12/2026 19:3
+ 8
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7e3e3831c880fa12ea1622f71384197c752d5a26@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;TZID=Europe/Rome:20261218T133000
+DTEND;TZID=Europe/Rome:20261218T153000
+SUMMARY:Esame: Diagnostica per Immagini e Radioterapia (orale)
+DESCRIPTION:14787 DIAGNOSTICA PER IMMAGINI E RADIOTERAPIA (C.I.)\nDocente: 
+ Fanti Stefano\nTipo prova: Orale\nLista iscrizioni: aperta dal 10 dicembre
+  2026 al 16 dicembre 2026\nIscrizione su AlmaEsami. Orario di fine indicat
+ ivo.
+CATEGORIES:Esame
+LOCATION:Aula Magna "M.T. Chiantore"\, pad. 8\, S.Orsola-Malpighi
+END:VEVENT
+BEGIN:VEVENT
+UID:7478bdd237030d169c912b7e396b45f507714bc1@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;TZID=Europe/Rome:20270208T110000
+DTEND;TZID=Europe/Rome:20270208T130000
+SUMMARY:Esame: Diagnostica per Immagini e Radioterapia (scritto)
+DESCRIPTION:14787 DIAGNOSTICA PER IMMAGINI E RADIOTERAPIA (C.I.)\nDocente: 
+ Fanti Stefano\nTipo prova: Scritto\nLista iscrizioni: aperta dal 24 novemb
+ re 2026 al 06 febbraio 2027\nComponente: 09127 - RADIOPROTEZIONE\nIscrizio
+ ne su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:LAB INF SAN GIACOMO via san giacomo 9/2
+END:VEVENT
+BEGIN:VEVENT
+UID:32daef650ed81fc82d8ab5756bff97346803e9a0@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;TZID=Europe/Rome:20270208T120000
+DTEND;TZID=Europe/Rome:20270208T140000
+SUMMARY:Esame: Diagnostica per Immagini e Radioterapia (scritto)
+DESCRIPTION:14787 DIAGNOSTICA PER IMMAGINI E RADIOTERAPIA (C.I.)\nDocente: 
+ Fanti Stefano\nTipo prova: Scritto\nLista iscrizioni: aperta dal 24 novemb
+ re 2026 al 06 febbraio 2027\nComponente: 09127 - RADIOPROTEZIONE\nIscrizio
+ ne su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:LAB INF SAN GIACOMO via san giacomo 9/2
+END:VEVENT
+BEGIN:VEVENT
+UID:5526e9650a12ce0d15ed2833afa38274ae1991a8@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;TZID=Europe/Rome:20270210T130000
+DTEND;TZID=Europe/Rome:20270210T150000
+SUMMARY:Esame: Diagnostica per Immagini e Radioterapia (orale)
+DESCRIPTION:14787 DIAGNOSTICA PER IMMAGINI E RADIOTERAPIA (C.I.)\nDocente: 
+ Fanti Stefano\nTipo prova: Orale\nLista iscrizioni: aperta dal 01 febbraio
+  2027 al 08 febbraio 2027\nIscrizione su AlmaEsami. Orario di fine indicat
+ ivo.
+CATEGORIES:Esame
+LOCATION:Aula Magna "M.T. Chiantore"\, pad. 8\, S.Orsola-Malpighi
+END:VEVENT
+BEGIN:VEVENT
+UID:675937faefc8918edf024b0c4425407e4fef8620@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:✍️ Aprono le iscrizioni: Diagnostica per Immagini e Radioterapi
+ a (orale) (esame 18/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 10/12 al 16/12 per l'esame del 18/1
+ 2/2026 ore 13:30.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:d41233d44f79130beadedeb3b4928583c6fbd7e0@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:⏳ Ultimo giorno per iscriversi: Diagnostica per Immagini e Radiot
+ erapia (orale) (esame 18/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 10/12 al 16/12 per l'esame del 18/1
+ 2/2026 ore 13:30.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Diagnostica per Immagini e Ra
+ dioterapia (orale) (esame 18/12)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a37e2357efb8dc00253debc9fb7e77433f843d06@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:✍️ Aprono le iscrizioni: Diagnostica per Immagini e Radioterapi
+ a (scritto) (esame 08/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 24/11 al 06/02 per l'esame del 08/0
+ 2/2027 ore 11:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:5316434a5f2d665786c79c6b9a434797c432ae60@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:⏳ Ultimo giorno per iscriversi: Diagnostica per Immagini e Radiot
+ erapia (scritto) (esame 08/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 24/11 al 06/02 per l'esame del 08/0
+ 2/2027 ore 11:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Diagnostica per Immagini e Ra
+ dioterapia (scritto) (esame 08/02)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2f73657fbc0cfbe921537bcb15ba6ff456987f6e@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:✍️ Aprono le iscrizioni: Diagnostica per Immagini e Radioterapi
+ a (orale) (esame 10/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/02 al 08/02 per l'esame del 10/0
+ 2/2027 ore 13:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:4a62010a31ec5398a952ffa1c977af84601968b5@orario-unibo
+DTSTAMP:20261218T183826Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:⏳ Ultimo giorno per iscriversi: Diagnostica per Immagini e Radiot
+ erapia (orale) (esame 10/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/02 al 08/02 per l'esame del 10/0
+ 2/2027 ore 13:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Diagnostica per Immagini e Ra
+ dioterapia (orale) (esame 10/02)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
