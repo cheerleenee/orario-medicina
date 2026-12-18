@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Emergenze e Linee Guida Cardiologiche nell'Adulto e n
  ell'Età Evolutiva (Manfrini Olivia)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 17/12/2026 19:3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 18/12/2026 12:3
  8
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:988ba67f7e050d294da8e204bbfc8a54ff9cebb6@orario-unibo
-DTSTAMP:20261217T183826Z
+DTSTAMP:20261218T113848Z
 DTSTART;TZID=Europe/Rome:20270118T090000
 DTEND;TZID=Europe/Rome:20270118T110000
 SUMMARY:Esame: Emergenze e Linee Guida Cardiologiche nell'Adulto e nell'Et
@@ -43,7 +43,7 @@ LOCATION:Pad 5 aula magna
 END:VEVENT
 BEGIN:VEVENT
 UID:cd3e7801a48ab3b741b9200f417f5c55a0695d5b@orario-unibo
-DTSTAMP:20261217T183826Z
+DTSTAMP:20261218T113848Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:✍️ Aprono le iscrizioni: Emergenze e Linee Guida Cardiologiche 
@@ -55,7 +55,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:6500f91ceb5ad8098f03531fa6766371a1da6b1f@orario-unibo
-DTSTAMP:20261217T183826Z
+DTSTAMP:20261218T113848Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:⏳ Ultimo giorno per iscriversi: Emergenze e Linee Guida Cardiolog

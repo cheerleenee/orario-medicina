@@ -1,0 +1,197 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Corso Integrato di Anatomia (Manzoli Lucia)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 18/12/2026 12:3
+ 8
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:feab0687889fd53d2ae937236e62c42476539374@orario-unibo
+DTSTAMP:20261218T113847Z
+DTSTART;TZID=Europe/Rome:20270121T090000
+DTEND;TZID=Europe/Rome:20270121T110000
+SUMMARY:Esame: Corso Integrato di Anatomia (orale)
+DESCRIPTION:50660 CORSO INTEGRATO DI ANATOMIA\nDocente: Manzoli Lucia\nTipo
+  prova: Orale\nLista iscrizioni: aperta dal 06 gennaio 2027 al 17 gennaio 
+ 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Istituto di Anatomia
+END:VEVENT
+BEGIN:VEVENT
+UID:cda4880712296adc1c72d453cb1778c48c0d8076@orario-unibo
+DTSTAMP:20261218T113847Z
+DTSTART;TZID=Europe/Rome:20270204T090000
+DTEND;TZID=Europe/Rome:20270204T110000
+SUMMARY:Esame: Corso Integrato di Anatomia (orale)
+DESCRIPTION:50660 CORSO INTEGRATO DI ANATOMIA\nDocente: Manzoli Lucia\nTipo
+  prova: Orale\nLista iscrizioni: aperta dal 20 gennaio 2027 al 02 febbraio
+  2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Istituto di Anatomia
+END:VEVENT
+BEGIN:VEVENT
+UID:0588ec5282e976f4a338d10133f082eaf6310348@orario-unibo
+DTSTAMP:20261218T113847Z
+DTSTART;TZID=Europe/Rome:20270225T090000
+DTEND;TZID=Europe/Rome:20270225T110000
+SUMMARY:Esame: Corso Integrato di Anatomia (orale)
+DESCRIPTION:50660 CORSO INTEGRATO DI ANATOMIA\nDocente: Manzoli Lucia\nTipo
+  prova: Orale\nLista iscrizioni: aperta dal 10 febbraio 2027 al 23 febbrai
+ o 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Istituto di Anatomia
+END:VEVENT
+BEGIN:VEVENT
+UID:64f17e21ddf0ff85eea789dba75f7496a96a890e@orario-unibo
+DTSTAMP:20261218T113847Z
+DTSTART;TZID=Europe/Rome:20270401T090000
+DTEND;TZID=Europe/Rome:20270401T110000
+SUMMARY:Esame: Corso Integrato di Anatomia (orale)
+DESCRIPTION:50660 CORSO INTEGRATO DI ANATOMIA\nDocente: Manzoli Lucia\nTipo
+  prova: Orale\nLista iscrizioni: aperta dal 17 marzo 2027 al 30 marzo 2027
+ \nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Istituto di Anatomia
+END:VEVENT
+BEGIN:VEVENT
+UID:2f8f8a6b8594ed72cfe7831a68450c8e3391b33a@orario-unibo
+DTSTAMP:20261218T113847Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:✍️ Aprono le iscrizioni: Corso Integrato di Anatomia (orale) (e
+ same 21/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 06/01 al 17/01 per l'esame del 21/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:3c3f7060b7b5961f4a60f17c0ffdff55b7e8f116@orario-unibo
+DTSTAMP:20261218T113847Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:⏳ Ultimo giorno per iscriversi: Corso Integrato di Anatomia (oral
+ e) (esame 21/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 06/01 al 17/01 per l'esame del 21/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Corso Integrato di Anatomia (
+ orale) (esame 21/01)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8a9bbff36048cd8ece75b2a24abdc0c24626d0e2@orario-unibo
+DTSTAMP:20261218T113847Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:✍️ Aprono le iscrizioni: Corso Integrato di Anatomia (orale) (e
+ same 04/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 20/01 al 02/02 per l'esame del 04/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:fc4778df51adaba932407e05484c5d9a3a842726@orario-unibo
+DTSTAMP:20261218T113847Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:⏳ Ultimo giorno per iscriversi: Corso Integrato di Anatomia (oral
+ e) (esame 04/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 20/01 al 02/02 per l'esame del 04/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Corso Integrato di Anatomia (
+ orale) (esame 04/02)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b9d65e320946b42070a721c04b2cdaad8dec45e5@orario-unibo
+DTSTAMP:20261218T113847Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:✍️ Aprono le iscrizioni: Corso Integrato di Anatomia (orale) (e
+ same 25/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 10/02 al 23/02 per l'esame del 25/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:76a2e72d5914282087d505a7a59f9b2168a540a8@orario-unibo
+DTSTAMP:20261218T113847Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:⏳ Ultimo giorno per iscriversi: Corso Integrato di Anatomia (oral
+ e) (esame 25/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 10/02 al 23/02 per l'esame del 25/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Corso Integrato di Anatomia (
+ orale) (esame 25/02)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:46d188c9294bad83f7cd0e56b77ff3847b049689@orario-unibo
+DTSTAMP:20261218T113847Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:✍️ Aprono le iscrizioni: Corso Integrato di Anatomia (orale) (e
+ same 01/04)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 17/03 al 30/03 per l'esame del 01/0
+ 4/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:ae7fbec9dfb2f8d04f21ff5aa7db8d057bad7af0@orario-unibo
+DTSTAMP:20261218T113847Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:⏳ Ultimo giorno per iscriversi: Corso Integrato di Anatomia (oral
+ e) (esame 01/04)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 17/03 al 30/03 per l'esame del 01/0
+ 4/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Corso Integrato di Anatomia (
+ orale) (esame 01/04)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

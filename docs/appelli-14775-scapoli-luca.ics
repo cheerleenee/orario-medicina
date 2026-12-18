@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Istologia ed Embriologia (Scapoli Luca)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 17/12/2026 19:3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 18/12/2026 12:3
  8
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -28,20 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a5c82638d5a07500292b5a63f0042d7cc39333de@orario-unibo
-DTSTAMP:20261217T183826Z
-DTSTART;TZID=Europe/Rome:20261218T091500
-DTEND;TZID=Europe/Rome:20261218T111500
-SUMMARY:Esame: Istologia ed Embriologia (pratico)
-DESCRIPTION:14775 ISTOLOGIA ED EMBRIOLOGIA (C.I.)\nDocente: Scapoli Luca\nT
- ipo prova: Pratico\nLista iscrizioni: aperta dal 16 febbraio 2026 al 16 di
- cembre 2026\nComponente: 37188 - LABORATORIO DI ISTOLOGIA ED EMBRIOLOGIA\n
- Iscrizione su AlmaEsami. Orario di fine indicativo.
-CATEGORIES:Esame
-LOCATION:Aula Golgi\, via belmeloro 8
-END:VEVENT
-BEGIN:VEVENT
-UID:a5c82638d5a07500292b5a63f0042d7cc39333de@orario-unibo
-DTSTAMP:20261217T183826Z
+DTSTAMP:20261218T113848Z
 DTSTART;TZID=Europe/Rome:20261218T091500
 DTEND;TZID=Europe/Rome:20261218T111500
 SUMMARY:Esame: Istologia ed Embriologia (orale)
@@ -53,7 +40,7 @@ LOCATION:Auletta multimediale\, via belmeloro 8b
 END:VEVENT
 BEGIN:VEVENT
 UID:a5c82638d5a07500292b5a63f0042d7cc39333de@orario-unibo
-DTSTAMP:20261217T183826Z
+DTSTAMP:20261218T113848Z
 DTSTART;TZID=Europe/Rome:20261218T091500
 DTEND;TZID=Europe/Rome:20261218T111500
 SUMMARY:Esame: Istologia ed Embriologia (pratico)
@@ -64,12 +51,25 @@ CATEGORIES:Esame
 LOCATION:Aula Golgi\, via belmeloro 8
 END:VEVENT
 BEGIN:VEVENT
+UID:a5c82638d5a07500292b5a63f0042d7cc39333de@orario-unibo
+DTSTAMP:20261218T113848Z
+DTSTART;TZID=Europe/Rome:20261218T091500
+DTEND;TZID=Europe/Rome:20261218T111500
+SUMMARY:Esame: Istologia ed Embriologia (pratico)
+DESCRIPTION:14775 ISTOLOGIA ED EMBRIOLOGIA (C.I.)\nDocente: Scapoli Luca\nT
+ ipo prova: Pratico\nLista iscrizioni: aperta dal 16 febbraio 2026 al 16 di
+ cembre 2026\nComponente: 37188 - LABORATORIO DI ISTOLOGIA ED EMBRIOLOGIA\n
+ Iscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Golgi\, via belmeloro 8
+END:VEVENT
+BEGIN:VEVENT
 UID:96838c7d6f8fc297477bbeef38422af85ecbd9d8@orario-unibo
-DTSTAMP:20261217T183826Z
+DTSTAMP:20261218T113848Z
 DTSTART;VALUE=DATE:20260216
 DTEND;VALUE=DATE:20260217
-SUMMARY:✍️ Aprono le iscrizioni: Istologia ed Embriologia (pratico) (es
- ame 18/12)
+SUMMARY:✍️ Aprono le iscrizioni: Istologia ed Embriologia (orale) (esam
+ e 18/12)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 16/02 al 16/12 per l'esame del 18/1
  2/2026 ore 09:15.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
@@ -77,19 +77,19 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:f70fee171f47125f0f8fd9a594a034915f7dc6f4@orario-unibo
-DTSTAMP:20261217T183826Z
+DTSTAMP:20261218T113848Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:⏳ Ultimo giorno per iscriversi: Istologia ed Embriologia (pratico
- ) (esame 18/12)
+SUMMARY:⏳ Ultimo giorno per iscriversi: Istologia ed Embriologia (orale) 
+ (esame 18/12)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 16/02 al 16/12 per l'esame del 18/1
  2/2026 ore 09:15.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⏳ Ultimo giorno per iscriversi: Istologia ed Embriologia (pra
- tico) (esame 18/12)
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Istologia ed Embriologia (ora
+ le) (esame 18/12)
 TRIGGER:PT9H
 END:VALARM
 END:VEVENT
