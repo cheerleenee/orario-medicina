@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Anatomia (Fiume Roberta)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 18/12/2026 19:3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 19/12/2026 12:3
  8
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2b175161a29cb48812e2e94baab91d1da778eee3@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113853Z
 DTSTART;TZID=Europe/Rome:20261218T083000
 DTEND;TZID=Europe/Rome:20261218T103000
 SUMMARY:Esame: Anatomia (orale)
@@ -39,8 +39,20 @@ CATEGORIES:Esame
 LOCATION:Sez. anatomia umana\, via Irnerio n48\, aula C
 END:VEVENT
 BEGIN:VEVENT
+UID:34c693416402962ff55ac681b318f5585909d978@orario-unibo
+DTSTAMP:20261219T113853Z
+DTSTART;TZID=Europe/Rome:20270201T090000
+DTEND;TZID=Europe/Rome:20270201T110000
+SUMMARY:Esame: Anatomia (orale)
+DESCRIPTION:37213 ANATOMIA (C.I.)\nDocente: Fiume Roberta\nTipo prova: Oral
+ e\nLista iscrizioni: aperta dal 17 gennaio 2027 al 30 gennaio 2027\nIscriz
+ ione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:aula magna anatomia\, via Irnerio 48
+END:VEVENT
+BEGIN:VEVENT
 UID:8b043d14a084a0894b5ebd19b9be967226eafab9@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113853Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:✍️ Aprono le iscrizioni: Anatomia (orale) (esame 18/12)
@@ -51,7 +63,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:a2df6630bab36c6675add2e583b6de48c593ebdf@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113853Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:⏳ Ultimo giorno per iscriversi: Anatomia (orale) (esame 18/12)
@@ -62,6 +74,34 @@ CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏳ Ultimo giorno per iscriversi: Anatomia (orale) (esame 18/12
+ )
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:502ec5faa1f2610745060df8f8c01d2ea672aeb8@orario-unibo
+DTSTAMP:20261219T113853Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:✍️ Aprono le iscrizioni: Anatomia (orale) (esame 01/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 17/01 al 30/01 per l'esame del 01/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:275c0d09002755feee6bc8f472ab4e7ba49f37a5@orario-unibo
+DTSTAMP:20261219T113853Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:⏳ Ultimo giorno per iscriversi: Anatomia (orale) (esame 01/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 17/01 al 30/01 per l'esame del 01/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Anatomia (orale) (esame 01/02
  )
 TRIGGER:PT9H
 END:VALARM

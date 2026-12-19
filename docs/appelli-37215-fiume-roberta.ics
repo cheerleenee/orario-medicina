@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Laboratorio di Anatomia 2 (Fiume Roberta)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 18/12/2026 19:3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 19/12/2026 12:3
  8
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -27,44 +27,44 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ea7c6c09e1eb4c863f8b44df9037de09befd95f4@orario-unibo
-DTSTAMP:20261218T183826Z
-DTSTART;TZID=Europe/Rome:20261218T083000
-DTEND;TZID=Europe/Rome:20261218T103000
+UID:21b36efee5cfe6bf0934fe887b6e4c8dfd0ed338@orario-unibo
+DTSTAMP:20261219T113853Z
+DTSTART;TZID=Europe/Rome:20270201T090000
+DTEND;TZID=Europe/Rome:20270201T110000
 SUMMARY:Esame: Laboratorio di Anatomia 2 (orale)
 DESCRIPTION:37215 LABORATORIO DI ANATOMIA 2\nDocente: Fiume Roberta\nTipo p
- rova: Orale\nLista iscrizioni: aperta dal 13 ottobre 2026 al 16 dicembre 2
- 026\nIscrizione su AlmaEsami. Orario di fine indicativo.
+ rova: Orale\nLista iscrizioni: aperta dal 17 gennaio 2027 al 30 gennaio 20
+ 27\nIscrizione su AlmaEsami. Orario di fine indicativo.
 CATEGORIES:Esame
-LOCATION:Sez. anatomia umana\, via Irnerio n48\, aula C
+LOCATION:aula magna anatomia\, via Irnerio 48
 END:VEVENT
 BEGIN:VEVENT
-UID:23c245360ca390ed5ac56e9c474261f32d048e76@orario-unibo
-DTSTAMP:20261218T183826Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
+UID:787cf08aa1824b33c7b9514403544ce102ef12ff@orario-unibo
+DTSTAMP:20261219T113853Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
 SUMMARY:✍️ Aprono le iscrizioni: Laboratorio di Anatomia 2 (orale) (esa
- me 18/12)
-DESCRIPTION:Iscrizioni su AlmaEsami dal 13/10 al 16/12 per l'esame del 18/1
- 2/2026 ore 08:30.\nhttps://almaesami.unibo.it
+ me 01/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 17/01 al 30/01 per l'esame del 01/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
-UID:5674eba739a5d69ae94d9e3c52dee50c4686c0c4@orario-unibo
-DTSTAMP:20261218T183826Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+UID:653c0b2aea2276db2c535428eca380bc222907ed@orario-unibo
+DTSTAMP:20261219T113853Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
 SUMMARY:⏳ Ultimo giorno per iscriversi: Laboratorio di Anatomia 2 (orale)
-  (esame 18/12)
-DESCRIPTION:Iscrizioni su AlmaEsami dal 13/10 al 16/12 per l'esame del 18/1
- 2/2026 ore 08:30.\nhttps://almaesami.unibo.it
+  (esame 01/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 17/01 al 30/01 per l'esame del 01/0
+ 2/2027 ore 09:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏳ Ultimo giorno per iscriversi: Laboratorio di Anatomia 2 (or
- ale) (esame 18/12)
+ ale) (esame 01/02)
 TRIGGER:PT9H
 END:VALARM
 END:VEVENT

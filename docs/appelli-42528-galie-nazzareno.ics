@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Cardiologia\, Nefrologia e Pneumologia (Galie' Nazzar
  eno)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 18/12/2026 19:3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 19/12/2026 12:3
  8
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -28,21 +28,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:221a2da84170aa812824b8a286a2b1fa691d65bd@orario-unibo
-DTSTAMP:20261218T183826Z
-DTSTART;TZID=Europe/Rome:20261218T090000
-DTEND;TZID=Europe/Rome:20261218T110000
-SUMMARY:Esame: Cardiologia\, Nefrologia e Pneumologia (orale)
-DESCRIPTION:42528 CARDIOLOGIA\, NEFROLOGIA E PNEUMOLOGIA (CI)\nDocente: Gal
- ie' Nazzareno\nTipo prova: Orale\nLista iscrizioni: aperta dal 30 novembre
-  2026 al 13 dicembre 2026\nIscrizione su AlmaEsami. Orario di fine indicat
- ivo.
-CATEGORIES:Esame
-LOCATION:Padiglione 15\, piano terra\, aula universitaria
-END:VEVENT
-BEGIN:VEVENT
 UID:257898fc07ce0662720963fbf07eef05f8436df4@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113853Z
 DTSTART;TZID=Europe/Rome:20270127T090000
 DTEND;TZID=Europe/Rome:20270127T110000
 SUMMARY:Esame: Cardiologia\, Nefrologia e Pneumologia (orale)
@@ -55,7 +42,7 @@ LOCATION:TBD
 END:VEVENT
 BEGIN:VEVENT
 UID:fd258a5d7afc38ae81ff187f47a22ce4654e80ab@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113853Z
 DTSTART;TZID=Europe/Rome:20270225T090000
 DTEND;TZID=Europe/Rome:20270225T110000
 SUMMARY:Esame: Cardiologia\, Nefrologia e Pneumologia (orale)
@@ -67,38 +54,8 @@ CATEGORIES:Esame
 LOCATION:TBD
 END:VEVENT
 BEGIN:VEVENT
-UID:edb172d0ddf1cee2255dcc632c7941e2e18804e5@orario-unibo
-DTSTAMP:20261218T183826Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-SUMMARY:✍️ Aprono le iscrizioni: Cardiologia\, Nefrologia e Pneumologia
-  (orale) (esame 18/12)
-DESCRIPTION:Iscrizioni su AlmaEsami dal 30/11 al 13/12 per l'esame del 18/1
- 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
-TRANSP:TRANSPARENT
-CATEGORIES:Iscrizione esame
-END:VEVENT
-BEGIN:VEVENT
-UID:1b4f02a8d4b7a05327ea82ae7c88e600390fd541@orario-unibo
-DTSTAMP:20261218T183826Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:⏳ Ultimo giorno per iscriversi: Cardiologia\, Nefrologia e Pneumo
- logia (orale) (esame 18/12)
-DESCRIPTION:Iscrizioni su AlmaEsami dal 30/11 al 13/12 per l'esame del 18/1
- 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
-TRANSP:TRANSPARENT
-CATEGORIES:Iscrizione esame
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⏳ Ultimo giorno per iscriversi: Cardiologia\, Nefrologia e Pn
- eumologia (orale) (esame 18/12)
-TRIGGER:PT9H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:0bfdc1040352a9ad349eb1ea678f0ae1f54de41e@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113853Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:✍️ Aprono le iscrizioni: Cardiologia\, Nefrologia e Pneumologia
@@ -110,7 +67,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:f466be6c15df9753745eb501a6b954f3014ec8ce@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113853Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:⏳ Ultimo giorno per iscriversi: Cardiologia\, Nefrologia e Pneumo
@@ -128,7 +85,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2c3830e23b66f82fb744cd41f24f53f4659ad72c@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113853Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:✍️ Aprono le iscrizioni: Cardiologia\, Nefrologia e Pneumologia
@@ -140,7 +97,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:cb8f55045b0c97edcdb9fb9c77781ad98ae2af5e@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113853Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:⏳ Ultimo giorno per iscriversi: Cardiologia\, Nefrologia e Pneumo

@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Istologia ed Embriologia (Alviano Francesco)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 18/12/2026 19:3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 19/12/2026 12:3
  8
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -27,20 +27,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bf584c27590d3b1bd7388cef7304edd28b84623e@orario-unibo
-DTSTAMP:20261218T183826Z
-DTSTART;TZID=Europe/Rome:20261218T090000
-DTEND;TZID=Europe/Rome:20261218T110000
-SUMMARY:Esame: Istologia ed Embriologia (orale)
-DESCRIPTION:14775 ISTOLOGIA ED EMBRIOLOGIA (C.I.)\nDocente: Alviano Frances
- co\nTipo prova: Orale\nLista iscrizioni: aperta dal 25 agosto 2026 al 15 d
- icembre 2026\nIscrizione su AlmaEsami. Orario di fine indicativo.
-CATEGORIES:Esame
-LOCATION:AULETTA MULTIMEDIALE e AULETTA GOLGI (Accesso da via Belmeloro 8)
-END:VEVENT
-BEGIN:VEVENT
 UID:31b33d717bc6716fb7ad7d42da2d42aa01bc454f@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113853Z
 DTSTART;TZID=Europe/Rome:20270204T090000
 DTEND;TZID=Europe/Rome:20270204T110000
 SUMMARY:Esame: Istologia ed Embriologia (orale)
@@ -51,38 +39,8 @@ CATEGORIES:Esame
 LOCATION:aula da definire
 END:VEVENT
 BEGIN:VEVENT
-UID:c2d460e1c1b9180d22ace0889082bb3ff39f5fe3@orario-unibo
-DTSTAMP:20261218T183826Z
-DTSTART;VALUE=DATE:20260825
-DTEND;VALUE=DATE:20260826
-SUMMARY:✍️ Aprono le iscrizioni: Istologia ed Embriologia (orale) (esam
- e 18/12)
-DESCRIPTION:Iscrizioni su AlmaEsami dal 25/08 al 15/12 per l'esame del 18/1
- 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
-TRANSP:TRANSPARENT
-CATEGORIES:Iscrizione esame
-END:VEVENT
-BEGIN:VEVENT
-UID:8d7b8de421df69887667b608427795ecd0377dd6@orario-unibo
-DTSTAMP:20261218T183826Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:⏳ Ultimo giorno per iscriversi: Istologia ed Embriologia (orale) 
- (esame 18/12)
-DESCRIPTION:Iscrizioni su AlmaEsami dal 25/08 al 15/12 per l'esame del 18/1
- 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
-TRANSP:TRANSPARENT
-CATEGORIES:Iscrizione esame
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⏳ Ultimo giorno per iscriversi: Istologia ed Embriologia (ora
- le) (esame 18/12)
-TRIGGER:PT9H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:ecb59569cc2ca97ea05935ac1bf5c649a21aad6b@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113853Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:✍️ Aprono le iscrizioni: Istologia ed Embriologia (orale) (esam
@@ -94,7 +52,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:8f7c2c416b2e13903727c8ebffc68e8e91893fc1@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113853Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:⏳ Ultimo giorno per iscriversi: Istologia ed Embriologia (orale) 

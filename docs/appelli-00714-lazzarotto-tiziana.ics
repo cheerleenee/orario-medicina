@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Microbiologia (Lazzarotto Tiziana)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 18/12/2026 19:3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 19/12/2026 12:3
  8
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -27,23 +27,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6a3748b6a153d642e3fccfac10e166c4284f8838@orario-unibo
-DTSTAMP:20261218T183826Z
-DTSTART;TZID=Europe/Rome:20261218T090000
-DTEND;TZID=Europe/Rome:20261218T110000
-SUMMARY:Esame: Microbiologia (orale)
-DESCRIPTION:00714 MICROBIOLOGIA\nDocente: Lazzarotto Tiziana\nTipo prova: O
- rale\nLista iscrizioni: aperta dal 25 settembre 2026 al 16 dicembre 2026\n
- Note: Dato il largo anticipo con cui vengono stabilite le date degli appel
- li\, verificare sempre\, in prossimità dell'esame\, che date e sedi degli
-  esami non siano stati modificati per concomitanti impegni.\nIscrizione su
-  AlmaEsami. Orario di fine indicativo.
-CATEGORIES:Esame
-LOCATION:Aula Maestri pad. 23
-END:VEVENT
-BEGIN:VEVENT
 UID:902803e43df51bf5073e72eefdc52ee7af09beab@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113854Z
 DTSTART;TZID=Europe/Rome:20270121T090000
 DTEND;TZID=Europe/Rome:20270121T110000
 SUMMARY:Esame: Microbiologia (orale)
@@ -58,7 +43,7 @@ LOCATION:AULA MAGNA GINECOLOGIA (pad. 4)
 END:VEVENT
 BEGIN:VEVENT
 UID:203a2b78192360862e5f79fe412f501c6a048b79@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113854Z
 DTSTART;TZID=Europe/Rome:20270216T090000
 DTEND;TZID=Europe/Rome:20270216T110000
 SUMMARY:Esame: Microbiologia (orale)
@@ -72,37 +57,8 @@ CATEGORIES:Esame
 LOCATION:AULA MAGNA GINECOLOGIA (pad. 4)
 END:VEVENT
 BEGIN:VEVENT
-UID:036f12a218877d8998d2f5eab75a310897b95632@orario-unibo
-DTSTAMP:20261218T183826Z
-DTSTART;VALUE=DATE:20260925
-DTEND;VALUE=DATE:20260926
-SUMMARY:✍️ Aprono le iscrizioni: Microbiologia (orale) (esame 18/12)
-DESCRIPTION:Iscrizioni su AlmaEsami dal 25/09 al 16/12 per l'esame del 18/1
- 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
-TRANSP:TRANSPARENT
-CATEGORIES:Iscrizione esame
-END:VEVENT
-BEGIN:VEVENT
-UID:fe4220baf182311096f50eb847a105901e398389@orario-unibo
-DTSTAMP:20261218T183826Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:⏳ Ultimo giorno per iscriversi: Microbiologia (orale) (esame 18/1
- 2)
-DESCRIPTION:Iscrizioni su AlmaEsami dal 25/09 al 16/12 per l'esame del 18/1
- 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
-TRANSP:TRANSPARENT
-CATEGORIES:Iscrizione esame
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⏳ Ultimo giorno per iscriversi: Microbiologia (orale) (esame 
- 18/12)
-TRIGGER:PT9H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:c157fb21ca10407dd998f2f0d2b067dc29b7ccda@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113854Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:✍️ Aprono le iscrizioni: Microbiologia (orale) (esame 21/01)
@@ -113,7 +69,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:a6b27695aeba36630115a0af2b93cde477549b88@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113854Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:⏳ Ultimo giorno per iscriversi: Microbiologia (orale) (esame 21/0
@@ -131,7 +87,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5c066f026f0bf1f4d4a1b8a58754c93072128364@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113854Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:✍️ Aprono le iscrizioni: Microbiologia (orale) (esame 16/02)
@@ -142,7 +98,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:914a1758fd4549a66bab2e713b01b2f6c053ea8e@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113854Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:⏳ Ultimo giorno per iscriversi: Microbiologia (orale) (esame 16/0

@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Diagnostica per Immagini e Radioterapia (Morganti Ale
  ssio Giuseppe)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 18/12/2026 19:3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 19/12/2026 12:3
  8
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -28,21 +28,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e0cad95e6296fe07f49ed88c01ba84c4f8074b40@orario-unibo
-DTSTAMP:20261218T183826Z
-DTSTART;TZID=Europe/Rome:20261218T133000
-DTEND;TZID=Europe/Rome:20261218T153000
-SUMMARY:Esame: Diagnostica per Immagini e Radioterapia (orale)
-DESCRIPTION:20756 DIAGNOSTICA PER IMMAGINI E RADIOTERAPIA\nDocente: Morgant
- i Alessio Giuseppe\nTipo prova: Orale\nLista iscrizioni: aperta dal 10 dic
- embre 2026 al 16 dicembre 2026\nIscrizione su AlmaEsami. Orario di fine in
- dicativo.
-CATEGORIES:Esame
-LOCATION:Aula Magna "M.T. Chiantore"\, pad. 8\, S.Orsola-Malpighi
-END:VEVENT
-BEGIN:VEVENT
 UID:5d07676ff48056b8cefe95c242a1d2d69436b24a@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113853Z
 DTSTART;TZID=Europe/Rome:20270210T130000
 DTEND;TZID=Europe/Rome:20270210T150000
 SUMMARY:Esame: Diagnostica per Immagini e Radioterapia (orale)
@@ -54,38 +41,8 @@ CATEGORIES:Esame
 LOCATION:Aula Magna "M.T. Chiantore"\, pad. 8\, S.Orsola-Malpighi
 END:VEVENT
 BEGIN:VEVENT
-UID:b69576b4293b6b080d2ffca4d37de3f5bbd80e81@orario-unibo
-DTSTAMP:20261218T183826Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:✍️ Aprono le iscrizioni: Diagnostica per Immagini e Radioterapi
- a (orale) (esame 18/12)
-DESCRIPTION:Iscrizioni su AlmaEsami dal 10/12 al 16/12 per l'esame del 18/1
- 2/2026 ore 13:30.\nhttps://almaesami.unibo.it
-TRANSP:TRANSPARENT
-CATEGORIES:Iscrizione esame
-END:VEVENT
-BEGIN:VEVENT
-UID:6f75810dfb5b5b7bd626f3cc10b68eb4766c22b2@orario-unibo
-DTSTAMP:20261218T183826Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:⏳ Ultimo giorno per iscriversi: Diagnostica per Immagini e Radiot
- erapia (orale) (esame 18/12)
-DESCRIPTION:Iscrizioni su AlmaEsami dal 10/12 al 16/12 per l'esame del 18/1
- 2/2026 ore 13:30.\nhttps://almaesami.unibo.it
-TRANSP:TRANSPARENT
-CATEGORIES:Iscrizione esame
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⏳ Ultimo giorno per iscriversi: Diagnostica per Immagini e Ra
- dioterapia (orale) (esame 18/12)
-TRIGGER:PT9H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:3ab64bebed2bf746ac18c8a2de65615fc3f0f7df@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113853Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:✍️ Aprono le iscrizioni: Diagnostica per Immagini e Radioterapi
@@ -97,7 +54,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:30145d37ec7ee4b9b8dbf0aa517ecf9b855bd7eb@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113853Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:⏳ Ultimo giorno per iscriversi: Diagnostica per Immagini e Radiot

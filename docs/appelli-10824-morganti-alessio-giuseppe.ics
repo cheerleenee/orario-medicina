@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Diagnostica per Immagini (corso Integrato) (Morganti 
  Alessio Giuseppe)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 18/12/2026 19:3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 19/12/2026 12:3
  8
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -28,21 +28,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d219ecd6033f6cb393b5171a7321b2a6504e4070@orario-unibo
-DTSTAMP:20261218T183826Z
-DTSTART;TZID=Europe/Rome:20261218T133000
-DTEND;TZID=Europe/Rome:20261218T153000
-SUMMARY:Esame: Diagnostica per Immagini (orale)
-DESCRIPTION:10824 DIAGNOSTICA PER IMMAGINI (CORSO INTEGRATO)\nDocente: Morg
- anti Alessio Giuseppe\nTipo prova: Orale\nLista iscrizioni: aperta dal 10 
- dicembre 2026 al 16 dicembre 2026\nIscrizione su AlmaEsami. Orario di fine
-  indicativo.
-CATEGORIES:Esame
-LOCATION:Aula Magna "M.T. Chiantore"\, pad. 8\, S.Orsola-Malpighi
-END:VEVENT
-BEGIN:VEVENT
 UID:19a88fe8bf77942b6872d951e41ff2ccd015ba6d@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113853Z
 DTSTART;TZID=Europe/Rome:20270210T130000
 DTEND;TZID=Europe/Rome:20270210T150000
 SUMMARY:Esame: Diagnostica per Immagini (orale)
@@ -54,38 +41,8 @@ CATEGORIES:Esame
 LOCATION:Aula Magna "M.T. Chiantore"\, pad. 8\, S.Orsola-Malpighi
 END:VEVENT
 BEGIN:VEVENT
-UID:19b751c8adf1cfe8c522c84a2b58e3499cdd798e@orario-unibo
-DTSTAMP:20261218T183826Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:✍️ Aprono le iscrizioni: Diagnostica per Immagini (orale) (esam
- e 18/12)
-DESCRIPTION:Iscrizioni su AlmaEsami dal 10/12 al 16/12 per l'esame del 18/1
- 2/2026 ore 13:30.\nhttps://almaesami.unibo.it
-TRANSP:TRANSPARENT
-CATEGORIES:Iscrizione esame
-END:VEVENT
-BEGIN:VEVENT
-UID:2b157870fa66a584889f68b0e6b0618c6fd37be1@orario-unibo
-DTSTAMP:20261218T183826Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:⏳ Ultimo giorno per iscriversi: Diagnostica per Immagini (orale) 
- (esame 18/12)
-DESCRIPTION:Iscrizioni su AlmaEsami dal 10/12 al 16/12 per l'esame del 18/1
- 2/2026 ore 13:30.\nhttps://almaesami.unibo.it
-TRANSP:TRANSPARENT
-CATEGORIES:Iscrizione esame
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⏳ Ultimo giorno per iscriversi: Diagnostica per Immagini (ora
- le) (esame 18/12)
-TRIGGER:PT9H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:a1535ac7f844823c4f4ef7f5a13a0ff1efcd1785@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113853Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:✍️ Aprono le iscrizioni: Diagnostica per Immagini (orale) (esam
@@ -97,7 +54,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:0fbc192d1de42617ed1407b333e66ebdadf6f8e2@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113853Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:⏳ Ultimo giorno per iscriversi: Diagnostica per Immagini (orale) 

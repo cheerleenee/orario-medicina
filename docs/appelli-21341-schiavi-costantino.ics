@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Malattie Apparato Visivo (Schiavi Costantino)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 18/12/2026 19:3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 19/12/2026 12:3
  8
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -27,21 +27,8 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a7c073f10197e4910fda67c57450cec910f2b46f@orario-unibo
-DTSTAMP:20261218T183826Z
-DTSTART;TZID=Europe/Rome:20261218T090000
-DTEND;TZID=Europe/Rome:20261218T110000
-SUMMARY:Esame: Malattie Apparato Visivo (scritto)
-DESCRIPTION:21341 MALATTIE APPARATO VISIVO\nDocente: Schiavi Costantino\nTi
- po prova: Scritto\nLista iscrizioni: aperta dal 03 dicembre 2026 al 16 dic
- embre 2026\nNote: Prova di Malattie dell'Apparato Visivo per studenti Eras
- mus\nIscrizione su AlmaEsami. Orario di fine indicativo.
-CATEGORIES:Esame
-LOCATION:Aula B Belmeloro\, via Beniamino Andreatta 8 Bologna
-END:VEVENT
-BEGIN:VEVENT
 UID:16e877e745f2a85094e0c076437a81fa471030c2@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113854Z
 DTSTART;TZID=Europe/Rome:20270120T090000
 DTEND;TZID=Europe/Rome:20270120T110000
 SUMMARY:Esame: Malattie Apparato Visivo (scritto)
@@ -54,7 +41,7 @@ LOCATION:Aula magna Ostetricia e Ginecologia
 END:VEVENT
 BEGIN:VEVENT
 UID:07c63c76a6a648b22a6c6054fed1b1f82cf27c7f@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113854Z
 DTSTART;TZID=Europe/Rome:20270217T090000
 DTEND;TZID=Europe/Rome:20270217T110000
 SUMMARY:Esame: Malattie Apparato Visivo (scritto)
@@ -66,38 +53,21 @@ CATEGORIES:Esame
 LOCATION:Aula Magna Ostetricia e Ginecologia
 END:VEVENT
 BEGIN:VEVENT
-UID:2a55d455f875db2598e4a632f09171597949a6a8@orario-unibo
-DTSTAMP:20261218T183826Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:✍️ Aprono le iscrizioni: Malattie Apparato Visivo (scritto) (es
- ame 18/12)
-DESCRIPTION:Iscrizioni su AlmaEsami dal 03/12 al 16/12 per l'esame del 18/1
- 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
-TRANSP:TRANSPARENT
-CATEGORIES:Iscrizione esame
-END:VEVENT
-BEGIN:VEVENT
-UID:a62cbfb1cb326166cb4fbf7ac520afac7bf468e6@orario-unibo
-DTSTAMP:20261218T183826Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie Apparato Visivo (scritto
- ) (esame 18/12)
-DESCRIPTION:Iscrizioni su AlmaEsami dal 03/12 al 16/12 per l'esame del 18/1
- 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
-TRANSP:TRANSPARENT
-CATEGORIES:Iscrizione esame
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie Apparato Visivo (scr
- itto) (esame 18/12)
-TRIGGER:PT9H
-END:VALARM
+UID:906f3bfe907d6ce39ade1d472a4ebe75e869beee@orario-unibo
+DTSTAMP:20261219T113854Z
+DTSTART;TZID=Europe/Rome:20270616T090000
+DTEND;TZID=Europe/Rome:20270616T110000
+SUMMARY:Esame: Malattie Apparato Visivo (scritto)
+DESCRIPTION:21341 MALATTIE APPARATO VISIVO\nDocente: Schiavi Costantino\nTi
+ po prova: Scritto\nLista iscrizioni: aperta dal 01 giugno 2027 al 14 giugn
+ o 2027\nNote: Prova di Malattie dell'Apparato Visivo per studenti Erasmus\
+ nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Ostetricia e Ginecologia
 END:VEVENT
 BEGIN:VEVENT
 UID:aa07b7cb7ce53a7993a8893f2414ed60d66217b5@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113854Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:✍️ Aprono le iscrizioni: Malattie Apparato Visivo (scritto) (es
@@ -109,7 +79,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:9b3e28b1b42fa4ed32093e74ebf7d5f707cd36c5@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113854Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie Apparato Visivo (scritto
@@ -127,7 +97,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e9bf0e56fae3f2fd92866e2ce993874f0db2756d@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113854Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:✍️ Aprono le iscrizioni: Malattie Apparato Visivo (scritto) (es
@@ -139,7 +109,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:abdcfe345783460e631fbfec0038b928751981d0@orario-unibo
-DTSTAMP:20261218T183826Z
+DTSTAMP:20261219T113854Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie Apparato Visivo (scritto
@@ -152,6 +122,36 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie Apparato Visivo (scr
  itto) (esame 17/02)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:edfcdf1e52e1a430502e1727d698428d42192d79@orario-unibo
+DTSTAMP:20261219T113854Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:✍️ Aprono le iscrizioni: Malattie Apparato Visivo (scritto) (es
+ ame 16/06)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/06 al 14/06 per l'esame del 16/0
+ 6/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:415df4d3d26ee08bc7ca79a3895651713433d6c2@orario-unibo
+DTSTAMP:20261219T113854Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie Apparato Visivo (scritto
+ ) (esame 16/06)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/06 al 14/06 per l'esame del 16/0
+ 6/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie Apparato Visivo (scr
+ itto) (esame 16/06)
 TRIGGER:PT9H
 END:VALARM
 END:VEVENT
