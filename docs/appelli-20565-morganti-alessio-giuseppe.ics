@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Diagnostica per Immagini e Radioterapia (Morganti Ale
  ssio Giuseppe)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 20/12/2026 12:3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 20/12/2026 19:3
  8
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:0e2911a3bdb505e8d1c2e03a7432b5682dd3e8fd@orario-unibo
-DTSTAMP:20261220T113845Z
+DTSTAMP:20261220T183823Z
 DTSTART;TZID=Europe/Rome:20270210T130000
 DTEND;TZID=Europe/Rome:20270210T150000
 SUMMARY:Esame: Diagnostica per Immagini e Radioterapia (orale)
@@ -42,7 +42,7 @@ LOCATION:Aula Magna "M.T. Chiantore"\, pad. 8\, S.Orsola-Malpighi
 END:VEVENT
 BEGIN:VEVENT
 UID:6405f87bae62dde1c0b15b6693c45a5aaa1706fd@orario-unibo
-DTSTAMP:20261220T113845Z
+DTSTAMP:20261220T183823Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:✍️ Aprono le iscrizioni: Diagnostica per Immagini e Radioterapi
@@ -54,7 +54,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:972de069d5e9be7c5c9bb26c273ae2353efa20ca@orario-unibo
-DTSTAMP:20261220T113845Z
+DTSTAMP:20261220T183823Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:⏳ Ultimo giorno per iscriversi: Diagnostica per Immagini e Radiot
