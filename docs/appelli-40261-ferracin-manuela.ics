@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Attivita' Integrativa "immunologia e Patologia Moleco
  lare" (Ferracin Manuela)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 19/12/2026 19:3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 20/12/2026 12:3
  8
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:cc570ba0fb10bb535c81e1af7952b82815593fe8@orario-unibo
-DTSTAMP:20261219T183828Z
+DTSTAMP:20261220T113844Z
 DTSTART;TZID=Europe/Rome:20270128T091500
 DTEND;TZID=Europe/Rome:20270128T111500
 SUMMARY:Esame: Attivita' Integrativa "immunologia e Patologia Molecolare" (
@@ -44,7 +44,7 @@ LOCATION:AULA MAGNA PATOLOGIA GENERALE - AULA 1\, via San Giacomo 14
 END:VEVENT
 BEGIN:VEVENT
 UID:ffafc72841ec4e5a2280355d9021b407a279ad74@orario-unibo
-DTSTAMP:20261219T183828Z
+DTSTAMP:20261220T113844Z
 DTSTART;TZID=Europe/Rome:20270218T091500
 DTEND;TZID=Europe/Rome:20270218T111500
 SUMMARY:Esame: Attivita' Integrativa "immunologia e Patologia Molecolare" (
@@ -59,7 +59,7 @@ LOCATION:AULA MAGNA PATOLOGIA GENERALE - AULA 1\, via San Giacomo 14
 END:VEVENT
 BEGIN:VEVENT
 UID:acc84ff23627211d7397ae7301dc2696511b2755@orario-unibo
-DTSTAMP:20261219T183828Z
+DTSTAMP:20261220T113844Z
 DTSTART;TZID=Europe/Rome:20270331T091500
 DTEND;TZID=Europe/Rome:20270331T111500
 SUMMARY:Esame: Attivita' Integrativa "immunologia e Patologia Molecolare" (
@@ -73,8 +73,23 @@ CATEGORIES:Esame
 LOCATION:LAB DID SPERIMENTALE - via San Giacomo 14\, Bologna
 END:VEVENT
 BEGIN:VEVENT
+UID:d157784b30a0c402164143d1b25a5b372604759b@orario-unibo
+DTSTAMP:20261220T113844Z
+DTSTART;TZID=Europe/Rome:20270617T091500
+DTEND;TZID=Europe/Rome:20270617T111500
+SUMMARY:Esame: Attivita' Integrativa "immunologia e Patologia Molecolare" (
+ orale)
+DESCRIPTION:40261 ATTIVITA' INTEGRATIVA "IMMUNOLOGIA E PATOLOGIA MOLECOLARE
+ "\nDocente: Ferracin Manuela\nTipo prova: Orale\nLista iscrizioni: aperta 
+ dal 01 marzo 2027 al 14 giugno 2027\nNote: Per gli studenti del corso 6733
+  l'esame comprende i moduli di Genetica Medica\, Patologia Genetica e Onco
+ logia Molecolare\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA PATOLOGIA GENERALE - AULA 1\, via San Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
 UID:41bec7f7c9770f9c97b6679579638d7086781cff@orario-unibo
-DTSTAMP:20261219T183828Z
+DTSTAMP:20261220T113844Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:✍️ Aprono le iscrizioni: Attivita' Integrativa "immunologia e P
@@ -86,7 +101,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:13fa7595ee9495964c6507c76f9fc2d69b79e662@orario-unibo
-DTSTAMP:20261219T183828Z
+DTSTAMP:20261220T113844Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:⏳ Ultimo giorno per iscriversi: Attivita' Integrativa "immunologi
@@ -104,7 +119,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b467110836655fa6ccc8659607ecdb6ff49f4779@orario-unibo
-DTSTAMP:20261219T183828Z
+DTSTAMP:20261220T113844Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:✍️ Aprono le iscrizioni: Attivita' Integrativa "immunologia e P
@@ -116,7 +131,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:4e260b1d62f0672a512c402d88469ea983c6bab4@orario-unibo
-DTSTAMP:20261219T183828Z
+DTSTAMP:20261220T113844Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:⏳ Ultimo giorno per iscriversi: Attivita' Integrativa "immunologi
@@ -134,7 +149,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20167e0766403e101346f28fc4eaf70df7fa8470@orario-unibo
-DTSTAMP:20261219T183828Z
+DTSTAMP:20261220T113844Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:✍️ Aprono le iscrizioni: Attivita' Integrativa "immunologia e P
@@ -146,7 +161,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:57f879202d08d0eeec3006f037b6cd5b87d6d445@orario-unibo
-DTSTAMP:20261219T183828Z
+DTSTAMP:20261220T113844Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:⏳ Ultimo giorno per iscriversi: Attivita' Integrativa "immunologi
@@ -159,6 +174,36 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏳ Ultimo giorno per iscriversi: Attivita' Integrativa "immuno
  logia e Patologia Molecolare" (orale) (esame 31/03)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4381b01960ff6103e957bf36e7d009772df0634a@orario-unibo
+DTSTAMP:20261220T113844Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:✍️ Aprono le iscrizioni: Attivita' Integrativa "immunologia e P
+ atologia Molecolare" (orale) (esame 17/06)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/03 al 14/06 per l'esame del 17/0
+ 6/2027 ore 09:15.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:a82fd90cfdb4cc474d30ebb8f358d28f62f05cdf@orario-unibo
+DTSTAMP:20261220T113844Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:⏳ Ultimo giorno per iscriversi: Attivita' Integrativa "immunologi
+ a e Patologia Molecolare" (orale) (esame 17/06)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/03 al 14/06 per l'esame del 17/0
+ 6/2027 ore 09:15.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Attivita' Integrativa "immuno
+ logia e Patologia Molecolare" (orale) (esame 17/06)
 TRIGGER:PT9H
 END:VALARM
 END:VEVENT
