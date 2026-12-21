@@ -1,0 +1,159 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Psicologia Generale e Antropologia Medica (Mazzetti M
+ ichela)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 21/12/2026 19:3
+ 8
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:f90d6339990f7a0a4b8695090aeb1158bc3c0276@orario-unibo
+DTSTAMP:20261221T183824Z
+DTSTART;TZID=Europe/Rome:20270115T090000
+DTEND;TZID=Europe/Rome:20270115T110000
+SUMMARY:Esame: Psicologia Generale e Antropologia Medica (altro)
+DESCRIPTION:40078 PSICOLOGIA GENERALE E ANTROPOLOGIA MEDICA (C.I.)\nDocente
+ : Mazzetti Michela\nTipo prova: Altro\nLista iscrizioni: aperta dal 21 dic
+ embre 2026 al 14 gennaio 2027\nIscrizione su AlmaEsami. Orario di fine ind
+ icativo.
+CATEGORIES:Esame
+LOCATION:AULA VIRTUALE
+END:VEVENT
+BEGIN:VEVENT
+UID:489f3adef7c020bb6aa44f0e98f06c5f4c05926c@orario-unibo
+DTSTAMP:20261221T183824Z
+DTSTART;TZID=Europe/Rome:20270119T100000
+DTEND;TZID=Europe/Rome:20270119T120000
+SUMMARY:Esame: Psicologia Generale e Antropologia Medica (scritto)
+DESCRIPTION:40078 PSICOLOGIA GENERALE E ANTROPOLOGIA MEDICA (C.I.)\nDocente
+ : Mazzetti Michela\nTipo prova: Scritto\nLista iscrizioni: aperta dal 04 g
+ ennaio 2027 al 17 gennaio 2027\nComponente: 78856 - PSICOLOGIA GENERALE\nI
+ scrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA ISTOLOGIA CARINCI
+END:VEVENT
+BEGIN:VEVENT
+UID:df019fb698ca1c34d4abdc69c5fdcaec6225d137@orario-unibo
+DTSTAMP:20261221T183824Z
+DTSTART;TZID=Europe/Rome:20270203T100000
+DTEND;TZID=Europe/Rome:20270203T120000
+SUMMARY:Esame: Psicologia Generale e Antropologia Medica (scritto)
+DESCRIPTION:40078 PSICOLOGIA GENERALE E ANTROPOLOGIA MEDICA (C.I.)\nDocente
+ : Mazzetti Michela\nTipo prova: Scritto\nLista iscrizioni: aperta dal 19 g
+ ennaio 2027 al 01 febbraio 2027\nComponente: 78856 - PSICOLOGIA GENERALE\n
+ Iscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA ISTOLOGIA CARINCI
+END:VEVENT
+BEGIN:VEVENT
+UID:64c88a0316fb0baaa346734856c9c0b6d410d3cf@orario-unibo
+DTSTAMP:20261221T183824Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:✍️ Aprono le iscrizioni: Psicologia Generale e Antropologia Med
+ ica (altro) (esame 15/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 21/12 al 14/01 per l'esame del 15/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:5b0e080c47e212abdde3b2a647e5b01569c7591f@orario-unibo
+DTSTAMP:20261221T183824Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:⏳ Ultimo giorno per iscriversi: Psicologia Generale e Antropologi
+ a Medica (altro) (esame 15/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 21/12 al 14/01 per l'esame del 15/0
+ 1/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Psicologia Generale e Antropo
+ logia Medica (altro) (esame 15/01)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e9c0f29602f402a6e384da385375bc30ae5057db@orario-unibo
+DTSTAMP:20261221T183824Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:✍️ Aprono le iscrizioni: Psicologia Generale e Antropologia Med
+ ica (scritto) (esame 19/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 04/01 al 17/01 per l'esame del 19/0
+ 1/2027 ore 10:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:b533ed10228f7b3d138f2da9fd92d1030b176471@orario-unibo
+DTSTAMP:20261221T183824Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:⏳ Ultimo giorno per iscriversi: Psicologia Generale e Antropologi
+ a Medica (scritto) (esame 19/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 04/01 al 17/01 per l'esame del 19/0
+ 1/2027 ore 10:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Psicologia Generale e Antropo
+ logia Medica (scritto) (esame 19/01)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5c1a96c78dbfd05e69a8f4b7fe91797e7b800a26@orario-unibo
+DTSTAMP:20261221T183824Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:✍️ Aprono le iscrizioni: Psicologia Generale e Antropologia Med
+ ica (scritto) (esame 03/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 19/01 al 01/02 per l'esame del 03/0
+ 2/2027 ore 10:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:684e65adf69854ab8b6b03757b05415324970c7f@orario-unibo
+DTSTAMP:20261221T183824Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:⏳ Ultimo giorno per iscriversi: Psicologia Generale e Antropologi
+ a Medica (scritto) (esame 03/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 19/01 al 01/02 per l'esame del 03/0
+ 2/2027 ore 10:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Psicologia Generale e Antropo
+ logia Medica (scritto) (esame 03/02)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
