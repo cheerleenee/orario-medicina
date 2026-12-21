@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Diagnostica per Immagini (corso Integrato) (Morganti 
  Alessio Giuseppe)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 20/12/2026 19:3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 21/12/2026 12:3
  8
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:19a88fe8bf77942b6872d951e41ff2ccd015ba6d@orario-unibo
-DTSTAMP:20261220T183823Z
+DTSTAMP:20261221T113846Z
 DTSTART;TZID=Europe/Rome:20270210T130000
 DTEND;TZID=Europe/Rome:20270210T150000
 SUMMARY:Esame: Diagnostica per Immagini (orale)
@@ -42,7 +42,7 @@ LOCATION:Aula Magna "M.T. Chiantore"\, pad. 8\, S.Orsola-Malpighi
 END:VEVENT
 BEGIN:VEVENT
 UID:a1535ac7f844823c4f4ef7f5a13a0ff1efcd1785@orario-unibo
-DTSTAMP:20261220T183823Z
+DTSTAMP:20261221T113846Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:✍️ Aprono le iscrizioni: Diagnostica per Immagini (orale) (esam
@@ -54,7 +54,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:0fbc192d1de42617ed1407b333e66ebdadf6f8e2@orario-unibo
-DTSTAMP:20261220T183823Z
+DTSTAMP:20261221T113846Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:⏳ Ultimo giorno per iscriversi: Diagnostica per Immagini (orale) 

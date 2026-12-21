@@ -1,0 +1,193 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Immunologia (Ferracin Manuela)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 21/12/2026 12:3
+ 8
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:60e62b4c67f41cd9b8a5877fd9341c96b04292ba@orario-unibo
+DTSTAMP:20261221T113846Z
+DTSTART;TZID=Europe/Rome:20270120T100000
+DTEND;TZID=Europe/Rome:20270120T120000
+SUMMARY:Esame: Immunologia (scritto)
+DESCRIPTION:03766 IMMUNOLOGIA\nDocente: Ferracin Manuela\nTipo prova: Scrit
+ to\nLista iscrizioni: aperta dal 05 gennaio 2027 al 18 gennaio 2027\nIscri
+ zione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula MAGNA PATOLOGIA GENERALE via S. Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:4a7abf05fb82873ac70d2fe2717f443e9ca827e9@orario-unibo
+DTSTAMP:20261221T113846Z
+DTSTART;TZID=Europe/Rome:20270219T100000
+DTEND;TZID=Europe/Rome:20270219T120000
+SUMMARY:Esame: Immunologia (scritto)
+DESCRIPTION:03766 IMMUNOLOGIA\nDocente: Ferracin Manuela\nTipo prova: Scrit
+ to\nLista iscrizioni: aperta dal 04 febbraio 2027 al 17 febbraio 2027\nIsc
+ rizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula MAGNA PATOLOGIA GENERALE via S. Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:ab6a3784892ac36e206f930f5fce66da7912d7fb@orario-unibo
+DTSTAMP:20261221T113846Z
+DTSTART;TZID=Europe/Rome:20270331T100000
+DTEND;TZID=Europe/Rome:20270331T120000
+SUMMARY:Esame: Immunologia (scritto)
+DESCRIPTION:03766 IMMUNOLOGIA\nDocente: Ferracin Manuela\nTipo prova: Scrit
+ to\nLista iscrizioni: aperta dal 16 marzo 2027 al 29 marzo 2027\nIscrizion
+ e su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula MAGNA PATOLOGIA GENERALE via S. Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:00b64356144c0d328889745e35ed2d558dda8656@orario-unibo
+DTSTAMP:20261221T113846Z
+DTSTART;TZID=Europe/Rome:20270610T100000
+DTEND;TZID=Europe/Rome:20270610T120000
+SUMMARY:Esame: Immunologia (scritto)
+DESCRIPTION:03766 IMMUNOLOGIA\nDocente: Ferracin Manuela\nTipo prova: Scrit
+ to\nLista iscrizioni: aperta dal 30 aprile 2027 al 08 giugno 2027\nIscrizi
+ one su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula MAGNA PATOLOGIA GENERALE via S. Giacomo 14
+END:VEVENT
+BEGIN:VEVENT
+UID:481b59f441d019e6d8da2227871183165f8d121b@orario-unibo
+DTSTAMP:20261221T113846Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:✍️ Aprono le iscrizioni: Immunologia (scritto) (esame 20/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 05/01 al 18/01 per l'esame del 20/0
+ 1/2027 ore 10:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:f4e89a645fdc4a9b94411bda1f4dea4bf418693d@orario-unibo
+DTSTAMP:20261221T113846Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:⏳ Ultimo giorno per iscriversi: Immunologia (scritto) (esame 20/0
+ 1)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 05/01 al 18/01 per l'esame del 20/0
+ 1/2027 ore 10:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Immunologia (scritto) (esame 
+ 20/01)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3a2c833cb24e4cc15304ad6b448839f3bc22913c@orario-unibo
+DTSTAMP:20261221T113846Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:✍️ Aprono le iscrizioni: Immunologia (scritto) (esame 19/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 04/02 al 17/02 per l'esame del 19/0
+ 2/2027 ore 10:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:3cb9b3b1601d265dad0121dcf598442e581aff5a@orario-unibo
+DTSTAMP:20261221T113846Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:⏳ Ultimo giorno per iscriversi: Immunologia (scritto) (esame 19/0
+ 2)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 04/02 al 17/02 per l'esame del 19/0
+ 2/2027 ore 10:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Immunologia (scritto) (esame 
+ 19/02)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a0ce8dfa5e887ddbc714b6278670e7150a70b901@orario-unibo
+DTSTAMP:20261221T113846Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:✍️ Aprono le iscrizioni: Immunologia (scritto) (esame 31/03)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 16/03 al 29/03 per l'esame del 31/0
+ 3/2027 ore 10:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:b6fd36cb7b45173cc6bd30eaede7b6c3b114b6a2@orario-unibo
+DTSTAMP:20261221T113846Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:⏳ Ultimo giorno per iscriversi: Immunologia (scritto) (esame 31/0
+ 3)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 16/03 al 29/03 per l'esame del 31/0
+ 3/2027 ore 10:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Immunologia (scritto) (esame 
+ 31/03)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e92f2913e803b6d36667f79bdce72afe899d6795@orario-unibo
+DTSTAMP:20261221T113846Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:✍️ Aprono le iscrizioni: Immunologia (scritto) (esame 10/06)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 30/04 al 08/06 per l'esame del 10/0
+ 6/2027 ore 10:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:0b8bdc53046704673c53e24403f351aae78d4cd1@orario-unibo
+DTSTAMP:20261221T113846Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:⏳ Ultimo giorno per iscriversi: Immunologia (scritto) (esame 10/0
+ 6)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 30/04 al 08/06 per l'esame del 10/0
+ 6/2027 ore 10:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Immunologia (scritto) (esame 
+ 10/06)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
