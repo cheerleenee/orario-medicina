@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Immunologia e Patologia Molecolare (Salvioli Stefano)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 22/12/2026 12:3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 22/12/2026 19:3
  8
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -28,36 +28,36 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:56dc9ea46b44de42b0bfe0a662a19d5814dbda65@orario-unibo
-DTSTAMP:20261222T113857Z
+DTSTAMP:20261222T183828Z
 DTSTART;TZID=Europe/Rome:20270120T100000
 DTEND;TZID=Europe/Rome:20270120T120000
 SUMMARY:Esame: Immunologia e Patologia Molecolare (scritto)
 DESCRIPTION:90182 IMMUNOLOGIA E PATOLOGIA MOLECOLARE\nDocente: Salvioli Ste
  fano\nTipo prova: Scritto\nLista iscrizioni: aperta dal 18 dicembre 2026 a
- l 18 gennaio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+ l 22 dicembre 2026\nIscrizione su AlmaEsami. Orario di fine indicativo.
 CATEGORIES:Esame
 LOCATION:AULA MAGNA PATOLOGIA GENERALE via S. Giacomo 14
 END:VEVENT
 BEGIN:VEVENT
-UID:eab204039c6eba3d4f352e52384ee8dc3cc49ac6@orario-unibo
-DTSTAMP:20261222T113857Z
+UID:ad151abb9da6f9e3cb1b9a939163b9a01c723d38@orario-unibo
+DTSTAMP:20261222T183828Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:✍️ Aprono le iscrizioni: Immunologia e Patologia Molecolare (sc
  ritto) (esame 20/01)
-DESCRIPTION:Iscrizioni su AlmaEsami dal 18/12 al 18/01 per l'esame del 20/0
+DESCRIPTION:Iscrizioni su AlmaEsami dal 18/12 al 22/12 per l'esame del 20/0
  1/2027 ore 10:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
-UID:72644ad077e3c9ae5557c61b1eec4aee1b782b6b@orario-unibo
-DTSTAMP:20261222T113857Z
-DTSTART;VALUE=DATE:20270118
-DTEND;VALUE=DATE:20270119
+UID:cd5e28ce66e9e31809b0b8cd4137e347a9b6e430@orario-unibo
+DTSTAMP:20261222T183828Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
 SUMMARY:⏳ Ultimo giorno per iscriversi: Immunologia e Patologia Molecolar
  e (scritto) (esame 20/01)
-DESCRIPTION:Iscrizioni su AlmaEsami dal 18/12 al 18/01 per l'esame del 20/0
+DESCRIPTION:Iscrizioni su AlmaEsami dal 18/12 al 22/12 per l'esame del 20/0
  1/2027 ore 10:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame

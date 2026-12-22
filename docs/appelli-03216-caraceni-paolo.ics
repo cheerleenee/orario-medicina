@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Clinica Medica (Caraceni Paolo)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 22/12/2026 12:3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 22/12/2026 19:3
  8
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -27,8 +27,20 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:f333d5d3a263424687f1949ee871e00de69403ab@orario-unibo
+DTSTAMP:20261222T183828Z
+DTSTART;TZID=Europe/Rome:20261222T090000
+DTEND;TZID=Europe/Rome:20261222T110000
+SUMMARY:Esame: Clinica Medica (orale)
+DESCRIPTION:03216 CLINICA MEDICA\nDocente: Caraceni Paolo\nTipo prova: Oral
+ e\nLista iscrizioni: aperta dal 15 ottobre 2026 al 14 dicembre 2026\nIscri
+ zione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Magna Viola Padiglione 11
+END:VEVENT
+BEGIN:VEVENT
 UID:dbbaa1b16d0edd87d97378b9c936a1ef99142f00@orario-unibo
-DTSTAMP:20261222T113857Z
+DTSTAMP:20261222T183828Z
 DTSTART;TZID=Europe/Rome:20270118T140000
 DTEND;TZID=Europe/Rome:20270118T160000
 SUMMARY:Esame: Clinica Medica (orale)
@@ -40,7 +52,7 @@ LOCATION:Aula Barbara - Padiglione 5 Nuove Patologie
 END:VEVENT
 BEGIN:VEVENT
 UID:f7fd32300eae455b7e8c44ac6bbaa402e9f5a026@orario-unibo
-DTSTAMP:20261222T113857Z
+DTSTAMP:20261222T183828Z
 DTSTART;TZID=Europe/Rome:20270222T140000
 DTEND;TZID=Europe/Rome:20270222T160000
 SUMMARY:Esame: Clinica Medica (orale)
@@ -51,8 +63,61 @@ CATEGORIES:Esame
 LOCATION:Aula D'Addato Padiglione 5
 END:VEVENT
 BEGIN:VEVENT
+UID:a0db8e301a809b197e5f4b17d2e2b335103bffbf@orario-unibo
+DTSTAMP:20261222T183828Z
+DTSTART;TZID=Europe/Rome:20270401T140000
+DTEND;TZID=Europe/Rome:20270401T160000
+SUMMARY:Esame: Clinica Medica (orale)
+DESCRIPTION:03216 CLINICA MEDICA\nDocente: Caraceni Paolo\nTipo prova: Oral
+ e\nLista iscrizioni: aperta dal 22 febbraio 2027 al 27 marzo 2027\nIscrizi
+ one su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula D'Addato Padiglione 5
+END:VEVENT
+BEGIN:VEVENT
+UID:21c956bd0df35e332ccc7ea89fa32ebc80eace61@orario-unibo
+DTSTAMP:20261222T183828Z
+DTSTART;TZID=Europe/Rome:20270607T140000
+DTEND;TZID=Europe/Rome:20270607T160000
+SUMMARY:Esame: Clinica Medica (orale)
+DESCRIPTION:03216 CLINICA MEDICA\nDocente: Caraceni Paolo\nTipo prova: Oral
+ e\nLista iscrizioni: aperta dal 05 aprile 2027 al 04 giugno 2027\nIscrizio
+ ne su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Barbara - Padiglione 5 Nuove Patologie
+END:VEVENT
+BEGIN:VEVENT
+UID:a1349ae60015542218b5a63480ffee45a6cb7c47@orario-unibo
+DTSTAMP:20261222T183828Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:✍️ Aprono le iscrizioni: Clinica Medica (orale) (esame 22/12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 15/10 al 14/12 per l'esame del 22/1
+ 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:a5ceb79bfb42d9f7df3e0481dc9cc031dcc77674@orario-unibo
+DTSTAMP:20261222T183828Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:⏳ Ultimo giorno per iscriversi: Clinica Medica (orale) (esame 22/
+ 12)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 15/10 al 14/12 per l'esame del 22/1
+ 2/2026 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Clinica Medica (orale) (esame
+  22/12)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:46c6b4baf3a8dde12f2871db280a1778ed5522d2@orario-unibo
-DTSTAMP:20261222T113857Z
+DTSTAMP:20261222T183828Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:✍️ Aprono le iscrizioni: Clinica Medica (orale) (esame 18/01)
@@ -63,7 +128,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:ee0664cc47164e3a7c8f93886cae4f0acb6e5471@orario-unibo
-DTSTAMP:20261222T113857Z
+DTSTAMP:20261222T183828Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:⏳ Ultimo giorno per iscriversi: Clinica Medica (orale) (esame 18/
@@ -81,7 +146,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dfc2b6d1454fb762f873a852642d68a0115419af@orario-unibo
-DTSTAMP:20261222T113857Z
+DTSTAMP:20261222T183828Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:✍️ Aprono le iscrizioni: Clinica Medica (orale) (esame 22/02)
@@ -92,7 +157,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:4cbc51a44fc806562d9dbeacb98ca1bc65732cf3@orario-unibo
-DTSTAMP:20261222T113857Z
+DTSTAMP:20261222T183828Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:⏳ Ultimo giorno per iscriversi: Clinica Medica (orale) (esame 22/
@@ -105,6 +170,64 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏳ Ultimo giorno per iscriversi: Clinica Medica (orale) (esame
   22/02)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:40c700fdd665a7896a96a8b903cc939dfc275101@orario-unibo
+DTSTAMP:20261222T183828Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:✍️ Aprono le iscrizioni: Clinica Medica (orale) (esame 01/04)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 22/02 al 27/03 per l'esame del 01/0
+ 4/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:3e89aee073e3952bbad7a782e33b53a0ec49fe42@orario-unibo
+DTSTAMP:20261222T183828Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:⏳ Ultimo giorno per iscriversi: Clinica Medica (orale) (esame 01/
+ 04)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 22/02 al 27/03 per l'esame del 01/0
+ 4/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Clinica Medica (orale) (esame
+  01/04)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:56ac1b5d41773bbff71e5d24bb75e2c621a12252@orario-unibo
+DTSTAMP:20261222T183828Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:✍️ Aprono le iscrizioni: Clinica Medica (orale) (esame 07/06)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 05/04 al 04/06 per l'esame del 07/0
+ 6/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:7288c60d9d1eb776f435f13d105c3a79451c65f6@orario-unibo
+DTSTAMP:20261222T183828Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:⏳ Ultimo giorno per iscriversi: Clinica Medica (orale) (esame 07/
+ 06)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 05/04 al 04/06 per l'esame del 07/0
+ 6/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Clinica Medica (orale) (esame
+  07/06)
 TRIGGER:PT9H
 END:VALARM
 END:VEVENT

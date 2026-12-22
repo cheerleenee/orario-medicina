@@ -6,7 +6,7 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Psicologia Generale e Antropologia Medica (Gobbini Ma
  ria Ida)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 22/12/2026 12:3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 22/12/2026 19:3
  8
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:a536f741dc3d2bdc0cb10f4adae90436d8ee7691@orario-unibo
-DTSTAMP:20261222T113858Z
+DTSTAMP:20261222T183828Z
 DTSTART;TZID=Europe/Rome:20270119T100000
 DTEND;TZID=Europe/Rome:20270119T120000
 SUMMARY:Esame: Psicologia Generale e Antropologia Medica (scritto)
@@ -42,7 +42,7 @@ LOCATION:716_WP03_113-114 - LAB INF O BELMELORO
 END:VEVENT
 BEGIN:VEVENT
 UID:d4c38e2b200d704586c16b73b1a95122f6f5c052@orario-unibo
-DTSTAMP:20261222T113858Z
+DTSTAMP:20261222T183828Z
 DTSTART;TZID=Europe/Rome:20270119T103000
 DTEND;TZID=Europe/Rome:20270119T123000
 SUMMARY:Esame: Psicologia Generale e Antropologia Medica (scritto)
@@ -54,21 +54,27 @@ CATEGORIES:Esame
 LOCATION:716_WP03_113-114 - LAB INF O BELMELORO
 END:VEVENT
 BEGIN:VEVENT
-UID:0be4fcf80c68120704a3f19f6dbb2b953412abe4@orario-unibo
-DTSTAMP:20261222T113858Z
-DTSTART;TZID=Europe/Rome:20270203T113000
-DTEND;TZID=Europe/Rome:20270203T133000
+UID:b7f95d70cd53d18d08fd98698ce06bcfd50db8ac@orario-unibo
+DTSTAMP:20261222T183828Z
+DTSTART;TZID=Europe/Rome:20270119T140000
+DTEND;TZID=Europe/Rome:20270119T160000
 SUMMARY:Esame: Psicologia Generale e Antropologia Medica (scritto)
 DESCRIPTION:40078 PSICOLOGIA GENERALE E ANTROPOLOGIA MEDICA (C.I.)\nDocente
- : Gobbini Maria Ida\nTipo prova: Scritto\nLista iscrizioni: aperta dal 19 
- gennaio 2027 al 29 gennaio 2027\nComponente: 78856 - PSICOLOGIA GENERALE\n
- Iscrizione su AlmaEsami. Orario di fine indicativo.
+ : Gobbini Maria Ida\nTipo prova: Scritto\nLista iscrizioni: aperta dal 28 
+ dicembre 2026 al 14 gennaio 2027\nComponente: 49335 - ANTROPOLOGIA MEDICA\
+ nNote: L'esame prevede una prova scritta in laboratorio informatico della 
+ durata di 45 minuti. Essa consisterà nella risposta a una domanda in cui 
+ studenti e studentesse dovranno creare collegamenti fra i diversi material
+ i in programma. Per sostenere la prova occorre avere con sé il badge univ
+ ersitario e utilizzare le proprie credenziali di Ateneo (email e password)
+  ... verificatene dunque il corretto funzionamento prima della data d'esam
+ e.\nIscrizione su AlmaEsami. Orario di fine indicativo.
 CATEGORIES:Esame
-LOCATION:716_WP03_113-114 - LAB INF O BELMELORO
+LOCATION:AULA INFORMATICA "CARLO FRANCIONI" Polo Murri
 END:VEVENT
 BEGIN:VEVENT
 UID:0be4fcf80c68120704a3f19f6dbb2b953412abe4@orario-unibo
-DTSTAMP:20261222T113858Z
+DTSTAMP:20261222T183828Z
 DTSTART;TZID=Europe/Rome:20270203T113000
 DTEND;TZID=Europe/Rome:20270203T133000
 SUMMARY:Esame: Psicologia Generale e Antropologia Medica (scritto)
@@ -80,8 +86,34 @@ CATEGORIES:Esame
 LOCATION:716_WP03_113-114 - LAB INF O BELMELORO
 END:VEVENT
 BEGIN:VEVENT
+UID:0be4fcf80c68120704a3f19f6dbb2b953412abe4@orario-unibo
+DTSTAMP:20261222T183828Z
+DTSTART;TZID=Europe/Rome:20270203T113000
+DTEND;TZID=Europe/Rome:20270203T133000
+SUMMARY:Esame: Psicologia Generale e Antropologia Medica (scritto)
+DESCRIPTION:40078 PSICOLOGIA GENERALE E ANTROPOLOGIA MEDICA (C.I.)\nDocente
+ : Gobbini Maria Ida\nTipo prova: Scritto\nLista iscrizioni: aperta dal 19 
+ gennaio 2027 al 29 gennaio 2027\nComponente: 78856 - PSICOLOGIA GENERALE\n
+ Iscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:716_WP03_113-114 - LAB INF O BELMELORO
+END:VEVENT
+BEGIN:VEVENT
 UID:f3262b958925718b2bc9205de35d704023591f80@orario-unibo
-DTSTAMP:20261222T113858Z
+DTSTAMP:20261222T183828Z
+DTSTART;TZID=Europe/Rome:20270203T120000
+DTEND;TZID=Europe/Rome:20270203T140000
+SUMMARY:Esame: Psicologia Generale e Antropologia Medica (scritto)
+DESCRIPTION:40078 PSICOLOGIA GENERALE E ANTROPOLOGIA MEDICA (C.I.)\nDocente
+ : Gobbini Maria Ida\nTipo prova: Scritto\nLista iscrizioni: aperta dal 19 
+ gennaio 2027 al 29 gennaio 2027\nComponente: 78856 - PSICOLOGIA GENERALE\n
+ Iscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:716_WP03_113-114 - LAB INF O BELMELORO
+END:VEVENT
+BEGIN:VEVENT
+UID:f3262b958925718b2bc9205de35d704023591f80@orario-unibo
+DTSTAMP:20261222T183828Z
 DTSTART;TZID=Europe/Rome:20270203T120000
 DTEND;TZID=Europe/Rome:20270203T140000
 SUMMARY:Esame: Psicologia Generale e Antropologia Medica (scritto)
@@ -93,21 +125,27 @@ CATEGORIES:Esame
 LOCATION:716_WP03_113-114 - LAB INF O BELMELORO
 END:VEVENT
 BEGIN:VEVENT
-UID:f3262b958925718b2bc9205de35d704023591f80@orario-unibo
-DTSTAMP:20261222T113858Z
-DTSTART;TZID=Europe/Rome:20270203T120000
-DTEND;TZID=Europe/Rome:20270203T140000
+UID:bb70934d2ae836742dfab9617acafcb0cf8dc795@orario-unibo
+DTSTAMP:20261222T183828Z
+DTSTART;TZID=Europe/Rome:20270203T140000
+DTEND;TZID=Europe/Rome:20270203T160000
 SUMMARY:Esame: Psicologia Generale e Antropologia Medica (scritto)
 DESCRIPTION:40078 PSICOLOGIA GENERALE E ANTROPOLOGIA MEDICA (C.I.)\nDocente
- : Gobbini Maria Ida\nTipo prova: Scritto\nLista iscrizioni: aperta dal 19 
- gennaio 2027 al 29 gennaio 2027\nComponente: 78856 - PSICOLOGIA GENERALE\n
- Iscrizione su AlmaEsami. Orario di fine indicativo.
+ : Gobbini Maria Ida\nTipo prova: Scritto\nLista iscrizioni: aperta dal 12 
+ gennaio 2027 al 29 gennaio 2027\nComponente: 49335 - ANTROPOLOGIA MEDICA\n
+ Note: L'esame prevede una prova scritta in laboratorio informatico della d
+ urata di 45 minuti. Essa consisterà nella risposta a una domanda in cui s
+ tudenti e studentesse dovranno creare collegamenti fra i diversi materiali
+  in programma. Per sostenere la prova occorre avere con sé il badge unive
+ rsitario e utilizzare le proprie credenziali di Ateneo (email e password) 
+ ... verificatene dunque il corretto funzionamento prima della data d'esame
+ .\nIscrizione su AlmaEsami. Orario di fine indicativo.
 CATEGORIES:Esame
-LOCATION:716_WP03_113-114 - LAB INF O BELMELORO
+LOCATION:LAB INF SAN GIACOMO 9/2
 END:VEVENT
 BEGIN:VEVENT
 UID:cde9ef7e5aae917ea4c9b552d57ee70702505953@orario-unibo
-DTSTAMP:20261222T113858Z
+DTSTAMP:20261222T183828Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:✍️ Aprono le iscrizioni: Psicologia Generale e Antropologia Med
@@ -119,7 +157,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:2315959fe3728312229eaf99a3bcb25feed7d83a@orario-unibo
-DTSTAMP:20261222T113858Z
+DTSTAMP:20261222T183828Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:⏳ Ultimo giorno per iscriversi: Psicologia Generale e Antropologi
@@ -136,8 +174,38 @@ TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:02174441b89120b40eef9a64b85b20aea2401e68@orario-unibo
+DTSTAMP:20261222T183828Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:✍️ Aprono le iscrizioni: Psicologia Generale e Antropologia Med
+ ica (scritto) (esame 19/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 28/12 al 14/01 per l'esame del 19/0
+ 1/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:1f141aecf3ed7cf25e9f8ea813f91eb32ef1c524@orario-unibo
+DTSTAMP:20261222T183828Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:⏳ Ultimo giorno per iscriversi: Psicologia Generale e Antropologi
+ a Medica (scritto) (esame 19/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 28/12 al 14/01 per l'esame del 19/0
+ 1/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Psicologia Generale e Antropo
+ logia Medica (scritto) (esame 19/01)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:fe3a474958a1fe92ca6e5391a537491627577490@orario-unibo
-DTSTAMP:20261222T113858Z
+DTSTAMP:20261222T183828Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:✍️ Aprono le iscrizioni: Psicologia Generale e Antropologia Med
@@ -149,13 +217,43 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:6c7c018165c0fdd9ffc6b48597529dd9ddbde2a1@orario-unibo
-DTSTAMP:20261222T113858Z
+DTSTAMP:20261222T183828Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:⏳ Ultimo giorno per iscriversi: Psicologia Generale e Antropologi
  a Medica (scritto) (esame 03/02)
 DESCRIPTION:Iscrizioni su AlmaEsami dal 19/01 al 29/01 per l'esame del 03/0
  2/2027 ore 11:30.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Psicologia Generale e Antropo
+ logia Medica (scritto) (esame 03/02)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f5229118f9c08d0d6f8892756afaf836620f23f1@orario-unibo
+DTSTAMP:20261222T183828Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:✍️ Aprono le iscrizioni: Psicologia Generale e Antropologia Med
+ ica (scritto) (esame 03/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 12/01 al 29/01 per l'esame del 03/0
+ 2/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:14e7b5dce06791e680a80d8a529453b5a0f33a39@orario-unibo
+DTSTAMP:20261222T183828Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:⏳ Ultimo giorno per iscriversi: Psicologia Generale e Antropologi
+ a Medica (scritto) (esame 03/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 12/01 al 29/01 per l'esame del 03/0
+ 2/2027 ore 14:00.\nhttps://almaesami.unibo.it
 TRANSP:TRANSPARENT
 CATEGORIES:Iscrizione esame
 BEGIN:VALARM
