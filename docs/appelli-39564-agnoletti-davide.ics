@@ -6,8 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Metodologia Clinica e Sistematica Medico - Chirurgica
   (Agnoletti Davide)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 22/12/2026 19:3
- 8
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 22/12/2026 21:4
+ 4
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -29,7 +29,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:eca0df3ddd9832385a2d31dc7170d8bb89bba72a@orario-unibo
-DTSTAMP:20261222T183828Z
+DTSTAMP:20261222T204416Z
 DTSTART;TZID=Europe/Rome:20261222T100000
 DTEND;TZID=Europe/Rome:20261222T120000
 SUMMARY:Esame: Metodologia Clinica e Sistematica Medico - Chirurgica (orale
@@ -43,7 +43,7 @@ LOCATION:AULA BARBARA Padiglione 5 - Sant'Orsola
 END:VEVENT
 BEGIN:VEVENT
 UID:1284cef9b9478d84e18c6cea37dbdbb6d279a43a@orario-unibo
-DTSTAMP:20261222T183828Z
+DTSTAMP:20261222T204416Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:✍️ Aprono le iscrizioni: Metodologia Clinica e Sistematica Medi
@@ -55,7 +55,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:d442d4cd5c7bb8c5917ba6914f8834bc3dde1f34@orario-unibo
-DTSTAMP:20261222T183828Z
+DTSTAMP:20261222T204416Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:⏳ Ultimo giorno per iscriversi: Metodologia Clinica e Sistematica
