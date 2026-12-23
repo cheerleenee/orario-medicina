@@ -1,0 +1,86 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Istologia ed Embriologia Umana (Scapoli Luca)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 23/12/2026 12:3
+ 8
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b5b74ef5504b190acb2fbe3367602544c0875f6d@orario-unibo
+DTSTAMP:20261223T113829Z
+DTSTART;TZID=Europe/Rome:20270204T091500
+DTEND;TZID=Europe/Rome:20270204T111500
+SUMMARY:Esame: Istologia ed Embriologia Umana (pratico)
+DESCRIPTION:B9735 ISTOLOGIA ED EMBRIOLOGIA UMANA (C.I.)\nDocente: Scapoli L
+ uca\nTipo prova: Pratico\nLista iscrizioni: aperta dal 24 dicembre 2026 al
+  02 febbraio 2027\nComponente: B9435 - LABORATORIO DI ISTOLOGIA ED EMBRIOL
+ OGIA UMANA\nNote: Ultimo appello di validità della prova pratica.\nIscriz
+ ione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Auletta Golgi - Via Belmeloro 8/2
+END:VEVENT
+BEGIN:VEVENT
+UID:b5b74ef5504b190acb2fbe3367602544c0875f6d@orario-unibo
+DTSTAMP:20261223T113829Z
+DTSTART;TZID=Europe/Rome:20270204T091500
+DTEND;TZID=Europe/Rome:20270204T111500
+SUMMARY:Esame: Istologia ed Embriologia Umana (orale)
+DESCRIPTION:B9735 ISTOLOGIA ED EMBRIOLOGIA UMANA (C.I.)\nDocente: Scapoli L
+ uca\nTipo prova: Orale\nLista iscrizioni: aperta dal 24 dicembre 2026 al 0
+ 2 febbraio 2027\nNote: Ultimo appello di validità della prova pratica.\nI
+ scrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula Multimediale - Via Belmeloro 8/2
+END:VEVENT
+BEGIN:VEVENT
+UID:674bb29705bdb4b74c095d20392754250b40b9b1@orario-unibo
+DTSTAMP:20261223T113829Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:✍️ Aprono le iscrizioni: Istologia ed Embriologia Umana (pratic
+ o) (esame 04/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 24/12 al 02/02 per l'esame del 04/0
+ 2/2027 ore 09:15.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:75f413093bfb05d8b360307e9dc5ccaacc28d2d1@orario-unibo
+DTSTAMP:20261223T113829Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:⏳ Ultimo giorno per iscriversi: Istologia ed Embriologia Umana (p
+ ratico) (esame 04/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 24/12 al 02/02 per l'esame del 04/0
+ 2/2027 ore 09:15.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Istologia ed Embriologia Uman
+ a (pratico) (esame 04/02)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
