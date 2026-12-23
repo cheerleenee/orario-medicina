@@ -1,0 +1,117 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Emergenze Medico-chirurgiche (Monaco Fabrizio)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 23/12/2026 19:3
+ 8
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:3e7bf908ba55e2d06c973038e474e09f6fcd45f4@orario-unibo
+DTSTAMP:20261223T183830Z
+DTSTART;TZID=Europe/Rome:20270125T160000
+DTEND;TZID=Europe/Rome:20270125T180000
+SUMMARY:Esame: Emergenze Medico-chirurgiche (scritto)
+DESCRIPTION:37370 EMERGENZE MEDICO-CHIRURGICHE (C.I.)\nDocente: Monaco Fabr
+ izio\nTipo prova: Scritto\nLista iscrizioni: aperta dal 10 gennaio 2027 al
+  23 gennaio 2027\nNote: Appello riservato agli studenti del canale A. La p
+ rova riguarda tutti i moduli del corso integrato di Emergenze medico-chiru
+ rgiche.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA NUOVE PATOLOGIE pad 5 (da confermare)
+END:VEVENT
+BEGIN:VEVENT
+UID:f9e88db5836530431c1fb9c679f188f8d3b01a1f@orario-unibo
+DTSTAMP:20261223T183830Z
+DTSTART;TZID=Europe/Rome:20270208T164500
+DTEND;TZID=Europe/Rome:20270208T184500
+SUMMARY:Esame: Emergenze Medico-chirurgiche (scritto)
+DESCRIPTION:37370 EMERGENZE MEDICO-CHIRURGICHE (C.I.)\nDocente: Monaco Fabr
+ izio\nTipo prova: Scritto\nLista iscrizioni: aperta dal 24 gennaio 2027 al
+  06 febbraio 2027\nNote: Appello riservato agli studenti del canale A. La 
+ prova riguarda tutti i moduli del corso integrato di Emergenze medico-chir
+ urgiche.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA MAGNA NUOVE PATOLOGIE pad 5 (da confermare)
+END:VEVENT
+BEGIN:VEVENT
+UID:a6f10eb19a689f57b61172df04a50f69889399d0@orario-unibo
+DTSTAMP:20261223T183830Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:✍️ Aprono le iscrizioni: Emergenze Medico-chirurgiche (scritto)
+  (esame 25/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 10/01 al 23/01 per l'esame del 25/0
+ 1/2027 ore 16:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:49b768f143be4ff6d176ada6572eb273add832da@orario-unibo
+DTSTAMP:20261223T183830Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:⏳ Ultimo giorno per iscriversi: Emergenze Medico-chirurgiche (scr
+ itto) (esame 25/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 10/01 al 23/01 per l'esame del 25/0
+ 1/2027 ore 16:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Emergenze Medico-chirurgiche 
+ (scritto) (esame 25/01)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:69e15b764fcbdc645c2fb50a8bb0e9aadc7ef8ef@orario-unibo
+DTSTAMP:20261223T183830Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:✍️ Aprono le iscrizioni: Emergenze Medico-chirurgiche (scritto)
+  (esame 08/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 24/01 al 06/02 per l'esame del 08/0
+ 2/2027 ore 16:45.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:eeadf0694fdc2e4743f88512c2932269ea056c57@orario-unibo
+DTSTAMP:20261223T183830Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:⏳ Ultimo giorno per iscriversi: Emergenze Medico-chirurgiche (scr
+ itto) (esame 08/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 24/01 al 06/02 per l'esame del 08/0
+ 2/2027 ore 16:45.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Emergenze Medico-chirurgiche 
+ (scritto) (esame 08/02)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

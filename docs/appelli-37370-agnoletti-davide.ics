@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Emergenze Medico-chirurgiche (Agnoletti Davide)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 23/12/2026 19:3
+ 8
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:46fd2eddcc58401c2c6e4efdf121d3272767087d@orario-unibo
+DTSTAMP:20261223T183830Z
+DTSTART;TZID=Europe/Rome:20270125T140000
+DTEND;TZID=Europe/Rome:20270125T160000
+SUMMARY:Esame: Emergenze Medico-chirurgiche (scritto)
+DESCRIPTION:37370 EMERGENZE MEDICO-CHIRURGICHE (C.I.)\nDocente: Agnoletti D
+ avide\nTipo prova: Scritto\nLista iscrizioni: aperta dal 01 gennaio 2027 a
+ l 22 gennaio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:da definire
+END:VEVENT
+BEGIN:VEVENT
+UID:add3177b1fc8127ecee1cf4c59dbd60e85c110c8@orario-unibo
+DTSTAMP:20261223T183830Z
+DTSTART;TZID=Europe/Rome:20270208T140000
+DTEND;TZID=Europe/Rome:20270208T160000
+SUMMARY:Esame: Emergenze Medico-chirurgiche (scritto)
+DESCRIPTION:37370 EMERGENZE MEDICO-CHIRURGICHE (C.I.)\nDocente: Agnoletti D
+ avide\nTipo prova: Scritto\nLista iscrizioni: aperta dal 01 gennaio 2027 a
+ l 01 febbraio 2027\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:da definire
+END:VEVENT
+BEGIN:VEVENT
+UID:baadf71a0bb3c2b2ee7ee8d91fba974785dd27c2@orario-unibo
+DTSTAMP:20261223T183830Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:✍️ Aprono le iscrizioni: Emergenze Medico-chirurgiche (scritto)
+  (esame 25/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/01 al 22/01 per l'esame del 25/0
+ 1/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:41db4d4ffec51497c18cea2c274f9841474f420c@orario-unibo
+DTSTAMP:20261223T183830Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:⏳ Ultimo giorno per iscriversi: Emergenze Medico-chirurgiche (scr
+ itto) (esame 25/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/01 al 22/01 per l'esame del 25/0
+ 1/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Emergenze Medico-chirurgiche 
+ (scritto) (esame 25/01)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:30f9b90e61852b4054fd0efd6444e477b3012d4f@orario-unibo
+DTSTAMP:20261223T183830Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:✍️ Aprono le iscrizioni: Emergenze Medico-chirurgiche (scritto)
+  (esame 08/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/01 al 01/02 per l'esame del 08/0
+ 2/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:abd665f1cd5f7dce6749d4e82fcdc232e7a3b803@orario-unibo
+DTSTAMP:20261223T183830Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:⏳ Ultimo giorno per iscriversi: Emergenze Medico-chirurgiche (scr
+ itto) (esame 08/02)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/01 al 01/02 per l'esame del 08/0
+ 2/2027 ore 14:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Emergenze Medico-chirurgiche 
+ (scritto) (esame 08/02)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
