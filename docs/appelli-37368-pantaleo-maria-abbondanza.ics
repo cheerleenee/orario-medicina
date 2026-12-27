@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Oncologia Medica (Pantaleo Maria Abbondanza)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 27/12/2026 12:3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 27/12/2026 19:3
  8
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f9a5855fb7a7c51d73a5783812bec47f5f5246d5@orario-unibo
-DTSTAMP:20261227T113831Z
+DTSTAMP:20261227T183825Z
 DTSTART;TZID=Europe/Rome:20270128T090000
 DTEND;TZID=Europe/Rome:20270128T110000
 SUMMARY:Esame: Oncologia Medica (scritto)
@@ -45,7 +45,7 @@ LOCATION:AULA MAGNA ANATOMIA PATOLOGICA (100 posti\, 951 - Sant'Orsola - Pa
 END:VEVENT
 BEGIN:VEVENT
 UID:444d461f546fdb7aab54ac2e1524c3b1a1c4dd3a@orario-unibo
-DTSTAMP:20261227T113831Z
+DTSTAMP:20261227T183825Z
 DTSTART;TZID=Europe/Rome:20270225T090000
 DTEND;TZID=Europe/Rome:20270225T110000
 SUMMARY:Esame: Oncologia Medica (scritto)
@@ -61,8 +61,41 @@ LOCATION:AULA MAGNA ANATOMIA PATOLOGICA (100 posti\, 951 - Sant'Orsola - Pa
  d. 18
 END:VEVENT
 BEGIN:VEVENT
+UID:baa87d235b05d4a9910a84e16bd300553dd2a7e9@orario-unibo
+DTSTAMP:20261227T183825Z
+DTSTART;TZID=Europe/Rome:20270624T090000
+DTEND;TZID=Europe/Rome:20270624T110000
+SUMMARY:Esame: Oncologia Medica (scritto)
+DESCRIPTION:37368 ONCOLOGIA MEDICA (C.I.)\nDocente: Pantaleo Maria Abbondan
+ za\nTipo prova: Scritto\nLista iscrizioni: aperta dal 09 giugno 2027 al 17
+  giugno 2027\nNote: Data di appello valido anche per gli studenti Erasmus 
+ e per gli studenti dei corsi precedenti. In caso di prove su singole disci
+ pline o di corsi precedenti si prega di scrivere una mail a maria.pantaleo
+ @unibo.it con oggetto: "richiesta per appello in data 24/06/2027"\nIscrizi
+ one su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:AULA DIDATTICA "E. PICCININI" (70 posti\, 970 - Sant'Orsola - Polo
+  Murr
+END:VEVENT
+BEGIN:VEVENT
+UID:baa87d235b05d4a9910a84e16bd300553dd2a7e9@orario-unibo
+DTSTAMP:20261227T183825Z
+DTSTART;TZID=Europe/Rome:20270624T090000
+DTEND;TZID=Europe/Rome:20270624T110000
+SUMMARY:Esame: Oncologia Medica (scritto)
+DESCRIPTION:37368 ONCOLOGIA MEDICA (C.I.)\nDocente: Pantaleo Maria Abbondan
+ za\nTipo prova: Scritto\nLista iscrizioni: aperta dal 09 giugno 2027 al 17
+  giugno 2027\nNote: Data di appello valido anche per gli studenti Erasmus 
+ e per gli studenti dei corsi precedenti.In caso di prove su singole discip
+ line o di corsi precdenti si prega di scrivere una mail a maria.pantaleo@u
+ nibo.it con oggetto: "richiesta per appello in data ..."\nIscrizione su Al
+ maEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula da definire
+END:VEVENT
+BEGIN:VEVENT
 UID:15069639529379227cf6ee1d0c201507ada3186d@orario-unibo
-DTSTAMP:20261227T113831Z
+DTSTAMP:20261227T183825Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:✍️ Aprono le iscrizioni: Oncologia Medica (scritto) (esame 28/0
@@ -74,7 +107,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:ff93556dca80b31bd7a360dcb4e827c737b2df34@orario-unibo
-DTSTAMP:20261227T113831Z
+DTSTAMP:20261227T183825Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:⏳ Ultimo giorno per iscriversi: Oncologia Medica (scritto) (esame
@@ -92,7 +125,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f818b5ac374a54e4c99332a84fb1194ede10e74a@orario-unibo
-DTSTAMP:20261227T113831Z
+DTSTAMP:20261227T183825Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:✍️ Aprono le iscrizioni: Oncologia Medica (scritto) (esame 25/0
@@ -104,7 +137,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:b663ff1b8d9efa175b0711a70ef80760a4bd1b81@orario-unibo
-DTSTAMP:20261227T113831Z
+DTSTAMP:20261227T183825Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:⏳ Ultimo giorno per iscriversi: Oncologia Medica (scritto) (esame
@@ -117,6 +150,36 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏳ Ultimo giorno per iscriversi: Oncologia Medica (scritto) (e
  same 25/02)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e63d2099016bc1c53c4b192477663b827600873b@orario-unibo
+DTSTAMP:20261227T183825Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:✍️ Aprono le iscrizioni: Oncologia Medica (scritto) (esame 24/0
+ 6)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 09/06 al 17/06 per l'esame del 24/0
+ 6/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:a77451d615b5fb734c1837cfd5595d5eef87f2eb@orario-unibo
+DTSTAMP:20261227T183825Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:⏳ Ultimo giorno per iscriversi: Oncologia Medica (scritto) (esame
+  24/06)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 09/06 al 17/06 per l'esame del 24/0
+ 6/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Oncologia Medica (scritto) (e
+ same 24/06)
 TRIGGER:PT9H
 END:VALARM
 END:VEVENT

@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Pneumologia (Nava Stefano)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 27/12/2026 12:3
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 27/12/2026 19:3
  8
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:370e35e575e4dd037dfbbf7504bbc845b5743c54@orario-unibo
-DTSTAMP:20261227T113831Z
+DTSTAMP:20261227T183825Z
 DTSTART;TZID=Europe/Rome:20270127T090000
 DTEND;TZID=Europe/Rome:20270127T110000
 SUMMARY:Esame: Pneumologia (orale)
@@ -40,7 +40,7 @@ LOCATION:pad.15 piano terra aula universitaria
 END:VEVENT
 BEGIN:VEVENT
 UID:d5bb188c57e7e3f62f1206a918db900e278bf188@orario-unibo
-DTSTAMP:20261227T113831Z
+DTSTAMP:20261227T183825Z
 DTSTART;TZID=Europe/Rome:20270225T090000
 DTEND;TZID=Europe/Rome:20270225T110000
 SUMMARY:Esame: Pneumologia (orale)
@@ -51,8 +51,20 @@ CATEGORIES:Esame
 LOCATION:pad.15 piano terra aula universitaria
 END:VEVENT
 BEGIN:VEVENT
+UID:4b92bf7f76572b9369fbd560f5f320888cd7e696@orario-unibo
+DTSTAMP:20261227T183825Z
+DTSTART;TZID=Europe/Rome:20270624T090000
+DTEND;TZID=Europe/Rome:20270624T110000
+SUMMARY:Esame: Pneumologia (orale)
+DESCRIPTION:06051 PNEUMOLOGIA\nDocente: Nava Stefano\nTipo prova: Orale\nLi
+ sta iscrizioni: aperta dal 03 giugno 2027 al 15 giugno 2027\nIscrizione su
+  AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:pad.15 piano terra aula universitaria
+END:VEVENT
+BEGIN:VEVENT
 UID:de19b277998ca38f147d138e78af61c00270c3a6@orario-unibo
-DTSTAMP:20261227T113831Z
+DTSTAMP:20261227T183825Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:✍️ Aprono le iscrizioni: Pneumologia (orale) (esame 27/01)
@@ -63,7 +75,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:7a2a74f70ed87cc6578cf72093dca66bd90d7a9a@orario-unibo
-DTSTAMP:20261227T113831Z
+DTSTAMP:20261227T183825Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:⏳ Ultimo giorno per iscriversi: Pneumologia (orale) (esame 27/01)
@@ -80,7 +92,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:66bd74ed7f04a99e9729fdc42c2a42b08b2226ae@orario-unibo
-DTSTAMP:20261227T113831Z
+DTSTAMP:20261227T183825Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
 SUMMARY:✍️ Aprono le iscrizioni: Pneumologia (orale) (esame 25/02)
@@ -91,7 +103,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:3c2e7ee53b4d251d8f6a570662706b621fcafefe@orario-unibo
-DTSTAMP:20261227T113831Z
+DTSTAMP:20261227T183825Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:⏳ Ultimo giorno per iscriversi: Pneumologia (orale) (esame 25/02)
@@ -103,6 +115,34 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏳ Ultimo giorno per iscriversi: Pneumologia (orale) (esame 25
  /02)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3d14ed69fcc439519ceef919af5eabc2d5a80f08@orario-unibo
+DTSTAMP:20261227T183825Z
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:✍️ Aprono le iscrizioni: Pneumologia (orale) (esame 24/06)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 03/06 al 15/06 per l'esame del 24/0
+ 6/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:c5c5ffefc6973652a61bc29a5ae025ba4fdef887@orario-unibo
+DTSTAMP:20261227T183825Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:⏳ Ultimo giorno per iscriversi: Pneumologia (orale) (esame 24/06)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 03/06 al 15/06 per l'esame del 24/0
+ 6/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Pneumologia (orale) (esame 24
+ /06)
 TRIGGER:PT9H
 END:VALARM
 END:VEVENT
