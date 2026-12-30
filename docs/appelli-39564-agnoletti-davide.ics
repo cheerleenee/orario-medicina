@@ -1,0 +1,74 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//orario-unibo-ics//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Appelli: Metodologia Clinica e Sistematica Medico - Chirurgica
+  (Agnoletti Davide)
+X-WR-TIMEZONE:Europe/Rome
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 30/12/2026 12:3
+ 8
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Rome
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:844c1f418146788fb0d0c4ed634bce030857600b@orario-unibo
+DTSTAMP:20261230T113857Z
+DTSTART;TZID=Europe/Rome:20270120T103000
+DTEND;TZID=Europe/Rome:20270120T123000
+SUMMARY:Esame: Metodologia Clinica e Sistematica Medico - Chirurgica (orale
+ )
+DESCRIPTION:39564 METODOLOGIA CLINICA E SISTEMATICA MEDICO - CHIRURGICA (C.
+ I.)\nDocente: Agnoletti Davide\nTipo prova: Orale\nLista iscrizioni: apert
+ a dal 05 gennaio 2027 al 18 gennaio 2027\nComponente: 07732 - PATOLOGIA CL
+ INICA\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula da definire
+END:VEVENT
+BEGIN:VEVENT
+UID:9b6b0622419cec298554ad1ca9487a8c150891b8@orario-unibo
+DTSTAMP:20261230T113857Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:✍️ Aprono le iscrizioni: Metodologia Clinica e Sistematica Medi
+ co - Chirurgica (orale) (esame 20/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 05/01 al 18/01 per l'esame del 20/0
+ 1/2027 ore 10:30.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:b8be262c3c4b0dafbb64a8c28e178f5b8074e593@orario-unibo
+DTSTAMP:20261230T113857Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:⏳ Ultimo giorno per iscriversi: Metodologia Clinica e Sistematica
+  Medico - Chirurgica (orale) (esame 20/01)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 05/01 al 18/01 per l'esame del 20/0
+ 1/2027 ore 10:30.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Metodologia Clinica e Sistema
+ tica Medico - Chirurgica (orale) (esame 20/01)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
