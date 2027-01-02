@@ -5,8 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Appelli: Malattie Cutanee e Veneree (Dika Emi)
 X-WR-TIMEZONE:Europe/Rome
-X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 01/01/2027 19:3
- 8
+X-WR-CALDESC:Strumento non ufficiale. Ultimo aggiornamento: 02/01/2027 12:3
+ 9
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VTIMEZONE
@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:39aac0e496c0107398b7ea915978cd054ed68818@orario-unibo
-DTSTAMP:20270101T183824Z
+DTSTAMP:20270102T113900Z
 DTSTART;TZID=Europe/Rome:20270113T090000
 DTEND;TZID=Europe/Rome:20270113T110000
 SUMMARY:Esame: Malattie Cutanee e Veneree (orale)
@@ -50,7 +50,7 @@ LOCATION:Aula Magna dermatologia - pad. 29 - via Massarenti\, 1 - piano pri
 END:VEVENT
 BEGIN:VEVENT
 UID:5edc2c515abe08ddbbfd5f820dd5c33b83d255db@orario-unibo
-DTSTAMP:20270101T183824Z
+DTSTAMP:20270102T113900Z
 DTSTART;TZID=Europe/Rome:20270126T090000
 DTEND;TZID=Europe/Rome:20270126T110000
 SUMMARY:Esame: Malattie Cutanee e Veneree (orale)
@@ -71,7 +71,7 @@ LOCATION:Aula magna dermatologia pad. 29 - via Massarenti\, 1 piano primo
 END:VEVENT
 BEGIN:VEVENT
 UID:ec8c6221257de7e0554f0844445b1bd80c914974@orario-unibo
-DTSTAMP:20270101T183824Z
+DTSTAMP:20270102T113900Z
 DTSTART;TZID=Europe/Rome:20270216T090000
 DTEND;TZID=Europe/Rome:20270216T110000
 SUMMARY:Esame: Malattie Cutanee e Veneree (orale)
@@ -92,7 +92,7 @@ LOCATION:Aula magna dermatologia pad. 29 - via Massarenti\, 1 piano primo
 END:VEVENT
 BEGIN:VEVENT
 UID:eb924a652ef36952e5cf00cf73b1db8c38c57b7a@orario-unibo
-DTSTAMP:20270101T183824Z
+DTSTAMP:20270102T113900Z
 DTSTART;TZID=Europe/Rome:20270331T090000
 DTEND;TZID=Europe/Rome:20270331T110000
 SUMMARY:Esame: Malattie Cutanee e Veneree (orale)
@@ -112,8 +112,29 @@ CATEGORIES:Esame
 LOCATION:Aula magna dermatologia pad. 29 - via Massarenti\, 1 piano primo
 END:VEVENT
 BEGIN:VEVENT
+UID:72d4bc0d0a689fa9bd361881d7a8754eb2069168@orario-unibo
+DTSTAMP:20270102T113900Z
+DTSTART;TZID=Europe/Rome:20270630T090000
+DTEND;TZID=Europe/Rome:20270630T110000
+SUMMARY:Esame: Malattie Cutanee e Veneree (orale)
+DESCRIPTION:20676 MALATTIE CUTANEE E VENEREE\nDocente: Dika Emi\nTipo prova
+ : Orale\nLista iscrizioni: aperta dal 01 giugno 2027 al 28 giugno 2027\nNo
+ te: 1) L'esame si effettua presso le aule comunicate per ogni appello inse
+ rito su Alma esami. 2) Gli studenti iscrittisi con numero di iscrizione su
+ periore a 120 si dovranno presentare\, presso la medesima sede alle 11. 3)
+  Si comunica che non saranno MAI accettati studenti che non siano in debit
+ o di esame ad un appello esclusivamente riservato a loro. IMPORTANTE VERBA
+ LIZZAZIONE Date le numerose richieste di chiarimenti segnaliamo alcuni dat
+ i relativi alla verbalizzazione degli esami. Gli esiti degli esami\, che s
+ aranno svolti esclusivamente oralmente\, verranno pubblicati sul sito del 
+ docente per due giorni. Entro 7 gg dalla data dell’appello saranno verba
+ lizzati.\nIscrizione su AlmaEsami. Orario di fine indicativo.
+CATEGORIES:Esame
+LOCATION:Aula magna dermatologia pad. 29 - via Massarenti\, 1 piano primo
+END:VEVENT
+BEGIN:VEVENT
 UID:97042aaa0ec8e4d457accec31d1d3ed163c1eb28@orario-unibo
-DTSTAMP:20270101T183824Z
+DTSTAMP:20270102T113900Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:✍️ Aprono le iscrizioni: Malattie Cutanee e Veneree (orale) (es
@@ -125,7 +146,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:91b6def67f5712854dd6dc0803b136331481a9aa@orario-unibo
-DTSTAMP:20270101T183824Z
+DTSTAMP:20270102T113900Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie Cutanee e Veneree (orale
@@ -143,7 +164,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:97e4b71cee64525e501655f83b61d2a5c377ffa5@orario-unibo
-DTSTAMP:20270101T183824Z
+DTSTAMP:20270102T113900Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:✍️ Aprono le iscrizioni: Malattie Cutanee e Veneree (orale) (es
@@ -155,7 +176,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:34a7ebc00788de8d996beb3c5611175532a19505@orario-unibo
-DTSTAMP:20270101T183824Z
+DTSTAMP:20270102T113900Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie Cutanee e Veneree (orale
@@ -173,7 +194,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:170394358c6517fbfa10a2c9f5a5cac3bdda049c@orario-unibo
-DTSTAMP:20270101T183824Z
+DTSTAMP:20270102T113900Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:✍️ Aprono le iscrizioni: Malattie Cutanee e Veneree (orale) (es
@@ -185,7 +206,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:899d3f877fef0cb332c73081078813244ff543ea@orario-unibo
-DTSTAMP:20270101T183824Z
+DTSTAMP:20270102T113900Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie Cutanee e Veneree (orale
@@ -203,7 +224,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c6f6b5f9049433efd737fd2c4a69e2d383701531@orario-unibo
-DTSTAMP:20270101T183824Z
+DTSTAMP:20270102T113900Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:✍️ Aprono le iscrizioni: Malattie Cutanee e Veneree (orale) (es
@@ -215,7 +236,7 @@ CATEGORIES:Iscrizione esame
 END:VEVENT
 BEGIN:VEVENT
 UID:36543dcd89c0068388f118b6134ac83f65e1a9ee@orario-unibo
-DTSTAMP:20270101T183824Z
+DTSTAMP:20270102T113900Z
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270330
 SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie Cutanee e Veneree (orale
@@ -228,6 +249,36 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie Cutanee e Veneree (o
  rale) (esame 31/03)
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:454bbe07f93355550b63e9d8e38f4317c81325a8@orario-unibo
+DTSTAMP:20270102T113900Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:✍️ Aprono le iscrizioni: Malattie Cutanee e Veneree (orale) (es
+ ame 30/06)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/06 al 28/06 per l'esame del 30/0
+ 6/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+END:VEVENT
+BEGIN:VEVENT
+UID:cfea27ede9daecd417ae9041ba013788e9d097fe@orario-unibo
+DTSTAMP:20270102T113900Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270629
+SUMMARY:⏳ Ultimo giorno per iscriversi: Malattie Cutanee e Veneree (orale
+ ) (esame 30/06)
+DESCRIPTION:Iscrizioni su AlmaEsami dal 01/06 al 28/06 per l'esame del 30/0
+ 6/2027 ore 09:00.\nhttps://almaesami.unibo.it
+TRANSP:TRANSPARENT
+CATEGORIES:Iscrizione esame
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Ultimo giorno per iscriversi: Malattie Cutanee e Veneree (o
+ rale) (esame 30/06)
 TRIGGER:PT9H
 END:VALARM
 END:VEVENT
